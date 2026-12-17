@@ -1,0 +1,25 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/no_tests_run.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/no_tests_run.feature:4  Execution without test scenarios run should not trigger errors
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   6  not redundant  When I run the behavex command with no tests
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 9.0 s baseline, 2 runs 4.1 s alone, 1 runs 1.4 s groups, 2 runs 12.0 s coverage, 7 runs 18.0 s mutation
+
+=== 1 scenarios, 1 analysed, 0 left out
+2 steps checked, 1 redundant alone, 1 not redundant, 1 removable together
+why the needed steps are needed: 1 check crashes
+group search: 1 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 1 redundant steps: 1 strong; 0 groups: -
+mutation: 6 mutants, 1 found by the unchanged scenario; finds lost without a redundant step: 0 of 1, without the group: 0 of 0
+
+cost: 3 runs 9.0 s baseline, 2 runs 4.1 s alone, 1 runs 1.4 s groups, 2 runs 12.0 s coverage, 7 runs 18.0 s mutation
+total: 15 runs of Behave in 44.4 s

@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+scrybble,features/Authentication.feature,3,step 8,strong,3,0,
+scrybble,features/Authentication.feature,25,step 31,strong,3,0,
+scrybble,features/Authentication.feature,54,step 56,strong,3,0,
+scrybble,features/FileLinkVisibility.feature,12,step 8,strong,3,0,
+scrybble,features/FileLinkVisibility.feature,12,step 13,strong,3,0,
+scrybble,features/FileLinkVisibility.feature,12,group 8 13,strong,3,0,
+scrybble,features/navigation.feature,2,step 3,strong,3,0,
+scrybble,features/navigation.feature,2,step 6,strong,3,0,
+scrybble,features/navigation.feature,2,group 3 6,strong,3,0,
+scrybble,features/navigation.feature,15,step 17,strong,3,0,
+scrybble,features/navigation.feature,15,step 19,strong,3,0,
+scrybble,features/navigation.feature,15,group 17 19,strong,3,0,

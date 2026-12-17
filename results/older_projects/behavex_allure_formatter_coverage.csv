@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/allure_formatter.feature,6,step 7,strong,558,0,
+behavex,tests/features/allure_formatter.feature,19,step 20,strong,558,0,
+behavex,tests/features/allure_formatter.feature,32,step 33,strong,558,0,
+behavex,tests/features/allure_formatter.feature,43,step 44,strong,558,0,
+behavex,tests/features/allure_formatter.feature,55,step 56,strong,558,0,
+behavex,tests/features/allure_formatter.feature,67,step 68,strong,558,0,
+behavex,tests/features/allure_formatter.feature,78,step 79,strong,558,0,
+behavex,tests/features/allure_formatter.feature,89,step 90,strong,558,0,
+behavex,tests/features/allure_formatter.feature,125,step 126,strong,558,0,
+behavex,tests/features/allure_formatter.feature,136,step 137,strong,558,0,
+behavex,tests/features/allure_formatter.feature,147,step 148,strong,558,0,
+behavex,tests/features/allure_formatter.feature,158,step 159,strong,558,0,

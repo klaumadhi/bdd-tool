@@ -1,0 +1,25 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/dependency_validation.feature,4,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,step 5,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,step 6,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,step 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,group 5 6 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/utils.py:711,no,if result:,if False:,no,step 5,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/utils.py:711,no,if result:,if False:,no,step 6,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/utils.py:711,no,if result:,if False:,no,step 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/utils.py:711,no,if result:,if False:,no,group 5 6 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/conf_mgr.py:85,no,"CONFIG = ConfigObj(CONFIG_PATH, configspec=spec)",pass,yes,step 5,yes,no
+behavex,tests/features/dependency_validation.feature,4,behavex/conf_mgr.py:85,no,"CONFIG = ConfigObj(CONFIG_PATH, configspec=spec)",pass,yes,step 6,yes,no
+behavex,tests/features/dependency_validation.feature,4,behavex/conf_mgr.py:85,no,"CONFIG = ConfigObj(CONFIG_PATH, configspec=spec)",pass,yes,step 7,yes,no
+behavex,tests/features/dependency_validation.feature,4,behavex/conf_mgr.py:85,no,"CONFIG = ConfigObj(CONFIG_PATH, configspec=spec)",pass,yes,group 5 6 7,yes,no
+behavex,tests/features/dependency_validation.feature,4,behavex/utils.py:559,no,"for rule in getattr(feature, 'rules', []):",for rule in []:,no,step 5,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/utils.py:559,no,"for rule in getattr(feature, 'rules', []):",for rule in []:,no,step 6,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/utils.py:559,no,"for rule in getattr(feature, 'rules', []):",for rule in []:,no,step 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/utils.py:559,no,"for rule in getattr(feature, 'rules', []):",for rule in []:,no,group 5 6 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/runner.py:1329,no,_bhx_worker_hooks_runner = None,pass,no,step 5,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/runner.py:1329,no,_bhx_worker_hooks_runner = None,pass,no,step 6,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/runner.py:1329,no,_bhx_worker_hooks_runner = None,pass,no,step 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/runner.py:1329,no,_bhx_worker_hooks_runner = None,pass,no,group 5 6 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,step 5,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,step 6,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,step 7,,no
+behavex,tests/features/dependency_validation.feature,4,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,group 5 6 7,,no

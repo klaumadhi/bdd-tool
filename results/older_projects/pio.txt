@@ -1,0 +1,1684 @@
+Project:   C:\gh\cand_4_Dec_b\pio
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/arp/arp.feature:5  read an ARP request packet
+  line   3  not redundant  Given I use the fixture "arp"
+            without it, line 6 crashes: No such file or directory @ rb_sysopen - arp_request.rb (Errno::ENOENT)  [step breaks]
+  line   6  not redundant  When I create a packet with:
+            without it, line 10 fails: expected: #<Encoding:UTF-8> "Pio::Arp::Request"  [check fails]
+  removable together: none
+  cost: 3 runs 20.5 s baseline, 2 runs 12.0 s alone, 1 runs 5.8 s groups
+
+features/arp/arp.feature:26  read an ARP reply packet
+  line   3  not redundant  Given I use the fixture "arp"
+            without it, line 27 crashes: No such file or directory @ rb_sysopen - arp_reply.rb (Errno::ENOENT)  [step breaks]
+  line  27  not redundant  When I create a packet with:
+            without it, line 31 fails: expected: #<Encoding:UTF-8> "Pio::Arp::Reply"  [check fails]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 2 runs 11.9 s alone, 1 runs 5.7 s groups
+
+features/arp/arp_reply.feature:2  create an ARP reply
+  line   3  not redundant  When I create a packet with:
+            without it, line 12 fails: expected: #<Encoding:UTF-8> "Pio::Arp::Reply"  [check fails]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/arp/arp_reply.feature:28  convert to Ruby code
+  line  29  not redundant  When I eval the following Ruby code:
+            without it, line 38 fails: expected: #<Encoding:UTF-8> "[\n  0x00, 0x26, 0x82, 0xeb, 0xea, 0xd1, # destination_mac\n  0x00, 0x16, 0x9d, 0x1d, 0x9c, 0xc4, # ...0xd1, # target_har  [check fails]
+  removable together: none
+  cost: 3 runs 17.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/arp/arp_reply.feature:56  ARP reply inspection
+  line  57  not redundant  When I eval the following Ruby code:
+            without it, line 66 fails: expected: #<Encoding:UTF-8> "#<Pio::Arp::Reply destination_mac: \"00:26:82:eb:ea:d1\", source_mac: \"00:16:9d:1d:9c:c4\", ether_t...3.254\", target_ha  [check fails]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/arp/arp_request.feature:2  create an ARP request
+  line   3  not redundant  When I create a packet with:
+            without it, line 11 fails: expected: #<Encoding:UTF-8> "Pio::Arp::Request"  [check fails]
+  removable together: none
+  cost: 3 runs 17.6 s baseline, 1 runs 5.6 s alone, 0 runs 0.0 s groups
+
+features/arp/arp_request.feature:27  convert to Ruby code
+  line  28  not redundant  When I eval the following Ruby code:
+            without it, line 36 fails: expected: #<Encoding:UTF-8> "[\n  0xff, 0xff, 0xff, 0xff, 0xff, 0xff, # destination_mac\n  0x00, 0x26, 0x82, 0xeb, 0xea, 0xd1, # ...0x00, # target_har  [check fails]
+  removable together: none
+  cost: 3 runs 17.6 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/arp/arp_request.feature:54  ARP request inspection
+  line  55  not redundant  When I eval the following Ruby code:
+            without it, line 63 fails: expected: #<Encoding:UTF-8> "#<Pio::Arp::Request destination_mac: \"ff:ff:ff:ff:ff:ff\", source_mac: \"00:26:82:eb:ea:d1\", ether...3.3\", target_hard  [check fails]
+  removable together: none
+  cost: 3 runs 17.5 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+features/dhcp.feature:2  create a DHCP Ack
+  line   3  not redundant  When I create a packet with:
+            without it, line 17 fails: expected: #<Encoding:UTF-8> "Pio::Dhcp::Ack"  [check fails]
+  removable together: none
+  cost: 3 runs 17.8 s baseline, 1 runs 5.5 s alone, 0 runs 0.0 s groups
+
+features/dhcp.feature:57  create a DHCP Discover
+  line  58  not redundant  When I create a packet with:
+            without it, line 65 fails: expected: #<Encoding:UTF-8> "Pio::Dhcp::Discover"  [check fails]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/dhcp.feature:102  create a DHCP Request
+  line 103  not redundant  When I create a packet with:
+            without it, line 112 fails: expected: #<Encoding:UTF-8> "Pio::Dhcp::Request"  [check fails]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups
+
+features/dhcp.feature:150  create a DHCP Offer
+  line 151  not redundant  When I create a packet with:
+            without it, line 165 fails: expected: #<Encoding:UTF-8> "Pio::Dhcp::Offer"  [check fails]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/dhcp.feature:205  parse dhcp.pcap
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/ethernet_header.feature:2  create an Ethernet header
+  line   3  not redundant  When I create a packet with:
+            without it, line 11 fails: expected: #<Encoding:UTF-8> "Pio::EthernetHeader"  [check fails]
+  removable together: none
+  cost: 3 runs 17.9 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/ethernet_header.feature:18  create a VLAN-tagged Ethernet header
+  line  19  not redundant  When I create a packet with:
+            without it, line 30 fails: expected: #<Encoding:UTF-8> "Pio::EthernetHeader"  [check fails]
+  removable together: none
+  cost: 3 runs 17.4 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/ethernet_header.feature:40  read an Ethernet header
+  line  41  not redundant  Given I use the fixture "ethernet_header"
+            without it, line 42 crashes: No such file or directory @ rb_sysopen - ethernet_header.rb (Errno::ENOENT)  [step breaks]
+  line  42  not redundant  When I create a packet with:
+            without it, line 46 fails: expected: #<Encoding:UTF-8> "Pio::EthernetHeader"  [check fails]
+  removable together: none
+  cost: 3 runs 17.9 s baseline, 2 runs 12.5 s alone, 1 runs 5.7 s groups
+
+features/ethernet_header.feature:53  read a VLAN-tagged Ethernet header
+  line  54  not redundant  Given I use the fixture "ethernet_header"
+            without it, line 55 crashes: No such file or directory @ rb_sysopen - vlan_ethernet_header.rb (Errno::ENOENT)  [step breaks]
+  line  55  not redundant  When I create a packet with:
+            without it, line 59 fails: expected: #<Encoding:UTF-8> "Pio::EthernetHeader"  [check fails]
+  removable together: none
+  cost: 3 runs 17.4 s baseline, 2 runs 11.7 s alone, 1 runs 5.6 s groups
+
+features/ethernet_header.feature:69  convert Ethernet header to Ruby code
+  line  70  not redundant  When I eval the following Ruby code:
+            without it, line 78 fails: expected: #<Encoding:UTF-8> "[\n  0xff, 0xff, 0xff, 0xff, 0xff, 0xff, # destination_mac\n  0x00, 0x26, 0x82, 0xeb, 0xea, 0xd1, # source_mac\n  0x08, 0  [check fails]
+  removable together: none
+  cost: 3 runs 17.1 s baseline, 1 runs 5.9 s alone, 0 runs 0.0 s groups
+
+features/ethernet_header.feature:87  convert VLAN-tagged Ethernet header to Ruby code
+  line  88  not redundant  When I eval the following Ruby code:
+            without it, line 99 fails: expected: #<Encoding:UTF-8> "[\n  0xff, 0xff, 0xff, 0xff, 0xff, 0xff, # destination_mac\n  0x00, 0x26, 0x82, 0xeb, 0xea, 0xd1, # ...1_0_000001100100,   [check fails]
+  removable together: none
+  cost: 3 runs 17.5 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+features/ethernet_header.feature:110  EthernetHeader instance inspection
+  line 111  not redundant  When I eval the following Ruby code:
+            without it, line 119 fails: expected: #<Encoding:UTF-8> "#<Pio::EthernetHeader destination_mac: \"ff:ff:ff:ff:ff:ff\", source_mac: \"00:26:82:eb:ea:d1\", ether_type: 0x0800>"  [check fails]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+features/ethernet_header.feature:124  VLAN-tagged EthernetHeader instance inspection
+  line 125  not redundant  When I eval the following Ruby code:
+            without it, line 136 fails: expected: #<Encoding:UTF-8> "#<Pio::EthernetHeader destination_mac: \"ff:ff:ff:ff:ff:ff\", source_mac: \"00:26:82:eb:ea:d1\", ether_type: 0x8100, vlan  [check fails]
+  removable together: none
+  cost: 3 runs 17.2 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/ethernet_header.feature:141  EthernetHeader class inspection
+  line 142  not redundant  When I eval the following Ruby code:
+            without it, line 146 fails: expected: #<Encoding:UTF-8> "Pio::EthernetHeader(destination_mac: mac_address, source_mac: mac_address, ether_type: ether_type, vlan_pcp: bit3, vlan_c  [check fails]
+  removable together: none
+  cost: 3 runs 17.0 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+features/icmp/icmp.feature:5  read an ICMP request
+  line   3  not redundant  Given I use the fixture "icmp"
+            without it, line 6 crashes: No such file or directory @ rb_sysopen - icmp_request.rb (Errno::ENOENT)  [step breaks]
+  line   6  not redundant  When I create a packet with:
+            without it, line 10 fails: expected: #<Encoding:UTF-8> "Pio::Icmp::Request"  [check fails]
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 2 runs 11.5 s alone, 1 runs 5.8 s groups
+
+features/icmp/icmp.feature:27  read an ICMP reply
+  line   3  not redundant  Given I use the fixture "icmp"
+            without it, line 28 crashes: No such file or directory @ rb_sysopen - icmp_reply.rb (Errno::ENOENT)  [step breaks]
+  line  28  not redundant  When I create a packet with:
+            without it, line 32 fails: expected: #<Encoding:UTF-8> "Pio::Icmp::Reply"  [check fails]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 2 runs 11.8 s alone, 1 runs 6.1 s groups
+
+features/icmp/icmp_reply.feature:2  create an ICMP reply
+  line   3  not redundant  When I create a packet with:
+            without it, line 15 crashes: undefined method 'destination_mac' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/icmp/icmp_reply.feature:31  convert an ICMP reply to Ruby code
+  line  32  not redundant  When I eval the following Ruby code:
+            without it, line 43 fails: expected: #<Encoding:UTF-8> "[\n  0x11, 0x22, 0x33, 0x44, 0x55, 0x66, # destination_mac\n  0x66, 0x55, 0x44, 0x33, 0x22, 0x11, # ...x00, 0x00, 0x00, 0  [check fails]
+  removable together: none
+  cost: 3 runs 17.4 s baseline, 1 runs 5.9 s alone, 0 runs 0.0 s groups
+
+features/icmp/icmp_reply.feature:68  Icmp::Reply instance inspection
+  line  69  not redundant  When I create a packet with:
+            without it, line 80 fails: expected: #<Encoding:UTF-8> "#<Pio::Icmp::Reply destination_mac: \"00:26:82:eb:ea:d1\", source_mac: \"00:16:9d:1d:9c:c4\", ether_...icmp_code: 0, icmp  [check fails]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/icmp/icmp_reply.feature:85  Icmp::Reply class inspection
+  line  86  not redundant  When I eval the following Ruby code:
+            without it, line 90 fails: expected: #<Encoding:UTF-8> "Pio::Icmp::Reply(destination_mac: mac_address, source_mac: mac_address, ether_type: ether_type, vlan...8, icmp_checksum:   [check fails]
+  removable together: none
+  cost: 3 runs 17.9 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/icmp/icmp_request.feature:2  create an ICMP request
+  line   3  not redundant  When I create a packet with:
+            without it, line 15 crashes: undefined method 'source_mac' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+features/icmp/icmp_request.feature:31  convert an ICMP request to Ruby code
+  line  32  not redundant  When I eval the following Ruby code:
+            without it, line 41 fails: expected: #<Encoding:UTF-8> "[\n  0x11, 0x22, 0x33, 0x44, 0x55, 0x66, # destination_mac\n  0x66, 0x55, 0x44, 0x33, 0x22, 0x11, # ...x00, 0x00, 0x00, 0  [check fails]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/icmp/icmp_request.feature:66  Icmp::Request instance inspection
+  line  67  not redundant  When I create a packet with:
+            without it, line 76 fails: expected: #<Encoding:UTF-8> "#<Pio::Icmp::Request destination_mac: \"00:26:82:eb:ea:d1\", source_mac: \"00:16:9d:1d:9c:c4\", ethe..., icmp_code: 0, ic  [check fails]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/icmp/icmp_request.feature:81  Icmp::Request class inspection
+  line  82  not redundant  When I eval the following Ruby code:
+            without it, line 86 fails: expected: #<Encoding:UTF-8> "Pio::Icmp::Request(destination_mac: mac_address, source_mac: mac_address, ether_type: ether_type, vl...8, icmp_checksum:   [check fails]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/ipv4_header.feature:2  create an IPv4 header
+  line   3  not redundant  When I create a packet with:
+            without it, line 8 fails: expected: #<Encoding:UTF-8> "Pio::IPv4Header"  [check fails]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/ipv4_header.feature:25  read an IPv4 header
+  line  26  not redundant  Given I use the fixture "ipv4_header"
+            without it, line 27 crashes: No such file or directory @ rb_sysopen - ipv4_header.rb (Errno::ENOENT)  [step breaks]
+  line  27  not redundant  When I create a packet with:
+            without it, line 31 fails: expected: #<Encoding:UTF-8> "Pio::IPv4Header"  [check fails]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 2 runs 13.3 s alone, 1 runs 6.4 s groups
+
+features/ipv4_header.feature:48  convert IPv4 header to Ruby code
+  line  49  not redundant  When I eval the following Ruby code:
+            without it, line 54 fails: expected: #<Encoding:UTF-8> "[\n  0b0100_0101, # ip_version, ip_header_length\n  0x00, # ip_type_of_service\n  0x00, 0x14, # ip_t...03, 0x04, # source  [check fails]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/ipv4_header.feature:70  IPv4Header instance inspection
+  line  71  not redundant  When I eval the following Ruby code:
+            without it, line 76 fails: expected: #<Encoding:UTF-8> "#<Pio::IPv4Header ip_version: 4, ip_header_length: 5, ip_type_of_service: 0, ip_total_length: 20, ip...cksum: 12513, sour  [check fails]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/ipv4_header.feature:81  IPv4Header class inspection
+  line  82  not redundant  When I eval the following Ruby code:
+            without it, line 86 fails: expected: #<Encoding:UTF-8> "IPv4Header(ip_version: bit4, ip_header_length: bit4, ip_type_of_service: uint8, ip_total_length: uin...ksum: uint16, sour  [check fails]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/lldp.feature:2  create
+  line   3  not redundant  When I create an OpenFlow message with:
+            without it, line 7 fails: expected: #<Encoding:UTF-8> "Pio::Lldp"  [check fails]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/lldp.feature:24  parse lldp.minimal.pcap
+  line  25  not redundant  When I parse a file named "lldp.minimal.pcap" with "Pio::Lldp" class
+            without it, line 26 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/lldp.feature:43  parse lldp.detailed.pcap
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow/header.feature:3  OpenFlow::Header#to_hex
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 11 crashes: undefined method 'to_bytes' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow/nicira_resubmit.feature:4  new(1)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'in_port' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow/nicira_resubmit_table.feature:3  new(in_port: 1, table: 1)
+  line   4  not redundant  When I create an OpenFlow action with:
+            without it, line 8 crashes: undefined method 'in_port' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow/nicira_resubmit_table.feature:13  new(in_port: 1)
+  line  14  not redundant  When I create an OpenFlow action with:
+            without it, line 18 crashes: undefined method 'in_port' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/aggregate_stats_reply.feature:4  read
+  line   5  not redundant  When I parse a file named "open_flow10/aggregate_stats_reply.raw" with "AggregateStats::Reply" class
+            without it, line 6 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/aggregate_stats_request.feature:7  new
+  line   8  not redundant  When I create an OpenFlow message with:
+            without it, line 12 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/aggregate_stats_request.feature:35  read
+  line  36  not redundant  When I parse a file named "open_flow10/aggregate_stats_request.raw" with "Pio::AggregateStats::Request" class
+            without it, line 37 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/bad_request.feature:6  new (error_code: :bad_version, raw_data: EchoRequest 1.3)
+  line   7  not redundant  When I create an OpenFlow message with:
+            without it, line 12 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/barrier_reply.feature:10  new
+  line  11  not redundant  When I create an OpenFlow message with:
+            without it, line 15 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/barrier_reply.feature:22  new(transaction_id: 123)
+  line  23  not redundant  When I create an OpenFlow message with:
+            without it, line 27 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/barrier_request.feature:8  new
+  line   9  not redundant  When I create an OpenFlow message with:
+            without it, line 13 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.0 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/barrier_request.feature:20  new(transaction_id: 123)
+  line  21  not redundant  When I create an OpenFlow message with:
+            without it, line 25 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/description_stats_reply.feature:8  read
+  line   9  not redundant  When I parse a file named "open_flow10/description_stats_reply.raw" with "DescriptionStats::Reply" class
+            without it, line 10 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/description_stats_request.feature:8  new
+  line   9  not redundant  When I create an OpenFlow message with:
+            without it, line 13 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/description_stats_request.feature:20  new(transaction_id: 123)
+  line  21  not redundant  When I create an OpenFlow message with:
+            without it, line 25 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/echo_reply.feature:7  new
+  line   8  not redundant  When I create an OpenFlow message with:
+            without it, line 12 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/echo_reply.feature:19  new(transaction_id: 123)
+  line  20  not redundant  When I create an OpenFlow message with:
+            without it, line 24 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/echo_reply.feature:31  new(body: 'echo reply body')
+  line  32  not redundant  When I create an OpenFlow message with:
+            without it, line 36 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/echo_request.feature:9  new
+  line  10  not redundant  When I create an OpenFlow message with:
+            without it, line 14 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/echo_request.feature:21  new(transaction_id: 123)
+  line  22  not redundant  When I create an OpenFlow message with:
+            without it, line 26 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/echo_request.feature:33  new(body: 'echo request body')
+  line  34  not redundant  When I create an OpenFlow message with:
+            without it, line 38 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/enqueue.feature:4  new(port: 1, queue_id: 2)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/exact_match.feature:2  new (from ARP request Packet In)
+  line   3  not redundant  When I create an exact match from "open_flow10/packet_in_arp_request.rb"
+            without it, line 4 crashes: undefined method 'wildcards' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/exact_match.feature:20  new (from ARP reply Packet In)
+  line  21  not redundant  When I create an exact match from "open_flow10/packet_in_arp_reply.raw"
+            without it, line 22 crashes: undefined method 'wildcards' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/exact_match.feature:38  new (from Cbench Packet In)
+  line  39  not redundant  When I create an exact match from "open_flow10/packet_in_cbench.raw"
+            without it, line 40 crashes: undefined method 'wildcards' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/features_reply.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 20 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/features_request.feature:7  new
+  line   8  not redundant  When I create an OpenFlow message with:
+            without it, line 12 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.9 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/features_request.feature:17  new(transaction_id: 123)
+  line  18  not redundant  When I create an OpenFlow message with:
+            without it, line 22 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/flow_mod.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 18 crashes: undefined method 'actions' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/flow_removed.feature:7  read
+  line   8  not redundant  When I parse a file named "open_flow10/flow_removed.raw" with "FlowRemoved" class
+            without it, line 9 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/flow_stats_reply.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/flow_stats_reply.feature:17  new(more options)
+  left out: does not pass when run alone ()
+
+features/open_flow10/flow_stats_request.feature:7  new
+  line   8  not redundant  When I create an OpenFlow message with:
+            without it, line 12 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/flow_stats_request.feature:34  new
+  line  35  not redundant  When I create an OpenFlow message with:
+            without it, line 39 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/hello.feature:8  new
+  line   9  not redundant  When I create an OpenFlow message with:
+            without it, line 13 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/hello.feature:19  new(transaction_id: 123)
+  line  20  not redundant  When I create an OpenFlow message with:
+            without it, line 24 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/hello_failed.feature:6  new(error_code: :incompatible, description: 'error description')
+  line   7  not redundant  When I create an OpenFlow message with:
+            without it, line 12 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/packet_in.feature:7  new
+  line   8  not redundant  When I create an OpenFlow message with:
+            without it, line 22 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/packet_in.feature:34  read an empty PacketIn message
+  line  35  not redundant  Given I use the fixture "open_flow10"
+            without it, line 36 crashes: No such file or directory @ rb_sysopen - packet_in.rb (Errno::ENOENT)  [step breaks]
+  line  36  not redundant  When I create a packet with:
+            without it, line 40 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 2 runs 12.4 s alone, 1 runs 6.2 s groups
+
+features/open_flow10/packet_in.feature:48  read a PacketIn message (ARP request)
+  line  49  not redundant  Given I use the fixture "open_flow10"
+            without it, line 50 crashes: No such file or directory @ rb_sysopen - packet_in_arp_request.rb (Errno::ENOENT)  [step breaks]
+  line  50  not redundant  When I create a packet with:
+            without it, line 54 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 2 runs 12.3 s alone, 1 runs 6.2 s groups
+
+features/open_flow10/packet_in.feature:66  convert PacketIn to Ruby code
+  line  67  not redundant  When I eval the following Ruby code:
+            without it, line 81 fails: expected: #<Encoding:UTF-8> "[\n  0x01, # version\n  0x0a, # type\n  0x00, 0x52, # _length\n  0x00, 0x00, 0x00, 0x00, # transacti..., 0x00, 0x00, 0x00  [check fails]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/packet_in.feature:97  PacketIn inspection (empty PacketIn)
+  line  98  not redundant  When I eval the following Ruby code:
+            without it, line 105 fails: expected: #<Encoding:UTF-8> "#<PacketIn open_flow_version: 1, message_type: 10, message_length: 18, transaction_id: 0x0, buffer_id: 0xffffff00, total_  [check fails]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/packet_in.feature:110  PacketIn inspection (ARP request)
+  line 111  not redundant  When I eval the following Ruby code:
+            without it, line 125 fails: expected: #<Encoding:UTF-8> "#<PacketIn open_flow_version: 1, message_type: 10, message_length: 82, transaction_id: 0x0, buffer_i...8.0.1\", target_ha  [check fails]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/packet_in.feature:130  PacketIn class inspection
+  line 131  not redundant  When I eval the following Ruby code:
+            without it, line 135 fails: expected: #<Encoding:UTF-8> "PacketIn(open_flow_version: uint8, message_type: uint8, message_length: uint16, transaction_id: uint32, buffer_id: uint32  [check fails]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/packet_out.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 20 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/port_stats_request.feature:3  new(:none)
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/port_stats_request.feature:16  new(:none, transaction_id: 123)
+  line  17  not redundant  When I create an OpenFlow message with:
+            without it, line 21 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/port_status.feature:8  read
+  line   9  not redundant  When I parse a file named "open_flow10/port_status.raw" with "PortStatus" class
+            without it, line 10 crashes: undefined method 'transaction_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/queue_stats_request.feature:7  new(port: 1, queue_id: 1)
+  line   8  not redundant  When I create an OpenFlow message with:
+            without it, line 12 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/queue_stats_request.feature:21  new(port: 1, queue_id: 1, transaction_id: 123)
+  line  22  not redundant  When I create an OpenFlow message with:
+            without it, line 26 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/send_out_port.feature:4  new(1)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/send_out_port.feature:16  new(:all)
+  line  17  not redundant  When I create an OpenFlow action with:
+            without it, line 21 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/send_out_port.feature:28  new(:controller)
+  line  29  not redundant  When I create an OpenFlow action with:
+            without it, line 33 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/send_out_port.feature:40  new(:local)
+  line  41  not redundant  When I create an OpenFlow action with:
+            without it, line 45 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/send_out_port.feature:52  new(:table)
+  line  53  not redundant  When I create an OpenFlow action with:
+            without it, line 57 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 8.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/send_out_port.feature:64  new(:in_port)
+  line  65  not redundant  When I create an OpenFlow action with:
+            without it, line 69 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 22.3 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/send_out_port.feature:76  new(:normal)
+  line  77  not redundant  When I create an OpenFlow action with:
+            without it, line 81 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/send_out_port.feature:88  new(:flood)
+  line  89  not redundant  When I create an OpenFlow action with:
+            without it, line 93 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_destination_mac_address.feature:4  new('11:22:33:44:55:66')
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_ip_destination_address.feature:4  new('192.168.0.1')
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.3 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_source_ip_address.feature:4  new('192.168.0.1')
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_source_mac_address.feature:4  new('11:22:33:44:55:66')
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_tos.feature:4  new(0b11111100)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_transport_destination_port.feature:4  new(100)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_transport_source_port.feature:4  new(100)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_vlan_priority.feature:4  new(1)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/set_vlan_vid.feature:4  new(1)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/strip_vlan_header.feature:4  new
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/table_stats_request.feature:7  new
+  line   8  not redundant  When I create an OpenFlow message with:
+            without it, line 12 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/table_stats_request.feature:19  new(transaction_id: 123)
+  line  20  not redundant  When I create an OpenFlow message with:
+            without it, line 24 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow10/vendor_action.feature:4  new(1)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/apply_actions.feature:3  new()
+  line   4  not redundant  When I create an OpenFlow instruction with:
+            without it, line 8 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::Apply"  [check fails]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/apply_actions.feature:15  new(SendOutPort.new(1))
+  line  16  not redundant  When I create an OpenFlow instruction with:
+            without it, line 20 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::Apply"  [check fails]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/apply_actions.feature:29  read
+  line  30  not redundant  When I parse a file named "open_flow13/apply_actions.raw" with "Pio::Apply" class
+            without it, line 31 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::Apply"  [check fails]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 7.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/bad_request.feature:6  new (raw_data = Echo request 1.0)
+  line   7  not redundant  When I create an OpenFlow message with:
+            without it, line 11 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.0 s baseline, 1 runs 7.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/bad_request.feature:20  read
+  line  21  not redundant  When I parse a file named "open_flow13/bad_request.raw" with "Pio::Error::BadRequest" class
+            without it, line 22 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.6 s baseline, 1 runs 6.9 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/copy_ttl_inwards.feature:6  new
+  line   7  not redundant  When I create an OpenFlow action with:
+            without it, line 11 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.5 s baseline, 1 runs 7.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/copy_ttl_outwards.feature:6  new
+  line   7  not redundant  When I create an OpenFlow action with:
+            without it, line 11 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/decrement_ip_ttl.feature:4  new
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_reply.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_reply.feature:16  new(transaction_id: 123)
+  line  17  not redundant  When I create an OpenFlow message with:
+            without it, line 21 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_reply.feature:29  new(body: 'echo reply body')
+  line  30  not redundant  When I create an OpenFlow message with:
+            without it, line 34 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_reply.feature:42  read (no message body)
+  line  43  not redundant  When I parse a file named "open_flow13/echo_reply_no_body.raw" with "Pio::Echo::Reply" class
+            without it, line 44 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_reply.feature:52  read
+  line  53  not redundant  When I parse a file named "open_flow13/echo_reply_body.raw" with "Pio::Echo::Reply" class
+            without it, line 54 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_request.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_request.feature:16  new(transaction_id: 123)
+  line  17  not redundant  When I create an OpenFlow message with:
+            without it, line 21 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.2 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_request.feature:29  new(body: 'echo request body')
+  line  30  not redundant  When I create an OpenFlow message with:
+            without it, line 34 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.9 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_request.feature:42  read (no message body)
+  line  43  not redundant  When I parse a file named "open_flow13/echo_request_no_body.raw" with "Pio::Echo::Request" class
+            without it, line 44 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/echo_request.feature:52  read
+  line  53  not redundant  When I parse a file named "open_flow13/echo_request_body.raw" with "Pio::Echo::Request" class
+            without it, line 54 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/features_reply.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 13 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/features_request.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/features_request.feature:15  new(transaction_id: 123)
+  line  16  not redundant  When I create an OpenFlow message with:
+            without it, line 20 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/flow_mod.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/flow_mod.feature:28  new(instructions: Pio::Apply.new(Pio::SendOutPort.new(1)))
+  line  29  not redundant  When I create an OpenFlow message with:
+            without it, line 33 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/flow_mod.feature:55  new(match: Pio::Match.new(in_port: 1), instructions: Pio::Apply.new(Pio::SendOutPort.new(1)))
+  line  56  not redundant  When I create an OpenFlow message with:
+            without it, line 60 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/goto_table.feature:3  new(1)
+  line   4  not redundant  When I create an OpenFlow instruction with:
+            without it, line 8 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::GotoTable"  [check fails]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/goto_table.feature:16  read
+  line  17  not redundant  When I parse a file named "open_flow13/instruction_goto_table.raw" with "Pio::OpenFlow13::GotoTable" class
+            without it, line 18 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::GotoTable"  [check fails]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/hello.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/hello.feature:15  new(transaction_id: 123)
+  line  16  not redundant  When I create an OpenFlow message with:
+            without it, line 20 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/hello_failed.feature:6  new
+  line   7  not redundant  When I create an OpenFlow message with:
+            without it, line 11 crashes: undefined method 'version' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And the message has the following fields and values:
+            coverage: weak, 6 product lines run only because of it: lib/pio/open_flow/hello_failed_code.rb:15, lib/pio/open_flow/message.rb:50, 51, 54, lib/pio/open_flow13/error/error_type13.rb:30, lib/pio/open_flow13/error/hello_failed.rb:15
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 11
+  cost: 3 runs 18.7 s baseline, 2 runs 12.8 s alone, 1 runs 6.0 s groups, 2 runs 12.8 s coverage, 6 runs 37.5 s mutation
+
+features/open_flow13/hello_failed.feature:20  new(description: 'error description')
+  line  21  not redundant  When I create an OpenFlow message with:
+            without it, line 25 crashes: undefined method 'version' for nil (NoMethodError)  [step breaks]
+  line  25  redundant      And the message has the following fields and values:
+            coverage: weak, 6 product lines run only because of it: lib/pio/open_flow/hello_failed_code.rb:15, lib/pio/open_flow/message.rb:50, 51, 54, lib/pio/open_flow13/error/error_type13.rb:30, lib/pio/open_flow13/error/hello_failed.rb:15
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 25
+  cost: 3 runs 18.9 s baseline, 2 runs 12.2 s alone, 1 runs 6.1 s groups, 2 runs 12.8 s coverage, 6 runs 57.7 s mutation
+
+features/open_flow13/hello_failed.feature:34  new(error_code: :permissions_error)
+  line  35  not redundant  When I create an OpenFlow message with:
+            without it, line 39 crashes: undefined method 'version' for nil (NoMethodError)  [step breaks]
+  line  39  redundant      And the message has the following fields and values:
+            coverage: weak, 5 product lines run only because of it: lib/pio/open_flow/message.rb:50, 51, 54, lib/pio/open_flow13/error/error_type13.rb:30, lib/pio/open_flow13/error/hello_failed.rb:15
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 39
+  cost: 3 runs 19.5 s baseline, 2 runs 12.6 s alone, 1 runs 6.0 s groups, 2 runs 13.3 s coverage, 6 runs 38.0 s mutation
+
+features/open_flow13/match.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'match_fields' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:12  new(in_port: 1)
+  line  13  not redundant  When I create an OpenFlow message with:
+            without it, line 17 crashes: undefined method 'in_port' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:21  new(metadata: 1)
+  line  22  not redundant  When I create an OpenFlow message with:
+            without it, line 26 crashes: undefined method 'metadata' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:30  new(metadata: 1, metadata_mask: 1)
+  line  31  not redundant  When I create an OpenFlow message with:
+            without it, line 35 crashes: undefined method 'metadata' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:40  new(source_mac_address: '01:02:03:04:05:06')
+  line  41  not redundant  When I create an OpenFlow message with:
+            without it, line 45 crashes: undefined method 'source_mac_address' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:49  new(destination_mac_address: '01:02:03:04:05:06')
+  line  50  not redundant  When I create an OpenFlow message with:
+            without it, line 54 crashes: undefined method 'destination_mac_address' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:58  new(source_mac_address: '01:02:03:04:05:06', source_mac_address_mask: 'ff:ff:ff:00:00:00')
+  line  59  not redundant  When I create an OpenFlow message with:
+            without it, line 63 crashes: undefined method 'source_mac_address' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:68  new(destination_mac_address: '01:02:03:04:05:06', destination_mac_address_mask: 'ff:ff:ff:00:00:00')
+  line  69  not redundant  When I create an OpenFlow message with:
+            without it, line 73 crashes: undefined method 'destination_mac_address' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:78  new(ether_type: 0x0800)
+  line  79  not redundant  When I create an OpenFlow message with:
+            without it, line 83 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:87  new(vlan_vid: 10)
+  line  88  not redundant  When I create an OpenFlow message with:
+            without it, line 92 crashes: undefined method 'vlan_vid' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:96  new(vlan_vid: 10, vlan_pcp: 5)
+  line  97  not redundant  When I create an OpenFlow message with:
+            without it, line 101 crashes: undefined method 'vlan_vid' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 7.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:106  new(eth_type: 2048, ip_dscp: 46)
+  line 107  not redundant  When I create an OpenFlow message with:
+            without it, line 111 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:116  new(eth_type: 2048, ip_ecn: 3)
+  line 117  not redundant  When I create an OpenFlow message with:
+            without it, line 121 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:126  new(ether_type: 0x0800, ipv4_source_address: '192.168.0.1')
+  line 127  not redundant  When I create an OpenFlow message with:
+            without it, line 131 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:136  new(ether_type: 0x0800, ipv4_destination_address: '192.168.0.1')
+  line 137  not redundant  When I create an OpenFlow message with:
+            without it, line 141 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:146  new(ether_type: 0x0800, ipv4_source_address: '192.168.0.1', ivp4_source_address_mask: '255.255.0.0')
+  line 147  not redundant  When I create an OpenFlow message with:
+            without it, line 151 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:157  new(ether_type: 0x0800, ipv4_destination_address: '192.168.0.1', ivp4_destination_address_mask: '255.255.0.0')
+  line 158  not redundant  When I create an OpenFlow message with:
+            without it, line 162 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:168  new(ether_type: 0x0800, ip_protocol: 6, tcp_source_port: 1111)
+  line 169  not redundant  When I create an OpenFlow message with:
+            without it, line 173 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 5.9 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:179  new(ether_type: 0x0800, ip_protocol: 6, tcp_destination_port: 80)
+  line 180  not redundant  When I create an OpenFlow message with:
+            without it, line 184 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:190  new(ether_type: 0x0800, ip_protocol: 17, udp_source_port: 2222)
+  line 191  not redundant  When I create an OpenFlow message with:
+            without it, line 195 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:201  new(ether_type: 0x0800, ip_protocol: 17, udp_destination_port: 3333)
+  line 202  not redundant  When I create an OpenFlow message with:
+            without it, line 206 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.8 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:212  new(ether_type: 0x0800, ip_protocol: 132, sctp_source_port: 22)
+  line 213  not redundant  When I create an OpenFlow message with:
+            without it, line 217 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:223  new(ether_type: 0x0800, ip_protocol: 132, sctp_destination_port: 22)
+  line 224  not redundant  When I create an OpenFlow message with:
+            without it, line 228 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:234  new(ether_type: 0x0800, ip_protocol: 1, icmpv4_type: 8)
+  line 235  not redundant  When I create an OpenFlow message with:
+            without it, line 239 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:245  new(ether_type: 0x0800, ip_protocol: 1, icmpv4_code: 0)
+  line 246  not redundant  When I create an OpenFlow message with:
+            without it, line 250 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:256  new(eth_type: 2054, arp_operation: 1)
+  line 257  not redundant  When I create an OpenFlow message with:
+            without it, line 261 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:266  new(eth_type: 2054, arp_sender_protocol_address: '1.2.3.4')
+  line 267  not redundant  When I create an OpenFlow message with:
+            without it, line 271 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:276  new(eth_type: 2054, arp_sender_protocol_address: '1.2.3.4', arp_sender_protocol_address_mask: '255.255.0.0')
+  line 277  not redundant  When I create an OpenFlow message with:
+            without it, line 281 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:287  new(eth_type: 2054, arp_target_protocol_address: '1.2.3.4')
+  line 288  not redundant  When I create an OpenFlow message with:
+            without it, line 292 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:297  new(eth_type: 2054, arp_target_protocol_address: '1.2.3.4', arp_target_protocol_address_mask: '255.255.0.0')
+  line 298  not redundant  When I create an OpenFlow message with:
+            without it, line 302 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:308  new(eth_type: 2054, arp_sender_hardware_address: '11:22:33:44:55:66')
+  line 309  not redundant  When I create an OpenFlow message with:
+            without it, line 313 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:318  new(eth_type: 2054, arp_sender_hardware_address: '11:22:33:44:55:66', arp_sender_hardware_address_mask: 'ff:ff:ff:00:00:00')
+  line 319  not redundant  When I create an OpenFlow message with:
+            without it, line 323 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:329  new(eth_type: 2054, arp_target_hardware_address: '11:22:33:44:55:66')
+  line 330  not redundant  When I create an OpenFlow message with:
+            without it, line 334 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:339  new(eth_type: 2054, arp_target_hardware_address: '11:22:33:44:55:66', arp_target_hardware_address_mask: 'ff:ff:ff:00:00:00')
+  line 340  not redundant  When I create an OpenFlow message with:
+            without it, line 344 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:350  new(ether_type: 0x86dd, ipv6_source_address: '2001:db8:bd05:1d2:288a:1fc0:1:10ee')
+  line 351  not redundant  When I create an OpenFlow message with:
+            without it, line 355 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:360  new(ether_type: 0x86dd, ipv6_source_address: '2001:db8:bd05:1d2:288a:1fc0:1:10ee', ipv6_source_address_mask: 'ffff:ffff:ffff:ffff::')
+  line 361  not redundant  When I create an OpenFlow message with:
+            without it, line 365 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:371  new(ether_type: 0x86dd, ipv6_destination_address: '2001:db8:bd05:1d2:288a:1fc0:1:10ee')
+  line 372  not redundant  When I create an OpenFlow message with:
+            without it, line 376 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:381  new(ether_type: 0x86dd, ipv6_destination_address: '2001:db8:bd05:1d2:288a:1fc0:1:10ee', ipv6_destination_address_mask: 'ffff:ffff:ffff:ffff::')
+  line 382  not redundant  When I create an OpenFlow message with:
+            without it, line 386 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:392  new(tunnel_id: 1)
+  line 393  not redundant  When I create an OpenFlow message with:
+            without it, line 397 crashes: undefined method 'tunnel_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:401  new(tunnel_id: 1, tunnel_id_mask: 9223372036854775808)
+  line 402  not redundant  When I create an OpenFlow message with:
+            without it, line 406 crashes: undefined method 'tunnel_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.6 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:411  new(packet_reg0: 1)
+  line 412  not redundant  When I create an OpenFlow message with:
+            without it, line 416 crashes: undefined method 'packet_reg0' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:420  new(packet_reg0: 1, packet_reg0_mask: 1)
+  line 421  not redundant  When I create an OpenFlow message with:
+            without it, line 425 crashes: undefined method 'packet_reg0' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:430  new(packet_reg1: 1)
+  line 431  not redundant  When I create an OpenFlow message with:
+            without it, line 435 crashes: undefined method 'packet_reg1' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:439  new(packet_reg1: 1, packet_reg1_mask: 1)
+  line 440  not redundant  When I create an OpenFlow message with:
+            without it, line 444 crashes: undefined method 'packet_reg1' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:449  new(packet_reg2: 1)
+  line 450  not redundant  When I create an OpenFlow message with:
+            without it, line 454 crashes: undefined method 'packet_reg2' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.8 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:458  new(packet_reg2: 1, packet_reg2_mask: 1)
+  line 459  not redundant  When I create an OpenFlow message with:
+            without it, line 463 crashes: undefined method 'packet_reg2' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:468  new(packet_reg3: 1)
+  line 469  not redundant  When I create an OpenFlow message with:
+            without it, line 473 crashes: undefined method 'packet_reg3' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:477  new(packet_reg3: 1, packet_reg3_mask: 1)
+  line 478  not redundant  When I create an OpenFlow message with:
+            without it, line 482 crashes: undefined method 'packet_reg3' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:487  read (file: open_flow13/oxm_no_fields.raw)
+  line 488  not redundant  When I parse a file named "open_flow13/oxm_no_fields.raw" with "Pio::Match" class
+            without it, line 489 crashes: undefined method 'match_fields' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 1 runs 7.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:493  read (file: open_flow13/oxm_in_port_field.raw)
+  line 494  not redundant  When I parse a file named "open_flow13/oxm_in_port_field.raw" with "Pio::Match" class
+            without it, line 495 crashes: undefined method 'in_port' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.0 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:499  read (file: open_flow13/oxm_metadata_field.raw)
+  line 500  not redundant  When I parse a file named "open_flow13/oxm_metadata_field.raw" with "Pio::Match" class
+            without it, line 501 crashes: undefined method 'metadata' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.5 s baseline, 1 runs 7.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:505  read (file: open_flow13/oxm_metadata_masked_field.raw)
+  line 506  not redundant  When I parse a file named "open_flow13/oxm_metadata_masked_field.raw" with "Pio::Match" class
+            without it, line 507 crashes: undefined method 'metadata' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.8 s baseline, 1 runs 7.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:512  read (file: open_flow13/oxm_ether_destination_field.raw)
+  line 513  not redundant  When I parse a file named "open_flow13/oxm_ether_destination_field.raw" with "Pio::Match" class
+            without it, line 514 crashes: undefined method 'destination_mac_address' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.4 s baseline, 1 runs 7.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:518  read (file: open_flow13/oxm_ether_source_field.raw)
+  line 519  not redundant  When I parse a file named "open_flow13/oxm_ether_source_field.raw" with "Pio::Match" class
+            without it, line 520 crashes: undefined method 'source_mac_address' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:524  read (file: open_flow13/oxm_masked_ether_destination_field.raw)
+  line 525  not redundant  When I parse a file named "open_flow13/oxm_masked_ether_destination_field.raw" with "Pio::Match" class
+            without it, line 526 crashes: undefined method 'destination_mac_address' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:531  read (file: open_flow13/oxm_masked_ether_source_field.raw)
+  line 532  not redundant  When I parse a file named "open_flow13/oxm_masked_ether_source_field.raw" with "Pio::Match" class
+            without it, line 533 crashes: undefined method 'source_mac_address' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:538  read (file: open_flow13/oxm_ether_type_field.raw)
+  line 539  not redundant  When I parse a file named "open_flow13/oxm_ether_type_field.raw" with "Pio::Match" class
+            without it, line 540 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:544  read (file: open_flow13/oxm_vlan_vid_field.raw)
+  line 545  not redundant  When I parse a file named "open_flow13/oxm_vlan_vid_field.raw" with "Pio::Match" class
+            without it, line 546 crashes: undefined method 'vlan_vid' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:550  read (file: open_flow13/oxm_vlan_pcp_field.raw)
+  line 551  not redundant  When I parse a file named "open_flow13/oxm_vlan_pcp_field.raw" with "Pio::Match" class
+            without it, line 552 crashes: undefined method 'vlan_vid' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:557  read (file: open_flow13/oxm_ip_dscp_field.raw)
+  line 558  not redundant  When I parse a file named "open_flow13/oxm_ip_dscp_field.raw" with "Pio::Match" class
+            without it, line 559 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.8 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:564  read (file: open_flow13/oxm_ip_ecn_field.raw)
+  line 565  not redundant  When I parse a file named "open_flow13/oxm_ip_ecn_field.raw" with "Pio::Match" class
+            without it, line 566 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.2 s baseline, 1 runs 7.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:571  read (file: open_flow13/oxm_ipv4_source_field.raw)
+  line 572  not redundant  When I parse a file named "open_flow13/oxm_ipv4_source_field.raw" with "Pio::Match" class
+            without it, line 573 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 22.2 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:578  read (file: open_flow13/oxm_ipv4_destination_field.raw)
+  line 579  not redundant  When I parse a file named "open_flow13/oxm_ipv4_destination_field.raw" with "Pio::Match" class
+            without it, line 580 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.6 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:585  read (file: open_flow13/oxm_masked_ipv4_source_field.raw)
+  line 586  not redundant  When I parse a file named "open_flow13/oxm_masked_ipv4_source_field.raw" with "Pio::Match" class
+            without it, line 587 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.6 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:593  read (file: open_flow13/oxm_masked_ipv4_destination_field.raw)
+  line 594  not redundant  When I parse a file named "open_flow13/oxm_masked_ipv4_destination_field.raw" with "Pio::Match" class
+            without it, line 595 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.3 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:601  read (file: open_flow13/oxm_tcp_source_field.raw)
+  left out: does not pass when run alone ('failed',)
+
+features/open_flow13/match.feature:609  read (file: open_flow13/oxm_tcp_destination_field.raw)
+  line 610  not redundant  When I parse a file named "open_flow13/oxm_tcp_destination_field.raw" with "Pio::Match" class
+            without it, line 611 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:617  read (file: open_flow13/oxm_udp_source_field.raw)
+  line 618  not redundant  When I parse a file named "open_flow13/oxm_udp_source_field.raw" with "Pio::Match" class
+            without it, line 619 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:625  read (file: open_flow13/oxm_udp_destination_field.raw)
+  line 626  not redundant  When I parse a file named "open_flow13/oxm_udp_destination_field.raw" with "Pio::Match" class
+            without it, line 627 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:633  read (file: open_flow13/oxm_sctp_source_field.raw)
+  line 634  not redundant  When I parse a file named "open_flow13/oxm_sctp_source_field.raw" with "Pio::Match" class
+            without it, line 635 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:641  read (file: open_flow13/oxm_sctp_destination_field.raw)
+  line 642  not redundant  When I parse a file named "open_flow13/oxm_sctp_destination_field.raw" with "Pio::Match" class
+            without it, line 643 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.4 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:649  read (file: open_flow13/oxm_icmpv4_type_field.raw)
+  line 650  not redundant  When I parse a file named "open_flow13/oxm_icmpv4_type_field.raw" with "Pio::Match" class
+            without it, line 651 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:657  read (file: open_flow13/oxm_icmpv4_code_field.raw)
+  line 658  not redundant  When I parse a file named "open_flow13/oxm_icmpv4_code_field.raw" with "Pio::Match" class
+            without it, line 659 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:665  read (file: open_flow13/oxm_arp_op_field.raw)
+  line 666  not redundant  When I parse a file named "open_flow13/oxm_arp_op_field.raw" with "Pio::Match" class
+            without it, line 667 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.8 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:672  read (file: open_flow13/oxm_arp_spa_field.raw)
+  line 673  not redundant  When I parse a file named "open_flow13/oxm_arp_spa_field.raw" with "Pio::Match" class
+            without it, line 674 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.7 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:679  read (file: open_flow13/oxm_masked_arp_spa_field.raw)
+  line 680  not redundant  When I parse a file named "open_flow13/oxm_masked_arp_spa_field.raw" with "Pio::Match" class
+            without it, line 681 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.7 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:687  read (file: open_flow13/oxm_arp_tpa_field.raw)
+  line 688  not redundant  When I parse a file named "open_flow13/oxm_arp_tpa_field.raw" with "Pio::Match" class
+            without it, line 689 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.5 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:694  read (file: open_flow13/oxm_masked_arp_tpa_field.raw)
+  line 695  not redundant  When I parse a file named "open_flow13/oxm_masked_arp_tpa_field.raw" with "Pio::Match" class
+            without it, line 696 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.8 s baseline, 1 runs 7.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:702  read (file: open_flow13/oxm_arp_sha_field.raw)
+  line 703  not redundant  When I parse a file named "open_flow13/oxm_arp_sha_field.raw" with "Pio::Match" class
+            without it, line 704 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.3 s baseline, 1 runs 6.9 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:709  read (file: open_flow13/oxm_masked_arp_sha_field.raw)
+  left out: does not pass when run alone ('failed',)
+
+features/open_flow13/match.feature:717  read (file: open_flow13/oxm_arp_tha_field.raw)
+  line 718  not redundant  When I parse a file named "open_flow13/oxm_arp_tha_field.raw" with "Pio::Match" class
+            without it, line 719 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.4 s baseline, 1 runs 7.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:724  read (file: open_flow13/oxm_masked_arp_tha_field.raw)
+  left out: does not pass when run alone ('failed',)
+
+features/open_flow13/match.feature:732  read (file: open_flow13/oxm_ipv6_source_field.raw)
+  line 733  not redundant  When I parse a file named "open_flow13/oxm_ipv6_source_field.raw" with "Pio::Match" class
+            without it, line 734 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:739  read (file: open_flow13/oxm_masked_ipv6_source_field.raw)
+  line 740  not redundant  When I parse a file named "open_flow13/oxm_masked_ipv6_source_field.raw" with "Pio::Match" class
+            without it, line 741 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.3 s baseline, 1 runs 7.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:747  read (file: open_flow13/oxm_ipv6_destination_field.raw)
+  line 748  not redundant  When I parse a file named "open_flow13/oxm_ipv6_destination_field.raw" with "Pio::Match" class
+            without it, line 749 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:754  read (file: open_flow13/oxm_masked_ipv6_destination_field.raw)
+  line 755  not redundant  When I parse a file named "open_flow13/oxm_masked_ipv6_destination_field.raw" with "Pio::Match" class
+            without it, line 756 crashes: undefined method 'ether_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.5 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:762  read (file: open_flow13/oxm_tunnel_id_field.raw)
+  line 763  not redundant  When I parse a file named "open_flow13/oxm_tunnel_id_field.raw" with "Pio::Match" class
+            without it, line 764 crashes: undefined method 'tunnel_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:768  read (file: open_flow13/oxm_masked_tunnel_id_field.raw)
+  line 769  not redundant  When I parse a file named "open_flow13/oxm_masked_tunnel_id_field.raw" with "Pio::Match" class
+            without it, line 770 crashes: undefined method 'tunnel_id' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/match.feature:775  read (file: open_flow13/oxm_experimenter_stratos_basic_dot11.raw)
+  line 776  not redundant  When I parse a file named "open_flow13/oxm_experimenter_stratos_basic_dot11.raw" with "Pio::Match" class
+            without it, line 777 crashes: undefined method 'match_fields' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/meter.feature:3  new(1)
+  line   4  not redundant  When I create an OpenFlow instruction with:
+            without it, line 8 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::Meter"  [check fails]
+  removable together: none
+  cost: 3 runs 19.4 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/meter.feature:16  read
+  line  17  not redundant  When I parse a file named "open_flow13/instruction_meter.raw" with "Pio::OpenFlow13::Meter" class
+            without it, line 18 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::Meter"  [check fails]
+  removable together: none
+  cost: 3 runs 19.8 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_conjunction.feature:6  new(clause: 1, n_clauses: 2, conjunction_id: 1)
+  line   7  not redundant  When I create an OpenFlow action with:
+            without it, line 11 crashes: undefined method 'clause' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.4 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_reg_load.feature:7  new(0xdeadbeef, :reg0)
+  line   8  not redundant  When I create an OpenFlow action with:
+            without it, line 12 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 5.9 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_reg_load.feature:19  new(0xdeadbeef, :metadata)
+  line  20  not redundant  When I create an OpenFlow action with:
+            without it, line 24 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.6 s baseline, 1 runs 5.9 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_reg_load.feature:31  new(0xdeadbeef, :reg0, offset: 16, n_bits: 16)
+  line  32  not redundant  When I create an OpenFlow action with:
+            without it, line 36 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.9 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_reg_move.feature:8  new(source: :arp_sender_hardware_address, destination: :arp_target_hardware_address)
+  line   9  not redundant  When I create an OpenFlow action with:
+            without it, line 14 crashes: undefined method 'n_bits' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.6 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_reg_move.feature:22  new(source: :reg0, destination: :reg7)
+  line  23  not redundant  When I create an OpenFlow action with:
+            without it, line 27 crashes: undefined method 'n_bits' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.8 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_reg_move.feature:35  new(source: :reg0, source_offset: 16, destination: :reg7, destination_offset: 16, n_bits: 16)
+  line  36  not redundant  When I create an OpenFlow action with:
+            without it, line 42 crashes: undefined method 'n_bits' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_send_out_port.feature:6  new(:reg0)
+  line   7  not redundant  When I create an OpenFlow action with:
+            without it, line 11 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_send_out_port.feature:18  new(:reg0, offset: 16, n_bits: 16, max_length: 256)
+  line  19  not redundant  When I create an OpenFlow action with:
+            without it, line 23 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_stack_pop.feature:6  new(:reg0)
+  line   7  not redundant  When I create an OpenFlow action with:
+            without it, line 11 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.5 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_stack_pop.feature:17  new(:reg0, n_bits: 16, offset: 16)
+  line  18  not redundant  When I create an OpenFlow action with:
+            without it, line 22 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_stack_push.feature:6  new(:reg0)
+  line   7  not redundant  When I create an OpenFlow action with:
+            without it, line 11 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/nicira_stack_push.feature:17  new(:reg0, n_bits: 16, offset: 16)
+  line  18  not redundant  When I create an OpenFlow action with:
+            without it, line 22 crashes: undefined method 'offset' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.1 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/packet_in.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/packet_in.feature:21  new (raw_data = ARP request)
+  line  22  not redundant  When I create an OpenFlow message with:
+            without it, line 35 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/packet_out.feature:3  new
+  line   4  not redundant  When I create an OpenFlow message with:
+            without it, line 8 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.9 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/packet_out.feature:19  new (actions = SendOutPort(1), raw_data = ARP Request)
+  line  20  not redundant  When I create an OpenFlow message with:
+            without it, line 33 crashes: undefined method 'version' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:3  new(1)
+  line   4  not redundant  When I create an OpenFlow action with:
+            without it, line 8 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:15  new(:all)
+  line  16  not redundant  When I create an OpenFlow action with:
+            without it, line 20 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:27  new(:controller)
+  line  28  not redundant  When I create an OpenFlow action with:
+            without it, line 32 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:39  new(:local)
+  line  40  not redundant  When I create an OpenFlow action with:
+            without it, line 44 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.6 s baseline, 1 runs 7.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:51  new(:table)
+  line  52  not redundant  When I create an OpenFlow action with:
+            without it, line 56 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.5 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:63  new(:in_port)
+  line  64  not redundant  When I create an OpenFlow action with:
+            without it, line 68 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:75  new(:normal)
+  line  76  not redundant  When I create an OpenFlow action with:
+            without it, line 80 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:87  new(:flood)
+  line  88  not redundant  When I create an OpenFlow action with:
+            without it, line 92 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/send_out_port.feature:99  read
+  line 100  not redundant  When I parse a file named "open_flow13/send_out_port.raw" with "Pio::SendOutPort" class
+            without it, line 101 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/set_arp_operation.feature:4  new(Pio::Arp::Reply::OPERATION)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/set_arp_sender_hardware_address.feature:4  new('00:00:de:ad:be:ef')
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/set_arp_sender_protocol_address.feature:4  new('192.168.1.1')
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/set_destination_mac_address.feature:4  new('11:22:33:44:55:66')
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/set_ip_ttl.feature:4  new(10)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/set_metadata.feature:4  new(0x123)
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/set_source_mac_address.feature:4  new('11:22:33:44:55:66')
+  line   5  not redundant  When I create an OpenFlow action with:
+            without it, line 9 crashes: undefined method 'action_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/stats_request.feature:6  new
+  left out: does not pass when run alone ()
+
+features/open_flow13/write_metadata.feature:3  new(metadata: 1)
+  line   4  not redundant  When I create an OpenFlow instruction with:
+            without it, line 8 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::WriteMetadata"  [check fails]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow13/write_metadata.feature:17  read
+  line  18  not redundant  When I parse a file named "open_flow13/instruction_write_metadata.raw" with "Pio::OpenFlow13::WriteMetadata" class
+            without it, line 19 fails: expected: #<Encoding:UTF-8> "Pio::OpenFlow13::WriteMetadata"  [check fails]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/open_flow_read.feature:2  OpenFlow 1.0
+  line   3  redundant      Given I switch the Pio::OpenFlow version to "OpenFlow10"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 3
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 19.8 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups, 2 runs 13.8 s coverage, 7 runs 45.3 s mutation
+
+features/open_flow_read.feature:28  OpenFlow 1.3
+  line  29  redundant      Given I switch the Pio::OpenFlow version to "OpenFlow13"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 29
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 19.1 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups, 2 runs 13.5 s coverage, 6 runs 39.7 s mutation
+
+features/open_flow_version.feature:2  OpenFlow 1.0
+  line   3  redundant      Given I switch the Pio::OpenFlow version to "OpenFlow10"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   4  not redundant  When I get the OpenFlow version string
+            without it, line 5 fails: expected: "OpenFlow10"  [check fails]
+  removable together: line 3
+  cost: 3 runs 18.3 s baseline, 2 runs 12.2 s alone, 1 runs 6.2 s groups, 2 runs 12.9 s coverage, 7 runs 150.8 s mutation
+
+features/open_flow_version.feature:7  OpenFlow 1.3
+  line   8  not redundant  Given I switch the Pio::OpenFlow version to "OpenFlow13"
+            without it, line 10 fails: expected: #<Encoding:UTF-8> "OpenFlow13"  [check fails]
+  line   9  not redundant  When I get the OpenFlow version string
+            without it, line 10 fails: expected: "OpenFlow13"  [check fails]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 2 runs 12.7 s alone, 1 runs 6.5 s groups
+
+features/parser.feature:2  parse icmpv6.pcap
+  line   3  not redundant  When I parse a file named "icmpv6.pcap" with "Pio::Parser" class
+            without it, line 4 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.2 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/udp.feature:2  parse dhcp.pcap
+  line   3  not redundant  When I parse a file named "dhcp.pcap" with "Pio::Udp" class
+            without it, line 4 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+=== 275 scenarios, 270 analysed, 5 left out
+282 steps checked, 6 redundant alone, 276 not redundant, 6 removable together
+why the needed steps are needed: 213 check crashes, 51 check fails, 12 step breaks
+group search: 268 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+2 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 6 redundant steps: 3 strong, 3 weak; 0 groups: -
+mutation: 36 mutants, 8 found by the unchanged scenario; finds lost without a redundant step: 6 of 8, without the group: 0 of 0
+
+cost: 825 runs 5203.2 s baseline, 282 runs 1779.4 s alone, 14 runs 84.1 s groups, 12 runs 79.2 s coverage, 38 runs 369.0 s mutation
+total: 1171 runs of Cucumber-Ruby in 7514.9 s

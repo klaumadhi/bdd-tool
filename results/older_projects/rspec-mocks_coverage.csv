@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+rspec-mocks,features/configuring_responses/wrapping_the_original_implementation.feature,56,step 13,not measured,0,0,
+rspec-mocks,features/configuring_responses/wrapping_the_original_implementation.feature,56,step 65,not measured,0,0,
+rspec-mocks,features/configuring_responses/wrapping_the_original_implementation.feature,56,group 13 65,not measured,0,0,
+rspec-mocks,features/verifying_doubles/class_doubles.feature,57,step 23,not measured,0,0,

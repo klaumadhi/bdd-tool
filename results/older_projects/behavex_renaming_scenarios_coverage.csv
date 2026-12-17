@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/renaming_scenarios.feature,4,step 5,strong,558,0,
+behavex,tests/features/renaming_scenarios.feature,15,step 16,strong,558,0,
+behavex,tests/features/renaming_scenarios.feature,15,step 17,strong,558,0,
+behavex,tests/features/renaming_scenarios.feature,15,group 16 17,strong,558,0,

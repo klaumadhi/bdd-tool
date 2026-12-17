@@ -1,0 +1,1101 @@
+Project:   C:\gh\rb\reek
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/command_line_interface/basic_usage.feature:6  the example from README reports as expected
+  line   7  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 9 fails: expected that command "reek --no-color --no-documentation smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetError  [check fails]
+  line   8  not redundant  When I run reek smelly.rb
+            without it, line 9 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.6 s baseline, 2 runs 14.3 s alone, 1 runs 5.9 s groups
+
+features/command_line_interface/options.feature:6  return non-zero status on bad option
+  line   7  not redundant  When I run reek --no-such-option
+            without it, line 8 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 26.8 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/options.feature:12  display the current version number
+  line  13  not redundant  When I run reek --version
+            without it, line 14 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 25.9 s baseline, 1 runs 7.6 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/options.feature:17  return given status code when using --failure-exit-code
+  line  18  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 20 fails: expected that command "reek --no-color --no-documentation smelly.rb --failure-exit-code 23" has exit status of "23", but has "0". (RSpec::Expectations  [check fails]
+  line  19  not redundant  When I run reek smelly.rb --failure-exit-code 23
+            without it, line 20 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 26.3 s baseline, 2 runs 14.5 s alone, 1 runs 6.0 s groups
+
+features/command_line_interface/options.feature:22  return given status code when using --success-exit-code
+  line  23  redundant      Given the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  24  not redundant  When I run reek clean.rb --success-exit-code 42
+            without it, line 25 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 23
+  cost: 3 runs 26.5 s baseline, 2 runs 14.9 s alone, 1 runs 5.9 s groups, 2 runs 18.1 s coverage, 7 runs 61.3 s mutation
+
+features/command_line_interface/options.feature:27  display the help information
+  line  28  not redundant  When I run reek --help
+            without it, line 29 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 25.7 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/options.feature:86  List all available smell detectors
+  line  87  not redundant  When I run reek --list
+            without it, line 88 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 25.7 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/show_progress.feature:8  shows progress output on mixed files by default
+  line   9  not redundant  Given a directory called 'mixed_files' containing some clean and smelly files
+            without it, line 11 fails: expected that command "reek --no-color --no-documentation --progress mixed_files" has exit status of "2", but has "0". (RSpec::Expectations::Expectati  [check fails]
+  line  10  not redundant  When I run reek --progress mixed_files
+            without it, line 11 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 25.8 s baseline, 2 runs 14.5 s alone, 1 runs 5.9 s groups
+
+features/command_line_interface/show_progress.feature:23  --no-progress disables progress output
+  line  24  not redundant  Given a directory called 'mixed_files' containing some clean and smelly files
+            without it, line 26 fails: expected that command "reek --no-color --no-documentation --no-progress mixed_files" has exit status of "2", but has "0". (RSpec::Expectations::Expect  [check fails]
+  line  25  not redundant  When I run reek --no-progress mixed_files
+            without it, line 26 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 26.3 s baseline, 2 runs 15.0 s alone, 1 runs 6.1 s groups
+
+features/command_line_interface/smell_selection.feature:6  --smell selects a smell to detect
+  line   7  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 10 fails: expected that command "reek --no-color --no-documentation --no-line-numbers --smell UncommunicativeVariableName smelly.rb" has exit status of "2", but  [check fails]
+  line   8  redundant      And a configuration file 'partial_mask.reek'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  When I run reek --no-line-numbers --smell UncommunicativeVariableName smelly.rb
+            without it, line 10 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 8
+  cost: 3 runs 25.7 s baseline, 3 runs 23.0 s alone, 4 runs 26.8 s groups, 2 runs 18.7 s coverage, 7 runs 52.7 s mutation
+
+features/command_line_interface/smells_count.feature:5  Does not output total number of smells when inspecting single file
+  line   6  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 8 fails: expected that command "reek --no-color --no-documentation smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetError  [check fails]
+  line   7  not redundant  When I run reek smelly.rb
+            without it, line 8 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 27.9 s baseline, 2 runs 15.5 s alone, 1 runs 7.0 s groups
+
+features/command_line_interface/smells_count.feature:16  Output total number of smells when inspecting multiple files
+  line  17  not redundant  Given a directory called 'smelly' containing two smelly files
+            without it, line 19 fails: expected that command "reek --no-color --no-documentation smelly" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  18  not redundant  When I run reek smelly
+            without it, line 19 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 31.1 s baseline, 2 runs 22.5 s alone, 1 runs 6.7 s groups
+
+features/command_line_interface/smells_count.feature:31  Output total number of smells even if total equals 0
+  line  32  not redundant  Given a directory called 'clean' containing two clean files
+            without it, line 35 fails: expected "" to have output on stdout: "0 total warnings\n"  [check fails]
+  line  33  not redundant  When I run reek clean
+            without it, line 34 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 31.7 s baseline, 2 runs 13.8 s alone, 1 runs 6.1 s groups
+
+features/command_line_interface/stdin.feature:6  return zero status with no smells
+  line   7  not redundant  When I pass "def simple() @fred = 3 end" to reek
+            without it, line 8 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 25.8 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/stdin.feature:11  outputs nothing on empty stdin
+  line  12  not redundant  When I pass "" to reek
+            without it, line 13 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 27.4 s baseline, 1 runs 7.0 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/stdin.feature:16  outputs header only on empty stdin in verbose mode
+  line  17  not redundant  When I pass "" to reek -V
+            without it, line 18 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 32.7 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/stdin.feature:24  return non-zero status when there are smells
+  line  25  not redundant  When I pass "class Turn; def y() @x = 3; end end" to reek
+            without it, line 26 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 39.4 s baseline, 1 runs 7.2 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/stdin.feature:35  syntax error causes the source to be ignored
+  line  36  not redundant  When I pass "= invalid syntax =" to reek
+            without it, line 37 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 33.7 s baseline, 1 runs 7.4 s alone, 0 runs 0.0 s groups
+
+features/command_line_interface/stdin.feature:40  providing a filename to use for the config to match against
+  line  41  not redundant  Given a file named "web_app/config.reek" with:
+            without it, line 64 fails: expected that command "reek --no-color --no-documentation --config web_app/config.reek --stdin-filename web_app/app/controllers/users_controller" has   [check fails]
+  line  53  not redundant  When I pass a stdin to reek --config web_app/config.reek --stdin-filename web_app/app/controllers/users_controller with:
+            without it, line 64 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.4 s baseline, 2 runs 16.8 s alone, 1 runs 6.2 s groups
+
+features/configuration_files/accept_setting.feature:6  Accept names
+  line   7  not redundant  Given a file named "config.reek" with:
+            without it, line 42 fails: expected "" to have output on stdout: "smelly.rb -- 3 warnings:\n  [8]:UncommunicativeMethodName: C1#m3 has the name 'm3'\n  [8]:Uncommunic... has the  [check fails]
+  line  26  not redundant  And a file named "smelly.rb" with:
+            without it, line 42 fails: expected "" to have output on stdout: "smelly.rb -- 3 warnings:\n  [8]:UncommunicativeMethodName: C1#m3 has the name 'm3'\n  [8]:Uncommunic... has the  [check fails]
+  line  41  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 42 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 32.0 s baseline, 3 runs 32.8 s alone, 4 runs 29.0 s groups
+
+features/configuration_files/accept_setting.feature:50  Accept regexes
+  line  51  not redundant  Given a file named "config.reek" with:
+            without it, line 81 fails: expected "" to have output on stdout: "smelly.rb -- 3 warnings:\n  [6]:UncommunicativeMethodName: Classy1#m2 has the name 'm2'\n  [6]:Uncom...he param  [check fails]
+  line  68  not redundant  And a file named "smelly.rb" with:
+            without it, line 81 fails: expected "" to have output on stdout: "smelly.rb -- 3 warnings:\n  [6]:UncommunicativeMethodName: Classy1#m2 has the name 'm2'\n  [6]:Uncom...he param  [check fails]
+  line  80  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 81 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.5 s baseline, 3 runs 28.5 s alone, 4 runs 34.0 s groups
+
+features/configuration_files/directory_specific_directives.feature:7  Configure multiple directories
+  line   8  not redundant  Given a file named "web_app/config.reek" with:
+            without it, line 51 fails: expected "" to have output on stdout: "web_app/app/controllers/users_controller.rb -- 1 warning:\n  [1]:InstanceVariableAssumption: UsersCo...t\n  [2]  [check fails]
+  line  23  not redundant  And a file named "web_app/app/controllers/users_controller.rb" with:
+            without it, line 51 fails: expected "web_app/app/models/user.rb -- 2 warnings:\n  [1]:IrresponsibleModule: User has no descriptive commen...t\n  [2]:UnusedParameters: User#logge  [check fails]
+  line  34  redundant      And a file named "web_app/app/helpers/application_helper.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  42  not redundant  And a file named "web_app/app/models/user.rb" with:
+            without it, line 51 fails: expected "web_app/app/controllers/users_controller.rb -- 1 warning:\n  [1]:InstanceVariableAssumption: UsersController assumes too much for instance v  [check fails]
+  line  50  not redundant  When I run reek -c web_app/config.reek web_app/
+            without it, line 51 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 34
+  cost: 3 runs 35.2 s baseline, 5 runs 47.7 s alone, 17 runs 152.2 s groups, 2 runs 23.0 s coverage, 10 runs 98.6 s mutation
+
+features/configuration_files/directory_specific_directives.feature:61  Ignore trailing slashes
+  line  62  redundant      Given a file named "web_app/config.reek" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  70  redundant      And a file named "controllers/users_controller.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  77  not redundant  When I run reek -c web_app/config.reek controllers
+            without it, line 78 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: lines 62 and 70
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 29.6 s baseline, 3 runs 26.0 s alone, 2 runs 19.2 s groups, 4 runs 45.2 s coverage, 6 runs 56.8 s mutation
+
+features/configuration_files/directory_specific_directives.feature:80  Partially mask smells in different directories
+  line  81  not redundant  Given a file named "web_app/config.reek" with:
+            without it, line 124 fails: expected "" to have output on stdout: "web_app/app/controllers/users_controller.rb -- 3 warnings:\n  [1]:InstanceVariableAssumption: UsersC...:\n  [2]  [check fails]
+  line  97  not redundant  And a file named "web_app/app/controllers/users_controller.rb" with:
+            without it, line 124 fails: expected "web_app/app/models/user.rb -- 1 warning:\n  [2]:UnusedParameters: User#logged_in_with_role has unused parameter 'role'\n1 total warning\n" t  [check fails]
+  line 107  redundant      And a file named "web_app/app/helpers/application_helper.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 115  not redundant  And a file named "web_app/app/models/user.rb" with:
+            without it, line 124 fails: expected "web_app/app/controllers/users_controller.rb -- 3 warnings:\n  [1]:InstanceVariableAssumption: UsersC...t\n  [4]:NestedIterators: UsersContro  [check fails]
+  line 123  not redundant  When I run reek -c web_app/config.reek web_app/
+            without it, line 124 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 107
+  cost: 3 runs 30.1 s baseline, 5 runs 48.0 s alone, 17 runs 175.6 s groups, 2 runs 30.1 s coverage, 11 runs 138.7 s mutation
+
+features/configuration_files/directory_specific_directives.feature:135  Use the default directive if there is no directory directive
+  line 136  not redundant  Given a file named "config.reek" with:
+            without it, line 172 fails: expected "" to have output on stdout: "other/projects_controller.rb -- 2 warnings:\n  [1]:InstanceVariableAssumption: ProjectController ass... '@user'  [check fails]
+  line 151  not redundant  And a file named "web_app/app/controllers/users_controller.rb" with:
+            without it, line 172 fails: expected "other/projects_controller.rb -- 2 warnings:\n  [1]:InstanceVariableAssumption: ProjectController ass...riable '@project'\n  [4]:NestedIterat  [check fails]
+  line 161  not redundant  And a file named "other/projects_controller.rb" with:
+            without it, line 172 fails: expected "web_app/app/controllers/users_controller.rb -- 2 warnings:\n  [1]:InstanceVariableAssumption: UsersC... instance variable '@user'\n  [1]:Irr  [check fails]
+  line 171  not redundant  When I run reek -c config.reek other/ web_app/
+            without it, line 172 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 38.8 s baseline, 4 runs 45.7 s alone, 11 runs 98.8 s groups
+
+features/configuration_files/directory_specific_directives.feature:183  Abort on non-existent smell type in directory directive
+  line 184  not redundant  Given a file named "config.reek" with:
+            without it, line 201 fails: expected "Error: Invalid configuration file config.reek, error is No such file or directory @ rb_sysopen - config.reek\n" to have output on stderr: "E  [check fails]
+  line 193  redundant      And a file named "dummy_directory/dummy.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 199  not redundant  When I run reek -c config.reek dummy_directory/
+            without it, line 200 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 193
+  cost: 3 runs 34.5 s baseline, 3 runs 31.3 s alone, 4 runs 36.4 s groups, 2 runs 25.7 s coverage, 8 runs 73.7 s mutation
+
+features/configuration_files/directory_specific_directives.feature:207  Abort on file as directory directive
+  line 208  not redundant  Given a file named "config.reek" with:
+            without it, line 223 fails: expected "Error: Invalid configuration file config.reek, error is No such file or directory @ rb_sysopen - config.reek\n" to have output on stderr: "E  [check fails]
+  line 216  not redundant  And a file named "dummy_directory/dummy.rb" with:
+            without it, line 222 fails: expected that command "reek --no-color --no-documentation -c config.reek dummy_directory/" has exit status of "1", but has "0". (RSpec::Expectations::  [check fails]
+  line 221  not redundant  When I run reek -c config.reek dummy_directory/
+            without it, line 222 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 32.8 s baseline, 3 runs 31.0 s alone, 4 runs 34.8 s groups
+
+features/configuration_files/directory_specific_directives.feature:228  In case of overlapping configurations, pick the most appropriate one
+  line 229  not redundant  Given a file named "config.reek" with:
+            without it, line 267 fails: expected "" to have output on stdout: "foo/bar/baz/klass.rb -- 1 warning:\n  [4]:NestedIterators: Klass#meth contains iterators nested 2 de...z.rb --   [check fails]
+  line 244  not redundant  And a file named "foo/bar/baz/klass.rb" with:
+            without it, line 267 fails: expected "foo/bar/klazz.rb -- 1 warning:\n  [1]:IrresponsibleModule: Klazz has no descriptive comment\n" to have output on stdout: "foo/bar/baz/klass.  [check fails]
+  line 255  not redundant  And a file named "foo/bar/klazz.rb" with:
+            without it, line 267 fails: expected "foo/bar/baz/klass.rb -- 1 warning:\n  [4]:NestedIterators: Klass#meth contains iterators nested 2 deep\n" to have output on stdout: "foo/bar  [check fails]
+  line 266  not redundant  When I run reek -c config.reek foo/
+            without it, line 267 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 35.3 s baseline, 4 runs 41.3 s alone, 11 runs 100.5 s groups
+
+features/configuration_files/exclude_directives.feature:6  Exclude multiple contexts
+  line   7  not redundant  Given a file named "config.reek" with:
+            without it, line 30 fails: expected "" to have output on stdout: "smelly.rb -- 2 warnings:\n  [1]:IrresponsibleModule: Smelly has no descriptive comment\n  [3]:UnusedParameters:  [check fails]
+  line  19  not redundant  And a file named "smelly.rb" with:
+            without it, line 30 fails: expected "" to have output on stdout: "smelly.rb -- 2 warnings:\n  [1]:IrresponsibleModule: Smelly has no descriptive comment\n  [3]:UnusedParameters:  [check fails]
+  line  29  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 30 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 34.3 s baseline, 3 runs 33.4 s alone, 4 runs 37.7 s groups
+
+features/configuration_files/exclude_paths_directives.feature:6  Exclude paths
+  line   7  redundant      Given the smelly file "smelly.rb" in the directory "smelly_sources"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   8  redundant      And the smelly file "smelly.rb" in the directory "smelly_as_well"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   9  redundant      And the smelly file "smelly.rb" in the directory "smelly_as_well_2"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  10  not redundant  When I run reek .
+            without it, line 11 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  line  12  not redundant  Given a file named "config.reek" with:
+            without it, line 21 fails: expected that command "reek --no-color --no-documentation -c config.reek ." has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotM  [check fails]
+  line  20  not redundant  When I run reek -c config.reek .
+            without it, line 21 fails: expected that command "reek --no-color --no-documentation ." has exit status of "0", but has "2". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 7 and 8
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  note: line 9 is redundant alone, but not together with the others
+  cost: 3 runs 44.4 s baseline, 6 runs 79.5 s alone, 20 runs 195.8 s groups, 5 runs 80.5 s coverage, 18 runs 228.0 s mutation
+
+features/configuration_files/exclude_paths_directives.feature:24  Using a file name within an excluded directory
+  line  25  not redundant  Given a file named "bad_files_live_here/smelly.rb" with:
+            without it, line 39 fails: expected that command "reek --no-color --no-documentation -c config.reek bad_files_live_here/smelly.rb" has exit status of "2", but has "0". (RSpec::E  [check fails]
+  line  32  not redundant  And a file named "config.reek" with:
+            without it, line 39 fails: expected that command "reek --no-color --no-documentation -c config.reek bad_files_live_here/smelly.rb" has exit status of "2", but has "1". (RSpec::E  [check fails]
+  line  38  not redundant  When I run reek -c config.reek bad_files_live_here/smelly.rb
+            without it, line 39 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  line  40  not redundant  When I run reek -c config.reek --force-exclusion bad_files_live_here/smelly.rb
+            without it, line 41 fails: expected that command "reek --no-color --no-documentation -c config.reek bad_files_live_here/smelly.rb" has exit status of "0", but has "2". (RSpec::E  [check fails]
+  removable together: none
+  cost: 3 runs 48.4 s baseline, 4 runs 43.9 s alone, 11 runs 165.7 s groups
+
+features/configuration_files/masking_smells.feature:6  corrupt config file prevents normal output
+  line   7  redundant      Given the smelly file 'smelly.rb'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   8  not redundant  And a configuration file 'corrupt.reek'
+            without it, line 10 fails: expected "Error: Invalid configuration file corrupt.reek, error is No such file or directory @ rb_sysopen - corrupt.reek\n" to have output on stderr:   [step breaks]
+  line   9  not redundant  When I run reek -c corrupt.reek smelly.rb
+            without it, line 10 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [step breaks]
+  line  10  redundant      And stderr reports:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  14  redundant      And the exit status indicates an error
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  15  redundant      And it reports nothing
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 8, 9, 10, 14 and 15
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: line 7 is redundant alone, but not together with the others
+  cost: 3 runs 38.3 s baseline, 6 runs 68.5 s alone, 3 runs 31.4 s groups, 6 runs 73.8 s coverage, 6 runs 78.3 s mutation
+
+features/configuration_files/masking_smells.feature:17  missing source file is an error
+  line  18  not redundant  When I run reek not_here.rb
+            without it, line 19 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 40.3 s baseline, 1 runs 7.5 s alone, 0 runs 0.0 s groups
+
+features/configuration_files/masking_smells.feature:21  masking smells in the configuration file
+  line  22  redundant      Given the smelly file 'smelly.rb'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  23  not redundant  And a configuration file 'full_mask.reek'
+            without it, line 25 fails: expected that command "reek --no-color --no-documentation -c full_mask.reek smelly.rb" has exit status of "0", but has "1". (RSpec::Expectations::Expe  [check fails]
+  line  24  not redundant  When I run reek -c full_mask.reek smelly.rb
+            without it, line 25 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 22
+  cost: 3 runs 40.8 s baseline, 3 runs 34.1 s alone, 4 runs 40.2 s groups, 2 runs 27.1 s coverage, 6 runs 74.7 s mutation
+
+features/configuration_files/masking_smells.feature:28  allow masking some calls for duplication smell
+  line  29  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 32 fails: expected that command "reek --no-color --no-documentation -c partial_mask.reek smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::E  [check fails]
+  line  30  not redundant  And a configuration file 'partial_mask.reek'
+            without it, line 32 fails: expected that command "reek --no-color --no-documentation -c partial_mask.reek smelly.rb" has exit status of "2", but has "1". (RSpec::Expectations::E  [check fails]
+  line  31  not redundant  When I run reek -c partial_mask.reek smelly.rb
+            without it, line 32 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 42.3 s baseline, 3 runs 46.1 s alone, 4 runs 42.5 s groups
+
+features/configuration_files/masking_smells.feature:39  provide extra masking inline in comments
+  line  40  redundant      Given a file named "smelly_with_inline_mask.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  51  not redundant  And a configuration file 'partial_mask.reek'
+            without it, line 53 fails: expected that command "reek --no-color --no-documentation -c partial_mask.reek smelly_with_inline_mask.rb" has exit status of "0", but has "1". (RSpec  [check fails]
+  line  52  not redundant  When I run reek -c partial_mask.reek smelly_with_inline_mask.rb
+            without it, line 53 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 40
+  cost: 3 runs 44.7 s baseline, 3 runs 35.7 s alone, 4 runs 38.3 s groups, 2 runs 28.9 s coverage, 7 runs 98.2 s mutation
+
+features/configuration_files/masking_smells.feature:56  empty config file outputs normally
+  line  57  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 60 fails: expected that command "reek --no-color --no-documentation -c empty.reek smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Expectat  [check fails]
+  line  58  not redundant  And a configuration file 'empty.reek'
+            without it, line 60 fails: expected that command "reek --no-color --no-documentation -c empty.reek smelly.rb" has exit status of "2", but has "1". (RSpec::Expectations::Expectat  [check fails]
+  line  59  not redundant  When I run reek -c empty.reek smelly.rb
+            without it, line 60 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 38.8 s baseline, 3 runs 36.2 s alone, 4 runs 40.8 s groups
+
+features/configuration_files/masking_smells.feature:68  Disable UtilityFunction for non-public methods
+  line  69  not redundant  Given a file named "smelly_with_modifiers.rb" with:
+            without it, line 88 fails: expected that command "reek --no-color --no-documentation -c non_public_modifiers_mask.reek.yml smelly_with_modifiers.rb" has exit status of "2", but   [check fails]
+  line  80  not redundant  And a file named "non_public_modifiers_mask.reek.yml" with:
+            without it, line 88 fails: expected that command "reek --no-color --no-documentation -c non_public_modifiers_mask.reek.yml smelly_with_modifiers.rb" has exit status of "2", but   [check fails]
+  line  87  not redundant  When I run reek -c non_public_modifiers_mask.reek.yml smelly_with_modifiers.rb
+            without it, line 88 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 42.9 s baseline, 3 runs 38.7 s alone, 4 runs 43.8 s groups
+
+features/configuration_files/mix_accept_reject_setting.feature:6  UncommunicativeMethodName
+  line   7  not redundant  Given a file named "config.reek" with:
+            without it, line 27 fails: expected "" to have output on stdout: "smelly.rb -- 2 warnings:\n  [4]:UncommunicativeMethodName: awesome_helper has the name 'awesome_helper'\n  [3]:  [check fails]
+  line  19  not redundant  And a file named "smelly.rb" with:
+            without it, line 27 fails: expected "" to have output on stdout: "smelly.rb -- 2 warnings:\n  [4]:UncommunicativeMethodName: awesome_helper has the name 'awesome_helper'\n  [3]:  [check fails]
+  line  26  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 27 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 42.0 s baseline, 3 runs 41.1 s alone, 4 runs 41.7 s groups
+
+features/configuration_files/mix_accept_reject_setting.feature:34  UncommunicativeModuleName
+  line  35  not redundant  Given a file named "config.reek" with:
+            without it, line 55 fails: expected "" to have output on stdout: "smelly.rb -- 1 warning:\n  [3]:UncommunicativeModuleName: BaseHelper has the name 'BaseHelper'\n"  [check fails]
+  line  48  not redundant  And a file named "smelly.rb" with:
+            without it, line 55 fails: expected "" to have output on stdout: "smelly.rb -- 1 warning:\n  [3]:UncommunicativeModuleName: BaseHelper has the name 'BaseHelper'\n"  [check fails]
+  line  54  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 55 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 37.6 s baseline, 3 runs 53.1 s alone, 4 runs 40.7 s groups
+
+features/configuration_files/mix_accept_reject_setting.feature:61  UncommunicativeParameterName
+  line  62  not redundant  Given a file named "config.reek" with:
+            without it, line 80 fails: expected "" to have output on stdout: "smelly.rb -- 1 warning:\n  [3]:UncommunicativeParameterName: omg has the parameter name 'foobar'\n"  [check fails]
+  line  73  not redundant  And a file named "smelly.rb" with:
+            without it, line 80 fails: expected "" to have output on stdout: "smelly.rb -- 1 warning:\n  [3]:UncommunicativeParameterName: omg has the parameter name 'foobar'\n"  [check fails]
+  line  79  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 80 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 48.0 s baseline, 3 runs 43.7 s alone, 4 runs 45.9 s groups
+
+features/configuration_files/reject_setting.feature:6  reject names
+  line   7  not redundant  Given a file named "config.reek" with:
+            without it, line 41 fails: expected "" to have output on stdout: "smelly.rb -- 6 warnings:\n  [4]:UncommunicativeMethodName: Dummy#awesome_helper has the name 'awesom...name 'ni  [check fails]
+  line  26  not redundant  And a file named "smelly.rb" with:
+            without it, line 41 fails: expected "" to have output on stdout: "smelly.rb -- 6 warnings:\n  [4]:UncommunicativeMethodName: Dummy#awesome_helper has the name 'awesom...name 'ni  [check fails]
+  line  40  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 41 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 51.7 s baseline, 3 runs 39.2 s alone, 4 runs 38.3 s groups
+
+features/configuration_files/reject_setting.feature:52  Reject regexes
+  line  53  not redundant  Given a file named "config.reek" with:
+            without it, line 83 fails: expected "" to have output on stdout: "smelly.rb -- 3 warnings:\n  [6]:UncommunicativeMethodName: Classy1#m2 has the name 'm2'\n  [6]:Uncom...paramete  [check fails]
+  line  70  not redundant  And a file named "smelly.rb" with:
+            without it, line 83 fails: expected "" to have output on stdout: "smelly.rb -- 3 warnings:\n  [6]:UncommunicativeMethodName: Classy1#m2 has the name 'm2'\n  [6]:Uncom...paramete  [check fails]
+  line  82  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 83 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 43.0 s baseline, 3 runs 39.3 s alone, 4 runs 47.7 s groups
+
+features/configuration_files/schema_validation.feature:6  Our generated default configuration
+  line   7  not redundant  Given our default configuration file
+            without it, line 10 fails: expected that command "reek --no-color --no-documentation -c defaults.reek.yml clean.rb" has exit status of "0", but has "1". (RSpec::Expectations::Ex  [check fails]
+  line   8  redundant      And the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line   9  not redundant  When I run reek -c defaults.reek.yml clean.rb
+            without it, line 10 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 8
+  cost: 3 runs 42.5 s baseline, 3 runs 38.5 s alone, 4 runs 54.9 s groups, 2 runs 34.6 s coverage, 10 runs 179.1 s mutation
+
+features/configuration_files/schema_validation.feature:13  Detectors, directories and exclude paths all mixed
+  line  14  not redundant  Given a file named "config.reek" with:
+            without it, line 42 fails: expected that command "reek --no-color --no-documentation -c config.reek clean.rb" has exit status of "0", but has "1". (RSpec::Expectations::Expectat  [check fails]
+  line  39  redundant      And a directory named "lib/legacy"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  40  redundant      And the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  41  not redundant  When I run reek -c config.reek clean.rb
+            without it, line 42 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: lines 39 and 40
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 45.1 s baseline, 4 runs 62.4 s alone, 9 runs 101.3 s groups, 4 runs 59.7 s coverage, 6 runs 75.8 s mutation
+
+features/configuration_files/schema_validation.feature:45  Invalid detector name
+  line  46  not redundant  Given a file named "config.reek" with:
+            without it, line 56 fails: expected "Error: Invalid configuration file config.reek, error is No such file or directory @ rb_sysopen - config.reek\n" to have output on stderr: "E  [check fails]
+  line  53  redundant      And the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  54  not redundant  When I run reek -c config.reek clean.rb
+            without it, line 55 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 53
+  cost: 3 runs 39.8 s baseline, 3 runs 38.0 s alone, 4 runs 47.5 s groups, 2 runs 33.3 s coverage, 6 runs 80.4 s mutation
+
+features/configuration_files/show_configuration_file.feature:9  Default configuration file present
+  line  10  redundant      Given the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  11  not redundant  And an empty file named ".reek.yml"
+            without it, line 13 fails: expected "Using '../../.reek.yml' as configuration file.\n" to have output on stdout: "Using '.reek.yml' as configuration file.\n"  [check fails]
+  line  12  not redundant  When I run reek --show-configuration-path clean.rb
+            without it, line 13 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 10
+  cost: 3 runs 38.6 s baseline, 3 runs 35.3 s alone, 4 runs 49.0 s groups, 2 runs 31.9 s coverage, 9 runs 95.8 s mutation
+
+features/configuration_files/show_configuration_file.feature:18  Non-default configuration file passed via CLI
+  line  19  redundant      Given the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  20  not redundant  And an empty file named "config.reek"
+            without it, line 22 fails: expected "" to have output on stdout: "Using 'config.reek' as configuration file.\n"  [check fails]
+  line  21  not redundant  When I run reek --show-configuration-path -c config.reek clean.rb
+            without it, line 22 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 19
+  cost: 3 runs 39.5 s baseline, 3 runs 35.1 s alone, 4 runs 39.2 s groups, 2 runs 28.9 s coverage, 6 runs 98.6 s mutation
+
+features/configuration_files/show_configuration_file.feature:27  Display the right configuration file even when there are multiple files present
+  line  28  redundant      Given the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  29  redundant      And an empty file named ".reek.yml"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  30  not redundant  And an empty file named "config.reek"
+            without it, line 32 fails: expected "" to have output on stdout: "Using 'config.reek' as configuration file.\n"  [check fails]
+  line  31  not redundant  When I run reek --show-configuration-path -c config.reek clean.rb
+            without it, line 32 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: lines 28 and 29
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 42.8 s baseline, 4 runs 45.5 s alone, 6 runs 66.4 s groups, 4 runs 65.0 s coverage, 6 runs 116.9 s mutation
+
+features/configuration_files/show_configuration_file.feature:37  Use configuration file we find when traversing up the directory tree
+  line  38  redundant      Given the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  39  redundant      And with a configuration file that is further up in the directory tree
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  40  not redundant  When I run reek --show-configuration-path clean.rb
+            without it, line 41 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: lines 38 and 39
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 49.0 s baseline, 3 runs 33.5 s alone, 2 runs 22.9 s groups, 4 runs 55.2 s coverage, 9 runs 129.5 s mutation
+
+features/configuration_files/unused_private_method.feature:6  Differentiate between contexts when excluding them
+  line   7  not redundant  Given a file named "config.reek" with:
+            without it, line 32 fails: expected "" to have output on stdout: "sample.rb -- 1 warning:\n  [4]:UnusedPrivateMethod: Outer::Smelly has the unused private instance method 'fooba  [check fails]
+  line  18  not redundant  And a file named "sample.rb" with:
+            without it, line 32 fails: expected "" to have output on stdout: "sample.rb -- 1 warning:\n  [4]:UnusedPrivateMethod: Outer::Smelly has the unused private instance method 'fooba  [check fails]
+  line  31  not redundant  When I run reek -c config.reek sample.rb
+            without it, line 32 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 43.4 s baseline, 3 runs 37.5 s alone, 4 runs 39.6 s groups
+
+features/configuration_files/unused_private_method.feature:38  Use regexes for excluding contexts
+  line  39  not redundant  Given a file named "config.reek" with:
+            without it, line 64 fails: expected "" to have output on stdout: "sample.rb -- 1 warning:\n  [4]:UnusedPrivateMethod: Outer::Smelly has the unused private instance method 'fooba  [check fails]
+  line  50  not redundant  And a file named "sample.rb" with:
+            without it, line 64 fails: expected "" to have output on stdout: "sample.rb -- 1 warning:\n  [4]:UnusedPrivateMethod: Outer::Smelly has the unused private instance method 'fooba  [check fails]
+  line  63  not redundant  When I run reek -c config.reek sample.rb
+            without it, line 64 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 35.4 s baseline, 3 runs 36.5 s alone, 4 runs 43.2 s groups
+
+features/configuration_loading.feature:13  Default configuration
+  line  14  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 16 fails: expected that command "reek --no-color --no-documentation smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetError  [check fails]
+  line  15  not redundant  When I run reek smelly.rb
+            without it, line 16 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 41.9 s baseline, 2 runs 25.1 s alone, 1 runs 9.8 s groups
+
+features/configuration_loading.feature:24  Configuration via CLI
+  line  25  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 28 fails: expected "Error: No such file - smelly.rb\n" to have output on stderr: ""  [check fails]
+  line  26  not redundant  And a configuration file 'full_mask.reek'
+            without it, line 28 fails: expected "Error: Invalid configuration file full_mask.reek, error is No such file or directory @ rb_sysopen - full_mask.reek\n" to have output on stde  [check fails]
+  line  27  not redundant  When I run reek -c full_mask.reek smelly.rb
+            without it, line 28 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 39.4 s baseline, 3 runs 36.0 s alone, 4 runs 43.3 s groups
+
+features/configuration_loading.feature:31  Configuration file in working directory
+  line  32  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 43 fails: expected "Error: No such file - smelly.rb\n" to have output on stderr: ""  [check fails]
+  line  33  not redundant  And a file named ".reek.yml" with:
+            without it, line 44 fails: expected that command "reek --no-color --no-documentation smelly.rb" has exit status of "0", but has "2". (RSpec::Expectations::ExpectationNotMetError  [check fails]
+  line  42  not redundant  When I run reek smelly.rb
+            without it, line 43 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 41.2 s baseline, 3 runs 37.0 s alone, 4 runs 42.0 s groups
+
+features/configuration_loading.feature:46  Do not use the default config file when we explicitly specify one configuration file
+  line  47  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 62 fails: expected that command "reek --no-color --no-documentation -c config.reek smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Expecta  [check fails]
+  line  48  not redundant  And a file named "config.reek" with:
+            without it, line 62 fails: expected that command "reek --no-color --no-documentation -c config.reek smelly.rb" has exit status of "2", but has "1". (RSpec::Expectations::Expecta  [check fails]
+  line  55  redundant      And a file named ".reek.yml" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  61  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 62 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 55
+  cost: 3 runs 40.7 s baseline, 4 runs 60.7 s alone, 11 runs 159.8 s groups, 2 runs 28.0 s coverage, 7 runs 101.2 s mutation
+
+features/configuration_loading.feature:69  Prefer the default config file over other configuration files
+  line  70  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 86 fails: expected that command "reek --no-color --no-documentation smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetError  [check fails]
+  line  71  redundant      And a file named "config.reek" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  78  not redundant  And a file named ".reek.yml" with:
+            without it, line 87 fails: expected "smelly.rb -- 2 warnings:\n  [4]:UncommunicativeMethodName: Smelly#x has the name 'x'\n  [5]:UncommunicativeVariableName: Smelly#x has the va  [check fails]
+  line  85  not redundant  When I run reek smelly.rb
+            without it, line 86 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 71
+  cost: 3 runs 57.7 s baseline, 4 runs 68.2 s alone, 11 runs 162.6 s groups, 2 runs 49.6 s coverage, 7 runs 137.6 s mutation
+
+features/configuration_via_source_comments/erroneous_source_comments.feature:10  Unknown smell detector
+  line  11  not redundant  Given a file named "bad_comment.rb" with:
+            without it, line 19 fails: expected "Error: No such file - bad_comment.rb\n" to have output on stderr: /Error:\ You\ are\ trying\ to\ configure\ an\ unknown\ smell\ detector\ 'U  [check fails]
+  line  18  not redundant  When I run reek bad_comment.rb
+            without it, line 19 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 47.5 s baseline, 2 runs 34.1 s alone, 1 runs 13.6 s groups
+
+features/configuration_via_source_comments/erroneous_source_comments.feature:21  One good file, one bad file
+  line  22  not redundant  Given a file named "bad_comment.rb" with:
+            without it, line 31 fails: expected "Error: No such file - bad_comment.rb\n" to have output on stderr: /Error:\ You\ are\ trying\ to\ configure\ an\ unknown\ smell\ detector\ 'U  [check fails]
+  line  29  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 32 fails: expected that command "reek --no-color --no-documentation bad_comment.rb smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Expecta  [check fails]
+  line  30  not redundant  When I run reek bad_comment.rb smelly.rb
+            without it, line 31 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 54.7 s baseline, 3 runs 46.7 s alone, 4 runs 50.6 s groups
+
+features/configuration_via_source_comments/erroneous_source_comments.feature:41  Garbage as content
+  line  42  not redundant  Given a file named "bad_comment.rb" with:
+            without it, line 50 fails: expected "Error: No such file - bad_comment.rb\n" to have output on stderr: /Error:\ You\ are\ trying\ to\ configure\ the\ smell\ detector\ 'Uncommuni  [check fails]
+  line  49  not redundant  When I run reek bad_comment.rb
+            without it, line 50 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 55.4 s baseline, 2 runs 35.8 s alone, 1 runs 10.5 s groups
+
+features/configuration_via_source_comments/erroneous_source_comments.feature:55  Bad configuration key
+  line  56  not redundant  Given a file named "bad_comment.rb" with:
+            without it, line 65 fails: expected "Error: No such file - bad_comment.rb\n" to have output on stderr: /Error:\ You\ are\ trying\ to\ configure\ the\ smell\ detector\ 'Uncommuni  [check fails]
+  line  64  not redundant  When I run reek bad_comment.rb
+            without it, line 65 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 54.7 s baseline, 2 runs 30.0 s alone, 1 runs 14.5 s groups
+
+features/configuration_via_source_comments/well_formed_source_comments.feature:5  Disable smell detector implicitly
+  line   6  redundant      Given a file named "disable_detector_implicitly.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  16  not redundant  When I run reek disable_detector_implicitly.rb
+            without it, line 17 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 6
+  cost: 3 runs 51.8 s baseline, 2 runs 32.6 s alone, 1 runs 13.6 s groups, 2 runs 42.9 s coverage, 6 runs 143.4 s mutation
+
+features/configuration_via_source_comments/well_formed_source_comments.feature:20  Disable smell detector explicitly
+  line  21  redundant      Given a file named "disable_detector_explicitly.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  31  not redundant  When I run reek disable_detector_explicitly.rb
+            without it, line 32 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 21
+  cost: 3 runs 56.9 s baseline, 2 runs 30.4 s alone, 1 runs 11.8 s groups, 2 runs 41.8 s coverage, 7 runs 137.7 s mutation
+
+features/configuration_via_source_comments/well_formed_source_comments.feature:35  Enable smell detector explicitly
+  line  36  not redundant  Given a file named "enable_detector_explicitly.rb" with:
+            without it, line 47 fails: expected that command "reek --no-color --no-documentation enable_detector_explicitly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Ex  [check fails]
+  line  46  not redundant  When I run reek enable_detector_explicitly.rb
+            without it, line 47 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 52.3 s baseline, 2 runs 36.5 s alone, 1 runs 14.0 s groups
+
+features/configuration_via_source_comments/well_formed_source_comments.feature:54  Configure smell detector with the basic exclude option as string
+  line  55  redundant      Given a file named "configure_exclude_option.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  65  not redundant  When I run reek configure_exclude_option.rb
+            without it, line 66 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 55
+  cost: 3 runs 57.7 s baseline, 2 runs 33.0 s alone, 1 runs 13.4 s groups, 2 runs 45.1 s coverage, 6 runs 131.2 s mutation
+
+features/configuration_via_source_comments/well_formed_source_comments.feature:69  Configure smell detector with the basic exclude option as regex
+  line  70  redundant      Given a file named "configure_exclude_option.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  80  not redundant  When I run reek configure_exclude_option.rb
+            without it, line 81 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 70
+  cost: 3 runs 60.3 s baseline, 2 runs 29.5 s alone, 1 runs 13.3 s groups, 2 runs 32.0 s coverage, 6 runs 117.0 s mutation
+
+features/configuration_via_source_comments/well_formed_source_comments.feature:84  Configure smell detector with a detector specific option that silences it
+  line  85  redundant      Given a file named "configure_detector_specific_option.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  95  not redundant  When I run reek configure_detector_specific_option.rb
+            without it, line 96 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 85
+  cost: 3 runs 54.2 s baseline, 2 runs 29.2 s alone, 1 runs 15.7 s groups, 2 runs 36.0 s coverage, 6 runs 131.7 s mutation
+
+features/configuration_via_source_comments/well_formed_source_comments.feature:99  Configure smell detector with a detector specific option that makes it report again
+  line 100  not redundant  Given a file named "configure_detector_specific_option.rb" with:
+            without it, line 111 fails: expected that command "reek --no-color --no-documentation configure_detector_specific_option.rb" has exit status of "2", but has "0". (RSpec::Expectat  [check fails]
+  line 110  not redundant  When I run reek configure_detector_specific_option.rb
+            without it, line 111 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 67.0 s baseline, 2 runs 37.6 s alone, 1 runs 9.7 s groups
+
+features/locales.feature:6  Running Reek in an UTF-8 locale
+  line   7  redundant      Given I set the environment variable "LANG" to "en_US.utf8"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   8  not redundant  And a file "konnichiwa.rb" with:
+            without it, line 14 fails: expected "Error: No such file - konnichiwa.rb\n" to have output on stderr: ""  [check fails]
+  line  12  not redundant  When I run reek -V konnichiwa.rb
+            without it, line 13 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 7
+  cost: 3 runs 61.8 s baseline, 3 runs 50.0 s alone, 4 runs 56.2 s groups, 2 runs 34.1 s coverage, 8 runs 127.3 s mutation
+
+features/locales.feature:20  Running Reek in the POSIX locale
+  line  21  redundant      Given I set the environment variable "LANG" to "POSIX"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  22  not redundant  And a file "konnichiwa.rb" with:
+            without it, line 28 fails: expected "Error: No such file - konnichiwa.rb\n" to have output on stderr: ""  [check fails]
+  line  26  not redundant  When I run reek -V konnichiwa.rb
+            without it, line 27 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 21
+  cost: 3 runs 44.8 s baseline, 3 runs 46.6 s alone, 4 runs 48.4 s groups, 2 runs 36.0 s coverage, 8 runs 101.0 s mutation
+
+features/programmatic_access.feature:6  Accessing smells found by an examiner
+  line   7  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 17 fails: expected "examine.rb:2:in 'File#initialize': No such file or directory @ rb_sysopen - smelly.rb (Errno::ENOENT)\n\tfrom examine.rb:2:in 'IO.new'\n\tfr  [check fails]
+  line   8  not redundant  And a file named "examine.rb" with:
+            without it, line 17 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- examine.rb (LoadError)\n" to have output on stderr: ""  [check fails]
+  line  16  not redundant  When I run `ruby examine.rb`
+            without it, line 17 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 49.8 s baseline, 3 runs 38.9 s alone, 4 runs 46.3 s groups
+
+features/programmatic_access.feature:24  Using Reek's built-in report classes
+  line  25  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 35 fails: expected "examine.rb:2:in 'File#initialize': No such file or directory @ rb_sysopen - smelly.rb (Errno::ENOENT)\n\tfrom examine.rb:2:in 'IO.new'\n\tfr  [check fails]
+  line  26  not redundant  And a file named "examine.rb" with:
+            without it, line 35 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- examine.rb (LoadError)\n" to have output on stderr: ""  [check fails]
+  line  34  not redundant  When I run `ruby examine.rb`
+            without it, line 35 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 48.3 s baseline, 3 runs 32.8 s alone, 4 runs 45.6 s groups
+
+features/rake_task/rake_task.feature:5  source_files points at the desired files
+  line   6  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 17 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line   7  not redundant  And a file "Rakefile" with:
+            without it, line 17 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  16  not redundant  When I run `rake reek`
+            without it, line 17 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 65.1 s baseline, 3 runs 53.6 s alone, 4 runs 60.0 s groups
+
+features/rake_task/rake_task.feature:25  source_files using a FileList instead of a String
+  line  26  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 37 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  27  not redundant  And a file "Rakefile" with:
+            without it, line 37 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  36  not redundant  When I run `rake reek`
+            without it, line 37 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 49.3 s baseline, 3 runs 59.8 s alone, 4 runs 49.6 s groups
+
+features/rake_task/rake_task.feature:45  name changes the task name
+  line  46  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 57 fails: expected that command "rake silky" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  47  not redundant  And a file "Rakefile" with:
+            without it, line 58 fails: expected "" to have output on stdout: "smelly.rb -- 2 warnings:\n  [4]:UncommunicativeMethodName: Smelly#x has the name 'x'\n  [5]:UncommunicativeVari  [check fails]
+  line  56  not redundant  When I run `rake silky`
+            without it, line 57 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 52.9 s baseline, 3 runs 48.7 s alone, 4 runs 63.0 s groups
+
+features/rake_task/rake_task.feature:65  verbose prints the reek command
+  line  66  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 77 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  67  not redundant  And a file "Rakefile" with:
+            without it, line 77 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  76  not redundant  When I run `rake reek`
+            without it, line 77 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 64.6 s baseline, 3 runs 58.8 s alone, 4 runs 57.5 s groups
+
+features/rake_task/rake_task.feature:80  fail_on_error can hide the error status
+  line  81  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 93 fails: expected "Error: No such file - smelly.rb\n" to have output on stderr: ""  [check fails]
+  line  82  not redundant  And a file "Rakefile" with:
+            without it, line 93 fails: expected "(in C:/gh/night_15_Dec/tool/temp/run_34zq4sf2/project)\n" to have output on stderr: ""  [check fails]
+  line  92  not redundant  When I run `rake reek`
+            without it, line 93 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 51.3 s baseline, 3 runs 56.0 s alone, 4 runs 56.0 s groups
+
+features/rake_task/rake_task.feature:102  can be configured with config_file
+  line 103  redundant      Given the smelly file 'smelly.rb'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 104  not redundant  And a configuration file 'full_mask.reek'
+            without it, line 115 fails: expected that command "rake reek" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 105  redundant      And a file "Rakefile" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 114  not redundant  When I run `rake reek`
+            without it, line 115 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: lines 103, 104 and 105
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 50.9 s baseline, 4 runs 81.8 s alone, 2 runs 37.2 s groups, 4 runs 97.8 s coverage, 6 runs 112.1 s mutation
+
+features/rake_task/rake_task.feature:118  REEK_SRC overrides the files to check
+  line 119  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 132 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 120  redundant      And the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 121  not redundant  And a file "Rakefile" with:
+            without it, line 132 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 130  not redundant  When I set the environment variable "REEK_SRC" to "smelly.rb"
+            without it, line 132 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 131  not redundant  And I run `rake reek`
+            without it, line 132 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 120
+  cost: 3 runs 54.1 s baseline, 5 runs 84.1 s alone, 17 runs 267.6 s groups, 2 runs 34.2 s coverage, 8 runs 148.7 s mutation
+
+features/rake_task/rake_task.feature:140  REEK_CFG overrides the configuration file to use
+  line 141  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 156 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 142  not redundant  And a configuration file 'empty.reek'
+            without it, line 157 fails: expected "" to have output on stdout: "smelly.rb -- 2 warnings:\n  [4]:UncommunicativeMethodName: Smelly#x has the name 'x'\n  [5]:UncommunicativeVari  [check fails]
+  line 143  redundant      And a configuration file 'full_mask.reek'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 144  not redundant  And a file "Rakefile" with:
+            without it, line 156 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 154  not redundant  When I set the environment variable "REEK_CFG" to "empty.reek"
+            without it, line 156 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 155  not redundant  And I run `rake reek`
+            without it, line 156 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 143
+  cost: 3 runs 73.5 s baseline, 6 runs 128.2 s alone, 26 runs 432.4 s groups, 2 runs 37.6 s coverage, 7 runs 143.5 s mutation
+
+features/rake_task/rake_task.feature:164  REEK_OPTS overrides options to use
+  line 165  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 177 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 166  not redundant  And a file "Rakefile" with:
+            without it, line 177 fails: expected that command "rake reek" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 175  not redundant  When I set the environment variable "REEK_OPTS" to "--single-line --no-documentation"
+            without it, line 178 fails: expected "smelly.rb -- 2 warnings:\n  [4]:UncommunicativeMethodName: Smelly#x has the name 'x'\n  [5]:UncommunicativeVariableName: Smelly#x has the va  [check fails]
+  line 176  not redundant  And I run `rake reek`
+            without it, line 177 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 67.5 s baseline, 4 runs 79.8 s alone, 11 runs 163.0 s groups
+
+features/reports/codeclimate.feature:5  output is empty when there are no smells
+  line   6  redundant      Given a directory called 'clean' containing two clean files
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   7  not redundant  When I run the code climate reek runner
+            without it, line 8 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 6
+  cost: 3 runs 47.0 s baseline, 2 runs 23.1 s alone, 1 runs 10.8 s groups, 2 runs 32.8 s coverage, 6 runs 105.8 s mutation
+
+features/reports/codeclimate.feature:13  Indicate smells and print them as JSON when using files
+  line  14  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 16 fails: expected: [{"categories" => ["Complexity"], "check_name" => "UncommunicativeMethodName", "content" => {"body" =...egin" => 5, "end" => 5}, "path" => "  [check fails]
+  line  15  not redundant  When I run the code climate reek runner
+            without it, line 16 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 56.1 s baseline, 2 runs 28.3 s alone, 1 runs 10.7 s groups
+
+features/reports/json.feature:5  output is empty when there are no smells
+  line   6  redundant      Given a directory called 'clean' containing two clean files
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   7  not redundant  When I run reek --format json clean
+            without it, line 8 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 6
+  cost: 3 runs 49.2 s baseline, 2 runs 26.5 s alone, 1 runs 10.9 s groups, 2 runs 33.1 s coverage, 6 runs 96.3 s mutation
+
+features/reports/json.feature:14  Indicate smells and print them as JSON when using files
+  line  15  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 17 fails: expected that command "reek --no-color --no-documentation --format json smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Expectat  [check fails]
+  line  16  not redundant  When I run reek --format json smelly.rb
+            without it, line 17 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 42.8 s baseline, 2 runs 27.1 s alone, 1 runs 7.5 s groups
+
+features/reports/json.feature:42  Indicate smells and print them as JSON when using STDIN
+  line  43  not redundant  When I pass "class Turn; end" to reek --format json
+            without it, line 44 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 45.5 s baseline, 1 runs 10.0 s alone, 0 runs 0.0 s groups
+
+features/reports/reports.feature:6  two reports run together with indented smells
+  line   7  not redundant  Given a directory called 'smelly' containing two smelly files
+            without it, line 9 fails: expected that command "reek --no-color --no-documentation smelly/dirty_one.rb smelly/dirty_two.rb" has exit status of "2", but has "0". (RSpec::Expect  [check fails]
+  line   8  not redundant  When I run reek <args>
+            without it, line 9 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 83.3 s baseline, 2 runs 40.7 s alone, 1 runs 11.7 s groups
+
+features/reports/reports.feature:26  No sorting (which means report each file as it is read in)
+  line  27  not redundant  Given a directory called 'smelly' containing two smelly files
+            without it, line 29 fails: expected that command "reek --no-color --no-documentation  smelly" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  28  not redundant  When I run reek <option> smelly
+            without it, line 29 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 94.7 s baseline, 2 runs 42.3 s alone, 1 runs 11.2 s groups
+
+features/reports/reports.feature:47  Sort by issue count
+  line  48  not redundant  Given a directory called 'smelly' containing two smelly files
+            without it, line 50 fails: expected that command "reek --no-color --no-documentation --sort-by smelliness smelly" has exit status of "2", but has "0". (RSpec::Expectations::Expe  [check fails]
+  line  49  not redundant  When I run reek <option> smelly
+            without it, line 50 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 66.6 s baseline, 2 runs 30.0 s alone, 1 runs 8.9 s groups
+
+features/reports/reports.feature:67  good files show no headings by default
+  line  68  not redundant  Given a directory called 'clean' containing two clean files
+            without it, line 71 fails: expected "" to have output on stdout: "0 total warnings\n"  [check fails]
+  line  69  not redundant  When I run reek clean
+            without it, line 70 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 53.5 s baseline, 2 runs 26.0 s alone, 1 runs 10.5 s groups
+
+features/reports/reports.feature:76  --empty-headings turns on headings for fragrant files
+  line  77  not redundant  Given a directory called 'clean' containing two clean files
+            without it, line 80 fails: expected "" to have output on stdout: "clean/clean_one.rb -- 0 warnings\nclean/clean_two.rb -- 0 warnings\n0 total warnings\n"  [check fails]
+  line  78  not redundant  When I run reek <option> clean
+            without it, line 79 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 66.7 s baseline, 2 runs 29.6 s alone, 1 runs 10.1 s groups
+
+features/reports/reports.feature:92  --no-empty-headings turns off headings for fragrant files
+  line  93  not redundant  Given a directory called 'clean' containing two clean files
+            without it, line 96 fails: expected "" to have output on stdout: "0 total warnings\n"  [check fails]
+  line  94  not redundant  When I run reek <option> clean
+            without it, line 95 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 60.1 s baseline, 2 runs 27.1 s alone, 1 runs 9.3 s groups
+
+features/reports/reports.feature:106  --no-line-numbers turns off line numbers
+  line 107  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 109 fails: expected that command "reek --no-color --no-documentation --no-line-numbers smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Expe  [check fails]
+  line 108  not redundant  When I run reek <option> smelly.rb
+            without it, line 109 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 86.7 s baseline, 2 runs 40.7 s alone, 1 runs 13.8 s groups
+
+features/reports/reports.feature:123  --line-numbers turns on line numbers
+  line 124  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 126 fails: expected that command "reek --no-color --no-documentation --line-numbers smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Expecta  [check fails]
+  line 125  not redundant  When I run reek <option> smelly.rb
+            without it, line 126 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 90.3 s baseline, 2 runs 36.0 s alone, 1 runs 8.6 s groups
+
+features/reports/reports.feature:140  --single-line shows filename and one line number
+  line 141  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 143 fails: expected that command "reek --no-color --no-documentation -s smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetEr  [check fails]
+  line 142  not redundant  When I run reek <option> smelly.rb
+            without it, line 143 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 92.4 s baseline, 2 runs 38.2 s alone, 1 runs 12.4 s groups
+
+features/reports/reports.feature:158  Extra slashes aren't added to directory names
+  line 159  not redundant  Given a directory called 'smelly' containing two smelly files
+            without it, line 161 fails: expected that command "reek --no-color --no-documentation smelly/" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 160  not redundant  When I run reek <args>
+            without it, line 161 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 69.8 s baseline, 2 runs 31.2 s alone, 1 runs 11.9 s groups
+
+features/reports/reports.feature:178  -U or --documentation adds helpful links to smell warnings
+  line 179  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 181 fails: expected that command "reek --no-color --no-documentation -U smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetEr  [check fails]
+  line 180  not redundant  When I run reek <option> smelly.rb
+            without it, line 181 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 81.3 s baseline, 2 runs 41.1 s alone, 1 runs 10.1 s groups
+
+features/reports/reports.feature:194  --no-documentation drops links from smell warnings
+  line 195  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 197 fails: expected that command "reek --no-color --no-documentation --no-documentation smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Exp  [check fails]
+  line 196  not redundant  When I run reek --no-documentation smelly.rb
+            without it, line 197 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 60.0 s baseline, 2 runs 30.3 s alone, 1 runs 10.6 s groups
+
+features/reports/reports.feature:205  --documentation is independent of --line-numbers
+  line 206  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 208 fails: expected that command "reek --no-color --no-documentation --no-line-numbers -U smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::E  [check fails]
+  line 207  not redundant  When I run reek <option> smelly.rb
+            without it, line 208 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 68.3 s baseline, 2 runs 30.9 s alone, 1 runs 9.1 s groups
+
+features/reports/yaml.feature:5  output is empty when there are no smells
+  line   6  redundant      Given a directory called 'clean' containing two clean files
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   7  not redundant  When I run reek --format yaml clean
+            without it, line 8 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 6
+  cost: 3 runs 49.7 s baseline, 2 runs 25.0 s alone, 1 runs 10.5 s groups, 2 runs 29.7 s coverage, 7 runs 104.1 s mutation
+
+features/reports/yaml.feature:14  Indicate smells and print them as yaml when using files
+  line  15  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 17 fails: expected that command "reek --no-color --no-documentation --format yaml smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::Expectat  [check fails]
+  line  16  not redundant  When I run reek --format yaml smelly.rb
+            without it, line 17 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 60.2 s baseline, 2 runs 34.1 s alone, 1 runs 10.9 s groups
+
+features/reports/yaml.feature:39  Indicate smells and print them as yaml when using STDIN
+  line  40  not redundant  When I pass "class Turn; end" to reek --format yaml
+            without it, line 41 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 50.1 s baseline, 1 runs 9.4 s alone, 0 runs 0.0 s groups
+
+features/rspec_matcher.feature:20  Failing on a smelly file
+  line   7  redundant      Given the smelly file 'smelly.rb'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   8  not redundant  And a file "reek_spec.rb" with:
+            without it, line 22 fails: expected "\nAn error occurred while loading ./reek_spec.rb.\nFailure/Error: __send__(method, file)\n\nLoadErro...les took 0.73584 seconds to load)\n0   [check fails]
+  line  21  not redundant  When I run `rspec reek_spec.rb`
+            without it, line 22 fails: expected "" to include "Failure/Error: expect(Pathname.new('smelly.rb')).not_to reek" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 7
+  cost: 3 runs 64.6 s baseline, 3 runs 44.4 s alone, 4 runs 39.7 s groups, 2 runs 34.7 s coverage, 7 runs 100.6 s mutation
+
+features/rspec_matcher.feature:27  Masking smells with a configuration file
+  line   7  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 38 fails: expected "F\n\nFailures:\n\n  1) smelly.rb is clean\n     Failure/Error: expect(Pathname.new('smelly.rb')).not... load)\n1 example, 1 failure\n\nFaile  [check fails]
+  line   8  not redundant  And a file "reek_spec.rb" with:
+            without it, line 38 fails: expected "\nAn error occurred while loading ./reek_spec.rb.\nFailure/Error: __send__(method, file)\n\nLoadErro...les took 0.68448 seconds to load)\n0   [check fails]
+  line  28  not redundant  Given a file named ".reek.yml" with:
+            without it, line 38 fails: expected "F\n\nFailures:\n\n  1) smelly.rb is clean\n     Failure/Error: expect(Pathname.new('smelly.rb')).not... load)\n1 example, 1 failure\n\nFaile  [check fails]
+  line  37  not redundant  When I run `rspec reek_spec.rb`
+            without it, line 38 fails: expected "" to include "1 example, 0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 54.9 s baseline, 4 runs 54.9 s alone, 11 runs 150.4 s groups
+
+features/samples.feature:6  Correct smells from inline.rb
+  line   7  not redundant  Given the smelly file 'inline.rb'
+            without it, line 12 fails: expected "optparse.rb -- 126 warnings:\n  Attribute: OptionParser#banner is a writable attribute\n  Attribute:...th#v_align doesn't depend on instance  [check fails]
+  line   8  not redundant  And the smelly file 'optparse.rb'
+            without it, line 12 fails: expected "inline.rb -- 51 warnings:\n  BooleanParameter: Inline::C#parse_signature has boolean parameter 'raw'...th#v_align doesn't depend on instance  [check fails]
+  line   9  not redundant  And the smelly file 'redcloth.rb'
+            without it, line 12 fails: expected "inline.rb -- 51 warnings:\n  BooleanParameter: Inline::C#parse_signature has boolean parameter 'raw'...ers: OptionParser::Switch::OptionalAr  [check fails]
+  line  10  not redundant  When I run reek --no-line-numbers inline.rb optparse.rb redcloth.rb
+            without it, line 11 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 53.5 s baseline, 4 runs 71.4 s alone, 11 runs 170.4 s groups
+
+features/todo_list.feature:8  Generate the default configuration file that disables all found smells
+  line   9  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 11 fails: expected that command "reek --no-color --no-documentation smelly.rb" has exit status of "2", but has "0". (RSpec::Expectations::ExpectationNotMetError  [check fails]
+  line  10  not redundant  When I run reek smelly.rb
+            without it, line 11 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  line  18  not redundant  When I run reek --todo smelly.rb
+            without it, line 19 fails: expected that command "reek --no-color --no-documentation smelly.rb" has exit status of "0", but has "2". (RSpec::Expectations::ExpectationNotMetError  [check fails]
+  line  37  redundant      When I run reek smelly.rb
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: line 37
+  cost: 3 runs 103.9 s baseline, 4 runs 85.2 s alone, 11 runs 137.7 s groups, 2 runs 52.4 s coverage, 9 runs 187.2 s mutation
+
+features/todo_list.feature:40  Reacts appropriately when there are no smells
+  line  41  redundant      Given the clean file "clean.rb"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  42  not redundant  When I run reek --todo clean.rb
+            without it, line 44 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: line 41
+  cost: 3 runs 53.6 s baseline, 2 runs 24.3 s alone, 1 runs 11.4 s groups, 2 runs 42.7 s coverage, 6 runs 108.8 s mutation
+
+features/todo_list.feature:50  Don't overwrite existing .reek.yml files
+  line  51  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 60 fails: expected "" to have output on stdout: "smelly.rb -- 1 warning:\n  [5]:UncommunicativeVariableName: Smelly#x has the variable name 'y'\n"  [check fails]
+  line  52  not redundant  And a file named ".reek.yml" with:
+            without it, line 60 fails: expected "smelly.rb -- 2 warnings:\n  [4]:UncommunicativeMethodName: Smelly#x has the name 'x'\n  [5]:UncommunicativeVariableName: Smelly#x has the va  [check fails]
+  line  59  not redundant  When I run reek smelly.rb
+            without it, line 60 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  line  65  not redundant  When I run reek --todo smelly.rb
+            without it, line 66 fails: expected "smelly.rb -- 1 warning:\n  [5]:UncommunicativeVariableName: Smelly#x has the variable name 'y'\n" to have output on stdout: "\nExisting '.re  [check fails]
+  line  71  not redundant  When I run reek smelly.rb
+            without it, line 72 fails: expected "\nExisting '.reek.yml' detected - aborting.\n" to have output on stdout: "smelly.rb -- 1 warning:\n  [5]:UncommunicativeVariableName: Smelly  [check fails]
+  removable together: none
+  cost: 3 runs 77.7 s baseline, 5 runs 103.7 s alone, 18 runs 241.5 s groups
+
+features/todo_list.feature:78  Ignore existing other configuration files that are passed explicitly
+  line  79  not redundant  Given the smelly file 'smelly.rb'
+            without it, line 88 fails: expected "" to have output on stdout: "smelly.rb -- 1 warning:\n  [5]:UncommunicativeVariableName: Smelly#x has the variable name 'y'\n"  [check fails]
+  line  80  not redundant  And a file named "config.reek" with:
+            without it, line 88 fails: expected "" to have output on stdout: "smelly.rb -- 1 warning:\n  [5]:UncommunicativeVariableName: Smelly#x has the variable name 'y'\n"  [check fails]
+  line  87  not redundant  When I run reek -c config.reek smelly.rb
+            without it, line 88 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  line  93  not redundant  When I run reek -c config.reek --todo smelly.rb
+            without it, line 94 fails: expected that command "reek --no-color --no-documentation -c config.reek smelly.rb" has exit status of "0", but has "2". (RSpec::Expectations::Expecta  [check fails]
+  line 107  not redundant  When I run reek smelly.rb
+            without it, line 108 fails: expected "\n'.reek.yml' generated! You can now use this as a starting point.\n" to have output on stdout: ""  [check fails]
+  removable together: none
+  cost: 3 runs 110.8 s baseline, 5 runs 85.5 s alone, 18 runs 220.8 s groups
+
+=== 109 scenarios, 109 analysed, 0 left out
+294 steps checked, 45 redundant alone, 249 not redundant, 46 removable together
+why the needed steps are needed: 141 check fails, 106 check crashes, 2 step breaks
+group search: 101 scenarios with the exact search (every set tried: the largest group), 8 with ddmin + pair check (more Given/When steps)
+coverage: 45 redundant steps: 45 strong; 7 groups: 7 strong
+mutation: 210 mutants, 40 found by the unchanged scenario; finds lost without a redundant step: 1 of 47, without the group: 0 of 4
+
+cost: 327 runs 5317.4 s baseline, 294 runs 4078.1 s alone, 436 runs 5229.5 s groups, 87 runs 1420.4 s coverage, 261 runs 3972.4 s mutation
+total: 1405 runs of Cucumber-Ruby in 20017.7 s

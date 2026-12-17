@@ -1,0 +1,9 @@
+# made by the tool
+reports/
+temp/
+__pycache__/
+*.pyc
+# installed dependencies of the demo shops (npm install, bundle install, mvn)
+node_modules/
+vendor/
+target/

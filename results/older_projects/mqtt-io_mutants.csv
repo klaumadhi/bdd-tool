@@ -1,0 +1,307 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/modules/gpio/__init__.py:38,no,DOWN = auto(),pass,no,step 7,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/modules/gpio/__init__.py:38,no,DOWN = auto(),pass,no,step 12,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/modules/gpio/__init__.py:38,no,DOWN = auto(),pass,no,group 7 12,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/config/__init__.py:103,no,"validator = ConfigValidator(schema, **validator_options)",pass,yes,step 7,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/config/__init__.py:103,no,"validator = ConfigValidator(schema, **validator_options)",pass,yes,step 12,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/config/__init__.py:103,no,"validator = ConfigValidator(schema, **validator_options)",pass,yes,group 7 12,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,step 7,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,step 12,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,group 7 12,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/constants.py:20,no,MQTT_PUB_PRIORITY = 3,pass,yes,step 7,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/constants.py:20,no,MQTT_PUB_PRIORITY = 3,pass,yes,step 12,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/constants.py:20,no,MQTT_PUB_PRIORITY = 3,pass,yes,group 7 12,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/modules/__init__.py:17,no,_LOG = logging.getLogger(__name__),pass,no,step 7,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/modules/__init__.py:17,no,_LOG = logging.getLogger(__name__),pass,no,step 12,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/modules/__init__.py:17,no,_LOG = logging.getLogger(__name__),pass,no,group 7 12,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/events.py:65,no,data: bytes,pass,no,step 7,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/events.py:65,no,data: bytes,pass,no,step 12,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,5,mqtt_io/events.py:65,no,data: bytes,pass,no,group 7 12,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,21,mqtt_io/config/__init__.py:58,yes,return str(value),pass,no,step 23,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,21,mqtt_io/config/__init__.py:48,yes,"return value.rstrip(""/"")",pass,no,step 23,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,21,mqtt_io/mqtt/__init__.py:106,no,protocol: MQTTProtocol = MQTTProtocol.V311,pass,no,step 23,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,21,mqtt_io/constants.py:18,no,MQTT_SUB_PRIORITY = 1,pass,yes,step 23,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,21,mqtt_io/modules/gpio/__init__.py:37,no,UP = auto(),pass,no,step 23,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,21,mqtt_io/types.py:12,no,"PinType = Union[str, int]",pass,yes,step 23,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/validation/gpio.py:50,yes,"if module[""name""] not in modules_used:",if False:,no,step 30,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/validation/gpio.py:50,yes,"if module[""name""] not in modules_used:",if False:,no,step 31,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/validation/gpio.py:50,no,"if module[""name""] not in modules_used:",if False:,no,step 36,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/validation/gpio.py:50,yes,"if module[""name""] not in modules_used:",if False:,no,group 30 31 36 42,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:161,yes,if bad_configs:,if False:,yes,step 30,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:161,no,if bad_configs:,if False:,yes,step 31,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:161,no,if bad_configs:,if False:,yes,step 36,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:161,yes,if bad_configs:,if False:,yes,group 30 31 36 42,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:67,yes,"return [name for name, count in counter.items() if count > 1]",pass,no,step 30,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:67,no,"return [name for name, count in counter.items() if count > 1]",pass,no,step 31,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:67,no,"return [name for name, count in counter.items() if count > 1]",pass,no,step 36,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:67,yes,"return [name for name, count in counter.items() if count > 1]",pass,no,group 30 31 36 42,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/mqtt/__init__.py:107,no,clean_session: Optional[bool] = None,pass,no,step 30,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/mqtt/__init__.py:107,no,clean_session: Optional[bool] = None,pass,no,step 31,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/mqtt/__init__.py:107,no,clean_session: Optional[bool] = None,pass,no,step 36,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/mqtt/__init__.py:107,no,clean_session: Optional[bool] = None,pass,no,group 30 31 36 42,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:76,no,"schema_path = join(dirname(realpath(__file__)), ""config.schema.yml"")",pass,yes,step 30,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:76,no,"schema_path = join(dirname(realpath(__file__)), ""config.schema.yml"")",pass,yes,step 31,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:76,no,"schema_path = join(dirname(realpath(__file__)), ""config.schema.yml"")",pass,yes,step 36,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/config/__init__.py:76,no,"schema_path = join(dirname(realpath(__file__)), ""config.schema.yml"")",pass,yes,group 30 31 36 42,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/events.py:65,no,data: bytes,pass,no,step 30,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/events.py:65,no,data: bytes,pass,no,step 31,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/events.py:65,no,data: bytes,pass,no,step 36,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,29,mqtt_io/events.py:65,no,data: bytes,pass,no,group 30 31 36 42,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/validation/gpio.py:23,yes,for io_section in io_sections:,for io_section in []:,yes,step 52,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/validation/gpio.py:23,no,for io_section in io_sections:,for io_section in []:,yes,step 53,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/validation/gpio.py:23,no,for io_section in io_sections:,for io_section in []:,yes,step 58,no,yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/validation/gpio.py:23,yes,for io_section in io_sections:,for io_section in []:,yes,group 52 53 58 64,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/__init__.py:159,yes,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,no,step 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/__init__.py:159,no,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,no,step 53,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/__init__.py:159,no,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,no,step 58,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/__init__.py:159,yes,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,no,group 52 53 58 64,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/__init__.py:58,yes,return str(value),pass,no,step 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/__init__.py:58,no,return str(value),pass,no,step 53,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/__init__.py:58,no,return str(value),pass,no,step 58,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/config/__init__.py:58,yes,return str(value),pass,no,group 52 53 58 64,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/constants.py:20,no,MQTT_PUB_PRIORITY = 3,pass,yes,step 52,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/constants.py:20,no,MQTT_PUB_PRIORITY = 3,pass,yes,step 53,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/constants.py:20,no,MQTT_PUB_PRIORITY = 3,pass,yes,step 58,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/constants.py:20,no,MQTT_PUB_PRIORITY = 3,pass,yes,group 52 53 58 64,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/mqtt/__init__.py:100,no,hostname: str,pass,no,step 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/mqtt/__init__.py:100,no,hostname: str,pass,no,step 53,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/mqtt/__init__.py:100,no,hostname: str,pass,no,step 58,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/mqtt/__init__.py:100,no,hostname: str,pass,no,group 52 53 58 64,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/types.py:14,no,"CerberusSchemaType = Dict[str, Any]",pass,no,step 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/types.py:14,no,"CerberusSchemaType = Dict[str, Any]",pass,no,step 53,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/types.py:14,no,"CerberusSchemaType = Dict[str, Any]",pass,no,step 58,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,51,mqtt_io/types.py:14,no,"CerberusSchemaType = Dict[str, Any]",pass,no,group 52 53 58 64,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:108,yes,validated_config: ConfigType = validator.normalized(config),pass,yes,step 74,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:108,no,validated_config: ConfigType = validator.normalized(config),pass,yes,step 75,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:108,no,validated_config: ConfigType = validator.normalized(config),pass,yes,step 80,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:108,yes,validated_config: ConfigType = validator.normalized(config),pass,yes,group 74 75 80,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:185,yes,config = custom_validate_main_config(config),pass,yes,step 74,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:185,no,config = custom_validate_main_config(config),pass,yes,step 75,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:185,no,config = custom_validate_main_config(config),pass,yes,step 80,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:185,yes,config = custom_validate_main_config(config),pass,yes,group 74 75 80,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:66,yes,"counter = Counter(x[""name""] for x in io_conf)",pass,yes,step 74,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:66,no,"counter = Counter(x[""name""] for x in io_conf)",pass,yes,step 75,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:66,no,"counter = Counter(x[""name""] for x in io_conf)",pass,yes,step 80,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/config/__init__.py:66,yes,"counter = Counter(x[""name""] for x in io_conf)",pass,yes,group 74 75 80,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/modules/gpio/__init__.py:47,no,FALLING = auto(),pass,no,step 74,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/modules/gpio/__init__.py:47,no,FALLING = auto(),pass,no,step 75,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/modules/gpio/__init__.py:47,no,FALLING = auto(),pass,no,step 80,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/modules/gpio/__init__.py:47,no,FALLING = auto(),pass,no,group 74 75 80,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/constants.py:12,no,"SENSOR_TOPIC = ""sensor""",pass,yes,step 74,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/constants.py:12,no,"SENSOR_TOPIC = ""sensor""",pass,yes,step 75,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/constants.py:12,no,"SENSOR_TOPIC = ""sensor""",pass,yes,step 80,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/constants.py:12,no,"SENSOR_TOPIC = ""sensor""",pass,yes,group 74 75 80,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/mqtt/__init__.py:65,no,tls_version: int = ssl.PROTOCOL_TLS,pass,no,step 74,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/mqtt/__init__.py:65,no,tls_version: int = ssl.PROTOCOL_TLS,pass,no,step 75,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/mqtt/__init__.py:65,no,tls_version: int = ssl.PROTOCOL_TLS,pass,no,step 80,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,73,mqtt_io/mqtt/__init__.py:65,no,tls_version: int = ssl.PROTOCOL_TLS,pass,no,group 74 75 80,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/config/validation/gpio.py:47,yes,"modules_used = set(x[""module""] for x in digital_inputs + digital_outputs)",pass,yes,step 89,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/config/validation/gpio.py:47,yes,"modules_used = set(x[""module""] for x in digital_inputs + digital_outputs)",pass,yes,group 89 90,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/config/__init__.py:58,yes,return str(value),pass,no,step 89,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/config/__init__.py:58,yes,return str(value),pass,no,group 89 90,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/config/__init__.py:159,yes,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,no,step 89,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/config/__init__.py:159,yes,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,no,group 89 90,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/mqtt/__init__.py:61,no,ca_certs: Optional[str] = None,pass,no,step 89,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/mqtt/__init__.py:61,no,ca_certs: Optional[str] = None,pass,no,group 89 90,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/constants.py:16,no,"MODULE_CLASS_NAMES = {""gpio"": 'GPIO', ""sensor"": 'Sensor', ""stream"": 'Stream'}",pass,yes,step 89,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/constants.py:16,no,"MODULE_CLASS_NAMES = {""gpio"": 'GPIO', ""sensor"": 'Sensor', ""stream"": 'Stream'}",pass,yes,group 89 90,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/events.py:75,no,data: bytes,pass,no,step 89,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,88,mqtt_io/events.py:75,no,data: bytes,pass,no,group 89 90,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:128,yes,sections_with_duplicated_names = {},pass,yes,step 168,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:128,no,sections_with_duplicated_names = {},pass,yes,step 169,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:128,yes,sections_with_duplicated_names = {},pass,yes,group 168 169 174 180,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:185,yes,config = custom_validate_main_config(config),pass,yes,step 168,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:185,no,config = custom_validate_main_config(config),pass,yes,step 169,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:185,yes,config = custom_validate_main_config(config),pass,yes,group 168 169 174 180,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:108,yes,validated_config: ConfigType = validator.normalized(config),pass,yes,step 168,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:108,no,validated_config: ConfigType = validator.normalized(config),pass,yes,step 169,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:108,yes,validated_config: ConfigType = validator.normalized(config),pass,yes,group 168 169 174 180,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:26,no,_LOG = logging.getLogger(__name__),pass,no,step 168,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:26,no,_LOG = logging.getLogger(__name__),pass,no,step 169,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/config/__init__.py:26,no,_LOG = logging.getLogger(__name__),pass,no,group 168 169 174 180,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/modules/gpio/__init__.py:81,no,INTERRUPT_PIN = auto(),pass,no,step 168,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/modules/gpio/__init__.py:81,no,INTERRUPT_PIN = auto(),pass,no,step 169,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/modules/gpio/__init__.py:81,no,INTERRUPT_PIN = auto(),pass,no,group 168 169 174 180,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/mqtt/__init__.py:50,no,payload: Optional[bytes],pass,no,step 168,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/mqtt/__init__.py:50,no,payload: Optional[bytes],pass,no,step 169,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,167,mqtt_io/mqtt/__init__.py:50,no,payload: Optional[bytes],pass,no,group 168 169 174 180,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:48,yes,"return value.rstrip(""/"")",pass,no,step 195,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:48,no,"return value.rstrip(""/"")",pass,no,step 196,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:48,no,"return value.rstrip(""/"")",pass,no,step 201,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:48,yes,"return value.rstrip(""/"")",pass,no,group 195 196 201 207,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:128,yes,sections_with_duplicated_names = {},pass,yes,step 195,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:128,no,sections_with_duplicated_names = {},pass,yes,step 196,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:128,no,sections_with_duplicated_names = {},pass,yes,step 201,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:128,yes,sections_with_duplicated_names = {},pass,yes,group 195 196 201 207,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:108,yes,validated_config: ConfigType = validator.normalized(config),pass,yes,step 195,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:108,no,validated_config: ConfigType = validator.normalized(config),pass,yes,step 196,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:108,no,validated_config: ConfigType = validator.normalized(config),pass,yes,step 201,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:108,yes,validated_config: ConfigType = validator.normalized(config),pass,yes,group 195 196 201 207,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/modules/gpio/__init__.py:73,no,FLAG_REGISTER = auto(),pass,no,step 195,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/modules/gpio/__init__.py:73,no,FLAG_REGISTER = auto(),pass,no,step 196,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/modules/gpio/__init__.py:73,no,FLAG_REGISTER = auto(),pass,no,step 201,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/modules/gpio/__init__.py:73,no,FLAG_REGISTER = auto(),pass,no,group 195 196 201 207,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:104,no,if not validator.validate(config):,if False:,no,step 195,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:104,no,if not validator.validate(config):,if False:,no,step 196,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:104,no,if not validator.validate(config):,if False:,no,step 201,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/config/__init__.py:104,no,if not validator.validate(config):,if False:,no,group 195 196 201 207,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/events.py:75,no,data: bytes,pass,no,step 195,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/events.py:75,no,data: bytes,pass,no,step 196,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/events.py:75,no,data: bytes,pass,no,step 201,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,194,mqtt_io/events.py:75,no,data: bytes,pass,no,group 195 196 201 207,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:66,yes,"counter = Counter(x[""name""] for x in io_conf)",pass,yes,step 220,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:66,no,"counter = Counter(x[""name""] for x in io_conf)",pass,yes,step 221,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:66,no,"counter = Counter(x[""name""] for x in io_conf)",pass,yes,step 226,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:66,yes,"counter = Counter(x[""name""] for x in io_conf)",pass,yes,group 220 221 226 233,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:129,yes,for config_section in unique_name_sections:,for config_section in []:,no,step 220,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:129,no,for config_section in unique_name_sections:,for config_section in []:,no,step 221,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:129,no,for config_section in unique_name_sections:,for config_section in []:,no,step 226,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:129,yes,for config_section in unique_name_sections:,for config_section in []:,no,group 220 221 226 233,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:149,yes,"validate_gpio_module_names(bad_configs, config, module_section, io_sections)",pass,no,step 220,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:149,no,"validate_gpio_module_names(bad_configs, config, module_section, io_sections)",pass,no,step 221,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:149,no,"validate_gpio_module_names(bad_configs, config, module_section, io_sections)",pass,no,step 226,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/config/__init__.py:149,yes,"validate_gpio_module_names(bad_configs, config, module_section, io_sections)",pass,no,group 220 221 226 233,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/modules/gpio/__init__.py:37,no,UP = auto(),pass,no,step 220,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/modules/gpio/__init__.py:37,no,UP = auto(),pass,no,step 221,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/modules/gpio/__init__.py:37,no,UP = auto(),pass,no,step 226,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/modules/gpio/__init__.py:37,no,UP = auto(),pass,no,group 220 221 226 233,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/mqtt/__init__.py:102,no,port: int = 1883,pass,no,step 220,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/mqtt/__init__.py:102,no,port: int = 1883,pass,no,step 221,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/mqtt/__init__.py:102,no,port: int = 1883,pass,no,step 226,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/mqtt/__init__.py:102,no,port: int = 1883,pass,no,group 220 221 226 233,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/constants.py:19,no,MQTT_ANNOUNCE_PRIORITY = 2,pass,yes,step 220,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/constants.py:19,no,MQTT_ANNOUNCE_PRIORITY = 2,pass,yes,step 221,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/constants.py:19,no,MQTT_ANNOUNCE_PRIORITY = 2,pass,yes,step 226,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,219,mqtt_io/constants.py:19,no,MQTT_ANNOUNCE_PRIORITY = 2,pass,yes,group 220 221 226 233,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:159,yes,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,yes,step 245,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:159,no,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,yes,step 246,no,yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:159,no,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,yes,step 251,no,yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:159,yes,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,yes,group 245 246 251,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/validation/gpio.py:114,yes,for error in errors:,for error in []:,yes,step 245,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/validation/gpio.py:114,no,for error in errors:,for error in []:,yes,step 246,no,yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/validation/gpio.py:114,yes,for error in errors:,for error in []:,yes,step 251,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/validation/gpio.py:114,yes,for error in errors:,for error in []:,yes,group 245 246 251,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:129,yes,for config_section in unique_name_sections:,for config_section in []:,no,step 245,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:129,no,for config_section in unique_name_sections:,for config_section in []:,no,step 246,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:129,no,for config_section in unique_name_sections:,for config_section in []:,no,step 251,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:129,yes,for config_section in unique_name_sections:,for config_section in []:,no,group 245 246 251,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:76,no,"schema_path = join(dirname(realpath(__file__)), ""config.schema.yml"")",pass,yes,step 245,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:76,no,"schema_path = join(dirname(realpath(__file__)), ""config.schema.yml"")",pass,yes,step 246,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:76,no,"schema_path = join(dirname(realpath(__file__)), ""config.schema.yml"")",pass,yes,step 251,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/config/__init__.py:76,no,"schema_path = join(dirname(realpath(__file__)), ""config.schema.yml"")",pass,yes,group 245 246 251,yes,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,step 245,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,step 246,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,step 251,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,group 245 246 251,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/mqtt/__init__.py:65,no,tls_version: int = ssl.PROTOCOL_TLS,pass,no,step 245,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/mqtt/__init__.py:65,no,tls_version: int = ssl.PROTOCOL_TLS,pass,no,step 246,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/mqtt/__init__.py:65,no,tls_version: int = ssl.PROTOCOL_TLS,pass,no,step 251,,no
+mqtt-io,mqtt_io/tests/features/config_main_invalid.feature,244,mqtt_io/mqtt/__init__.py:65,no,tls_version: int = ssl.PROTOCOL_TLS,pass,no,group 245 246 251,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/config/validation/gpio.py:50,no,"if module[""name""] not in modules_used:",if False:,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/config/validation/gpio.py:50,no,"if module[""name""] not in modules_used:",if False:,no,step 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/config/validation/gpio.py:50,yes,"if module[""name""] not in modules_used:",if False:,no,group 14 19 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/config/validation/gpio.py:25,no,"if io_conf[""module""] not in module_names:",if False:,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/config/validation/gpio.py:25,no,"if io_conf[""module""] not in module_names:",if False:,no,step 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/config/validation/gpio.py:25,yes,"if io_conf[""module""] not in module_names:",if False:,no,group 14 19 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,step 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,group 14 19 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:29,no,topic: str,pass,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:29,no,topic: str,pass,no,step 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:29,no,topic: str,pass,no,group 14 19 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:105,no,tls_options: Optional[MQTTTLSOptions] = None,pass,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:105,no,tls_options: Optional[MQTTTLSOptions] = None,pass,no,step 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/mqtt/__init__.py:105,no,tls_options: Optional[MQTTTLSOptions] = None,pass,no,group 14 19 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/modules/gpio/__init__.py:48,no,BOTH = auto(),pass,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/modules/gpio/__init__.py:48,no,BOTH = auto(),pass,no,step 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,12,mqtt_io/modules/gpio/__init__.py:48,no,BOTH = auto(),pass,no,group 14 19 25,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,34,mqtt_io/config/validation/gpio.py:50,yes,"if module[""name""] not in modules_used:",if False:,no,group 36 41 46 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,34,mqtt_io/config/validation/gpio.py:25,yes,"if io_conf[""module""] not in module_names:",if False:,no,group 36 41 46 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,34,mqtt_io/mqtt/__init__.py:101,no,client_id: str,pass,no,group 36 41 46 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,34,mqtt_io/modules/gpio/__init__.py:70,no,SOFTWARE_CALLBACK = auto(),pass,no,group 36 41 46 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,34,mqtt_io/mqtt/__init__.py:62,no,certfile: Optional[str] = None,pass,no,group 36 41 46 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,34,mqtt_io/events.py:65,no,data: bytes,pass,no,group 36 41 46 52,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,61,mqtt_io/config/validation/gpio.py:25,yes,"if io_conf[""module""] not in module_names:",if False:,no,group 63 68,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,61,mqtt_io/config/validation/gpio.py:50,yes,"if module[""name""] not in modules_used:",if False:,no,group 63 68,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,61,mqtt_io/config/__init__.py:185,no,config = custom_validate_main_config(config),pass,no,group 63 68,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,61,mqtt_io/events.py:33,no,input_name: str,pass,no,group 63 68,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,61,mqtt_io/mqtt/__init__.py:104,no,password: Optional[str] = None,pass,no,group 63 68,,no
+mqtt-io,mqtt_io/tests/features/config_main_valid.feature,61,mqtt_io/events.py:65,no,data: bytes,pass,no,group 63 68,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_invalid.feature,2,mqtt_io/server.py:423,yes,"in_conf = validate_and_normalise_digital_input_config(in_conf, gpio_module)",pass,yes,group 3 4 9 17 18 19,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_module_gpio_invalid.feature,2,mqtt_io/server.py:127,yes,install_missing_module_requirements(module),pass,no,group 3 4 9 17 18 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_invalid.feature,2,mqtt_io/config/__init__.py:152,yes,"validate_gpio_modules_have_io_sections(bad_configs, config)",pass,no,group 3 4 9 17 18 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_invalid.feature,2,mqtt_io/modules/gpio/__init__.py:36,no,OFF = auto(),pass,no,group 3 4 9 17 18 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_invalid.feature,2,mqtt_io/mqtt/__init__.py:49,no,topic: str,pass,yes,group 3 4 9 17 18 19,no,yes
+mqtt-io,mqtt_io/tests/features/config_module_gpio_invalid.feature,2,mqtt_io/modules/gpio/__init__.py:27,no,INPUT = auto(),pass,no,group 3 4 9 17 18 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/modules/gpio/__init__.py:99,no,"self.interrupt_edges: Dict[PinType, InterruptEdge] = {}",pass,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/modules/gpio/__init__.py:99,yes,"self.interrupt_edges: Dict[PinType, InterruptEdge] = {}",pass,no,group 4 9 17 18 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/server.py:1514,yes,task.cancel(),pass,yes,step 19,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/server.py:1514,yes,task.cancel(),pass,yes,group 4 9 17 18 19,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/server.py:184,no,"self.stream_configs: Dict[str, ConfigType] = {}",pass,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/server.py:184,yes,"self.stream_configs: Dict[str, ConfigType] = {}",pass,no,group 4 9 17 18 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/constants.py:18,no,MQTT_SUB_PRIORITY = 1,pass,yes,step 19,yes,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/constants.py:18,no,MQTT_SUB_PRIORITY = 1,pass,yes,group 4 9 17 18 19,yes,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/config/__init__.py:159,no,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/config/__init__.py:159,no,"validate_gpio_interrupt_for(bad_configs, config[""digital_inputs""])",pass,no,group 4 9 17 18 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/events.py:75,no,data: bytes,pass,no,step 19,,no
+mqtt-io,mqtt_io/tests/features/config_module_gpio_valid.feature,2,mqtt_io/events.py:75,no,data: bytes,pass,no,group 4 9 17 18 19,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/server.py:423,no,"in_conf = validate_and_normalise_digital_input_config(in_conf, gpio_module)",pass,no,step 93,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/server.py:423,yes,"in_conf = validate_and_normalise_digital_input_config(in_conf, gpio_module)",pass,no,group 66 71 78 89 90 92 93,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/modules/gpio/__init__.py:101,no,"self.direction_map: Dict[PinDirection, Any] = {}",pass,no,step 93,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/modules/gpio/__init__.py:101,yes,"self.direction_map: Dict[PinDirection, Any] = {}",pass,no,group 66 71 78 89 90 92 93,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/server.py:892,no,while True:,while False:,no,step 93,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/server.py:892,yes,while True:,while False:,no,group 66 71 78 89 90 92 93,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/server.py:184,no,"self.stream_configs: Dict[str, ConfigType] = {}",pass,no,step 93,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/server.py:184,no,"self.stream_configs: Dict[str, ConfigType] = {}",pass,no,group 66 71 78 89 90 92 93,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/server.py:174,no,"self.digital_input_configs: Dict[str, ConfigType] = {}",pass,yes,step 93,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/server.py:174,no,"self.digital_input_configs: Dict[str, ConfigType] = {}",pass,yes,group 66 71 78 89 90 92 93,no,yes
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/events.py:33,no,input_name: str,pass,yes,step 93,no,yes
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,64,mqtt_io/events.py:33,no,input_name: str,pass,yes,group 66 71 78 89 90 92 93,no,yes
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,97,mqtt_io/server.py:1516,no,"_LOG.info(""Waiting for our tasks to complete..."")",pass,no,step 115,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,97,mqtt_io/server.py:245,no,if tls_enabled:,if False:,no,step 115,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,97,mqtt_io/events.py:124,no,"fut: ""asyncio.Future[asyncio.Task[Any]]"" = self._loop.create_future()",pass,yes,step 115,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,97,mqtt_io/modules/gpio/__init__.py:27,no,INPUT = auto(),pass,yes,step 115,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,97,mqtt_io/server.py:1512,no,"our_tasks: List[""asyncio.Task[Any]""] = self.critical_tasks + self.transient_tasks",pass,yes,step 115,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,97,mqtt_io/config/validation/gpio.py:24,no,"for io_conf in config.get(io_section, []):",for io_conf in []:,no,step 115,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,129,mqtt_io/mqtt/__init__.py:29,no,topic: str,pass,yes,step 147,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,129,mqtt_io/events.py:148,no,"self._listeners.setdefault(event_class, []).append(callback)",pass,yes,step 147,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,129,mqtt_io/config/__init__.py:186,no,return config,pass,yes,step 147,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,129,mqtt_io/events.py:34,no,from_value: Optional[bool],pass,yes,step 147,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,129,mqtt_io/mqtt/__init__.py:110,no,message_queue_size: int = 1000,pass,no,step 147,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,129,mqtt_io/types.py:13,no,"SensorValueType = Union[float, int, None]",pass,yes,step 147,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,161,mqtt_io/config/validation/gpio.py:47,no,"modules_used = set(x[""module""] for x in digital_inputs + digital_outputs)",pass,yes,step 180,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,161,mqtt_io/server.py:1530,no,mqtt_coro.coro.close(),pass,no,step 180,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,161,mqtt_io/server.py:236,no,"topic_prefix: str = config[""topic_prefix""]",pass,yes,step 180,yes,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,161,mqtt_io/server.py:181,no,"self.sensor_modules: Dict[str, GenericSensor] = {}",pass,no,step 180,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,161,mqtt_io/server.py:126,no,if install_requirements:,if False:,no,step 180,,no
+mqtt-io,mqtt_io/tests/features/module_gpio_runtime.feature,161,mqtt_io/events.py:34,no,from_value: Optional[bool],pass,yes,step 180,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/modules/gpio/__init__.py:260,yes,loop = asyncio.get_event_loop(),pass,yes,step 296,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/modules/gpio/__init__.py:260,no,loop = asyncio.get_event_loop(),pass,yes,step 297,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/server.py:1181,yes,"self.event_bus.fire(DigitalOutputChangedEvent(output_config[""name""], value))",pass,no,step 296,,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/server.py:1181,no,"self.event_bus.fire(DigitalOutputChangedEvent(output_config[""name""], value))",pass,no,step 297,,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/server.py:1174,yes,"await module.async_set_pin(output_config[""pin""], set_value)",pass,no,step 296,,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/server.py:1174,no,"await module.async_set_pin(output_config[""pin""], set_value)",pass,no,step 297,,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/server.py:125,no,"module_config = validate_and_normalise_config(module_config, module_schema)",pass,no,step 296,,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/server.py:125,no,"module_config = validate_and_normalise_config(module_config, module_schema)",pass,no,step 297,,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/mqtt/__init__.py:30,no,payload: Optional[bytes] = None,pass,yes,step 296,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/mqtt/__init__.py:30,no,payload: Optional[bytes] = None,pass,yes,step 297,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/server.py:131,no,return module_class(module_config),pass,yes,step 296,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,277,mqtt_io/server.py:131,no,return module_class(module_config),pass,yes,step 297,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/server.py:1173,yes,"set_value = value != output_config[""inverted""]",pass,yes,step 379,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/server.py:1173,no,"set_value = value != output_config[""inverted""]",pass,yes,step 380,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/modules/gpio/__init__.py:260,yes,loop = asyncio.get_event_loop(),pass,yes,step 379,no (the line does not run),yes
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/modules/gpio/__init__.py:260,no,loop = asyncio.get_event_loop(),pass,yes,step 380,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/server.py:1181,yes,"self.event_bus.fire(DigitalOutputChangedEvent(output_config[""name""], value))",pass,no,step 379,,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/server.py:1181,no,"self.event_bus.fire(DigitalOutputChangedEvent(output_config[""name""], value))",pass,no,step 380,,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/constants.py:6,no,"SET_ON_MS_SUFFIX = ""set_on_ms""",pass,yes,step 379,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/constants.py:6,no,"SET_ON_MS_SUFFIX = ""set_on_ms""",pass,yes,step 380,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/modules/gpio/__init__.py:77,no,CAPTURE_REGISTER = auto(),pass,yes,step 379,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/modules/gpio/__init__.py:77,no,CAPTURE_REGISTER = auto(),pass,yes,step 380,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/modules/gpio/__init__.py:105,no,self.executor = ThreadPoolExecutor(),pass,yes,step 379,no,yes
+mqtt-io,mqtt_io/tests/features/server_init_gpio.feature,359,mqtt_io/modules/gpio/__init__.py:105,no,self.executor = ThreadPoolExecutor(),pass,yes,step 380,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_sensor.feature,2,mqtt_io/config/validation/gpio.py:25,yes,"if io_conf[""module""] not in module_names:",if False:,no,step 10,,no
+mqtt-io,mqtt_io/tests/features/server_init_sensor.feature,2,mqtt_io/modules/stream/__init__.py:14,no,_LOG = logging.getLogger(__name__),pass,no,step 10,,no
+mqtt-io,mqtt_io/tests/features/server_init_sensor.feature,2,mqtt_io/config/__init__.py:103,no,"validator = ConfigValidator(schema, **validator_options)",pass,yes,step 10,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_sensor.feature,2,mqtt_io/server.py:174,no,"self.digital_input_configs: Dict[str, ConfigType] = {}",pass,no,step 10,,no
+mqtt-io,mqtt_io/tests/features/server_init_sensor.feature,2,mqtt_io/server.py:204,no,self.mqtt: Optional[AbstractMQTTClient] = None,pass,yes,step 10,yes,no
+mqtt-io,mqtt_io/tests/features/server_init_sensor.feature,2,mqtt_io/constants.py:13,no,"STREAM_TOPIC = ""stream""",pass,yes,step 10,yes,no

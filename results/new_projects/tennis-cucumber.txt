@@ -1,0 +1,354 @@
+Project:   C:\gh\cand_11_Dec\tennis-cucumber
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/hellocucumber/features
+Maven compiled the copy once in 54.3 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:3  Game is in deuce
+  line   4  not redundant  Given Player A has won 3 point(s) and Player B has won 3 point(s)
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line   5  not redundant  And I check for deuce and advantage
+            without it, line 6 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 2 runs 5.2 s alone, 1 runs 3.5 s groups
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:8  Player A wins a point while Player B has advantage
+  line   9  not redundant  Given Player A has won 3 point(s) and Player B has won 3 point(s)
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  10  not redundant  And I check for deuce and advantage
+            without it, line 18 crashes: java.lang.IllegalArgumentException: Invalid score: 5  [step breaks]
+  line  11  not redundant  And "Player B" scores a point
+            without it, line 18 crashes: java.lang.IllegalArgumentException: Invalid score: 6  [step breaks]
+  line  12  not redundant  And I check for deuce and advantage
+            without it, line 18 crashes: java.lang.IllegalArgumentException: Invalid score: 6  [step breaks]
+  line  13  not redundant  And "Player A" scores a point
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: expected: <Win ! - 40> but was: <Advantage - 40>  [check fails]
+  line  14  not redundant  And I check for deuce and advantage
+            without it, line 18 crashes: java.lang.IllegalArgumentException: Invalid score: 6  [step breaks]
+  line  15  not redundant  And "Player A" scores a point
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: expected: <Win ! - 40> but was: <Advantage - 40>  [check fails]
+  line  16  redundant      And I check for deuce and advantage
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  17  not redundant  And "Player A" scores a point
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: expected: <Win ! - 40> but was: <Advantage - 40>  [check fails]
+  line  18  redundant      And I check for deuce and advantage
+            coverage: weak, 1 product line runs only because of it: src/main/java/hellocucumber/Game.java:124
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 10, 11, 12, 13, 14, 15, 16 and 18
+  together: coverage weak, 29 product lines run only because of the group: src/main/java/hellocucumber/Game.java:83, 84, 85, 87, 89, 92, 93, 96, 97, 98 and 19 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 10.0 s baseline, 10 runs 36.3 s alone, 36 runs 126.5 s groups, 4 runs 28.4 s coverage, 11 runs 65.9 s mutation
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:21  Player A has advantage after deuce
+  line  22  not redundant  Given Player A has won 3 point(s) and Player B has won 3 point(s)
+            without it, line 23 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  23  not redundant  And I check for deuce and advantage
+            without it, line 26 fails: org.opentest4j.AssertionFailedError: expected: <Advantage> but was: <Win !>  [step breaks]
+  line  24  not redundant  And "Player A" scores a point
+            without it, line 26 fails: org.opentest4j.AssertionFailedError: expected: <Advantage> but was: <40>  [step breaks]
+  line  25  not redundant  And I check for deuce and advantage
+            without it, line 27 fails: org.opentest4j.AssertionFailedError: expected: <false> but was: <true>  [check fails]
+  line  26  redundant      And "Player A" should be in advantage
+            coverage: weak, 1 product line runs only because of it: src/main/java/hellocucumber/Game.java:28
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 23, 24, 25 and 26
+  together: coverage weak, 27 product lines run only because of the group: src/main/java/hellocucumber/Game.java:28, 83, 84, 85, 87, 89, 92, 93, 96, 97 and 17 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 12.9 s baseline, 5 runs 23.1 s alone, 4 runs 16.3 s groups, 3 runs 25.0 s coverage, 9 runs 77.9 s mutation
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:29  Remove advantage after advantage
+  line  30  not redundant  Given Player A has won 4 point(s) and Player B has won 3 point(s)
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line  31  redundant      When "Player B" scores a point
+            coverage: weak, 3 product lines run only because of it: src/main/java/hellocucumber/Game.java:98, src/main/java/hellocucumber/Player.java:45, 46
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  32  redundant      And I check for deuce and advantage
+            coverage: weak, 14 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 4 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: lines 31 and 32
+  together: coverage weak, 16 product lines run only because of the group: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 6 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 12.1 s baseline, 3 runs 12.6 s alone, 4 runs 15.3 s groups, 4 runs 23.9 s coverage, 9 runs 91.7 s mutation
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:35  No deuce when no tie
+  line  36  not redundant  Given Player A has won 4 point(s) and Player B has won 3 point(s)
+            without it, line 37 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  37  redundant      When I check for deuce and advantage
+            coverage: weak, 19 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 97, 99, 102, 103 and 9 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 37
+  cost: 3 runs 12.5 s baseline, 2 runs 15.7 s alone, 1 runs 8.6 s groups, 2 runs 15.1 s coverage, 7 runs 108.7 s mutation
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:40  Score back to deuce in overtime
+  line  41  not redundant  Given Player A has won 2 point(s) and Player B has won 3 point(s)
+            without it, line 42 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  42  redundant      When I check for deuce and advantage
+            coverage: weak, 2 product lines run only because of it: src/main/java/hellocucumber/Game.java:118, src/main/java/hellocucumber/Player.java:36
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  43  not redundant  And "Player A" scores a point
+            without it, line 49 fails: org.opentest4j.AssertionFailedError: expected: <40 - 40> but was: <40 - Advantage>  [check fails]
+  line  44  redundant      And I check for deuce and advantage
+            coverage: weak, 6 product lines run only because of it: src/main/java/hellocucumber/Game.java:84, 85, 122, src/main/java/hellocucumber/Player.java:23, 27, 28
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  45  not redundant  And "Player A" scores a point
+            without it, line 49 fails: org.opentest4j.AssertionFailedError: expected: <40 - 40> but was: <40 - Advantage>  [check fails]
+  line  46  not redundant  And I check for deuce and advantage
+            without it, line 49 fails: org.opentest4j.AssertionFailedError: expected: <40 - 40> but was: <Advantage - Advantage>  [check fails]
+  line  47  not redundant  And "Player B" scores a point
+            without it, line 49 fails: org.opentest4j.AssertionFailedError: expected: <40 - 40> but was: <Advantage - 40>  [check fails]
+  line  48  not redundant  And I check for deuce and advantage
+            without it, line 49 fails: org.opentest4j.AssertionFailedError: expected: <40 - 40> but was: <Advantage - Advantage>  [check fails]
+  removable together: lines 42, 45, 46, 47 and 48
+  together: coverage weak, 12 product lines run only because of the group: src/main/java/hellocucumber/Game.java:87, 97, 107, 118, 122, 131, 132, 133, 134, 135 and 2 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  note: line 44 is redundant alone, but not together with the others
+  cost: 3 runs 20.4 s baseline, 8 runs 52.7 s alone, 12 runs 77.7 s groups, 4 runs 29.4 s coverage, 13 runs 104.0 s mutation
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:52  Match in deuce a 40 points each
+  line  53  not redundant  Given Player A has won 2 point(s) and Player B has won 3 point(s)
+            without it, line 54 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line  54  not redundant  And "Player A" scores a point
+            without it, line 56 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  line  55  not redundant  And I check for deuce and advantage
+            without it, line 56 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 3 runs 13.0 s alone, 4 runs 21.1 s groups
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:59  Back to deuce after advantage
+  line  60  not redundant  Given Player A has won 2 point(s) and Player B has won 3 point(s)
+            without it, line 61 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line  61  not redundant  And "Player A" scores a point
+            without it, line 63 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  line  62  not redundant  And I check for deuce and advantage
+            without it, line 63 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 3 runs 15.1 s alone, 4 runs 13.8 s groups
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:66  Back to 40-40 after advantage
+  line  67  not redundant  Given Player A has won 2 point(s) and Player B has won 3 point(s)
+            without it, line 68 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line  68  not redundant  When "Player B" scores a point
+            without it, line 71 fails: org.opentest4j.AssertionFailedError: expected: <30 - Win !> but was: <30 - 40>  [check fails]
+  line  69  redundant      And I check for deuce and advantage
+            coverage: weak, 15 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 5 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: line 69
+  cost: 3 runs 12.4 s baseline, 3 runs 10.2 s alone, 4 runs 13.4 s groups, 2 runs 12.9 s coverage, 7 runs 74.6 s mutation
+
+src/test/resources/hellocucumber/features/deuce_advantage.feature:73  Win
+  line  74  not redundant  Given Player A has won 2 point(s) and Player B has won 3 point(s)
+            without it, line 75 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line  75  redundant      When "Player B" scores a point
+            coverage: weak, 4 product lines run only because of it: src/main/java/hellocucumber/Game.java:124, src/main/java/hellocucumber/Player.java:38, 45, 46
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  76  redundant      And I check for deuce and advantage
+            coverage: weak, 19 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 75 and 76
+  together: coverage weak, 21 product lines run only because of the group: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 11 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 9.0 s baseline, 3 runs 7.6 s alone, 4 runs 11.7 s groups, 4 runs 15.1 s coverage, 6 runs 42.0 s mutation
+
+src/test/resources/hellocucumber/features/game_scoring.feature:2  Initial Game State
+  line   3  not redundant  Given Player A has won 0 point(s) and Player B has won 0 point(s)
+            without it, line 4 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line   4  redundant      When I check for deuce and advantage
+            coverage: weak, 14 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 4
+  cost: 3 runs 8.1 s baseline, 2 runs 7.8 s alone, 1 runs 2.9 s groups, 2 runs 8.6 s coverage, 6 runs 75.9 s mutation
+
+src/test/resources/hellocucumber/features/game_scoring.feature:7  Player A scores a point
+  line   8  not redundant  Given Player A has won 0 point(s) and Player B has won 0 point(s)
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line   9  not redundant  When "Player A" scores a point
+            without it, line 11 fails: org.opentest4j.AssertionFailedError: expected: <15 - love> but was: <love - love>  [check fails]
+  line  10  redundant      And I check for deuce and advantage
+            coverage: weak, 15 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 5 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 10
+  cost: 3 runs 15.1 s baseline, 3 runs 10.4 s alone, 4 runs 13.9 s groups, 2 runs 11.0 s coverage, 6 runs 74.2 s mutation
+
+src/test/resources/hellocucumber/features/game_scoring.feature:13  Player A scores a point
+  line  14  not redundant  Given Player A has won 1 point(s) and Player B has won 1 point(s)
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line  15  not redundant  When "Player A" scores a point
+            without it, line 17 fails: org.opentest4j.AssertionFailedError: expected: <30 - 15> but was: <15 - 15>  [check fails]
+  line  16  redundant      And I check for deuce and advantage
+            coverage: weak, 15 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 5 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 16
+  cost: 3 runs 7.4 s baseline, 3 runs 8.7 s alone, 4 runs 10.5 s groups, 2 runs 7.0 s coverage, 7 runs 61.3 s mutation
+
+src/test/resources/hellocucumber/features/game_scoring.feature:19  Player A wins the game at 4 points
+  line  20  not redundant  Given Player A has won 4 point(s) and Player B has won 0 point(s)
+            without it, line 21 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  21  redundant      And I check for deuce and advantage
+            coverage: weak, 12 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 97, 99, 102, 103 and 2 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 21
+  cost: 3 runs 8.5 s baseline, 2 runs 7.7 s alone, 1 runs 2.8 s groups, 2 runs 9.8 s coverage, 8 runs 86.7 s mutation
+
+src/test/resources/hellocucumber/features/game_scoring.feature:24  Player A scores the winning point
+  line  25  not redundant  Given Player A has won 3 point(s) and Player B has won 0 point(s)
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line  26  not redundant  When "Player A" scores a point
+            without it, line 28 fails: org.opentest4j.AssertionFailedError: expected: <Player A> but was: <null>  [check fails]
+  line  27  redundant      And I check for deuce and advantage
+            coverage: weak, 12 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 97, 99, 102, 103 and 2 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 27
+  cost: 3 runs 11.5 s baseline, 3 runs 15.0 s alone, 4 runs 14.5 s groups, 2 runs 9.9 s coverage, 7 runs 77.4 s mutation
+
+src/test/resources/hellocucumber/features/outlines/advantage.feature:3  Game is in deuce at 40 points each
+  line   4  not redundant  Given Player A has won 3 point(s) and Player B has won 3 point(s)
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line   5  redundant      When I check for deuce and advantage
+            coverage: weak, 20 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 84, 85, 89, 92, 93, 96, 98, 99, 102 and 10 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 5
+  cost: 3 runs 9.9 s baseline, 2 runs 7.7 s alone, 1 runs 3.9 s groups, 2 runs 7.8 s coverage, 6 runs 82.2 s mutation
+
+src/test/resources/hellocucumber/features/outlines/advantage.feature:8  Checking for Advantage
+  line   9  not redundant  Given Player A has won <PlayerA_Points> point(s) and Player B has won <PlayerB_Points> point(s)
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  10  redundant      When I check for deuce and advantage
+            coverage: weak, 6 product lines run only because of it: src/main/java/hellocucumber/Game.java:84, 85, 122, src/main/java/hellocucumber/Player.java:23, 27, 28
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  11  not redundant  And "Player A" scores a point
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  line  12  not redundant  And I check for deuce and advantage
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: line 10
+  cost: 3 runs 14.6 s baseline, 4 runs 13.5 s alone, 11 runs 44.0 s groups, 2 runs 16.8 s coverage, 7 runs 83.5 s mutation
+
+src/test/resources/hellocucumber/features/outlines/deuce.feature:3  Game is in deuce at 40 points each
+  line   4  not redundant  Given Player A has won 3 point(s) and Player B has won 3 point(s)
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line   5  not redundant  When I check for deuce and advantage
+            without it, line 6 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: none
+  cost: 3 runs 15.7 s baseline, 2 runs 11.4 s alone, 1 runs 3.2 s groups
+
+src/test/resources/hellocucumber/features/outlines/deuce.feature:8  Advantage is taken from deuce
+  line   9  not redundant  Given Player A has won 3 point(s) and Player B has won 3 point(s)
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line  10  not redundant  When "Player A" scores a point
+            without it, line 12 fails: org.opentest4j.AssertionFailedError: expected: <false> but was: <true>  [check fails]
+  line  11  redundant      And I check for deuce and advantage
+            coverage: weak, 19 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 97, 99, 102, 103 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 10 and 11
+  together: coverage weak, 21 product lines run only because of the group: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 97, 99, 102, 103 and 11 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 8.8 s baseline, 3 runs 12.4 s alone, 4 runs 15.1 s groups, 3 runs 15.7 s coverage, 6 runs 54.5 s mutation
+
+src/test/resources/hellocucumber/features/outlines/deuce.feature:15  Checking for Deuce
+  line  16  not redundant  Given Player A has won <PlayerA_Points> point(s) and Player B has won <PlayerB_Points> point(s)
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  17  redundant      When I check for deuce and advantage
+            coverage: weak, 2 product lines run only because of it: src/main/java/hellocucumber/Game.java:122, src/main/java/hellocucumber/Player.java:28
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  18  not redundant  And "Player A" scores a point
+            without it, line 21 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  line  19  not redundant  And I check for deuce and advantage
+            without it, line 21 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: line 17
+  cost: 3 runs 9.2 s baseline, 4 runs 12.9 s alone, 11 runs 31.5 s groups, 2 runs 11.4 s coverage, 8 runs 70.2 s mutation
+
+src/test/resources/hellocucumber/features/outlines/scoring.feature:3  Initial Game State
+  line   4  not redundant  Given Player A has won 0 point(s) and Player B has won 0 point(s)
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line   5  redundant      When I check for deuce and advantage
+            coverage: weak, 14 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 98, 99, 102, 103 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 5
+  cost: 3 runs 12.7 s baseline, 2 runs 8.6 s alone, 1 runs 3.2 s groups, 2 runs 16.7 s coverage, 6 runs 66.9 s mutation
+
+src/test/resources/hellocucumber/features/outlines/scoring.feature:8  Player A scores a point
+  line   9  not redundant  Given Player A has won <PlayerA_Points> point(s) and Player B has won <PlayerB_Points> point(s)
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  10  not redundant  And I check for deuce and advantage
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: expected: <Advantage - 40> but was: <Win ! - 40>  [check fails]
+  line  11  not redundant  When "Player A" scores a point
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: expected: <15 - love> but was: <love - love>  [check fails]
+  line  12  redundant      And I check for deuce and advantage
+            coverage: weak, 3 product lines run only because of it: src/main/java/hellocucumber/Game.java:97, 122, 124
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 12
+  cost: 3 runs 13.8 s baseline, 4 runs 18.1 s alone, 11 runs 66.3 s groups, 2 runs 14.2 s coverage, 6 runs 60.8 s mutation
+
+src/test/resources/hellocucumber/features/outlines/winning.feature:3  Player A scores the winning point
+  line   4  not redundant  Given Player A has won <PlayerA_Points> point(s) and Player B has won <PlayerB_Points> point(s)
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.winPoint()" because the return value of "hellocucumber.steps.GameSteps.getPlayerBy  [step breaks]
+  line   5  not redundant  When "Player A" scores a point
+            without it, line 7 fails: org.opentest4j.AssertionFailedError: expected: <Player A> but was: <null>  [check fails]
+  line   6  redundant      And I check for deuce and advantage
+            coverage: weak, 12 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 97, 99, 102, 103 and 2 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 6
+  cost: 3 runs 16.9 s baseline, 3 runs 14.1 s alone, 4 runs 20.9 s groups, 2 runs 11.4 s coverage, 7 runs 98.1 s mutation
+
+src/test/resources/hellocucumber/features/outlines/winning.feature:15  Player A wins the game at 4 points
+  line  16  not redundant  Given Player A has won 4 point(s) and Player B has won 0 point(s)
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  17  redundant      When I check for deuce and advantage
+            coverage: weak, 12 product lines run only because of it: src/main/java/hellocucumber/Game.java:83, 87, 89, 92, 93, 96, 97, 99, 102, 103 and 2 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: line 17
+  cost: 3 runs 15.1 s baseline, 2 runs 9.2 s alone, 1 runs 5.1 s groups, 2 runs 17.6 s coverage, 9 runs 148.1 s mutation
+
+src/test/resources/hellocucumber/features/outlines/winning.feature:20  Player A wins a point while Player B has advantage
+  line  21  not redundant  Given Player A has won 3 point(s) and Player B has won 3 point(s)
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Game.checkDeuce()" because "this.game" is null  [step breaks]
+  line  22  not redundant  And I check for deuce and advantage
+            without it, line 30 crashes: java.lang.IllegalArgumentException: Invalid score: 5  [step breaks]
+  line  23  not redundant  And "Player B" scores a point
+            without it, line 30 crashes: java.lang.IllegalArgumentException: Invalid score: 6  [step breaks]
+  line  24  not redundant  And I check for deuce and advantage
+            without it, line 30 crashes: java.lang.IllegalArgumentException: Invalid score: 6  [step breaks]
+  line  25  not redundant  And "Player A" scores a point
+            without it, line 31 fails: org.opentest4j.AssertionFailedError: expected: <Win ! - 40> but was: <Advantage - 40>  [check fails]
+  line  26  not redundant  And I check for deuce and advantage
+            without it, line 30 crashes: java.lang.IllegalArgumentException: Invalid score: 6  [step breaks]
+  line  27  not redundant  And "Player A" scores a point
+            without it, line 31 fails: org.opentest4j.AssertionFailedError: expected: <Win ! - 40> but was: <Advantage - 40>  [check fails]
+  line  28  redundant      And I check for deuce and advantage
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  29  not redundant  And "Player A" scores a point
+            without it, line 31 fails: org.opentest4j.AssertionFailedError: expected: <Win ! - 40> but was: <Advantage - 40>  [check fails]
+  line  30  redundant      And I check for deuce and advantage
+            coverage: weak, 1 product line runs only because of it: src/main/java/hellocucumber/Game.java:124
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  removable together: lines 22, 23, 24, 25, 26, 27, 28 and 30
+  together: coverage weak, 29 product lines run only because of the group: src/main/java/hellocucumber/Game.java:83, 84, 85, 87, 89, 92, 93, 96, 97, 98 and 19 more
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 14.4 s baseline, 10 runs 52.7 s alone, 36 runs 202.6 s groups, 4 runs 26.6 s coverage, 14 runs 115.4 s mutation
+
+src/test/resources/hellocucumber/features/player.feature:3  Creating multiple players
+  line   4  not redundant  Given I have created a player named "Player A"
+            without it, line 6 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.getName()" because "player" is null  [check crashes]
+  line   5  not redundant  And I have created a player named "Player B"
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.getName()" because "player" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 17.7 s baseline, 2 runs 9.8 s alone, 1 runs 3.6 s groups
+
+src/test/resources/hellocucumber/features/player.feature:11  Creating a new player
+  line  12  not redundant  Given I have created a player named "Player A"
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "hellocucumber.Player.getName()" because "player" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 1 runs 5.2 s alone, 0 runs 0.0 s groups
+
+=== 27 scenarios, 27 analysed, 0 left out
+94 steps checked, 26 redundant alone, 68 not redundant, 45 removable together
+why the needed steps are needed: 35 step breaks, 30 check fails, 3 check crashes
+group search: 23 scenarios with the exact search (every set tried: the largest group), 4 with ddmin + pair check (more Given/When steps)
+coverage: 26 redundant steps: 2 strong, 24 weak; 7 groups: 7 weak
+mutation: 126 mutants, 27 found by the unchanged scenario; finds lost without a redundant step: 6 of 37, without the group: 10 of 12
+
+cost: 81 runs 343.0 s baseline, 94 runs 416.6 s alone, 170 runs 752.0 s groups, 54 runs 334.5 s coverage, 165 runs 1720.0 s mutation
+total: 564 runs of Cucumber-JVM in 3566.1 s

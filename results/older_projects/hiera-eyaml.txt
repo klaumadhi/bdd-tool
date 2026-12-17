@@ -1,0 +1,573 @@
+Project:   C:\gh\rb\hiera-eyaml
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/config.feature:3  uses default from eyaml when no config file
+  line   4  not redundant  When I run `eyaml version -t`
+            without it, line 5 fails: expected [] to include (have output: output string matches: "pkcs7_public_key\\s+=\\s+\\(String\\)\\s+\\..keys.public_key\\.pkcs7\\.pem")  [check fails]
+  removable together: none
+  cost: 3 runs 25.6 s baseline, 1 runs 4.7 s alone, 0 runs 0.0 s groups
+
+features/config.feature:9  uses default from configuration file
+  line  10  not redundant  Given my HOME is set to "fake_home"
+            without it, line 12 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1528 commandline="eyaml version -t": stdout="" stderr="\e[34m[hiera-eyaml-core] Dump of  .  [check fails]
+  line  11  not redundant  When I run `eyaml version -t`
+            without it, line 12 fails: expected [] to include (have output: output string matches: "pkcs7_public_key\\s+=\\s+\\(String\\)\\s+overriden_pub_key\\.pkcs7\\.pem")  [check fails]
+  removable together: none
+  cost: 3 runs 21.4 s baseline, 2 runs 11.7 s alone, 1 runs 4.7 s groups
+
+features/config.feature:16  uses default from configuration file supplied by a environment variable
+  line  17  not redundant  Given my EYAML_CONFIG is set to "eyaml_config_file.yaml"
+            without it, line 19 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1528 commandline="eyaml version -t": stdout="" stderr="\e[34m[hiera-eyaml-core] Dump of  .  [check fails]
+  line  18  not redundant  When I run `eyaml version -t`
+            without it, line 19 fails: expected [] to include (have output: output string matches: "pkcs7_public_key\\s+=\\s+\\(String\\)\\s+config_file_pub_key\\.pkcs7\\.pem")  [check fails]
+  removable together: none
+  cost: 3 runs 21.8 s baseline, 2 runs 11.8 s alone, 1 runs 4.5 s groups
+
+features/decrypts.feature:7  decrypt a simple string
+  line   8  not redundant  When I run `eyaml decrypt -s 'ENC[PKCS7,MIIBiQYJKoZIhvcNAQcDoIIBejCCAXYCAQAxggEhMIIBHQIBADAFMAACAQAwDQYJKoZIhvcNAQEBBQAEggEAJsIbL+DE4b5mbT4ozzsGximhweXkJakBXRNqi/TOBV5RnMjlAhik2NQGyZdrg4fmQynyQvI7lKPos5bmqT6Ltk0XxfL0l1x8MIdVLDu7JG72a+5bbU7EK/PlhwaeJ0QpnA0M34koNykSmcvdVUoIDag71lqw4Hmk8JQuXmo95gP0sXHvlahgxR522Z8MTEitfimtZPnHJVMjQEnBHIwXLkEfqUHH3RciED3AkeU+En63Ou7Nq1SqoC4ln0oL1L2gRqsyEKWF/cigcZfAggh9rva6wlthh+Fj7yJy7ALVG/AXwrF1sJfTR31+RMbzPbgOHXES8P4yQvQnx6LNUSKAgDBMBgkqhkiG9w0BBwEwHQYJYIZIAWUDBAEqBBCSuNScp5k8F0RKt63fkoPrgCBYbnl44Wdv5mtaJmJcc0WIUcLTpixl1IY2uQ7IiI358w==]'`
+            without it, line 9 fails: expected [] to include (have output: output string matches: "^one flew over the cuckoos nest$")  [check fails]
+  removable together: none
+  cost: 3 runs 21.6 s baseline, 1 runs 4.7 s alone, 0 runs 0.0 s groups
+
+features/decrypts.feature:11  decrypt a default encryption string
+  line  12  not redundant  When I run `eyaml decrypt -s 'ENC[MIIBiQYJKoZIhvcNAQcDoIIBejCCAXYCAQAxggEhMIIBHQIBADAFMAACAQAwDQYJKoZIhvcNAQEBBQAEggEAJsIbL+DE4b5mbT4ozzsGximhweXkJakBXRNqi/TOBV5RnMjlAhik2NQGyZdrg4fmQynyQvI7lKPos5bmqT6Ltk0XxfL0l1x8MIdVLDu7JG72a+5bbU7EK/PlhwaeJ0QpnA0M34koNykSmcvdVUoIDag71lqw4Hmk8JQuXmo95gP0sXHvlahgxR522Z8MTEitfimtZPnHJVMjQEnBHIwXLkEfqUHH3RciED3AkeU+En63Ou7Nq1SqoC4ln0oL1L2gRqsyEKWF/cigcZfAggh9rva6wlthh+Fj7yJy7ALVG/AXwrF1sJfTR31+RMbzPbgOHXES8P4yQvQnx6LNUSKAgDBMBgkqhkiG9w0BBwEwHQYJYIZIAWUDBAEqBBCSuNScp5k8F0RKt63fkoPrgCBYbnl44Wdv5mtaJmJcc0WIUcLTpixl1IY2uQ7IiI358w==]'`
+            without it, line 13 fails: expected [] to include (have output: output string matches: "^one flew over the cuckoos nest$")  [check fails]
+  removable together: none
+  cost: 3 runs 21.3 s baseline, 1 runs 4.5 s alone, 0 runs 0.0 s groups
+
+features/decrypts.feature:15  decrypt an encrypted file
+  line  16  not redundant  When I run `eyaml decrypt -f test_input.encrypted.txt`
+            without it, line 17 fails: expected [] to include (have output: output string matches: "^danger will robinson$")  [check fails]
+  removable together: none
+  cost: 3 runs 22.3 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+features/decrypts.feature:19  decrypt an eyaml file
+  line  20  not redundant  When I run `eyaml decrypt -e test_input.yaml`
+            without it, line 21 fails: expected [] to include (have output: output string matches: "encrypted_string: DEC::PKCS7\\[planet of the apes\\]\\!")  [check fails]
+  removable together: none
+  cost: 3 runs 22.1 s baseline, 1 runs 4.5 s alone, 0 runs 0.0 s groups
+
+features/decrypts.feature:40  decrypt using STDIN
+  line  41  not redundant  When I run `eyaml decrypt --stdin` interactively
+            without it, line 42 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [step breaks]
+  line  42  not redundant  And I type "ENC[MIIBiQYJKoZIhvcNAQcDoIIBejCCAXYCAQAxggEhMIIBHQIBADAFMAACAQAwDQYJKoZIhvcNAQEBBQAEggEAJsIbL+DE4b5mbT4ozzsGximhweXkJakBXRNqi/TOBV5RnMjlAhik2NQGyZdrg4fmQynyQvI7lKPos5bmqT6Ltk0XxfL0l1x8MIdVLDu7JG72a+5bbU7EK/PlhwaeJ0QpnA0M34koNykSmcvdVUoIDag71lqw4Hmk8JQuXmo95gP0sXHvlahgxR522Z8MTEitfimtZPnHJVMjQEnBHIwXLkEfqUHH3RciED3AkeU+En63Ou7Nq1SqoC4ln0oL1L2gRqsyEKWF/cigcZfAggh9rva6wlthh+Fj7yJy7ALVG/AXwrF1sJfTR31+RMbzPbgOHXES8P4yQvQnx6LNUSKAgDBMBgkqhkiG9w0BBwEwHQYJYIZIAWUDBAEqBBCSuNScp5k8F0RKt63fkoPrgCBYbnl44Wdv5mtaJmJcc0WIUcLTpixl1IY2uQ7IiI358w==]"
+            without it, line 44 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1528 commandline="eyaml decrypt --stdin": stdout="" stderr="">)>] to include (have output:  [check fails]
+  line  43  not redundant  And I close the stdin stream
+            without it, line 44 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1528 commandline="eyaml decrypt --stdin": stdout="" stderr="">)>] to include (have output:  [check fails]
+  removable together: none
+  cost: 3 runs 21.6 s baseline, 3 runs 31.4 s alone, 4 runs 33.3 s groups
+
+features/edit.feature:7  decrypt an eyaml file
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:33  decrypting a eyaml file should create a temporary file
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:39  decrypting a eyaml file should add a preamble
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:45  decrypting a eyaml file with --no-preamble should NOT add a preamble
+  line  46  redundant      Given my EDITOR is set to "/bin/cat"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line  47  redundant      When I run `bash -c 'cp test_input.yaml test_input.eyaml'`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line  48  redundant      When I run `eyaml edit --no-preamble test_input.eyaml`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  removable together: lines 46, 47 and 48
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 22.9 s baseline, 3 runs 19.4 s alone, 1 runs 4.6 s groups, 5 runs 33.0 s coverage, 2 runs 17.3 s mutation
+
+features/edit.feature:51  editing a eyaml file should not leave the preamble
+  line  52  redundant      Given my EDITOR is set to "./convert_decrypted_values_to_uppercase.sh"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line  53  redundant      When I run `bash -c 'cp test_input.yaml test_input.eyaml'`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line  54  redundant      When I run `eyaml edit test_input.eyaml`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  removable together: lines 52, 53 and 54
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 23.5 s baseline, 3 runs 19.5 s alone, 1 runs 4.6 s groups, 5 runs 32.5 s coverage, 2 runs 15.5 s mutation
+
+features/edit.feature:57  editing a non-existant eyaml file should give you a blank file
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:63  editing a non-existant eyaml file should save a new file
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:72  decrypt and reencrypt an eyaml file
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:96  decrypt and reencrypt an eyaml file with multiple new values
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:106  not editing a file should result in an untouched file
+  line 107  redundant      Given my EDITOR is set to "/usr/bin/env true"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line 108  not redundant  When I run `bash -c 'cp test_edit.yaml test_edit.eyaml'`
+            without it, line 111 fails: expected that command "bash -c 'diff test_edit.yaml test_edit.eyaml'" has exit status of "0", but has "2". (RSpec::Expectations::ExpectationNotMetErro  [check fails]
+  line 109  redundant      When I run `eyaml edit test_edit.eyaml`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line 110  not redundant  When I run `bash -c 'diff test_edit.yaml test_edit.eyaml'`
+            without it, line 111 fails: expected that command "eyaml edit test_edit.eyaml" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 107, 109 and 110
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 23.8 s baseline, 4 runs 27.5 s alone, 4 runs 21.1 s groups, 4 runs 26.1 s coverage, 2 runs 15.7 s mutation
+
+features/edit.feature:113  not editing a file should result in a no changes detected message
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:119  not modifying the plaintext should result in no encryption
+  line 120  redundant      Given my EDITOR is set to "sed -i.bak s/simple_array/test_array/g"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line 121  redundant      When I run `bash -c 'cp test_input.yaml test_input.eyaml'`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line 122  redundant      When I run `eyaml edit -t test_input.eyaml`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  removable together: lines 120, 121 and 122
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 23.3 s baseline, 3 runs 19.1 s alone, 1 runs 4.5 s groups, 5 runs 32.4 s coverage, 2 runs 15.9 s mutation
+
+features/edit.feature:125  modifying the plaintext should result in an encryption
+  line 126  not redundant  Given my EDITOR is set to "sed -i.bak s/value6/value7/g"
+            without it, line 129 fails: expected "[hiera-eyaml-core] Dump of eyaml tool options dict:\n[hiera-eyaml-core] ----------------------------...el#load'\n                   C:/gh/rb  [check fails]
+  line 127  not redundant  When I run `bash -c 'cp test_input.yaml test_input.eyaml'`
+            without it, line 129 fails: expected "[hiera-eyaml-core] test_input.eyaml doesn't exist, editing new file\n[hiera-eyaml-core] Dump of eyam...-core] Wrote temporary file: C:/gh/ni  [check fails]
+  line 128  not redundant  When I run `eyaml edit -t test_input.eyaml`
+            without it, line 129 fails: expected "" to string includes: "PKCS7 encrypt" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.1 s baseline, 3 runs 18.8 s alone, 4 runs 20.0 s groups
+
+features/edit.feature:131  editing but not modifying a eyaml file with --no-preamble should be detected
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:137  no-decrypt mode should not decrypt input
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:144  no-decrypt mode should encrypt new values
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:152  no-decrypt mode should not modify existing values
+  line 153  redundant      Given my EDITOR is set to "./append.sh test_new_values.yaml"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line 154  not redundant  When I run `bash -c 'cp test_edit.yaml test_edit.eyaml'`
+            without it, line 157 fails: expected "[hiera-eyaml-core] test_edit.eyaml doesn't exist, editing new file\n[hiera-eyaml-core] Editor did no...it successfully (exit code 127), abor  [check fails]
+  line 155  redundant      When I run `eyaml edit -d test_edit.eyaml`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line 156  not redundant  When I run `cat test_edit.eyaml`
+            without it, line 157 fails: expected "[hiera-eyaml-core] Editor did not exit successfully (exit code 127), aborting" to string includes: "encrypted_string: ENC[PKCS7,MIIBiQYJKoZI  [check fails]
+  removable together: lines 153 and 155
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 23.8 s baseline, 4 runs 26.7 s alone, 7 runs 37.8 s groups, 4 runs 25.4 s coverage, 2 runs 15.6 s mutation
+
+features/edit.feature:159  no-decrypt mode should succeed even if keyfile is unreadable
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:168  EDITOR has a space in it that isn't quoted or escaped
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:174  EDITOR has a space in it that is escaped but not isn't quoted
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:180  EDITOR has a space in it that is quoted
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:186  EDITOR is an executable on PATH
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:193  EDITOR is an executable on PATH and contains arguments
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:201  EDITOR is an executable on PATH and has a space in it that isn't quoted or escaped
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:208  EDITOR is an executable on PATH and has a space in it that is escaped but not quoted
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:215  EDITOR is an executable on PATH and has a space in it that is quoted
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:222  EDITOR is an executable on PATH and has a space in it and contains arguments
+  left out: does not pass when run alone ('failed',)
+
+features/edit.feature:230  EDITOR is invalid
+  line 231  not redundant  Given my EDITOR is set to "does_not_exist.sh"
+            without it, line 234 fails: expected "[hiera-eyaml-core] Editor not found. Please set your EDITOR env variable" to string includes: "Editor did not exit successfully" (RSpec::Exp  [check fails]
+  line 232  redundant      When I run `bash -c 'cp test_input.yaml test_input.eyaml'`
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 1 of the 1 it finds (2 made)
+  line 233  not redundant  When I run `eyaml edit test_input.eyaml`
+            without it, line 234 fails: expected "" to string includes: "Editor did not exit successfully" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 232
+  cost: 3 runs 21.5 s baseline, 3 runs 18.5 s alone, 4 runs 20.5 s groups, 2 runs 14.7 s coverage, 3 runs 23.3 s mutation
+
+features/encrypts.feature:7  encrypt a simple string
+  line   8  not redundant  When I run `eyaml encrypt -o string -s some_string`
+            without it, line 9 fails: expected [] to include (have output: output string matches: "\\AENC\\[PKCS7,(.*?)\\]\\z")  [check fails]
+  removable together: none
+  cost: 3 runs 21.0 s baseline, 1 runs 4.3 s alone, 0 runs 0.0 s groups
+
+features/encrypts.feature:11  encrypt a simple file
+  line  12  not redundant  When I run `eyaml encrypt -o string -f test_input.txt`
+            without it, line 13 fails: expected [] to include (have output: output string matches: "\\AENC\\[PKCS7,(.*?)\\]\\z")  [check fails]
+  removable together: none
+  cost: 3 runs 21.2 s baseline, 1 runs 4.5 s alone, 0 runs 0.0 s groups
+
+features/encrypts.feature:15  encrypt a eyaml file
+  line  16  not redundant  When I run `eyaml encrypt --eyaml test_plain.yaml`
+            without it, line 17 fails: expected [] to include (have output: output string matches: "key: ENC\\[PKCS7,(.*?)\\]$")  [check fails]
+  removable together: none
+  cost: 3 runs 22.2 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+features/encrypts.feature:19  encrypt a binary file
+  line  20  not redundant  When I run `eyaml encrypt -o string -f test_input.bin`
+            without it, line 21 fails: expected [] to include (have output: output string matches: "\\AENC\\[PKCS7,(.*?)\\]\\z")  [check fails]
+  removable together: none
+  cost: 3 runs 24.6 s baseline, 1 runs 4.5 s alone, 0 runs 0.0 s groups
+
+features/encrypts.feature:23  encrypt a password
+  left out: does not pass when run alone ('failed',)
+
+features/encrypts.feature:29  encrypt using STDIN
+  line  30  not redundant  When I run `eyaml encrypt -o string --stdin` interactively
+            without it, line 31 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [step breaks]
+  line  31  redundant      And I type "encrypt_me"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line  32  not redundant  And I close the stdin stream
+            without it, line 33 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1528 commandline="eyaml encrypt -o string --stdin": stdout="" stderr="">)>] to include (ha  [check fails]
+  removable together: line 31
+  cost: 3 runs 25.2 s baseline, 3 runs 32.4 s alone, 4 runs 33.2 s groups, 2 runs 15.2 s coverage, 2 runs 14.9 s mutation
+
+features/encrypts.feature:35  encrypt as string with a label
+  line  36  not redundant  When I run `eyaml encrypt -o string -s secret_thing -l db-password`
+            without it, line 37 fails: expected [] to include (have output: output string matches: "\\Adb-password: ENC\\[PKCS7,(.*?)\\]\\z")  [check fails]
+  removable together: none
+  cost: 3 runs 26.9 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/encrypts.feature:39  encrypt as block with a label
+  line  40  not redundant  When I run `eyaml encrypt -o block -s secret_thing -l db-password`
+            without it, line 41 fails: expected [] to include (have output: output string matches: "db-password: \\>\\s*ENC\\[PKCS7,(.*?)\\]$")  [check fails]
+  removable together: none
+  cost: 3 runs 22.1 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/keys.feature:7  create some pkcs7 keys
+  line   8  not redundant  When I run `eyaml createkeys --pkcs7-public-key keys/new_public_key.pem --pkcs7-private-key keys/new_private_key.pem`
+            without it, line 9 fails: expected [] to include (have output: output string matches: "Keys created OK")  [check fails]
+  removable together: none
+  cost: 3 runs 34.4 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups
+
+features/keys.feature:11  decline to overwrite some pkcs7 keys
+  line  12  not redundant  When I run `touch keys/new_private_key.pem`
+            without it, line 14 crashes: execution expired (Timeout::Error)  [step breaks]
+  line  13  not redundant  And I run `eyaml createkeys --pkcs7-public-key keys/new_public_key.pem --pkcs7-private-key keys/new_private_key.pem` interactively
+            without it, line 14 crashes: execution expired (Timeout::Error)  [step breaks]
+  line  14  redundant      And I wait for stderr to contain "Are you sure you want to overwrite \"keys/new_private_key.pem\"? (y/N): "
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line  15  not redundant  And I type ""
+            without it, line 16 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1544 commandline="touch keys/new_private_key.pem":...7-private-key keys/new_private_key.pe  [check fails]
+  removable together: line 14
+  cost: 3 runs 27.4 s baseline, 4 runs 74.6 s alone, 11 runs 115.5 s groups, 2 runs 18.8 s coverage, 2 runs 19.1 s mutation
+
+features/keys.feature:18  overwrite some pkcs7 keys
+  line  19  not redundant  When I run `touch keys/new_public_key.pem keys/new_private_key.pem`
+            without it, line 21 crashes: execution expired (Timeout::Error)  [step breaks]
+  line  20  not redundant  And I run `eyaml createkeys --pkcs7-public-key keys/new_public_key.pem --pkcs7-private-key keys/new_private_key.pem` interactively
+            without it, line 21 crashes: execution expired (Timeout::Error)  [step breaks]
+  line  21  redundant      And I wait for stderr to contain "Are you sure you want to overwrite \"keys/new_private_key.pem\"? (y/N): "
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line  22  not redundant  And I type "y"
+            without it, line 23 crashes: execution expired (Timeout::Error)  [step breaks]
+  line  23  redundant      And I wait for stderr to contain "Are you sure you want to overwrite \"keys/new_public_key.pem\"? (y/N): "
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (2 made)
+  line  24  not redundant  And I type "y"
+            without it, line 25 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1544 commandline="touch keys/new_public_key.pem ke...7-private-key keys/new_private_key.pe  [check fails]
+  removable together: lines 19, 21, 22, 23 and 24
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 29.3 s baseline, 6 runs 109.6 s alone, 10 runs 120.5 s groups, 4 runs 39.2 s coverage, 2 runs 22.5 s mutation
+
+features/keys.feature:27  create missing pkcs7 keys dir
+  line  28  not redundant  When I run `eyaml createkeys --pkcs7-public-key keys/missing/new_public_key.pem --pkcs7-private-key keys/missing/new_private_key.pem`
+            without it, line 29 fails: expected "" to string includes: "Created key directory: keys/missing" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.0 s baseline, 1 runs 5.0 s alone, 0 runs 0.0 s groups
+
+features/keys.feature:31  create some plaintext keys
+  line  32  not redundant  When I run `eyaml createkeys -n plaintext`
+            without it, line 33 fails: expected [] to include (have output: output string matches: "success")  [check fails]
+  removable together: none
+  cost: 3 runs 23.9 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/outputs.feature:8  encrypt a simple string with default output
+  line   9  not redundant  When I run `eyaml encrypt -s some_string`
+            without it, line 10 fails: expected [] to include (have output: output string matches: "string: ENC\\[PKCS7,(.*?)\\]")  [check fails]
+  removable together: none
+  cost: 3 runs 25.6 s baseline, 1 runs 5.0 s alone, 0 runs 0.0 s groups
+
+features/outputs.feature:13  encrypt a simple string with examples output
+  line  14  not redundant  When I run `eyaml encrypt -o examples -s some_string`
+            without it, line 15 fails: expected [] to include (have output: output string matches: "string: ENC\\[PKCS7,(.*?)\\]")  [check fails]
+  removable together: none
+  cost: 3 runs 24.1 s baseline, 1 runs 5.2 s alone, 0 runs 0.0 s groups
+
+features/outputs.feature:18  encrypt a simple string with string output
+  line  19  not redundant  When I run `eyaml encrypt -o string -s some_string`
+            without it, line 20 fails: expected [] to include (have output: output string matches: "^ENC\\[PKCS7,(.*?)\\]$")  [check fails]
+  removable together: none
+  cost: 3 runs 25.9 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups
+
+features/outputs.feature:22  encrypt a simple string with raw output
+  line  23  not redundant  When I run `eyaml encrypt -o raw -s some_string`
+            without it, line 24 fails: expected [] to include (have output: output string matches: "^ENC\\[PKCS7,(.*?)\\]$")  [check fails]
+  removable together: none
+  cost: 3 runs 25.3 s baseline, 1 runs 5.0 s alone, 0 runs 0.0 s groups
+
+features/outputs.feature:27  encrypt a simple string with block output
+  line  28  not redundant  When I run `eyaml encrypt -o block -s some_string`
+            without it, line 29 fails: expected [] to include (have output: output string matches: "^\\s+ENC\\[PKCS7,(.*?)\\]$")  [check fails]
+  removable together: none
+  cost: 3 runs 23.6 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+features/parser.feature:6  Parse with no regexs
+  line   7  not redundant  Given I make a parser instance with no regexs
+            without it, line 9 crashes: undefined method 'parse' for nil (NoMethodError)  [step breaks]
+  line   8  not redundant  And I load a file called test_input.yaml
+            without it, line 9 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line   9  not redundant  When I parse the content
+            without it, line 10 crashes: undefined method 'size' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 3 runs 14.5 s alone, 4 runs 19.7 s groups
+
+features/parser.feature:13  Parse encrypted yaml
+  line  14  not redundant  Given I make a parser instance with the ENC regexs
+            without it, line 17 crashes: undefined method 'parse' for nil (NoMethodError)  [step breaks]
+  line  15  not redundant  And I configure the keypair
+            without it, line 17 crashes: pkcs7_private_key is not defined (StandardError)  [step breaks]
+  line  16  not redundant  And I load a file called test_input.yaml
+            without it, line 17 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line  17  not redundant  When I parse the content
+            without it, line 18 crashes: undefined method 'size' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.5 s baseline, 4 runs 18.9 s alone, 11 runs 64.5 s groups
+
+features/parser.feature:25  Parse encrypted yaml with keypair as envvars
+  line  26  not redundant  Given I make a parser instance with the ENC regexs
+            without it, line 30 crashes: undefined method 'parse' for nil (NoMethodError)  [step breaks]
+  line  27  not redundant  And I configure the keypair using envvars
+            without it, line 30 crashes: pkcs7_private_key is not defined (StandardError)  [step breaks]
+  line  28  not redundant  And I load the keypair into envvars
+            without it, line 30 crashes: env EYAML_PRIVATE_KEY is not set (StandardError)  [step breaks]
+  line  29  not redundant  And I load a file called test_input.yaml
+            without it, line 30 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line  30  not redundant  When I parse the content
+            without it, line 31 crashes: undefined method 'size' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 5 runs 28.8 s alone, 18 runs 123.3 s groups
+
+features/parser.feature:38  Parse decrypted yaml
+  line  39  not redundant  Given I make a parser instance with the DEC regexs
+            without it, line 43 crashes: undefined method 'parse' for nil (NoMethodError)  [step breaks]
+  line  40  not redundant  And I configure the keypair using envvars
+            without it, line 43 crashes: pkcs7_public_key is not defined (StandardError)  [step breaks]
+  line  41  not redundant  And I load the keypair into envvars
+            without it, line 43 crashes: env EYAML_PUBLIC_KEY is not set (StandardError)  [step breaks]
+  line  42  not redundant  And I load a file called test_plain.yaml
+            without it, line 43 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line  43  not redundant  When I parse the content
+            without it, line 44 crashes: undefined method 'size' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.1 s baseline, 5 runs 29.9 s alone, 18 runs 108.7 s groups
+
+features/parser.feature:48  Parse decrypted yaml with index
+  line  49  not redundant  Given I make a parser instance with the DEC regexs
+            without it, line 53 crashes: undefined method 'parse' for nil (NoMethodError)  [step breaks]
+  line  50  not redundant  And I configure the keypair using envvars
+            without it, line 53 crashes: pkcs7_public_key is not defined (StandardError)  [step breaks]
+  line  51  not redundant  And I load the keypair into envvars
+            without it, line 53 crashes: env EYAML_PUBLIC_KEY is not set (StandardError)  [step breaks]
+  line  52  not redundant  And I load a file called test_plain_with_index.yaml
+            without it, line 53 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line  53  not redundant  When I parse the content
+            without it, line 54 crashes: undefined method 'size' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 21.4 s baseline, 5 runs 28.7 s alone, 18 runs 103.6 s groups
+
+features/parser.feature:62  Output indexed decryption tokens
+  line  63  not redundant  Given I make a parser instance with the ENC regexs
+            without it, line 67 crashes: undefined method 'parse' for nil (NoMethodError)  [step breaks]
+  line  64  not redundant  And I configure the keypair using envvars
+            without it, line 67 crashes: pkcs7_private_key is not defined (StandardError)  [step breaks]
+  line  65  not redundant  And I load the keypair into envvars
+            without it, line 67 crashes: env EYAML_PRIVATE_KEY is not set (StandardError)  [step breaks]
+  line  66  not redundant  And I load a file called test_input.yaml
+            without it, line 67 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line  67  not redundant  When I parse the content
+            without it, line 68 crashes: undefined method 'each_with_index' for nil (NoMethodError)  [step breaks]
+  line  68  not redundant  And map it to index decrypted values
+            without it, line 69 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 16.8 s baseline, 6 runs 34.3 s alone, 26 runs 144.1 s groups
+
+features/plugin.feature:7  encrypt using plaintext plugin
+  line   8  not redundant  When I run `eyaml encrypt -n plaintext -o string -s hello`
+            without it, line 9 fails: expected "" to output string is eq: "ENC[PLAINTEXT,aGVsbG8=]" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.2 s baseline, 1 runs 5.2 s alone, 0 runs 0.0 s groups
+
+features/plugin.feature:11  decrypt using plaintext plugin
+  line  12  not redundant  When I run `eyaml decrypt -n plaintext -s 'ENC[PLAINTEXT,aGVsbG8=]'`
+            without it, line 13 fails: expected "" to output string is eq: "hello" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.7 s baseline, 1 runs 5.2 s alone, 0 runs 0.0 s groups
+
+features/plugin.feature:15  decrypt using inferred plugin
+  line  16  not redundant  When I run `eyaml decrypt -s 'ENC[PLAINTEXT,aGVsbG8=]'`
+            without it, line 17 fails: expected "" to output string is eq: "hello" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.8 s baseline, 1 runs 5.5 s alone, 0 runs 0.0 s groups
+
+features/plugin.feature:19  decrypt using forced plaintext plugin
+  line  20  not redundant  When I run `eyaml decrypt -n plaintext -s 'ENC[aGVsbG8=]'`
+            without it, line 21 fails: expected "" to output string is eq: "hello" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 26.2 s baseline, 1 runs 5.5 s alone, 0 runs 0.0 s groups
+
+features/plugin.feature:23  decrypt using two plugins
+  line  24  not redundant  When I run `eyaml decrypt -s 'ENC[PLAINTEXT,cmVkIGxvcnJ5IA==]ENC[PKCS7,MIIBeQYJKoZIhvcNAQcDoIIBajCCAWYCAQAxggEhMIIBHQIBADAFMAACAQAwDQYJKoZIhvcNAQEBBQAEggEAaezXCbx6WspcsKsCkgr9thLEckRppDvQyFloAHqswDNXllHxTSJDYlyoi96YvO96wazffdWO05TMs7HmkqJHkRzoTLGTdXSMz2Mu14QkUDe0zZyB0hl8qTbTcHzrw3ybUEJZEZ45Eenmr5VKuoBina7XJdIAXW8Ps4L/Dj7zsXlUxuyjDWu2WUd2X4gxO3W1SGfntk4OQ41NKXYKPIZLAXWMjC4VFh20tKXFwYhCpAanTBRNWgLBX3Dwg+c/l35EW8OQLfdaOQ30R/DgcoSsAZJveH3xqBv7UOes7vONLSYXTek6yFJBll7EuGbA/Mdw4gxd1qtCBdf48IiPPR0peTA8BgkqhkiG9w0BBwEwHQYJYIZIAWUDBAEqBBCNWcGBqa8joAd0RMRzvx9VgBAf6PsvDZEa5cWdBaoTM/lP]'`
+            without it, line 25 fails: expected [] to include (have output: output string matches: "^red lorry blue lorry")  [check fails]
+  removable together: none
+  cost: 3 runs 25.4 s baseline, 1 runs 5.3 s alone, 0 runs 0.0 s groups
+
+features/plugin.feature:27  decrypt using two plugins with default plaintext
+  line  28  not redundant  When I run `eyaml decrypt -n plaintext -s 'ENC[cmVkIGxvcnJ5IA==]ENC[PKCS7,MIIBeQYJKoZIhvcNAQcDoIIBajCCAWYCAQAxggEhMIIBHQIBADAFMAACAQAwDQYJKoZIhvcNAQEBBQAEggEAaezXCbx6WspcsKsCkgr9thLEckRppDvQyFloAHqswDNXllHxTSJDYlyoi96YvO96wazffdWO05TMs7HmkqJHkRzoTLGTdXSMz2Mu14QkUDe0zZyB0hl8qTbTcHzrw3ybUEJZEZ45Eenmr5VKuoBina7XJdIAXW8Ps4L/Dj7zsXlUxuyjDWu2WUd2X4gxO3W1SGfntk4OQ41NKXYKPIZLAXWMjC4VFh20tKXFwYhCpAanTBRNWgLBX3Dwg+c/l35EW8OQLfdaOQ30R/DgcoSsAZJveH3xqBv7UOes7vONLSYXTek6yFJBll7EuGbA/Mdw4gxd1qtCBdf48IiPPR0peTA8BgkqhkiG9w0BBwEwHQYJYIZIAWUDBAEqBBCNWcGBqa8joAd0RMRzvx9VgBAf6PsvDZEa5cWdBaoTM/lP]'`
+            without it, line 29 fails: expected [] to include (have output: output string matches: "^red lorry blue lorry")  [check fails]
+  removable together: none
+  cost: 3 runs 26.4 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups
+
+features/plugin.feature:31  decrypt using two plugins with default pkcs7
+  line  32  not redundant  When I run `eyaml decrypt -n pkcs7 -s 'ENC[PLAINTEXT,cmVkIGxvcnJ5IA==]ENC[MIIBeQYJKoZIhvcNAQcDoIIBajCCAWYCAQAxggEhMIIBHQIBADAFMAACAQAwDQYJKoZIhvcNAQEBBQAEggEAaezXCbx6WspcsKsCkgr9thLEckRppDvQyFloAHqswDNXllHxTSJDYlyoi96YvO96wazffdWO05TMs7HmkqJHkRzoTLGTdXSMz2Mu14QkUDe0zZyB0hl8qTbTcHzrw3ybUEJZEZ45Eenmr5VKuoBina7XJdIAXW8Ps4L/Dj7zsXlUxuyjDWu2WUd2X4gxO3W1SGfntk4OQ41NKXYKPIZLAXWMjC4VFh20tKXFwYhCpAanTBRNWgLBX3Dwg+c/l35EW8OQLfdaOQ30R/DgcoSsAZJveH3xqBv7UOes7vONLSYXTek6yFJBll7EuGbA/Mdw4gxd1qtCBdf48IiPPR0peTA8BgkqhkiG9w0BBwEwHQYJYIZIAWUDBAEqBBCNWcGBqa8joAd0RMRzvx9VgBAf6PsvDZEa5cWdBaoTM/lP]'`
+            without it, line 33 fails: expected [] to include (have output: output string matches: "^red lorry blue lorry")  [check fails]
+  removable together: none
+  cost: 3 runs 26.0 s baseline, 1 runs 5.5 s alone, 0 runs 0.0 s groups
+
+features/plugin_api.feature:7  verify plugin options are available in eyaml
+  line   8  not redundant  When I run `eyaml createkeys --help`
+            without it, line 9 fails: expected [] to include (have output: output string matches: "plaintext-diagnostic-message")  [check fails]
+  removable together: none
+  cost: 3 runs 25.3 s baseline, 1 runs 5.0 s alone, 0 runs 0.0 s groups
+
+features/plugin_api.feature:13  exercise plugin options for a plugin
+  line  14  not redundant  When I run `eyaml createkeys -n plaintext --plaintext-diagnostic-message marker12345`
+            without it, line 15 fails: expected [] to include (have output: output string matches: "Create_keys: marker12345")  [check fails]
+  removable together: none
+  cost: 3 runs 27.1 s baseline, 1 runs 5.3 s alone, 0 runs 0.0 s groups
+
+features/puppet.feature:7  verify puppet with hiera can use hiera-eyaml to decrypt data
+  left out: does not pass when run alone ('failed',)
+
+features/puppet.feature:18  verify puppet with hiera can use hiera-eyaml to decrypt data with keys as environment variables
+  left out: does not pass when run alone ('failed',)
+
+features/puppet.feature:30  verify puppet and facter for correct hash merge with incorrect fact
+  left out: does not pass when run alone ('failed',)
+
+features/puppet.feature:41  verify puppet and facter for correct hash merge
+  left out: does not pass when run alone ('failed',)
+
+features/recrypt.feature:5  Recrypt encrypted yaml
+  line   6  not redundant  Given I recrypt a file
+            without it, line 9 crashes: undefined method 'parse' for nil (NoMethodError)  [step breaks]
+  line   7  not redundant  And I configure the keypair
+            without it, line 9 crashes: pkcs7_private_key is not defined (StandardError)  [step breaks]
+  line   8  not redundant  And I load a file called test_input.yaml
+            without it, line 9 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line   9  not redundant  And I recrypt it twice
+            without it, line 10 crashes: undefined method 'size' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.6 s baseline, 4 runs 22.8 s alone, 11 runs 62.1 s groups
+
+features/recrypt.feature:17  Recrypt encrypted yaml with keypair as envvars
+  line  18  not redundant  Given I recrypt a file
+            without it, line 22 crashes: undefined method 'parse' for nil (NoMethodError)  [step breaks]
+  line  19  not redundant  And I configure the keypair using envvars
+            without it, line 22 crashes: pkcs7_private_key is not defined (StandardError)  [step breaks]
+  line  20  not redundant  And I load the keypair into envvars
+            without it, line 22 crashes: env EYAML_PRIVATE_KEY is not set (StandardError)  [step breaks]
+  line  21  not redundant  And I load a file called test_input.yaml
+            without it, line 22 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line  22  not redundant  And I recrypt it twice
+            without it, line 23 crashes: undefined method 'size' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 16.9 s baseline, 5 runs 27.2 s alone, 18 runs 103.9 s groups
+
+features/recrypt.feature:30  Recrypt encrypted yaml using the eyaml tool
+  line  31  not redundant  When I run `bash -c 'cp test_input.yaml test_input.eyaml'`
+            without it, line 34 fails: expected that command "diff -q test_input.yaml test_input.eyaml" has exit status of "1", but has "2". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  32  not redundant  And I run `eyaml recrypt test_input.yaml`
+            without it, line 34 fails: expected that command "diff -q test_input.yaml test_input.eyaml" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  33  not redundant  When I run `diff -q test_input.yaml test_input.eyaml`
+            without it, line 34 fails: expected that command "eyaml recrypt test_input.yaml" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 85.7 s baseline, 3 runs 25.6 s alone, 4 runs 27.4 s groups
+
+features/valid_encryption.feature:3  encrypt and decrypt a binary file
+  left out: does not pass when run alone ('failed',)
+
+features/valid_encryption.feature:9  encrypt and decrypt a simple file
+  line  10  not redundant  When I run `bash -c "eyaml encrypt -o string -f test_input.txt > test_output.txt"`
+            without it, line 12 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1528 commandline="eyaml decrypt -f test_output.txt": stdout="" stderr="\e[31m[hiera-eyaml-  [check fails]
+  line  11  not redundant  When I run `eyaml decrypt -f test_output.txt`
+            without it, line 12 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:1528 commandline="bash -c "eyaml encrypt -o string -f test_input.txt > test_output.txt"":   [check fails]
+  removable together: none
+  cost: 3 runs 37.3 s baseline, 2 runs 16.5 s alone, 1 runs 5.8 s groups
+
+features/valid_encryption.feature:14  encrypt and decrypt multiline yaml
+  line  15  not redundant  When I run `eyaml decrypt -f test_multiline_input.eyaml`
+            without it, line 16 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 24.9 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups
+
+features/valid_encryption.feature:19  encrypt and decrypt windows multiline yaml
+  line  20  not redundant  When I run `eyaml decrypt -f test_multiline_win_input.eyaml`
+            without it, line 21 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 26.1 s baseline, 1 runs 5.3 s alone, 0 runs 0.0 s groups
+
+=== 80 scenarios, 53 analysed, 27 left out
+115 steps checked, 18 redundant alone, 97 not redundant, 22 removable together
+why the needed steps are needed: 51 check fails, 36 step breaks, 10 check crashes
+group search: 47 scenarios with the exact search (every set tried: the largest group), 6 with ddmin + pair check (more Given/When steps)
+3 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 18 redundant steps: 18 strong; 6 groups: 6 strong
+mutation: 18 mutants, 1 found by the unchanged scenario; finds lost without a redundant step: 1 of 1, without the group: 0 of 0
+
+cost: 240 runs 1951.7 s baseline, 115 runs 818.3 s alone, 182 runs 1188.1 s groups, 33 runs 237.2 s coverage, 19 runs 159.8 s mutation
+total: 589 runs of Cucumber-Ruby in 4355.0 s

@@ -1,0 +1,203 @@
+Project:   C:\gh\cand_4_Dec_b\uk_account_validator
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/allow_hyphens_in_sort_codes.feature:5  A user supplies a valid sort code separated by hyphens
+  line   3  not redundant  Given I create a new checker
+            without it, line 6 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line   6  not redundant  Given I have a sort code 08-99-99
+            without it, line 9 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line   7  not redundant  And I have an account number 66374958
+            without it, line 9 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.3 s baseline, 3 runs 13.2 s alone, 4 runs 16.8 s groups
+
+features/exceptions.feature:6  Valid Codes
+  line   4  not redundant  Given I create a new checker
+            without it, line 7 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line   7  not redundant  Given I have a sort code <sortcode>
+            without it, line 10 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line   8  not redundant  And I have an account number <accountnumber>
+            without it, line 10 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.4 s baseline, 3 runs 13.0 s alone, 4 runs 21.4 s groups
+
+features/exceptions.feature:38  Invalid Codes
+  line   4  not redundant  Given I create a new checker
+            without it, line 39 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  39  not redundant  Given I have a sort code <sortcode>
+            without it, line 42 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line  40  not redundant  And I have an account number <accountnumber>
+            without it, line 42 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.5 s baseline, 3 runs 13.3 s alone, 4 runs 16.7 s groups
+
+features/invalid_formats.feature:5  Account number contains letters
+  line   3  not redundant  Given I create a new checker
+            without it, line 6 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line   6  redundant      Given I have a sort code 089999
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   7  not redundant  And I have an account number abcdefgh
+            without it, line 9 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: line 6
+  cost: 3 runs 12.2 s baseline, 3 runs 12.6 s alone, 4 runs 16.3 s groups, 2 runs 8.5 s coverage, 8 runs 34.2 s mutation
+
+features/invalid_formats.feature:11  Account number must be at least 6 digits
+  line   3  not redundant  Given I create a new checker
+            without it, line 12 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  12  redundant      Given I have a sort code 089999
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  13  not redundant  And I have an account number 66374
+            without it, line 15 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: line 12
+  cost: 3 runs 12.5 s baseline, 3 runs 12.5 s alone, 4 runs 17.0 s groups, 2 runs 8.8 s coverage, 8 runs 35.4 s mutation
+
+features/invalid_formats.feature:17  Account number may not be more than 10 digits
+  line   3  not redundant  Given I create a new checker
+            without it, line 18 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  18  redundant      Given I have a sort code 089999
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  19  not redundant  And I have an account number 66374958663
+            without it, line 21 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: line 18
+  cost: 3 runs 12.3 s baseline, 3 runs 12.3 s alone, 4 runs 16.5 s groups, 2 runs 8.8 s coverage, 8 runs 34.6 s mutation
+
+features/invalid_formats.feature:23  The sort code may not be less than 6 digits
+  line   3  not redundant  Given I create a new checker
+            without it, line 24 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  Given I have a sort code 08999
+            without it, line 27 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line  25  not redundant  And I have an account number 66374958
+            without it, line 27 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 3 runs 12.5 s alone, 4 runs 16.4 s groups
+
+features/invalid_formats.feature:29  The sort code may not be more than 6 digits
+  line   3  not redundant  Given I create a new checker
+            without it, line 30 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  30  not redundant  Given I have a sort code 0899999
+            without it, line 33 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line  31  not redundant  And I have an account number 66374958
+            without it, line 33 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 3 runs 12.0 s alone, 4 runs 16.6 s groups
+
+features/modulus10.feature:6  1) Pass modulus 10 check
+  line   4  not redundant  Given I create a new checker
+            without it, line 7 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line   7  not redundant  Given I have a sort code 089999
+            without it, line 10 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line   8  not redundant  And I have an account number 66374958
+            without it, line 11 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.7 s baseline, 3 runs 12.5 s alone, 4 runs 16.3 s groups
+
+features/modulus10.feature:13  29) Fail modulus 10 check
+  line   4  not redundant  Given I create a new checker
+            without it, line 14 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  14  not redundant  Given I have a sort code 089999
+            without it, line 17 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line  15  not redundant  And I have an account number 66374959
+            without it, line 18 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 3 runs 13.0 s alone, 4 runs 17.1 s groups
+
+features/modulus11.feature:6  2) Pass modulus 11 check
+  line   4  not redundant  Given I create a new checker
+            without it, line 7 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line   7  not redundant  Given I have a sort code 107999
+            without it, line 10 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line   8  not redundant  And I have an account number 88837491
+            without it, line 11 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.5 s baseline, 3 runs 13.5 s alone, 4 runs 16.6 s groups
+
+features/modulus11.feature:13  30) Fail modulus 11 check
+  line   4  not redundant  Given I create a new checker
+            without it, line 14 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  14  not redundant  Given I have a sort code 107999
+            without it, line 17 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line  15  not redundant  And I have an account number 88837493
+            without it, line 18 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 3 runs 12.6 s alone, 4 runs 16.8 s groups
+
+features/modulus11.feature:20  Pass modulus 11 check for a sort code with a three digit weight value
+  line   4  not redundant  Given I create a new checker
+            without it, line 21 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  Given I have a sort code 230120
+            without it, line 24 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line  22  not redundant  And I have an account number 10000004
+            without it, line 25 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.1 s baseline, 3 runs 13.1 s alone, 4 runs 16.7 s groups
+
+features/modulus11.feature:27  Fail modulus 11 check for a sort code with a three digit weight value
+  line   4  not redundant  Given I create a new checker
+            without it, line 28 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  28  not redundant  Given I have a sort code 230120
+            without it, line 31 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line  29  not redundant  And I have an account number 10000005
+            without it, line 32 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 3 runs 13.0 s alone, 4 runs 17.3 s groups
+
+features/modulus_weight.feature:3  Reading Weights
+  line   4  not redundant  Given I have the following weight data:
+            without it, line 9 crashes: undefined method 'sort_code_start' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 1 runs 4.1 s alone, 0 runs 0.0 s groups
+
+features/modulus_weight.feature:28  Reading weights with a three digit weight value
+  line  29  not redundant  Given I have the following weight data:
+            without it, line 34 crashes: undefined method 'sort_code_start' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 1 runs 4.7 s alone, 0 runs 0.0 s groups
+
+features/modulus_weights_table.feature:3  Finding appropriate modulus weight
+  line   4  not redundant  Given I have a modulus weight table loaded from data/valacdos.txt
+            without it, line 6 crashes: undefined method 'find' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.1 s baseline, 1 runs 4.1 s alone, 0 runs 0.0 s groups
+
+features/modulus_weights_table.feature:11  Sort code doesn't exist
+  line  12  not redundant  Given I have a modulus weight table loaded from data/valacdos.txt
+            without it, line 14 crashes: undefined method 'find' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.9 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups
+
+features/two_modulus_check.feature:6  Valid Codes
+  line   4  not redundant  Given I create a new checker
+            without it, line 7 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line   7  not redundant  Given I have a sort code <sortcode>
+            without it, line 10 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line   8  not redundant  And I have an account number <accountnumber>
+            without it, line 10 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.4 s baseline, 3 runs 14.1 s alone, 4 runs 17.1 s groups
+
+features/two_modulus_check.feature:16  Invalid Codes
+  line   4  not redundant  Given I create a new checker
+            without it, line 17 crashes: undefined method 'sort_code=' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  Given I have a sort code <sortcode>
+            without it, line 20 crashes: undefined method 'gsub' for nil (NoMethodError)  [check crashes]
+  line  18  not redundant  And I have an account number <accountnumber>
+            without it, line 20 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.5 s baseline, 3 runs 12.5 s alone, 4 runs 19.6 s groups
+
+=== 20 scenarios, 20 analysed, 0 left out
+52 steps checked, 3 redundant alone, 49 not redundant, 3 removable together
+why the needed steps are needed: 33 check crashes, 16 step breaks
+group search: 20 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 3 redundant steps: 3 strong; 0 groups: -
+mutation: 18 mutants, 6 found by the unchanged scenario; finds lost without a redundant step: 0 of 6, without the group: 0 of 0
+
+cost: 60 runs 264.2 s baseline, 52 runs 223.0 s alone, 64 runs 275.3 s groups, 6 runs 26.1 s coverage, 24 runs 104.2 s mutation
+total: 206 runs of Cucumber-Ruby in 892.8 s

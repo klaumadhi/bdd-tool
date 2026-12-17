@@ -1,0 +1,10 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+obsidian-to-notion,tests/integration/features/notion_client.feature,43,step 8,strong,217,0,
+obsidian-to-notion,tests/integration/features/notion_client.feature,63,step 8,strong,215,0,
+obsidian-to-notion,tests/integration/features/obsidian_parser.feature,9,step 10,strong,210,0,
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,step 8,strong,200,0,
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,group 7 8,strong,200,0,
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,step 13,strong,200,0,
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,group 12 13,strong,200,0,
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,step 18,strong,200,0,
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,group 17 18,strong,200,0,

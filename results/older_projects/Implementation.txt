@@ -1,0 +1,88 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\connect4\Implementation
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_app_connect4\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/connect_four.feature:3  Game window initializes correctly
+  line   4  redundant      Given a new Connect Four game
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: line 4
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 2.5 s baseline, 1 runs 0.8 s alone, 0 runs 0.0 s groups, 2 runs 6.1 s coverage, 0 runs 0.0 s mutation
+
+features/connect_four.feature:7  Game starts correctly with empty board
+  line   8  not redundant  Given a Connect Four game with player1 and player2
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'game_state'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.4 s baseline, 1 runs 0.7 s alone, 0 runs 0.0 s groups
+
+features/connect_four.feature:12  Players switch turns dropping pieces
+  line  13  not redundant  Given a Connect Four game with player1 and player2
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'game_state'  [step breaks]
+  line  14  not redundant  When player1 drops a piece in column 1
+            without it, line 15 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.2 s baseline, 2 runs 1.7 s alone, 1 runs 1.2 s groups
+
+features/connect_four.feature:18  Taking Turns - Player vs Computer
+  line  19  not redundant  Given a Connect Four game with player1 and computer
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'game_state'  [step breaks]
+  line  20  not redundant  When player1 drops a piece in column 3
+            without it, line 21 fails  [check fails]
+  line  22  not redundant  When the computer automatically drops a piece
+            without it, line 24 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.3 s baseline, 3 runs 2.3 s alone, 4 runs 3.2 s groups
+
+features/connect_four.feature:27  Game ends in a draw
+  line  29  not redundant  Given a Connect Four game with players player1 and player2
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'game_state'  [step breaks]
+  line  30  not redundant  When players drop pieces on the game board in the following pattern
+            without it, line 39 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.3 s baseline, 2 runs 1.6 s alone, 1 runs 1.0 s groups
+
+features/connect_four.feature:41  Player wins diagonally
+  line  42  not redundant  Given a Connect Four game with players player1 and player2
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'game_state'  [step breaks]
+  line  43  not redundant  When players drop pieces on the game board in the following pattern
+            without it, line 52 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.6 s baseline, 2 runs 1.7 s alone, 1 runs 0.8 s groups
+
+features/connect_four.feature:54  Player wins horizontally
+  line  55  not redundant  Given a Connect Four game with players player1 and player2
+            without it, line 56 crashes: AttributeError: 'Context' object has no attribute 'game_state'  [step breaks]
+  line  56  not redundant  When players drop pieces on the game board in the following pattern
+            without it, line 65 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.5 s baseline, 2 runs 1.5 s alone, 1 runs 0.7 s groups
+
+features/connect_four.feature:67  Player wins vertically
+  line  68  not redundant  Given a Connect Four game with players player1 and player2
+            without it, line 69 crashes: AttributeError: 'Context' object has no attribute 'game_state'  [step breaks]
+  line  69  not redundant  When players drop pieces on the game board in the following pattern
+            without it, line 78 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.5 s baseline, 2 runs 1.7 s alone, 1 runs 0.7 s groups
+
+features/connect_four.feature:80  Invalid Move when column is full
+  line  81  not redundant  Given a Connect Four game with players player1 and player2
+            without it, line 82 crashes: AttributeError: 'Context' object has no attribute 'game_state'  [step breaks]
+  line  82  not redundant  When players drop pieces on the game board in the following pattern
+            without it, line 91 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.3 s baseline, 2 runs 1.5 s alone, 1 runs 0.7 s groups
+
+=== 9 scenarios, 9 analysed, 0 left out
+17 steps checked, 1 redundant alone, 16 not redundant, 1 removable together
+why the needed steps are needed: 8 check fails, 7 step breaks, 1 check crashes
+group search: 9 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+1 scenario still passes with every Given and When hidden (a weak check, or no Then step)
+coverage: 1 redundant steps: 1 strong; 0 groups: -
+
+cost: 27 runs 21.6 s baseline, 17 runs 13.5 s alone, 10 runs 8.5 s groups, 2 runs 6.1 s coverage, 0 runs 0.0 s mutation
+total: 56 runs of Behave in 49.6 s

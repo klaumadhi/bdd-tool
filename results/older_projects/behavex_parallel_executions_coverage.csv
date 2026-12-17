@@ -1,0 +1,4 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/parallel_executions.feature,4,step 5,strong,558,0,
+behavex,tests/features/parallel_executions.feature,21,step 22,strong,558,0,
+behavex,tests/features/parallel_executions.feature,44,step 47,strong,558,0,

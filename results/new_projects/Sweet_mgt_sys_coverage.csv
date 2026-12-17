@@ -1,0 +1,67 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+Sweet_mgt_sys,cases/login.feature,11,step 12,weak,92,2,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140
+Sweet_mgt_sys,cases/login.feature,11,step 13,weak,92,2,src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,11,group 12 13,weak,92,4,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140 src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,19,step 20,weak,108,2,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140
+Sweet_mgt_sys,cases/login.feature,19,step 21,weak,108,2,src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,19,group 20 21,weak,108,4,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140 src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,35,step 36,weak,92,2,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140
+Sweet_mgt_sys,cases/login.feature,35,step 37,weak,92,2,src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,35,group 36 37,weak,92,4,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140 src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,43,step 44,weak,120,2,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140
+Sweet_mgt_sys,cases/login.feature,43,step 45,weak,120,2,src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,43,group 44 45,weak,120,4,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140 src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,59,step 60,weak,92,2,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140
+Sweet_mgt_sys,cases/login.feature,59,step 61,weak,92,2,src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,59,group 60 61,weak,92,4,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140 src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,67,step 68,weak,120,2,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140
+Sweet_mgt_sys,cases/login.feature,67,step 69,weak,120,2,src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/login.feature,67,group 68 69,weak,120,4,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140 src/main/java/najah/edu/Registration.java:147 src/main/java/najah/edu/Registration.java:148
+Sweet_mgt_sys,cases/Orders.feature,3,step 4,weak,97,1,src/main/java/najah/edu/Admin.java:76
+Sweet_mgt_sys,cases/Orders.feature,8,step 9,strong,94,0,
+Sweet_mgt_sys,cases/Orders.feature,8,step 10,strong,94,0,
+Sweet_mgt_sys,cases/Orders.feature,8,step 11,strong,94,0,
+Sweet_mgt_sys,cases/Orders.feature,8,group 9 10 11,weak,94,1,src/main/java/najah/edu/Order.java:544
+Sweet_mgt_sys,cases/Orders.feature,14,step 15,weak,102,1,src/main/java/najah/edu/Order.java:139
+Sweet_mgt_sys,cases/Orders.feature,14,step 16,weak,102,4,src/main/java/najah/edu/Order.java:132 src/main/java/najah/edu/Order.java:136 src/main/java/najah/edu/Order.java:552 src/main/java/najah/edu/Registration.java:27
+Sweet_mgt_sys,cases/Orders.feature,14,group 15 16,weak,102,5,src/main/java/najah/edu/Order.java:132 src/main/java/najah/edu/Order.java:136 src/main/java/najah/edu/Order.java:139 src/main/java/najah/edu/Order.java:552 src/main/java/najah/edu/Registration.java:27
+Sweet_mgt_sys,cases/Orders.feature,19,step 20,weak,86,1,src/main/java/najah/edu/Admin.java:76
+Sweet_mgt_sys,cases/Orders.feature,19,step 21,weak,86,2,src/main/java/najah/edu/Order.java:194 src/main/java/najah/edu/Order.java:195
+Sweet_mgt_sys,cases/Orders.feature,19,step 22,weak,86,2,src/main/java/najah/edu/Order.java:216 src/main/java/najah/edu/Order.java:217
+Sweet_mgt_sys,cases/Orders.feature,19,group 20 21 22,weak,86,5,src/main/java/najah/edu/Admin.java:76 src/main/java/najah/edu/Order.java:194 src/main/java/najah/edu/Order.java:195 src/main/java/najah/edu/Order.java:216 src/main/java/najah/edu/Order.java:217
+Sweet_mgt_sys,cases/Orders.feature,25,step 26,weak,84,3,src/main/java/najah/edu/Order.java:139 src/main/java/najah/edu/Order.java:143 src/main/java/najah/edu/Order.java:144
+Sweet_mgt_sys,cases/Orders.feature,25,step 27,strong,84,0,
+Sweet_mgt_sys,cases/Orders.feature,25,group 26 27,weak,84,3,src/main/java/najah/edu/Order.java:139 src/main/java/najah/edu/Order.java:143 src/main/java/najah/edu/Order.java:144
+Sweet_mgt_sys,cases/Product.feature,13,step 14,strong,92,0,
+Sweet_mgt_sys,cases/Product.feature,13,step 15,weak,92,1,src/main/java/najah/edu/Product.java:56
+Sweet_mgt_sys,cases/Product.feature,13,step 16,weak,92,1,src/main/java/najah/edu/Product.java:64
+Sweet_mgt_sys,cases/Product.feature,13,step 17,weak,92,1,src/main/java/najah/edu/Product.java:72
+Sweet_mgt_sys,cases/Product.feature,13,step 18,weak,92,1,src/main/java/najah/edu/Product.java:88
+Sweet_mgt_sys,cases/Product.feature,13,group 14 15 16 17 18,weak,92,4,src/main/java/najah/edu/Product.java:56 src/main/java/najah/edu/Product.java:64 src/main/java/najah/edu/Product.java:72 src/main/java/najah/edu/Product.java:88
+Sweet_mgt_sys,cases/Product.feature,23,step 24,strong,102,0,
+Sweet_mgt_sys,cases/Product.feature,27,step 28,weak,74,1,src/main/java/najah/edu/Product.java:48
+Sweet_mgt_sys,cases/Product.feature,36,step 37,weak,65,1,src/main/java/najah/edu/Product.java:48
+Sweet_mgt_sys,cases/ProductSearch.feature,3,step 4,weak,64,4,src/main/java/najah/edu/Product.java:149 src/main/java/najah/edu/Product.java:150 src/main/java/najah/edu/Product.java:155 src/main/java/najah/edu/Product.java:156
+Sweet_mgt_sys,cases/ProductSearch.feature,11,step 12,strong,63,0,
+Sweet_mgt_sys,cases/ProductSearch.feature,15,step 16,weak,64,4,src/main/java/najah/edu/Product.java:160 src/main/java/najah/edu/Product.java:161 src/main/java/najah/edu/Product.java:166 src/main/java/najah/edu/Product.java:167
+Sweet_mgt_sys,cases/ProductSearch.feature,19,step 20,strong,63,0,
+Sweet_mgt_sys,cases/ProductSearch.feature,23,step 24,weak,64,4,src/main/java/najah/edu/Product.java:171 src/main/java/najah/edu/Product.java:172 src/main/java/najah/edu/Product.java:177 src/main/java/najah/edu/Product.java:178
+Sweet_mgt_sys,cases/ProductSearch.feature,27,step 28,strong,63,0,
+Sweet_mgt_sys,cases/ProductSearch.feature,31,step 32,weak,64,4,src/main/java/najah/edu/Product.java:182 src/main/java/najah/edu/Product.java:183 src/main/java/najah/edu/Product.java:188 src/main/java/najah/edu/Product.java:189
+Sweet_mgt_sys,cases/ProductSearch.feature,35,step 36,strong,63,0,
+Sweet_mgt_sys,cases/Roles.feature,3,step 4,weak,122,1,src/main/java/najah/edu/Admin.java:76
+Sweet_mgt_sys,cases/Roles.feature,7,step 8,weak,63,1,src/main/java/najah/edu/Admin.java:76
+Sweet_mgt_sys,cases/Roles.feature,11,step 12,weak,63,1,src/main/java/najah/edu/Admin.java:76
+Sweet_mgt_sys,cases/Roles.feature,15,step 16,weak,63,1,src/main/java/najah/edu/Admin.java:76
+Sweet_mgt_sys,cases/Roles.feature,19,step 20,weak,63,1,src/main/java/najah/edu/Admin.java:76
+Sweet_mgt_sys,cases/Roles.feature,23,step 24,weak,63,1,src/main/java/najah/edu/BeneficiaryUser.java:152
+Sweet_mgt_sys,cases/Roles.feature,27,step 28,weak,61,1,src/main/java/najah/edu/BeneficiaryUser.java:152
+Sweet_mgt_sys,cases/Roles.feature,31,step 32,weak,63,1,src/main/java/najah/edu/BeneficiaryUser.java:152
+Sweet_mgt_sys,cases/Roles.feature,37,step 38,weak,62,1,src/main/java/najah/edu/BeneficiaryUser.java:152
+Sweet_mgt_sys,cases/Roles.feature,43,step 44,weak,100,6,src/main/java/najah/edu/Owner.java:89 src/main/java/najah/edu/Owner.java:92 src/main/java/najah/edu/Owner.java:93 src/main/java/najah/edu/Owner.java:98 src/main/java/najah/edu/Owner.java:99 src/main/java/najah/edu/Owner.java:101
+Sweet_mgt_sys,cases/Roles.feature,47,step 48,weak,89,6,src/main/java/najah/edu/Owner.java:89 src/main/java/najah/edu/Owner.java:92 src/main/java/najah/edu/Owner.java:93 src/main/java/najah/edu/Owner.java:98 src/main/java/najah/edu/Owner.java:99 src/main/java/najah/edu/Owner.java:101
+Sweet_mgt_sys,cases/Rsgistration.feature,2,step 3,weak,86,2,src/main/java/najah/edu/Registration.java:127 src/main/java/najah/edu/Registration.java:128
+Sweet_mgt_sys,cases/Rsgistration.feature,2,step 4,weak,86,2,src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140
+Sweet_mgt_sys,cases/Rsgistration.feature,2,step 7,weak,86,2,src/main/java/najah/edu/Registration.java:163 src/main/java/najah/edu/Registration.java:164
+Sweet_mgt_sys,cases/Rsgistration.feature,2,group 3 4 7,weak,86,6,src/main/java/najah/edu/Registration.java:127 src/main/java/najah/edu/Registration.java:128 src/main/java/najah/edu/Registration.java:139 src/main/java/najah/edu/Registration.java:140 src/main/java/najah/edu/Registration.java:163 src/main/java/najah/edu/Registration.java:164
+Sweet_mgt_sys,cases/Rsgistration.feature,10,step 12,weak,79,2,src/main/java/najah/edu/Registration.java:155 src/main/java/najah/edu/Registration.java:156

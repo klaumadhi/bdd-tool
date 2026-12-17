@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+endless-python-sdk,features/account_address.feature,58,endless_sdk/account_address.py:179,yes,addr = address[2:],pass,no,step 59,,no
+endless-python-sdk,features/account_address.feature,58,endless_sdk/account_address.py:182,yes,if len(addr) < 1:,if False:,yes,step 59,no (the line does not run),yes
+endless-python-sdk,features/account_address.feature,58,endless_sdk/account_address.py:178,yes,"if address[0:2] == ""0x"":",if False:,no,step 59,,no
+endless-python-sdk,features/account_address.feature,58,endless_sdk/asymmetric_crypto_wrapper.py:100,no,MIN_KEYS = 2,pass,no,step 59,,no
+endless-python-sdk,features/account_address.feature,58,endless_sdk/bcs.py:455,no,"if __name__ == ""__main__"":",if False:,no,step 59,,no
+endless-python-sdk,features/account_address.feature,58,endless_sdk/asymmetric_crypto_wrapper.py:97,no,keys: List[PublicKey],pass,no,step 59,,no
+endless-python-sdk,features/bcs_deserialization.feature,176,endless_sdk/bcs.py:73,yes,return self._read(length),pass,yes,step 177,no (the line does not run),yes
+endless-python-sdk,features/bcs_deserialization.feature,176,endless_sdk/bcs.py:139,yes,value = self._input.read(length),pass,no,step 177,,no
+endless-python-sdk,features/bcs_deserialization.feature,176,endless_sdk/bcs.py:55,yes,self._input = io.BytesIO(data),pass,no,step 177,,no
+endless-python-sdk,features/bcs_deserialization.feature,176,endless_sdk/account_address.py:17,no,"MultiEd25519: bytes = b""\x01""",pass,no,step 177,,no
+endless-python-sdk,features/bcs_deserialization.feature,176,endless_sdk/bcs.py:51,no,_length: int,pass,no,step 177,,no
+endless-python-sdk,features/bcs_deserialization.feature,176,endless_sdk/bcs.py:153,no,_output: io.BytesIO,pass,no,step 177,,no

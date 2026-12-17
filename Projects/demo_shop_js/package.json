@@ -1,0 +1,12 @@
+{
+  "name": "demo-shop-js",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The demo shop of bdd-tool.py, written for Cucumber.js. Same feature files, same right answers as Projects/demo_shop (Behave).",
+  "scripts": {
+    "test": "node node_modules/@cucumber/cucumber/bin/cucumber.js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "12.6.0"
+  }
+}

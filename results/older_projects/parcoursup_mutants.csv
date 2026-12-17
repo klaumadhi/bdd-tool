@@ -1,0 +1,43 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+parcoursup,tests/example.feature,3,parcoursup/propositions/AlgoPropositions.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 4,,no
+parcoursup,tests/example.feature,3,parcoursup/propositions/Etablissement.py:152,no,capaciteMaxInternat = 30,pass,no,step 4,,no
+parcoursup,tests/example.feature,3,parcoursup/propositions/__init__.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 4,,no
+parcoursup,tests/example.feature,3,parcoursup/propositions/VoeuUID.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 4,,no
+parcoursup,tests/example.feature,3,parcoursup/propositions/GroupeInternat.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 4,,no
+parcoursup,tests/example.feature,3,parcoursup/propositions/GroupeAffectationUID.py:10,no,"__version__ = ""0.2.1""",pass,no,step 4,,no
+parcoursup,tests/ordreappel-4-1.feature,28,parcoursup/ordreappel/GroupeClassement.py:96,no,ordreAppel = OrdreAppel(),pass,yes,step 30,yes,no
+parcoursup,tests/ordreappel-4-1.feature,28,parcoursup/ordreappel/GroupeClassement.py:74,no,"log(f""  Avant tri : {self.voeuxClasses}..."")",pass,no,step 30,,no
+parcoursup,tests/ordreappel-4-1.feature,28,parcoursup/__init__.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 30,,no
+parcoursup,tests/ordreappel-4-1.feature,28,parcoursup/propositions/VoeuUID.py:10,no,"__version__ = ""0.2.1""",pass,no,step 30,,no
+parcoursup,tests/ordreappel-4-1.feature,28,parcoursup/ordreappel/GroupeClassement.py:37,no,"assert 0 <= tauxMinBoursiersPourcents <= 100, f""Erreur : {self.__class__.__name__} le paramètre tauxMinBoursiersPourcents doit être 0<=...<=100 , et pas {tauxMinBoursiersPourcents}...""  # DEBUG",pass,no,step 30,,no
+parcoursup,tests/ordreappel-4-1.feature,28,parcoursup/propositions/AlgoPropositions.py:27,no,DEBUG = False,pass,no,step 30,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:30,no,"assert C_GP_COD >= 0, f""Erreur : {self.__class__.__name__} le paramètre C_GP_COD doit être > 0, et pas {C_GP_COD}...""  # DEBUG",pass,no,step 37,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:30,no,"assert C_GP_COD >= 0, f""Erreur : {self.__class__.__name__} le paramètre C_GP_COD doit être > 0, et pas {C_GP_COD}...""  # DEBUG",pass,no,step 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:30,no,"assert C_GP_COD >= 0, f""Erreur : {self.__class__.__name__} le paramètre C_GP_COD doit être > 0, et pas {C_GP_COD}...""  # DEBUG",pass,no,group 37 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:161,no,"log(f""  On ajoute le meilleur {meilleur} à l'ordre d'appel, c'est le-la {nbAppeles}ème à être appelé-e."")",pass,no,step 37,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:161,no,"log(f""  On ajoute le meilleur {meilleur} à l'ordre d'appel, c'est le-la {nbAppeles}ème à être appelé-e."")",pass,no,step 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:161,no,"log(f""  On ajoute le meilleur {meilleur} à l'ordre d'appel, c'est le-la {nbAppeles}ème à être appelé-e."")",pass,no,group 37 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:130,no,meilleur = None,pass,no,step 37,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:130,no,meilleur = None,pass,no,step 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:130,no,meilleur = None,pass,no,group 37 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/propositions/__init__.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 37,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/propositions/__init__.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/propositions/__init__.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,group 37 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/propositions/VoeuUID.py:10,no,"__version__ = ""0.2.1""",pass,no,step 37,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/propositions/VoeuUID.py:10,no,"__version__ = ""0.2.1""",pass,no,step 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/propositions/VoeuUID.py:10,no,"__version__ = ""0.2.1""",pass,no,group 37 38,,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:159,no,ordreAppel.append(meilleur),pass,yes,step 37,yes,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:159,no,ordreAppel.append(meilleur),pass,yes,step 38,yes,no
+parcoursup,tests/ordreappel-4-2.feature,35,parcoursup/ordreappel/GroupeClassement.py:159,no,ordreAppel.append(meilleur),pass,yes,group 37 38,yes,no
+parcoursup,tests/ordreappel-4-2.feature,128,parcoursup/ordreappel/GroupeClassement.py:80,no,filesAttente[voeu.typeCandidat].append(voeu),pass,yes,step 131,yes,no
+parcoursup,tests/ordreappel-4-2.feature,128,parcoursup/ordreappel/__init__.py:13,no,if __name__ == '__main__':,if False:,no,step 131,,no
+parcoursup,tests/ordreappel-4-2.feature,128,parcoursup/ordreappel/GroupeClassement.py:168,no,"log(f""    En plus, c'est le-la {nbResidentsAppeles}ème résident-e à être appelé-e."")",pass,no,step 131,,no
+parcoursup,tests/ordreappel-4-2.feature,128,parcoursup/ordreappel/AlgoOrdreAppel.py:34,no,"assert groupesClassements, f""Erreur : {self.__class__.__name__} le paramètre groupesClassements doit être non vide, et pas {groupesClassements}...""  # DEBUG",pass,no,step 131,,no
+parcoursup,tests/ordreappel-4-2.feature,128,parcoursup/ordreappel/VoeuClasse.py:49,no,self.rang = rang  #: rang,pass,yes,step 131,yes,no
+parcoursup,tests/ordreappel-4-2.feature,128,parcoursup/propositions/GroupeAffectationUID.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 131,,no
+parcoursup,tests/ordreappel-4-2.feature,220,parcoursup/propositions/Etablissement.py:10,no,"__version__ = ""0.2.1""",pass,no,step 222,,no
+parcoursup,tests/ordreappel-4-2.feature,220,parcoursup/ordreappel/GroupeClassement.py:69,no,nbBoursiersTotal = 0,pass,yes,step 222,yes,no
+parcoursup,tests/ordreappel-4-2.feature,220,parcoursup/ordreappel/GroupeClassement.py:52,no,if verbeux:,if False:,no,step 222,,no
+parcoursup,tests/ordreappel-4-2.feature,220,parcoursup/ordreappel/AlgoOrdreAppel.py:39,no,self.groupesClassements = groupesClassements,pass,yes,step 222,yes,no
+parcoursup,tests/ordreappel-4-2.feature,220,parcoursup/propositions/__init__.py:9,no,"__author__ = ""Lilian Besson, Bastien Trotobas et al""",pass,no,step 222,,no
+parcoursup,tests/ordreappel-4-2.feature,220,parcoursup/propositions/VoeuUID.py:15,no,voeuxCrees = set(),pass,no,step 222,,no

@@ -1,0 +1,199 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:106,no,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,yes,step 16,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:106,no,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,yes,step 18,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,yes,group 10 11 12 13 14 15 16 18,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:133,no,isAdvantage = false;,;,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:133,no,isAdvantage = false;,;,no,step 18,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:133,yes,isAdvantage = false;,;,no,group 10 11 12 13 14 15 16 18,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:96,no,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:96,no,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 18,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,group 10 11 12 13 14 15 16 18,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,no,step 18,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,no,group 10 11 12 13 14 15 16 18,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Player.java:22,no,if(isEndgame){,if (false) {,yes,step 16,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Player.java:22,no,if(isEndgame){,if (false) {,yes,step 18,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Player.java:22,no,if(isEndgame){,if (false) {,yes,group 10 11 12 13 14 15 16 18,no,yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 18,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,8,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,group 10 11 12 13 14 15 16 18,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Game.java:106,no,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 26,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,group 23 24 25 26,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Game.java:87,no,isDeuce = false;,;,yes,step 26,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,yes,group 23 24 25 26,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Game.java:97,no,isAdvantage = true;,;,no,step 26,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,no,group 23 24 25 26,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 26,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,group 23 24 25 26,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 26,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,group 23 24 25 26,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,yes,step 26,no,yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,21,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,yes,group 23 24 25 26,no,yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:87,no,isDeuce = false;,;,no,step 31,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,group 31 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Player.java:45,yes,this.scoreIndex++;,;,no,step 31,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Player.java:45,no,this.scoreIndex++;,;,no,step 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Player.java:45,yes,this.scoreIndex++;,;,no,group 31 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:106,no,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 31,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,group 31 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:16,no,this.playerTwo = playerTwo;,this.playerTwo = null;,yes,step 31,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:16,no,this.playerTwo = playerTwo;,this.playerTwo = null;,yes,step 32,no,yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:16,no,this.playerTwo = playerTwo;,this.playerTwo = null;,yes,group 31 32,no,yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:28,no,return isEndgame;,return false;,no,step 31,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:28,no,return isEndgame;,return false;,no,step 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:28,no,return isEndgame;,return false;,no,group 31 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 31,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,29,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,group 31 32,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,35,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,no,step 37,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,35,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 37,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,35,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 37,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,35,src/main/java/hellocucumber/Game.java:16,no,this.playerTwo = playerTwo;,this.playerTwo = null;,yes,step 37,no,yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,35,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 37,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,35,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 37,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:132,no,playerTwo.setScoreIndex(3);,;,yes,step 42,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:132,no,playerTwo.setScoreIndex(3);,;,yes,step 44,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:132,yes,playerTwo.setScoreIndex(3);,;,yes,group 42 45 46 47 48,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:97,no,isAdvantage = true;,;,yes,step 42,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:97,no,isAdvantage = true;,;,yes,step 44,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,yes,group 42 45 46 47 48,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:133,no,isAdvantage = false;,;,no,step 42,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:133,no,isAdvantage = false;,;,no,step 44,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:133,yes,isAdvantage = false;,;,no,group 42 45 46 47 48,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 42,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 44,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,group 42 45 46 47 48,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,no,step 42,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,no,step 44,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,no,group 42 45 46 47 48,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:15,no,this.playerOne = playerOne;,this.playerOne = null;,yes,step 42,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:15,no,this.playerOne = playerOne;,this.playerOne = null;,yes,step 44,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,40,src/main/java/hellocucumber/Game.java:15,no,this.playerOne = playerOne;,this.playerOne = null;,yes,group 42 45 46 47 48,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,66,src/main/java/hellocucumber/Game.java:124,yes,return 5; // Representing win as 5,;,yes,step 69,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,66,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 69,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,66,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 69,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,66,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,yes,step 69,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,66,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 69,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,66,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 69,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:96,no,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 75,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,group 75 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:87,no,isDeuce = false;,;,no,step 75,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,group 75 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Player.java:45,yes,this.scoreIndex++;,;,no,step 75,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Player.java:45,no,this.scoreIndex++;,;,no,step 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Player.java:45,yes,this.scoreIndex++;,;,no,group 75 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:12,no,private boolean isEndgame = false;,private boolean isEndgame;,no,step 75,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:12,no,private boolean isEndgame = false;,private boolean isEndgame;,no,step 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:12,no,private boolean isEndgame = false;,private boolean isEndgame;,no,group 75 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:28,no,return isEndgame;,return false;,no,step 75,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:28,no,return isEndgame;,return false;,no,step 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Game.java:28,no,return isEndgame;,return false;,no,group 75 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 75,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/deuce_advantage.feature,73,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,group 75 76,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,2,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 4,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,2,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 4,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,2,src/main/java/hellocucumber/Game.java:114,yes,return 0;,;,no,step 4,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,2,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 4,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,2,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 4,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,2,src/main/java/hellocucumber/Player.java:22,no,if(isEndgame){,if (false) {,no,step 4,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,7,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,7,src/main/java/hellocucumber/Game.java:114,yes,return 0;,;,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,7,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,7,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,7,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,7,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,13,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,13,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,13,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,13,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,13,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 16,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,13,src/main/java/hellocucumber/Game.java:15,no,this.playerOne = playerOne;,this.playerOne = null;,yes,step 16,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,19,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,no,step 21,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,19,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 21,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,19,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 21,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,19,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,yes,step 21,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,19,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,yes,step 21,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,19,src/main/java/hellocucumber/Game.java:114,no,return 0;,;,no,step 21,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,24,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 27,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,24,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 27,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,24,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,no,step 27,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,24,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 27,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,24,src/main/java/hellocucumber/Player.java:45,no,this.scoreIndex++;,;,yes,step 27,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/game_scoring.feature,24,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 27,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,3,src/main/java/hellocucumber/Player.java:22,yes,if(isEndgame){,if (false) {,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,3,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,3,src/main/java/hellocucumber/Game.java:120,yes,return 3;,;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,3,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,3,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,3,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,8,src/main/java/hellocucumber/Game.java:85,yes,isEndgame = true;,;,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,8,src/main/java/hellocucumber/Game.java:122,yes,return 4; // Representing advantage as 4,;,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,8,src/main/java/hellocucumber/Game.java:84,yes,isDeuce = true;,;,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,8,src/main/java/hellocucumber/Game.java:106,no,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,8,src/main/java/hellocucumber/Player.java:22,no,if(isEndgame){,if (false) {,no,step 10,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/advantage.feature,8,src/main/java/hellocucumber/Game.java:16,no,this.playerTwo = playerTwo;,this.playerTwo = null;,yes,step 10,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Player.java:22,yes,if(isEndgame){,if (false) {,no,step 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Player.java:22,yes,if(isEndgame){,if (false) {,no,group 10 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,group 10 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,no,step 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,no,group 10 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,group 10 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,no,step 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,no,group 10 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Game.java:20,no,return isDeuce;,return false;,no,step 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,8,src/main/java/hellocucumber/Game.java:20,no,return isDeuce;,return false;,no,group 10 11,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,15,src/main/java/hellocucumber/Game.java:122,yes,return 4; // Representing advantage as 4,;,no,step 17,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,15,src/main/java/hellocucumber/Game.java:118,no,return 2;,;,no,step 17,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,15,src/main/java/hellocucumber/Game.java:20,no,return isDeuce;,return false;,yes,step 17,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,15,src/main/java/hellocucumber/Game.java:96,no,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 17,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,15,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 17,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/deuce.feature,15,src/main/java/hellocucumber/Game.java:84,no,isDeuce = true;,;,yes,step 17,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,3,src/main/java/hellocucumber/Game.java:114,yes,return 0;,;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,3,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,3,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,3,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,3,src/main/java/hellocucumber/Game.java:12,no,private boolean isEndgame = false;,private boolean isEndgame;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,3,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 5,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,8,src/main/java/hellocucumber/Game.java:122,yes,return 4; // Representing advantage as 4,;,no,step 12,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,8,src/main/java/hellocucumber/Game.java:124,yes,return 5; // Representing win as 5,;,yes,step 12,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,8,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,no,step 12,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,8,src/main/java/hellocucumber/Game.java:84,no,isDeuce = true;,;,no,step 12,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,8,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 12,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/scoring.feature,8,src/main/java/hellocucumber/Game.java:114,no,return 0;,;,no,step 12,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,3,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 6,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,3,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 6,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,3,src/main/java/hellocucumber/Game.java:97,yes,isAdvantage = true;,;,no,step 6,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,3,src/main/java/hellocucumber/Game.java:70,no,if (scoreOne >= 4 && scoreOne >= scoreTwo + 2) {,if (false) {,yes,step 6,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,3,src/main/java/hellocucumber/Player.java:22,no,if(isEndgame){,if (false) {,no,step 6,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,3,src/main/java/hellocucumber/Game.java:10,no,private boolean isDeuce = false;,private boolean isDeuce;,no,step 6,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,15,src/main/java/hellocucumber/Game.java:96,yes,if (scoreOne >= 4 && scoreOne >= scoreTwo + 1) {,if (false) {,no,step 17,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,15,src/main/java/hellocucumber/Game.java:87,yes,isDeuce = false;,;,no,step 17,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,15,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,no,step 17,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,15,src/main/java/hellocucumber/Game.java:71,no,return playerOne.getName();,;,yes,step 17,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,15,src/main/java/hellocucumber/Player.java:9,no,this.name = name;,this.name = null;,yes,step 17,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,15,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,yes,step 17,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:106,no,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,yes,step 28,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:106,no,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,yes,step 30,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:106,yes,if (scoreOne == scoreTwo && isAdvantage) {,if (false) {,yes,group 22 23 24 25 26 27 28 30,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:124,no,return 5; // Representing win as 5,;,yes,step 28,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:124,yes,return 5; // Representing win as 5,;,yes,step 30,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:124,yes,return 5; // Representing win as 5,;,yes,group 22 23 24 25 26 27 28 30,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:107,no,resetPoints();,;,yes,step 28,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:107,no,resetPoints();,;,yes,step 30,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:107,yes,resetPoints();,;,yes,group 22 23 24 25 26 27 28 30,no (the line does not run),yes
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 28,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,step 30,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Game.java:11,no,private boolean isAdvantage = false;,private boolean isAdvantage;,no,group 22 23 24 25 26 27 28 30,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 28,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,step 30,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Player.java:10,no,this.scoreIndex = 0;,;,no,group 22 23 24 25 26 27 28 30,,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,yes,step 28,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,yes,step 30,yes,no
+tennis-cucumber,src/test/resources/hellocucumber/features/outlines/winning.feature,20,src/main/java/hellocucumber/Player.java:49,no,this.scoreIndex = scoreIndex;,;,yes,group 22 23 24 25 26 27 28 30,yes,no

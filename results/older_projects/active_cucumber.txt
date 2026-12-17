@@ -1,0 +1,285 @@
+Project:   C:\gh\cand_4_Dec\active_cucumber
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/active_cucumber/attributes_for.feature:3  data attributes
+  line   4  not redundant  When running "ActiveCucumber.attributes_for(Episode, table)" with this table:
+            without it, line 6 fails: expected nil to match {name: "Encounter at Farpoint"} (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 32.0 s baseline, 1 runs 7.3 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/attributes_for.feature:16  associated objects are built
+  line  17  not redundant  When running "ActiveCucumber.attributes_for(Episode, table)" with this table:
+            without it, line 20 fails: expected nil to match {show: nil, name: "Encounter at Farpoint"} (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 29.0 s baseline, 1 runs 7.0 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_many.feature:3  creating string columns
+  line   4  not redundant  When running "ActiveCucumber.create_many(Episode, table)" with this table:
+            without it, line 8 crashes: undefined method 'headers' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 25.9 s baseline, 1 runs 7.1 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_many.feature:11  creating integer columns
+  line  12  not redundant  When running "ActiveCucumber.create_many(Episode, table)" with this table:
+            without it, line 16 crashes: undefined method 'headers' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 26.1 s baseline, 1 runs 7.1 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_many.feature:19  creating associated objects
+  line  20  not redundant  When running "ActiveCucumber.create_many(Episode, table)" with this table:
+            without it, line 24 crashes: undefined method 'headers' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 25.7 s baseline, 1 runs 6.8 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_many.feature:28  creating associated objects with a nil value
+  line  29  not redundant  When running "ActiveCucumber.create_many(Show, table)" with this table:
+            without it, line 33 crashes: undefined method 'headers' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.3 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_many.feature:37  creating associated objects that depend on other associated objects
+  line  38  not redundant  When running "ActiveCucumber.create_many(Episode, table)" with this table:
+            without it, line 42 crashes: Tables were not identical:  [check crashes]
+  removable together: none
+  cost: 3 runs 24.7 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_many.feature:51  using context values
+  line  52  not redundant  When running "ActiveCucumber.create_many(Subscription, table, context: { current_user: 'Q' })" with this table:
+            without it, line 55 crashes: Tables were not identical:  [check crashes]
+  removable together: none
+  cost: 3 runs 24.9 s baseline, 1 runs 6.9 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_many.feature:60  complex example
+  line  61  not redundant  When running "ActiveCucumber.create_many(Episode, table)" with this table:
+            without it, line 65 crashes: undefined method 'headers' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 24.6 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_one.feature:3  creating string columns
+  line   4  not redundant  When running "ActiveCucumber.create_one(Episode, table)" with this table:
+            without it, line 6 fails: expected 1 instance, got 0 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.1 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_one.feature:9  creating integer columns
+  line  10  not redundant  When running "ActiveCucumber.create_one(Episode, table)" with this table:
+            without it, line 12 fails: expected 1 instance, got 0 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.7 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_one.feature:15  creating associated objects
+  line  16  not redundant  When running "ActiveCucumber.create_one(Episode, table)" with this table:
+            without it, line 19 fails: expected 1 instance, got 0 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.4 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_one.feature:23  using context values
+  line  24  not redundant  When running "ActiveCucumber.create_one(Subscription, table, context: { current_user: 'Q' })" with this table:
+            without it, line 27 crashes: Tables were not identical:  [check crashes]
+  removable together: none
+  cost: 3 runs 24.4 s baseline, 1 runs 6.8 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/create_one.feature:32  complex example
+  line  33  not redundant  When running "ActiveCucumber.create_one(Episode, table)" with this table:
+            without it, line 37 fails: expected 1 instance, got 0 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 1 runs 6.8 s alone, 0 runs 0.0 s groups
+
+features/active_cucumber/diff_all/arrays_of_objects.feature:10  comparing all instances of an ActiveRecord class
+  line   4  not redundant  Given the episodes:
+            without it, line 15 fails: expected false  [check fails]
+  line  11  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 15 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 24.4 s baseline, 2 runs 15.1 s alone, 1 runs 6.6 s groups
+
+features/active_cucumber/diff_all/arrays_of_objects.feature:18  comparing an array of ActiveRecord instances
+  line   4  not redundant  Given the episodes:
+            without it, line 23 fails: expected false  [check fails]
+  line  19  not redundant  When running "ActiveCucumber.diff_all!([Episode.first, Episode.last], table)" with this table:
+            without it, line 23 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 24.0 s baseline, 2 runs 14.7 s alone, 1 runs 6.6 s groups
+
+features/active_cucumber/diff_all/context_values.feature:3  using contextual data
+  line   4  not redundant  Given the subscriptions:
+            without it, line 10 fails: expected false  [check fails]
+  line   7  not redundant  When running "ActiveCucumber.diff_all!(Subscription, table, context: { current_user: 'Q' })" with this table:
+            without it, line 10 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 25.0 s baseline, 2 runs 14.8 s alone, 1 runs 6.7 s groups
+
+features/active_cucumber/diff_all/converting_data.feature:10  verifying a record without a Cucumberator
+  line   4  redundant      Given the episodes:
+            coverage: weak, 4 product lines run only because of it: lib/active_cucumber/creator.rb:28, 29, 33, 34
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line  11  not redundant  Given the genres:
+            without it, line 17 fails: expected false  [check fails]
+  line  14  not redundant  When running "ActiveCucumber.diff_all!(Genre, table)" with this table:
+            without it, line 17 fails: expected false  [check fails]
+  removable together: line 4
+  cost: 3 runs 24.1 s baseline, 3 runs 23.0 s alone, 4 runs 28.3 s groups, 2 runs 16.1 s coverage, 8 runs 60.0 s mutation
+
+features/active_cucumber/diff_all/converting_data.feature:20  verifying fields not defined in the Cucumberator
+  line   4  not redundant  Given the episodes:
+            without it, line 25 fails: expected false  [check fails]
+  line  21  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 25 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 25.0 s baseline, 2 runs 14.8 s alone, 1 runs 6.7 s groups
+
+features/active_cucumber/diff_all/converting_data.feature:28  verifying numeric fields
+  line   4  not redundant  Given the episodes:
+            without it, line 33 fails: expected false  [check fails]
+  line  29  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 33 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 24.4 s baseline, 2 runs 15.1 s alone, 1 runs 6.7 s groups
+
+features/active_cucumber/diff_all/converting_data.feature:36  verifying associated fields through a Cucumberator
+  line   4  not redundant  Given the episodes:
+            without it, line 41 fails: expected false  [check fails]
+  line  37  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 41 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 24.5 s baseline, 2 runs 15.6 s alone, 1 runs 6.7 s groups
+
+features/active_cucumber/diff_all/filtering_columns.feature:10  verifying all columns
+  line   4  not redundant  Given the episodes:
+            without it, line 15 fails: expected false  [check fails]
+  line  11  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 15 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 24.7 s baseline, 2 runs 14.8 s alone, 1 runs 6.7 s groups
+
+features/active_cucumber/diff_all/filtering_columns.feature:18  verifying a subset of columns
+  line   4  not redundant  Given the episodes:
+            without it, line 23 fails: expected false  [check fails]
+  line  19  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 23 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 24.6 s baseline, 2 runs 15.2 s alone, 1 runs 6.8 s groups
+
+features/active_cucumber/diff_all/filtering_rows.feature:11  comparing against the whole table by providing an ActiveRecord class
+  line   4  not redundant  Given the episodes:
+            without it, line 17 fails: expected false  [check fails]
+  line  12  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 17 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 24.9 s baseline, 2 runs 14.7 s alone, 1 runs 6.8 s groups
+
+features/active_cucumber/diff_all/filtering_rows.feature:20  comparing against a subset of a table by providing an AREL query
+  line   4  not redundant  Given the episodes:
+            without it, line 24 fails: expected false  [check fails]
+  line  21  not redundant  When running "ActiveCucumber.diff_all!(Show.first.episodes, table)" with this table:
+            without it, line 24 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 2 runs 14.8 s alone, 1 runs 6.7 s groups
+
+features/active_cucumber/diff_all/mismatching_data.feature:10  complete table match
+  line   4  not redundant  Given the episodes:
+            without it, line 15 fails: expected false  [check fails]
+  line  11  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 15 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 25.0 s baseline, 2 runs 14.8 s alone, 1 runs 6.7 s groups
+
+features/active_cucumber/diff_all/mismatching_data.feature:18  missing a record
+  line   4  redundant      Given the episodes:
+            coverage: weak, 56 product lines run only because of it: lib/active_cucumber.rb:36, 37, 38, 39, 93, 106, lib/active_cucumber/active_record_builder.rb:7, 8, 17, 22 and 46 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  19  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 22 fails: expected true  [check fails]
+  removable together: line 4
+  cost: 3 runs 24.3 s baseline, 2 runs 15.0 s alone, 1 runs 6.6 s groups, 2 runs 15.8 s coverage, 8 runs 60.8 s mutation
+
+features/active_cucumber/diff_all/mismatching_data.feature:26  an extra record
+  line   4  redundant      Given the episodes:
+            coverage: weak, 56 product lines run only because of it: lib/active_cucumber.rb:36, 37, 38, 39, 93, 106, lib/active_cucumber/active_record_builder.rb:7, 8, 17, 22 and 46 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  27  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 32 fails: expected true  [check fails]
+  removable together: line 4
+  cost: 3 runs 26.3 s baseline, 2 runs 15.5 s alone, 1 runs 6.9 s groups, 2 runs 16.4 s coverage, 7 runs 57.4 s mutation
+
+features/active_cucumber/diff_all/mismatching_data.feature:36  mismatching data in a table cell
+  line   4  redundant      Given the episodes:
+            coverage: weak, 56 product lines run only because of it: lib/active_cucumber.rb:36, 37, 38, 39, 93, 106, lib/active_cucumber/active_record_builder.rb:7, 8, 17, 22 and 46 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  37  not redundant  When running "ActiveCucumber.diff_all!(Episode, table)" with this table:
+            without it, line 41 fails: expected true  [check fails]
+  removable together: line 4
+  cost: 3 runs 25.5 s baseline, 2 runs 15.5 s alone, 1 runs 6.9 s groups, 2 runs 16.6 s coverage, 8 runs 65.5 s mutation
+
+features/active_cucumber/diff_one.feature:10  verifying string fields
+  line   4  not redundant  Given the episode:
+            without it, line 13 fails: expected false  [check fails]
+  line  11  not redundant  When running "ActiveCucumber.diff_one!(@created_episode, table)" with this table:
+            without it, line 13 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 26.1 s baseline, 2 runs 15.5 s alone, 1 runs 7.0 s groups
+
+features/active_cucumber/diff_one.feature:16  verifying non-string fields
+  line   4  not redundant  Given the episode:
+            without it, line 19 fails: expected false  [check fails]
+  line  17  not redundant  When running "ActiveCucumber.diff_one!(@created_episode, table)" with this table:
+            without it, line 19 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 25.8 s baseline, 2 runs 15.8 s alone, 1 runs 6.9 s groups
+
+features/active_cucumber/diff_one.feature:22  verifying associated fields
+  line   4  not redundant  Given the episode:
+            without it, line 26 fails: expected false  [check fails]
+  line  23  not redundant  When running "ActiveCucumber.diff_one!(@created_episode, table)" with this table:
+            without it, line 26 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 26.0 s baseline, 2 runs 15.4 s alone, 1 runs 6.9 s groups
+
+features/active_cucumber/diff_one.feature:29  complete table match
+  line   4  not redundant  Given the episode:
+            without it, line 34 fails: expected false  [check fails]
+  line  30  not redundant  When running "ActiveCucumber.diff_one!(@created_episode, table)" with this table:
+            without it, line 34 fails: expected false  [check fails]
+  removable together: none
+  cost: 3 runs 25.7 s baseline, 2 runs 15.8 s alone, 1 runs 6.8 s groups
+
+features/active_cucumber/diff_one.feature:37  providing a non-existing field
+  line   4  not redundant  Given the episode:
+            without it, line 42 fails: expected "Expected an ActiveRecord instance, got NilClass" to match "undefined method.*foobar" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  38  not redundant  When running "ActiveCucumber.diff_one!(@created_episode, table)" with this table:
+            without it, line 41 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 25.5 s baseline, 2 runs 15.7 s alone, 1 runs 6.9 s groups
+
+features/active_cucumber/diff_one.feature:45  mismatching data in a table cell
+  line   4  not redundant  Given the episode:
+            without it, line 50 fails: expected "Expected an ActiveRecord instance, got NilClass" to match "Tables were not identical" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  46  not redundant  When running "ActiveCucumber.diff_one!(@created_episode, table)" with this table:
+            without it, line 49 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 25.8 s baseline, 2 runs 15.5 s alone, 1 runs 6.8 s groups
+
+features/active_cucumber/diff_one.feature:53  using context values
+  line   4  redundant      Given the episode:
+            coverage: weak, 1 product line runs only because of it: lib/active_cucumber/creator.rb:73
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  54  not redundant  Given the subscription:
+            without it, line 60 fails: expected false  [check fails]
+  line  57  not redundant  When running "ActiveCucumber.diff_one!(@created_subscription, table, context: { current_user: 'Q' })" with this table:
+            without it, line 60 fails: expected false  [check fails]
+  removable together: line 4
+  cost: 3 runs 25.5 s baseline, 3 runs 24.9 s alone, 4 runs 31.1 s groups, 2 runs 18.6 s coverage, 10 runs 85.4 s mutation
+
+=== 36 scenarios, 36 analysed, 0 left out
+60 steps checked, 5 redundant alone, 55 not redundant, 5 removable together
+why the needed steps are needed: 47 check fails, 8 check crashes
+group search: 36 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 5 redundant steps: 5 weak; 0 groups: -
+mutation: 30 mutants, 18 found by the unchanged scenario; finds lost without a redundant step: 8 of 18, without the group: 0 of 0
+
+cost: 108 runs 908.1 s baseline, 60 runs 447.7 s alone, 28 runs 194.7 s groups, 10 runs 83.4 s coverage, 41 runs 329.1 s mutation
+total: 247 runs of Cucumber-Ruby in 1963.0 s

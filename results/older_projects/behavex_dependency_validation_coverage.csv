@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/dependency_validation.feature,4,step 5,strong,558,0,
+behavex,tests/features/dependency_validation.feature,4,step 6,strong,558,0,
+behavex,tests/features/dependency_validation.feature,4,step 7,strong,558,0,
+behavex,tests/features/dependency_validation.feature,4,group 5 6 7,strong,558,0,

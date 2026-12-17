@@ -1,0 +1,8 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+parcoursup,tests/example.feature,3,step 4,strong,228,0,
+parcoursup,tests/ordreappel-4-1.feature,28,step 30,strong,320,0,
+parcoursup,tests/ordreappel-4-2.feature,35,step 37,strong,327,0,
+parcoursup,tests/ordreappel-4-2.feature,35,step 38,strong,327,0,
+parcoursup,tests/ordreappel-4-2.feature,35,group 37 38,strong,327,0,
+parcoursup,tests/ordreappel-4-2.feature,128,step 131,strong,327,0,
+parcoursup,tests/ordreappel-4-2.feature,220,step 222,strong,327,0,

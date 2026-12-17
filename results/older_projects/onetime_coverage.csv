@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+onetime,tests/behave_tests/features/secret_and_url_manager.feature,26,step 29,not measurable,0,0,
+onetime,tests/behave_tests/features/secret_storage.feature,13,step 16,not measurable,0,0,
+onetime,tests/behave_tests/features/secret_storage.feature,25,step 28,not measurable,0,0,
+onetime,tests/behave_tests/features/secret_storage.feature,25,group 26 27 28,not measurable,0,0,

@@ -1,0 +1,19 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/no_report.feature,4,behavex/utils.py:561,no,return all_scenarios,pass,no,step 5,,no
+behavex,tests/features/no_report.feature,4,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,step 5,yes,no
+behavex,tests/features/no_report.feature,4,behavex/global_vars.py:30,no,self._retried_scenarios = {},pass,no,step 5,,no
+behavex,tests/features/no_report.feature,4,behavex/conf_mgr.py:93,no,self.config = get_config(),pass,yes,step 5,yes,no
+behavex,tests/features/no_report.feature,4,behavex/conf_mgr.py:149,no,return config_value,pass,no,step 5,,no
+behavex,tests/features/no_report.feature,4,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,yes,step 5,yes,no
+behavex,tests/features/no_report.feature,21,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 22,,no
+behavex,tests/features/no_report.feature,21,behavex/global_vars.py:30,no,self._retried_scenarios = {},pass,yes,step 22,yes,no
+behavex,tests/features/no_report.feature,21,behavex/global_vars.py:34,no,self._execution_start_time = time.time(),pass,no,step 22,,no
+behavex,tests/features/no_report.feature,21,behavex/runner.py:86,no,include_path_match = None,pass,no,step 22,,no
+behavex,tests/features/no_report.feature,21,behavex/utils.py:40,no,"LOGGING_CFG = ConfigObj(os.path.join(global_vars.execution_path, 'conf_logging.cfg'))",pass,yes,step 22,yes,no
+behavex,tests/features/no_report.feature,21,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,yes,step 22,yes,no
+behavex,tests/features/no_report.feature,37,behavex/conf_mgr.py:156,no,"return ConfigRun().get_param(key_chain, arg)",pass,no,step 38,,no
+behavex,tests/features/no_report.feature,37,behavex/conf_mgr.py:129,no,return result,pass,no,step 38,,no
+behavex,tests/features/no_report.feature,37,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 38,,no
+behavex,tests/features/no_report.feature,37,behavex/global_vars.py:209,no,global_vars = GlobalVars(),pass,yes,step 38,yes,no
+behavex,tests/features/no_report.feature,37,behavex/execution_singleton.py:6,no,if cls not in cls._instances:,if False:,yes,step 38,yes,no
+behavex,tests/features/no_report.feature,37,behavex/outputs/report_xml.py:75,no,scenarios = flatter_scenarios(get_all_feature_scenarios(feature_)) if isobject else feature_['scenarios'],pass,no,step 38,,no

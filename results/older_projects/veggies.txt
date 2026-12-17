@@ -1,0 +1,345 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\veggies
+Framework: cucumber-js (package.json has @cucumber/cucumber)
+Runner:    C:\Program Files\nodejs\node.EXE
+Features:  tests/functional/features
+Coverage:  Node's own V8 coverage (NODE_V8_COVERAGE), node v22.14.0; only .js, .cjs and .mjs files
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/functional/features/cli/clean_snapshots.feature:4  Should echo salut
+  line   5  not redundant  When I run command echo salut
+            without it, line 6 fails: AssertionError [ERR_ASSERTION]: The command exit code doesn't match expected 0, found: undefined  [check fails]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/cli/cli.feature:4  Set working directory
+  line   5  not redundant  When I set working directory to tests/functional/features/cli
+            without it, line 8 fails: AssertionError [ERR_ASSERTION]: Expected stdout to contain "tests/functional/features/cli", but got: "/c/gh/night_15_Dec/tool/temp/run_s40rl6pv/projec  [check fails]
+  line   6  not redundant  And I run command pwd
+            without it, line 7 fails: AssertionError [ERR_ASSERTION]: The command exit code doesn't match expected 0, found: undefined  [check fails]
+  line   9  not redundant  When I set cwd to tests/unit
+            without it, line 11 fails: AssertionError [ERR_ASSERTION]: Expected stdout to contain "tests/unit", but got: "/c/gh/night_15_Dec/tool/temp/run_s40rl6pv/project/tests/functional/  [step breaks]
+  line  10  not redundant  And I run command pwd
+            without it, line 11 fails: AssertionError [ERR_ASSERTION]: Expected stdout to contain "tests/unit", but got: "/c/gh/night_15_Dec/tool/temp/run_s40rl6pv/project/tests/functional/  [step breaks]
+  line  11  redundant      And stdout should contain tests/unit
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 9, 10 and 11
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 8.0 s baseline, 5 runs 15.8 s alone, 4 runs 11.0 s groups, 3 runs 9.9 s coverage, 8 runs 22.3 s mutation
+
+tests/functional/features/cli/cli.feature:13  Set environment
+  line  14  not redundant  When I set Accept environment variable to "application/json"
+            without it, line 17 fails: AssertionError [ERR_ASSERTION]: Expected stdout to contain ""application/json"", but got: ""  [step breaks]
+  line  15  not redundant  When I set userId env var to 1234
+            without it, line 19 fails: AssertionError [ERR_ASSERTION]: Expected stdout to contain "1234", but got: ""  [step breaks]
+  line  16  not redundant  When I run command printenv Accept
+            without it, line 17 fails: AssertionError [ERR_ASSERTION]: Expected stdout to contain ""application/json"", but got: ""  [step breaks]
+  line  17  redundant      And stdout should contain "application/json"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  18  not redundant  And I run command printenv userId
+            without it, line 19 fails: AssertionError [ERR_ASSERTION]: Expected stdout to contain "1234", but got: ""application/json"  [step breaks]
+  line  19  redundant      And stdout should contain 1234
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 14, 15, 16, 17, 18 and 19
+  together: coverage weak, 31 product lines run only because of the group: lib/esm/extensions/cli/cli.js:53, 54, 55, 69, 70, 71, 75, 97, 98, 99 and 21 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 8.2 s baseline, 6 runs 18.3 s alone, 1 runs 3.1 s groups, 4 runs 13.0 s coverage, 8 runs 25.5 s mutation
+
+tests/functional/features/cli/update_snapshots.feature:5  Should echo salut1
+  line   6  not redundant  When I run command echo salut1
+            without it, line 7 fails: AssertionError [ERR_ASSERTION]: The command exit code doesn't match expected 0, found: undefined  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/cli/update_snapshots.feature:11  Should echo salut2
+  line  12  not redundant  When I run command echo salut2
+            without it, line 13 fails: AssertionError [ERR_ASSERTION]: The command exit code doesn't match expected 0, found: undefined  [check fails]
+  removable together: none
+  cost: 3 runs 9.0 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/cli/veggies.feature:5  Should prevent snapshots creation
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/cli/veggies.feature:9  Should clean snapshots
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/cli/veggies.feature:13  Should update snapshots (long option)
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/cli/veggies.feature:18  Should update snapshots (short option)
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/cli/veggies.feature:23  Should print help message
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/cli/yarn.feature:4  Running an invalid command
+  line   5  not redundant  When I run command node -z
+            without it, line 6 fails: AssertionError [ERR_ASSERTION]: The command exit code doesn't match expected 9, found: undefined  [check fails]
+  removable together: none
+  cost: 3 runs 10.3 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/cli/yarn.feature:9  Getting info about installed yarn version
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/file_system/file_system.feature:4  Checking file content equals something
+  line   5  not redundant  Given I set cwd to tests/functional/features/file_system/files
+            without it, line 6 fails: AssertionError [ERR_ASSERTION]: File 'test_dir/content.txt' should exist  [check fails]
+  removable together: none
+  cost: 3 runs 8.3 s baseline, 1 runs 3.0 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/file_system/file_system.feature:8  Checking file content does not equal something
+  line   9  not redundant  Given I set cwd to tests/functional/features/file_system/files
+            without it, line 10 fails: AssertionError [ERR_ASSERTION]: File 'test_dir/content.txt' should exist  [check fails]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 1 runs 2.9 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/file_system/file_system.feature:12  Checking file contains something
+  line  13  not redundant  Given I set cwd to tests/functional/features/file_system/files
+            without it, line 14 fails: AssertionError [ERR_ASSERTION]: File 'test.json' should exist  [check fails]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/file_system/file_system.feature:16  Checking file does not contains something
+  line  17  not redundant  Given I set cwd to tests/functional/features/file_system/files
+            without it, line 18 fails: AssertionError [ERR_ASSERTION]: File 'test.json' should exist  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/file_system/file_system.feature:20  Checking file content matches something
+  line  21  not redundant  Given I set cwd to tests/functional/features/file_system/files
+            without it, line 22 fails: AssertionError [ERR_ASSERTION]: File 'test.json' should exist  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/file_system/file_system.feature:24  Checking file content does not match something
+  line  25  not redundant  Given I set cwd to tests/functional/features/file_system/files
+            without it, line 26 fails: AssertionError [ERR_ASSERTION]: File 'test.json' should exist  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/file_system/file_system.feature:28  Checking file exists
+  line  29  not redundant  Given I set cwd to tests/functional/features/file_system/files
+            without it, line 30 fails: AssertionError [ERR_ASSERTION]: file 'test.json' does not exist  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/file_system/file_system.feature:32  Checking file does not exist
+  line  33  redundant      Given I set cwd to tests/functional/features/file_system/files
+            coverage: weak, 6 product lines run only because of it: lib/esm/extensions/cli/cli.js:29, 30, 33, 34, 35, 36
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 33
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.8 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups, 2 runs 6.2 s coverage, 7 runs 19.3 s mutation
+
+tests/functional/features/file_system/file_system.feature:36  Checking directory exists
+  line  37  not redundant  Given I set cwd to tests/functional/features/file_system/files
+            without it, line 38 fails: AssertionError [ERR_ASSERTION]: directory 'test_dir' does not exist  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/file_system/file_system.feature:40  Checking directory does not exist
+  line  41  redundant      Given I set cwd to tests/functional/features/file_system/files
+            coverage: weak, 6 product lines run only because of it: lib/esm/extensions/cli/cli.js:29, 30, 33, 34, 35, 36
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 41
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.7 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups, 2 runs 6.5 s coverage, 7 runs 19.4 s mutation
+
+tests/functional/features/file_system/file_system.feature:44  Creating a directory
+  line  45  redundant      Given I set cwd to tests/functional/features/file_system/files
+            coverage: weak, 6 product lines run only because of it: lib/esm/extensions/cli/cli.js:29, 30, 33, 34, 35, 36
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  46  not redundant  And I create directory generated
+            without it, line 47 fails: AssertionError [ERR_ASSERTION]: directory 'generated' does not exist  [check fails]
+  removable together: line 45
+  cost: 3 runs 7.7 s baseline, 2 runs 5.3 s alone, 1 runs 2.8 s groups, 2 runs 6.8 s coverage, 8 runs 22.2 s mutation
+
+tests/functional/features/file_system/file_system.feature:51  Creating nested directory
+  line  52  redundant      Given I set cwd to tests/functional/features/file_system/files
+            coverage: weak, 6 product lines run only because of it: lib/esm/extensions/cli/cli.js:29, 30, 33, 34, 35, 36
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  53  redundant      And I create directory deeply/nested/directory
+            coverage: weak, 2 product lines run only because of it: lib/esm/extensions/file_system/file_system.js:31, 32
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 52 and 53
+  together: coverage weak, 8 product lines run only because of the group: lib/esm/extensions/cli/cli.js:29, 30, 33, 34, 35, 36, lib/esm/extensions/file_system/file_system.js:31, 32
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.8 s baseline, 2 runs 5.1 s alone, 1 runs 2.7 s groups, 4 runs 12.4 s coverage, 12 runs 28.2 s mutation
+
+tests/functional/features/file_system/file_system.feature:56  Creating and removing directory
+  line  57  redundant      Given I set cwd to tests/functional/features/file_system/files
+            coverage: weak, 6 product lines run only because of it: lib/esm/extensions/cli/cli.js:29, 30, 33, 34, 35, 36
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  58  not redundant  And I create directory deeply/nested/directory
+            without it, line 59 fails: AssertionError [ERR_ASSERTION]: directory 'deeply/nested/directory' does not exist  [check fails]
+  line  60  not redundant  Given I remove directory deeply/nested/directory
+            without it, line 61 fails: AssertionError [ERR_ASSERTION]: directory 'deeply/nested/directory' exists  [check fails]
+  line  62  not redundant  Given I remove directory deeply
+            without it, line 63 fails: AssertionError [ERR_ASSERTION]: directory 'deeply' exists  [check fails]
+  removable together: lines 57 and 58
+  together: coverage not measured, the scenario gives another result with coverage on
+  cost: 3 runs 8.1 s baseline, 4 runs 10.7 s alone, 6 runs 16.0 s groups, 3 runs 9.2 s coverage, 6 runs 16.4 s mutation
+
+tests/functional/features/http_api/cookies.feature:4  Request API with cookies enabled
+  line   5  not redundant  Given I mock GET http call to https://api.example.com/test with cookies
+            without it, line 8 fails: AssertionError [ERR_ASSERTION]: No response available  [check fails]
+  line   6  not redundant  And enable cookies
+            without it, line 9 fails: AssertionError [ERR_ASSERTION]: No cookie found for key 'TestCookie'  [check fails]
+  line   7  not redundant  When I GET https://api.example.com/test
+            without it, line 8 fails: AssertionError [ERR_ASSERTION]: No response available  [check fails]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 3 runs 7.8 s alone, 4 runs 10.6 s groups
+
+tests/functional/features/http_api/cookies.feature:13  Request API with cookies disabled
+  line  14  not redundant  Given I mock GET http call to https://api.example.com/test without cookies
+            without it, line 17 fails: AssertionError [ERR_ASSERTION]: No response available  [check fails]
+  line  15  redundant      And disable cookies
+            coverage: weak, 3 product lines run only because of it: lib/esm/extensions/http_api/client.js:142, 143, 144
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  16  not redundant  When I GET https://api.example.com/test
+            without it, line 17 fails: AssertionError [ERR_ASSERTION]: No response available  [check fails]
+  removable together: line 15
+  cost: 3 runs 7.8 s baseline, 3 runs 8.0 s alone, 4 runs 10.5 s groups, 2 runs 6.3 s coverage, 8 runs 22.1 s mutation
+
+tests/functional/features/http_api/http_api.feature:5  Setting json body from .yaml fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:14  Setting form body from .yaml fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:21  Setting form body directly
+  line  22  not redundant  Given I mock http call to forward request body for path /users/yaml
+            without it, line 29 fails: AssertionError [ERR_ASSERTION]: Expected status code to be: 200, but found: 405  [check fails]
+  line  23  redundant      And set request form body
+            coverage: weak, 49 product lines run only because of it: lib/esm/core/cast.js:67, 69, 70, 76, 77, 83, 84, 85, 86, 87 and 39 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  28  not redundant  When I POST https://fake.io/users/yaml
+            without it, line 29 fails: AssertionError [ERR_ASSERTION]: No response available  [check fails]
+  removable together: line 23
+  cost: 3 runs 8.2 s baseline, 3 runs 9.3 s alone, 4 runs 12.0 s groups, 2 runs 6.5 s coverage, 6 runs 19.4 s mutation
+
+tests/functional/features/http_api/http_api.feature:32  Setting json body from .yml fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:39  Setting form body from .yml fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:47  Setting json body from .txt fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:54  Setting form body from .txt fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:61  Setting json body from .js fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:68  Setting form body from .js fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:75  Setting json body from .json fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:86  Setting json body directly
+  line  87  not redundant  Given I mock http call to forward request body for path /users/json
+            without it, line 94 fails: AssertionError [ERR_ASSERTION]: Expected status code to be: 200, but found: 405  [check fails]
+  line  88  not redundant  And set request json body
+            without it, line 95 crashes: Error:  [check crashes]
+  line  93  not redundant  When I POST https://fake.io/users/json
+            without it, line 94 fails: AssertionError [ERR_ASSERTION]: No response available  [check fails]
+  removable together: none
+  cost: 3 runs 8.2 s baseline, 3 runs 8.4 s alone, 4 runs 10.4 s groups
+
+tests/functional/features/http_api/http_api.feature:98  Setting form body from .json fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:105  Setting json body from .json fixture file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:126  Setting request query
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/http_api/http_api.feature:134  Get posts from http_api/fixtures/posts.json
+  line 135  not redundant  Given I mock GET http call from http_api/fixtures/posts.json to forward request json body for path /posts
+            without it, line 137 fails: AssertionError [ERR_ASSERTION]: Expected status code to be: 200, but found: 404  [check fails]
+  line 136  not redundant  When I GET http://mysite.com/api/v1/posts
+            without it, line 137 fails: AssertionError [ERR_ASSERTION]: No response available  [check fails]
+  removable together: none
+  cost: 3 runs 8.2 s baseline, 2 runs 5.8 s alone, 1 runs 2.7 s groups
+
+tests/functional/features/http_api/http_api.feature:142  Follow redirect
+  line 143  not redundant  Given I mock GET http call from http_api/fixtures/redirect.json to forward request json body for path /posts?redirect=true
+            without it, line 146 fails: AssertionError [ERR_ASSERTION]: Expected status code to be: 301, but found: 404  [check fails]
+  line 144  not redundant  Given I do not follow redirect
+            without it, line 149 fails: AssertionError [ERR_ASSERTION]: Expected status code to be: 301, but found: 200  [check fails]
+  line 145  not redundant  When I GET http://mysite.com/api/v1/posts?redirect=true
+            without it, line 146 fails: AssertionError [ERR_ASSERTION]: No response available  [check fails]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 3 runs 9.7 s alone, 4 runs 10.5 s groups
+
+tests/functional/features/http_api/http_api.feature:151  I can create a new post from json file
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/snapshot/snapshot.feature:4  Snapshot testing on an api
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/snapshot/snapshot.feature:10  Snapshot testing on cli
+  line  11  not redundant  When I run command echo test
+            without it, line 12 fails: AssertionError [ERR_ASSERTION]: The command exit code doesn't match expected 0, found: undefined  [check fails]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/snapshot/snapshot.feature:15  Snapshot testing on files
+  line  16  not redundant  Given I set cwd to examples/features/snapshot/fixtures
+            without it, line 17 crashes: Error: ENOENT: no such file or directory, open 'C:\gh\night_15_Dec\tool\temp\run_s40rl6pv\project\file.yaml'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 3.2 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/snapshot/snapshot.feature:19  Snapshot testing on a json api
+  left out: does not pass when run alone ('failed',)
+
+tests/functional/features/snapshot/snapshot.feature:28  Snapshot testing on a cli with json output
+  line  29  not redundant  When I run command echo {"gender": "male", "name": "john", "first_name": "Lily"}
+            without it, line 30 fails: AssertionError [ERR_ASSERTION]: The command exit code doesn't match expected 0, found: undefined  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/snapshot/snapshot.feature:36  Snapshot testing on a json file
+  line  37  not redundant  Given I set cwd to examples/features/snapshot/fixtures
+            without it, line 38 crashes: Error: ENOENT: no such file or directory, open 'C:\gh\night_15_Dec\tool\temp\run_s40rl6pv\project\file2.json'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.3 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+tests/functional/features/state/state.feature:4  Set state
+  line   5  redundant      When I set state URLPage variable to "https://fake.io/users"
+            coverage: weak, 23 product lines run only because of it: lib/esm/core/cast.js:67, 69, 70, 76, 77, lib/esm/extensions/state/state.js:10, 11, 12, lib/esm/utils/index.js:35, 37 and 13 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   6  redundant      And I dump state
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   7  redundant      And I clear state
+            coverage: weak, 3 product lines run only because of it: lib/esm/extensions/state/state.js:22, 23, 24
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   8  redundant      And I dump state
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 5, 6, 7 and 8
+  together: coverage weak, 29 product lines run only because of the group: lib/esm/core/cast.js:67, 69, 70, 76, 77, lib/esm/extensions/state/state.js:10, 11, 12, 22, 23 and 19 more
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 7.6 s baseline, 4 runs 17.5 s alone, 1 runs 2.4 s groups, 6 runs 20.8 s coverage, 21 runs 57.1 s mutation
+
+=== 51 scenarios, 30 analysed, 21 left out
+58 steps checked, 15 redundant alone, 43 not redundant, 22 removable together
+why the needed steps are needed: 34 check fails, 6 step breaks, 3 check crashes
+group search: 28 scenarios with the exact search (every set tried: the largest group), 2 with ddmin + pair check (more Given/When steps)
+5 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 15 redundant steps: 5 strong, 10 weak; 5 groups: 1 strong, 3 weak, 1 not measured
+mutation: 60 mutants, 14 found by the unchanged scenario; finds lost without a redundant step: 1 of 26, without the group: 1 of 7
+
+cost: 153 runs 421.1 s baseline, 58 runs 172.9 s alone, 35 runs 94.8 s groups, 30 runs 97.6 s coverage, 91 runs 251.9 s mutation
+total: 367 runs of Cucumber.js in 1038.3 s

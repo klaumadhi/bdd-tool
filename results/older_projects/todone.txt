@@ -1,0 +1,278 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\todone
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_app_todone\Scripts\python.exe
+Features:  todone/tests/features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+todone/tests/features/folder.feature:6  Create a todo in a non-existent folder
+  line   4  not redundant  Given an initialized database
+            without it, line 8 fails: Expected: a string containing 'Invalid argument'  [check fails]
+  line   7  not redundant  When we run the command "new nonfolder/New todo"
+            without it, line 8 fails: Expected: a string containing 'Invalid argument'  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 1.8 s alone, 1 runs 0.9 s groups
+
+todone/tests/features/folder.feature:11  Create a new folder
+  line   4  not redundant  Given an initialized database
+            without it, line 12 crashes: peewee.OperationalError: no such table: folder  [step breaks]
+  line  12  not redundant  When we run the command "folder new testfolder"
+            without it, line 13 fails: Expected: a string containing 'Added folder: testfolder/'  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.8 s alone, 1 runs 0.8 s groups
+
+todone/tests/features/folder.feature:15  Add a todo to an existing non-default folder
+  line   4  not redundant  Given an initialized database
+            without it, line 16 crashes: peewee.OperationalError: no such table: folder  [step breaks]
+  line  16  not redundant  Given we ran the command "folder new testfolder/"
+            without it, line 18 fails: Expected: a string containing 'Added: testfolder/New todo'  [check fails]
+  line  17  not redundant  When we run the command "new test/New todo"
+            without it, line 18 fails: Expected: a string containing 'Added: testfolder/New todo'  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 3 runs 2.8 s alone, 4 runs 3.3 s groups
+
+todone/tests/features/folder.feature:20  Ambiguous pattern match on folders
+  line   4  not redundant  Given an initialized database
+            without it, line 21 crashes: peewee.OperationalError: no such table: folder  [step breaks]
+  line  21  not redundant  Given we ran the command "folder new testfolder"
+            without it, line 24 fails: Expected: a string containing 'Invalid argument'  [check fails]
+  line  22  not redundant  And we ran the command "folder new testfolder1"
+            without it, line 24 fails: Expected: a string containing 'Invalid argument'  [check fails]
+  line  23  not redundant  When we run the command "new test/Another todo"
+            without it, line 24 fails: Expected: a string containing 'Invalid argument'  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 4 runs 3.8 s alone, 11 runs 9.5 s groups
+
+todone/tests/features/folder.feature:27  Rename a folder should move associated todos
+  line   4  not redundant  Given an initialized database
+            without it, line 28 crashes: peewee.OperationalError: no such table: folder  [step breaks]
+  line  28  not redundant  Given we ran the command "folder new testfolder"
+            without it, line 32 fails: Expected: a string containing 'Renamed folder: testfolder/ -> myfolder/'  [check fails]
+  line  29  not redundant  And we ran the command "new testfolder/My todo"
+            without it, line 33 fails: Expected: a string containing 'myfolder/My todo'  [check fails]
+  line  30  not redundant  When we run the command "folder rename testfolder/ myfolder/"
+            without it, line 32 fails: Expected: a string containing 'Renamed folder: testfolder/ -> myfolder/'  [check fails]
+  line  31  not redundant  And we run the command "list myfolder/"
+            without it, line 33 fails: Expected: a string containing 'myfolder/My todo'  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 5 runs 4.7 s alone, 18 runs 15.2 s groups
+
+todone/tests/features/folder.feature:35  Delete a folder should move associated todos to inbox
+  line   4  not redundant  Given an initialized database
+            without it, line 36 crashes: peewee.OperationalError: no such table: folder  [step breaks]
+  line  36  not redundant  Given we ran the command "folder new testfolder"
+            without it, line 40 fails: Expected: a string containing 'Deleted folder: testfolder/'  [check fails]
+  line  37  not redundant  And we ran the command "new testfolder/My todo"
+            without it, line 41 fails: Expected: a string containing 'My todo'  [check fails]
+  line  38  not redundant  When we run the command "folder delete testfolder/"
+            without it, line 40 fails: Expected: a string containing 'Deleted folder: testfolder/'  [check fails]
+  line  39  not redundant  And we run the command "list inbox/"
+            without it, line 41 fails: Expected: a string containing 'My todo'  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 5 runs 4.6 s alone, 18 runs 15.4 s groups
+
+todone/tests/features/list.feature:13  List a folder
+  line   4  not redundant  Given an initialized database
+            without it, line 15 fails: Expected: a string containing 'New todo'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 15 fails: Expected: a string containing 'New todo'  [check fails]
+  line  14  not redundant  When we run the command "list inbox/"
+            without it, line 15 fails: Expected: a string containing 'New todo'  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 3 runs 2.7 s alone, 4 runs 3.3 s groups
+
+todone/tests/features/list.feature:20  Use the last-list save feature
+  line   4  not redundant  Given an initialized database
+            without it, line 23 fails: Expected: a string containing 'Another thing todo'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 23 fails: Expected: a string containing 'Another thing todo'  [check fails]
+  line  21  not redundant  Given we ran the command "list next/"
+            without it, line 23 fails: Expected: a string containing 'Another thing todo'  [check fails]
+  line  22  not redundant  When we run the command "list"
+            without it, line 23 fails: Expected: a string containing 'Another thing todo'  [check fails]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 4 runs 3.8 s alone, 11 runs 9.2 s groups
+
+todone/tests/features/list.feature:28  Use the named saved search feature
+  line   4  not redundant  Given an initialized database
+            without it, line 32 fails: Expected: a string containing 'Another thing todo'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 32 fails: Expected: a string containing 'Another thing todo'  [check fails]
+  line  29  not redundant  Given we ran the command "list .next next/"
+            without it, line 32 fails: Expected: a string containing 'Another thing todo'  [check fails]
+  line  30  redundant      And we ran the command "list today/"
+            coverage: weak, 6 product lines run only because of it: todone/backend/db.py:172, 247, todone/parser/factory.py:63, todone/printers.py:16, 17, 26
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  31  not redundant  When we run the command "list .next"
+            without it, line 32 fails: Expected: a string containing 'Another thing todo'  [check fails]
+  removable together: line 30
+  cost: 3 runs 3.4 s baseline, 5 runs 5.0 s alone, 18 runs 15.6 s groups, 2 runs 5.4 s coverage, 9 runs 10.4 s mutation
+
+todone/tests/features/list.feature:37  List todos matching keywords
+  line   4  not redundant  Given an initialized database
+            without it, line 39 fails: Expected: a string containing 'New todo'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 39 fails: Expected: a string containing 'New todo'  [check fails]
+  line  38  not redundant  When we run the command "list todo"
+            without it, line 39 fails: Expected: a string containing 'New todo'  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 3 runs 2.7 s alone, 4 runs 3.1 s groups
+
+todone/tests/features/list.feature:44  List todos by searching for a project
+  line   4  not redundant  Given an initialized database
+            without it, line 46 fails: Expected: a string containing 'Sub item the first'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 46 fails: Expected: a string containing 'Sub item the first'  [check fails]
+  line  45  not redundant  When we run the command <command>
+            without it, line 46 fails: Expected: a string containing 'Sub item the first'  [check fails]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 3 runs 3.9 s alone, 4 runs 3.6 s groups
+
+todone/tests/features/move.feature:13  Move a todo to a different folder
+  line   4  not redundant  Given an initialized database
+            without it, line 16 fails: Expected: a string containing 'Moved: New todo -> today'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 15 crashes: IndexError: list index out of range  [step breaks]
+  line  14  not redundant  Given we ran the command "list inbox/"
+            without it, line 15 crashes: IndexError: list index out of range  [step breaks]
+  line  15  not redundant  When we run the command "move 1 today/"
+            without it, line 16 fails: Expected: a string containing 'Moved: New todo -> today'  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 4 runs 3.8 s alone, 11 runs 9.0 s groups
+
+todone/tests/features/move.feature:18  Move a todo and list the target folder
+  line   4  not redundant  Given an initialized database
+            without it, line 22 fails: Expected: a string containing 'New todo'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 20 crashes: IndexError: list index out of range  [step breaks]
+  line  19  not redundant  Given we ran the command "list inbox/"
+            without it, line 20 crashes: IndexError: list index out of range  [step breaks]
+  line  20  not redundant  And we ran the command "move 1 today/"
+            without it, line 22 fails: Expected: a string containing 'New todo'  [check fails]
+  line  21  not redundant  When we run the command "list today/"
+            without it, line 22 fails: Expected: a string containing 'New todo'  [check fails]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 5 runs 4.9 s alone, 18 runs 15.6 s groups
+
+todone/tests/features/move.feature:24  Move a todo into a project
+  line   4  not redundant  Given an initialized database
+            without it, line 27 fails: Expected: a string containing 'Moved: New todo -> [test project]'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 26 crashes: IndexError: list index out of range  [step breaks]
+  line  25  not redundant  Given we ran the command "list inbox/"
+            without it, line 26 crashes: IndexError: list index out of range  [step breaks]
+  line  26  not redundant  When we run the command "move 1 [next/project]"
+            without it, line 27 fails: Expected: a string containing 'Moved: New todo -> [test project]'  [check fails]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 4 runs 4.0 s alone, 11 runs 9.5 s groups
+
+todone/tests/features/move.feature:29  Move a todo into a project and check original folder
+  line   4  not redundant  Given an initialized database
+            without it, line 33 fails: Expected: a string containing 'New todo'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 31 crashes: IndexError: list index out of range  [step breaks]
+  line  30  not redundant  Given we ran the command "list inbox/"
+            without it, line 31 crashes: IndexError: list index out of range  [step breaks]
+  line  31  redundant      And we ran the command "move 1 [next/project]"
+            coverage: weak, 22 product lines run only because of it: todone/backend/db.py:232, 233, 234, 235, 236, 242, todone/backend/loader.py:62, todone/commands/move.py:17, 18, 19 and 12 more
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line  32  not redundant  When we run the command "list inbox/"
+            without it, line 33 fails: Expected: a string containing 'New todo'  [check fails]
+  removable together: lines 30 and 31
+  together: coverage weak, 22 product lines run only because of the group: todone/backend/db.py:232, 233, 234, 235, 236, 242, todone/backend/loader.py:62, todone/commands/move.py:17, 18, 19 and 12 more
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  cost: 3 runs 3.4 s baseline, 5 runs 5.2 s alone, 15 runs 13.1 s groups, 3 runs 7.8 s coverage, 10 runs 10.8 s mutation
+
+todone/tests/features/move.feature:35  Move a todo from one project into another
+  line   4  not redundant  Given an initialized database
+            without it, line 38 fails: Expected: a string containing 'Moved: Sub item the second -> [New todo]'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 37 crashes: IndexError: list index out of range  [step breaks]
+  line  36  not redundant  Given we ran the command "list [project] second"
+            without it, line 37 crashes: IndexError: list index out of range  [step breaks]
+  line  37  not redundant  When we run the command "move 1 [New todo]"
+            without it, line 38 fails: Expected: a string containing 'Moved: Sub item the second -> [New todo]'  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 4 runs 4.0 s alone, 11 runs 9.7 s groups
+
+todone/tests/features/move.feature:40  Use done command to move a todo into done folder
+  line   4  not redundant  Given an initialized database
+            without it, line 43 fails: Expected: a string containing 'Moved: Sub item the second -> done/'  [check fails]
+  line   5  not redundant  And the database includes each <todo>
+            without it, line 42 crashes: IndexError: list index out of range  [step breaks]
+  line  41  not redundant  Given we ran the command "list today/"
+            without it, line 42 crashes: IndexError: list index out of range  [step breaks]
+  line  42  not redundant  When we run the command "done 1"
+            without it, line 43 fails: Expected: a string containing 'Moved: Sub item the second -> done/'  [check fails]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 4 runs 4.0 s alone, 11 runs 9.7 s groups
+
+todone/tests/features/new.feature:6  Add a new todo
+  line   4  not redundant  Given an initialized database
+            without it, line 8 fails: Expected: a string containing 'inbox/New todo'  [check fails]
+  line   7  not redundant  When we run the command "new New todo"
+            without it, line 8 fails: Expected: a string containing 'inbox/New todo'  [check fails]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 2.2 s alone, 1 runs 0.8 s groups
+
+todone/tests/features/new.feature:10  Add a todo to the next/ folder
+  line   4  not redundant  Given an initialized database
+            without it, line 12 fails: Expected: a string containing 'next/Another todo'  [check fails]
+  line  11  not redundant  When we run the command "new next/ Another todo"
+            without it, line 12 fails: Expected: a string containing 'next/Another todo'  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.1 s alone, 1 runs 0.8 s groups
+
+todone/tests/features/new.feature:14  Create a project todo and some sub-items
+  line   4  not redundant  Given an initialized database
+            without it, line 18 fails: raise AssertionError(description)  [check fails]
+  line  15  not redundant  Given an existing todo "next/test project"
+            without it, line 16 crashes: IndexError: list index out of range  [step breaks]
+  line  16  not redundant  When we run the command "new [test project] Sub item the first"
+            without it, line 18 fails: raise AssertionError(description)  [check fails]
+  line  17  not redundant  And we run the command "new to/ Sub item the second [next/project]"
+            without it, line 18 fails: raise AssertionError(description)  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 4 runs 4.2 s alone, 11 runs 9.6 s groups
+
+todone/tests/features/setup.feature:3  A help message should be displayed when accessing an unitialized database
+  line   4  redundant      Given an uninitialized database
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 6 it finds (6 made)
+  line   5  not redundant  When we run the command "new A new todo item"
+            without it, line 6 fails: Expected: a string containing 'Database not setup properly'  [check fails]
+  removable together: line 4
+  cost: 3 runs 2.5 s baseline, 2 runs 1.6 s alone, 1 runs 0.7 s groups, 2 runs 4.9 s coverage, 12 runs 10.5 s mutation
+
+todone/tests/features/setup.feature:8  Initializing the database
+  line   9  redundant      Given an uninitialized database
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  10  not redundant  When we run the command "setup init"
+            without it, line 12 fails: Expected: a string containing 'New todone database initialized'  [check fails]
+  line  11  not redundant  And we run the command "folder list"
+            without it, line 13 fails: raise AssertionError(description)  [check fails]
+  removable together: line 9
+  cost: 3 runs 3.1 s baseline, 3 runs 2.7 s alone, 4 runs 3.4 s groups, 2 runs 5.7 s coverage, 9 runs 10.6 s mutation
+
+todone/tests/features/setup.feature:21  Initializing an existing database
+  left out: does not pass when run alone ('error',)
+
+todone/tests/features/setup.feature:26  Initializing a database with blank config file
+  line  27  redundant      Given an uninitialized database
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  28  not redundant  When we initialize the database with a blank config file
+            without it, line 30 fails: Expected: a string containing 'New todone database initialized'  [check fails]
+  removable together: line 27
+  cost: 3 runs 3.0 s baseline, 2 runs 1.9 s alone, 1 runs 0.9 s groups, 2 runs 5.4 s coverage, 10 runs 10.4 s mutation
+
+=== 24 scenarios, 23 analysed, 1 left out
+80 steps checked, 5 redundant alone, 75 not redundant, 6 removable together
+why the needed steps are needed: 57 check fails, 18 step breaks
+group search: 18 scenarios with the exact search (every set tried: the largest group), 5 with ddmin + pair check (more Given/When steps)
+coverage: 5 redundant steps: 3 strong, 2 weak; 1 groups: 1 weak
+mutation: 30 mutants, 21 found by the unchanged scenario; finds lost without a redundant step: 3 of 21, without the group: 3 of 5
+
+cost: 72 runs 79.1 s baseline, 80 runs 78.2 s alone, 190 runs 162.9 s groups, 11 runs 29.2 s coverage, 50 runs 52.7 s mutation
+total: 403 runs of Behave in 402.2 s

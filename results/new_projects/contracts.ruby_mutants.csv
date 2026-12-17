@@ -1,0 +1,169 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/target.rb:60,no,"eigenclass.send(:include, Contracts)",nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/target.rb:60,no,"eigenclass.send(:include, Contracts)",nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/target.rb:60,no,"eigenclass.send(:include, Contracts)",nil,yes,step 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/target.rb:60,no,"eigenclass.send(:include, Contracts)",nil,yes,group 18 38 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/validators.rb:111,no,return memoized_validators[contract_id],nil,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/validators.rb:111,no,return memoized_validators[contract_id],nil,no,step 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/validators.rb:111,no,return memoized_validators[contract_id],nil,no,step 59,,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/validators.rb:111,no,return memoized_validators[contract_id],nil,no,group 18 38 59,,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/base.rb:110,no,"@_decorated_methods ||= { :class_methods => {}, :instance_methods => {} }",nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/base.rb:110,no,"@_decorated_methods ||= { :class_methods => {}, :instance_methods => {} }",nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/base.rb:110,no,"@_decorated_methods ||= { :class_methods => {}, :instance_methods => {} }",nil,yes,step 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/base.rb:110,no,"@_decorated_methods ||= { :class_methods => {}, :instance_methods => {} }",nil,yes,group 18 38 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/base.rb:19,no,Engine::Target.new(klass).applied?,nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/base.rb:19,no,Engine::Target.new(klass).applied?,nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/base.rb:19,no,Engine::Target.new(klass).applied?,nil,yes,step 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/base.rb:19,no,Engine::Target.new(klass).applied?,nil,yes,group 18 38 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts.rb:77,no,@ret_contract = contracts[-1].values[0],nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts.rb:77,no,@ret_contract = contracts[-1].values[0],nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts.rb:77,no,@ret_contract = contracts[-1].values[0],nil,yes,step 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts.rb:77,no,@ret_contract = contracts[-1].values[0],nil,yes,group 18 38 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/target.rb:28,no,@__contracts_engine ||= engine_class.new(self),nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/target.rb:28,no,@__contracts_engine ||= engine_class.new(self),nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/target.rb:28,no,@__contracts_engine ||= engine_class.new(self),nil,yes,step 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,58,lib/contracts/engine/target.rb:28,no,@__contracts_engine ||= engine_class.new(self),nil,yes,group 18 38 59,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,70,lib/contracts/method_handler.rb:55,no,@_decorators ||= engine.all_decorators,nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,70,lib/contracts/builtin_contracts.rb:102,no,@vals = vals,nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,70,lib/contracts/method_handler.rb:156,no,return if decorators.size == 1,nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,70,lib/contracts/call_with.rb:110,no,unless @ret_validator[result],unless true,no,step 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,70,lib/contracts/attrs.rb:25,no,include Attrs,nil,no,step 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,70,lib/contracts/engine/target.rb:11,no,@target = target,nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,82,lib/contracts/engine/base.rb:11,no,Engine::Target.new(klass).apply,nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,82,lib/contracts/validators.rb:104,no,validator_strategies[key].call(contract),nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,82,lib/contracts/engine/base.rb:94,no,current_engine = self,nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,82,lib/contracts/call_with.rb:61,no,if @args_contract_index,if false,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,82,lib/contracts/method_handler.rb:138,no,return result unless result.is_a?(ParamContractError),nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,82,lib/contracts.rb:41,no,include Contracts::CallWith,nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,94,lib/contracts/engine/base.rb:45,no,"decorators << [decorator_class, args]",nil,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,94,lib/contracts/validators.rb:110,no,if memoized_validators.key?(contract_id),if false,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,94,lib/contracts/decorators.rb:47,no,@method = method,nil,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,94,lib/contracts/method_handler.rb:94,no,"@_decorator ||= decorator_class.new(target, method_reference, *decorator_args)",nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,94,lib/contracts/builtin_contracts.rb:102,no,@vals = vals,nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,94,lib/contracts.rb:95,no,is_a_proc = last_contract.is_a?(Class) && (last_contract <= Proc || last_contract <= Method),nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/decorators.rb:33,no,return if name =~ /^[^A-Za-z_]/ || name =~ /[^0-9A-Za-z_]/,nil,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/decorators.rb:33,no,return if name =~ /^[^A-Za-z_]/ || name =~ /[^0-9A-Za-z_]/,nil,no,step 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/decorators.rb:33,no,return if name =~ /^[^A-Za-z_]/ || name =~ /[^0-9A-Za-z_]/,nil,no,group 18 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/method_handler.rb:134,no,last_error = nil,nil,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/method_handler.rb:134,no,last_error = nil,nil,no,step 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/method_handler.rb:134,no,last_error = nil,nil,no,group 18 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/method_handler.rb:51,no,Engine.fetch_from(target),nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/method_handler.rb:51,no,Engine.fetch_from(target),nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/method_handler.rb:51,no,Engine.fetch_from(target),nil,yes,group 18 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts.rb:271,no,@pattern_match == true,nil,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts.rb:271,no,@pattern_match == true,nil,no,step 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts.rb:271,no,@pattern_match == true,nil,no,group 18 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/builtin_contracts.rb:500,no,"""Unable to use Optional contract outside of KeywordArgs contract""",nil,no,step 18,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/builtin_contracts.rb:500,no,"""Unable to use Optional contract outside of KeywordArgs contract""",nil,no,step 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/builtin_contracts.rb:500,no,"""Unable to use Optional contract outside of KeywordArgs contract""",nil,no,group 18 38,,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/engine.rb:14,no,extend Forwardable,nil,yes,step 18,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/engine.rb:14,no,extend Forwardable,nil,yes,step 38,yes,no
+contracts.ruby,features/advanced/pattern_matching.feature,106,lib/contracts/engine.rb:14,no,extend Forwardable,nil,yes,group 18 38,yes,no
+contracts.ruby,features/basics/simple_example.feature,54,lib/contracts/method_handler.rb:102,no,decorators.first[1],nil,yes,step 55,yes,no
+contracts.ruby,features/basics/simple_example.feature,54,lib/contracts/builtin_contracts.rb:90,no,include ::Contracts::Formatters,nil,no,step 55,,no
+contracts.ruby,features/basics/simple_example.feature,54,lib/contracts/method_handler.rb:88,no,return unless pattern_matching?,nil,no,step 55,,no
+contracts.ruby,features/basics/simple_example.feature,54,lib/contracts/call_with.rb:61,no,if @args_contract_index,if false,no,step 55,,no
+contracts.ruby,features/basics/simple_example.feature,54,lib/contracts/engine/base.rb:93,no,current = klass,nil,yes,step 55,yes,no
+contracts.ruby,features/basics/simple_example.feature,54,lib/contracts/call_with.rb:127,no,result,nil,yes,step 55,yes,no
+contracts.ruby,features/basics/simple_example.feature,105,lib/contracts/validators.rb:111,no,return memoized_validators[contract_id],nil,no,step 106,,no
+contracts.ruby,features/basics/simple_example.feature,105,lib/contracts/method_handler.rb:70,no,"RAW_METHOD_STRATEGY[method_type].call(target, method_name)",nil,no,step 106,,no
+contracts.ruby,features/basics/simple_example.feature,105,lib/contracts/method_reference.rb:35,no,original_name = name,nil,yes,step 106,yes,no
+contracts.ruby,features/basics/simple_example.feature,105,lib/contracts/method_reference.rb:81,no,":""__contracts_ruby_original_#{name}_#{Support.unique_id}""",nil,yes,step 106,yes,no
+contracts.ruby,features/basics/simple_example.feature,105,lib/contracts/call_with.rb:107,no,"method.send_to(this, *args, **kargs, &target_blk)",nil,yes,step 106,yes,no
+contracts.ruby,features/basics/simple_example.feature,105,lib/contracts.rb:86,no,contract.is_a? Contracts::Args,nil,no,step 106,,no
+contracts.ruby,features/basics/simple_example.feature,156,lib/contracts/decorators.rb:33,no,return if name =~ /^[^A-Za-z_]/ || name =~ /[^0-9A-Za-z_]/,nil,no,step 157,,no
+contracts.ruby,features/basics/simple_example.feature,156,lib/contracts/engine/base.rb:75,no,!decorated_methods[:class_methods].empty? ||,nil,no,step 157,,no
+contracts.ruby,features/basics/simple_example.feature,156,lib/contracts/builtin_contracts.rb:304,no,"res, _ = Contract.valid?(val, @contract)",nil,yes,step 157,yes,no
+contracts.ruby,features/basics/simple_example.feature,156,lib/contracts/builtin_contracts.rb:359,no,val.is_a?(TrueClass) || val.is_a?(FalseClass),nil,yes,step 157,yes,no
+contracts.ruby,features/basics/simple_example.feature,156,lib/contracts/engine.rb:19,no,"def_delegators :base_engine, :apply, :applied?, :fetch_from",nil,yes,step 157,yes,no
+contracts.ruby,features/basics/simple_example.feature,156,lib/contracts/method_handler.rb:30,no,return unless engine?,nil,yes,step 157,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/engine/base.rb:133,no,@_decorators = [],nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/engine/base.rb:133,no,@_decorators = [],nil,yes,step 27,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/engine/base.rb:133,no,@_decorators = [],nil,yes,group 10 27,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/engine/target.rb:11,no,@target = target,nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/engine/target.rb:11,no,@target = target,nil,yes,step 27,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/engine/target.rb:11,no,@target = target,nil,yes,group 10 27,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_reference.rb:27,no,make_protected(this) if is_protected,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_reference.rb:27,no,make_protected(this) if is_protected,nil,no,step 27,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_reference.rb:27,no,make_protected(this) if is_protected,nil,no,group 10 27,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/decorators.rb:10,no,Engine.fetch_from(subclass).set_eigenclass_owner,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/decorators.rb:10,no,Engine.fetch_from(subclass).set_eigenclass_owner,nil,no,step 27,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/decorators.rb:10,no,Engine.fetch_from(subclass).set_eigenclass_owner,nil,no,group 10 27,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_handler.rb:176,no,new_args_contract = decorator.args_contracts,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_handler.rb:176,no,new_args_contract = decorator.args_contracts,nil,no,step 27,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_handler.rb:176,no,new_args_contract = decorator.args_contracts,nil,no,group 10 27,,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_reference.rb:38,no,"alias_method _aliased_name, original_name",nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_reference.rb:38,no,"alias_method _aliased_name, original_name",nil,yes,step 27,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,26,lib/contracts/method_reference.rb:38,no,"alias_method _aliased_name, original_name",nil,yes,group 10 27,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts.rb:74,no,@kargs_contract = args_contracts.find { |c| c.is_a?(Contracts::Builtin::KeywordArgs) },nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts.rb:74,no,@kargs_contract = args_contracts.find { |c| c.is_a?(Contracts::Builtin::KeywordArgs) },nil,no,step 39,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts.rb:74,no,@kargs_contract = args_contracts.find { |c| c.is_a?(Contracts::Builtin::KeywordArgs) },nil,no,group 10 39,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_handler.rb:82,no,return @_pattern_matching if defined?(@_pattern_matching),nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_handler.rb:82,no,return @_pattern_matching if defined?(@_pattern_matching),nil,no,step 39,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_handler.rb:82,no,return @_pattern_matching if defined?(@_pattern_matching),nil,no,group 10 39,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_reference.rb:81,no,":""__contracts_ruby_original_#{name}_#{Support.unique_id}""",nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_reference.rb:81,no,":""__contracts_ruby_original_#{name}_#{Support.unique_id}""",nil,yes,step 39,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_reference.rb:81,no,":""__contracts_ruby_original_#{name}_#{Support.unique_id}""",nil,yes,group 10 39,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/formatters.rb:118,no,include InspectWrapper,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/formatters.rb:118,no,include InspectWrapper,nil,no,step 39,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/formatters.rb:118,no,include InspectWrapper,nil,no,group 10 39,,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/engine/base.rb:117,no,decorators.tap { clear_decorators },nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/engine/base.rb:117,no,decorators.tap { clear_decorators },nil,yes,step 39,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/engine/base.rb:117,no,decorators.tap { clear_decorators },nil,yes,group 10 39,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_handler.rb:110,no,method_type = _method_type,nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_handler.rb:110,no,method_type = _method_type,nil,yes,step 39,yes,no
+contracts.ruby,features/builtin_contracts/bool.feature,38,lib/contracts/method_handler.rb:110,no,method_type = _method_type,nil,yes,group 10 39,yes,no
+contracts.ruby,features/builtin_contracts/int.feature,37,lib/contracts/method_handler.rb:55,no,@_decorators ||= engine.all_decorators,nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/int.feature,37,lib/contracts/engine/base.rb:94,no,current_engine = self,nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/int.feature,37,lib/contracts/call_with.rb:13,no,"nil_block_appended = maybe_append_block!(args, blk)",nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/int.feature,37,lib/contracts/call_with.rb:10,no,args << blk if blk,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/int.feature,37,lib/contracts/validators.rb:65,no,lambda { |arg| contract == arg },nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/int.feature,37,lib/contracts/builtin_contracts.rb:90,no,include ::Contracts::Formatters,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/nat.feature,37,lib/contracts/method_handler.rb:59,no,@_method_type ||= is_class_method ? :class_methods : :instance_methods,nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/nat.feature,37,lib/contracts/engine/target.rb:28,no,@__contracts_engine ||= engine_class.new(self),nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/nat.feature,37,lib/contracts/builtin_contracts.rb:295,no,super(),nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/nat.feature,37,lib/contracts/call_with.rb:10,no,args << blk if blk,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/nat.feature,37,lib/contracts/decorators.rb:16,no,super,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/nat.feature,37,lib/contracts/method_reference.rb:77,no,@_original_name ||= construct_unique_name,nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/num.feature,25,lib/contracts/validators.rb:57,no,lambda { |arg| contract.valid?(arg) },nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/num.feature,25,lib/contracts/method_handler.rb:177,no,new_kargs_contract = decorator.kargs_contract,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/num.feature,25,lib/contracts/decorators.rb:11,no,super,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/num.feature,25,lib/contracts/engine/target.rb:39,no,target.respond_to?(:__contracts_engine),nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/num.feature,25,lib/contracts.rb:247,no,return false unless @has_proc_contract && !blk &&,nil,yes,step 10,yes,no
+contracts.ruby,features/builtin_contracts/num.feature,25,lib/contracts/builtin_contracts.rb:316,no,@before_new = before_new,nil,no,step 10,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts.rb:271,no,@pattern_match == true,nil,no,step 14,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts.rb:271,no,@pattern_match == true,nil,no,step 30,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts.rb:271,no,@pattern_match == true,nil,no,group 14 30,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/method_handler.rb:25,no,@target = target,nil,no,step 14,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/method_handler.rb:25,no,@target = target,nil,no,step 30,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/method_handler.rb:25,no,@target = target,nil,no,group 14 30,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/engine/base.rb:34,no,@klass = klass,nil,yes,step 14,yes,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/engine/base.rb:34,no,@klass = klass,nil,yes,step 30,yes,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/engine/base.rb:34,no,@klass = klass,nil,yes,group 14 30,yes,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/builtin_contracts.rb:108,no,res,nil,yes,step 14,yes,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/builtin_contracts.rb:108,no,res,nil,yes,step 30,yes,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/builtin_contracts.rb:108,no,res,nil,yes,group 14 30,yes,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/decorators.rb:33,no,return if name =~ /^[^A-Za-z_]/ || name =~ /[^0-9A-Za-z_]/,nil,no,step 14,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/decorators.rb:33,no,return if name =~ /^[^A-Za-z_]/ || name =~ /[^0-9A-Za-z_]/,nil,no,step 30,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/decorators.rb:33,no,return if name =~ /^[^A-Za-z_]/ || name =~ /[^0-9A-Za-z_]/,nil,no,group 14 30,,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/builtin_contracts.rb:315,no,@collection_class = collection_class,nil,yes,step 14,yes,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/builtin_contracts.rb:315,no,@collection_class = collection_class,nil,yes,step 30,yes,no
+contracts.ruby,features/builtin_contracts/or.feature,29,lib/contracts/builtin_contracts.rb:315,no,@collection_class = collection_class,nil,yes,group 14 30,yes,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/validators.rb:135,no,@_memoized_validators ||= clean_memoized_validators,nil,yes,step 14,yes,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/validators.rb:135,no,@_memoized_validators ||= clean_memoized_validators,nil,yes,step 30,yes,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/validators.rb:135,no,@_memoized_validators ||= clean_memoized_validators,nil,yes,group 14 30,yes,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/call_with.rb:98,no,args.slice!(-1) if blk || nil_block_appended,nil,no,step 14,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/call_with.rb:98,no,args.slice!(-1) if blk || nil_block_appended,nil,no,step 30,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/call_with.rb:98,no,args.slice!(-1) if blk || nil_block_appended,nil,no,group 14 30,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/engine/base.rb:94,no,current_engine = self,nil,yes,step 14,yes,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/engine/base.rb:94,no,current_engine = self,nil,yes,step 30,yes,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/engine/base.rb:94,no,current_engine = self,nil,yes,group 14 30,yes,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts.rb:59,no,"super(klass, method)",nil,no,step 14,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts.rb:59,no,"super(klass, method)",nil,no,step 30,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts.rb:59,no,"super(klass, method)",nil,no,group 14 30,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/builtin_contracts.rb:320,no,@before_new&.call,nil,no,step 14,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/builtin_contracts.rb:320,no,@before_new&.call,nil,no,step 30,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/builtin_contracts.rb:320,no,@before_new&.call,nil,no,group 14 30,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/engine/target.rb:32,no,engine.set_eigenclass_owner,nil,no,step 14,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/engine/target.rb:32,no,engine.set_eigenclass_owner,nil,no,step 30,,no
+contracts.ruby,features/builtin_contracts/xor.feature,29,lib/contracts/engine/target.rb:32,no,engine.set_eigenclass_owner,nil,no,group 14 30,,no

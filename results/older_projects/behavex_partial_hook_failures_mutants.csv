@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/partial_hook_failures.feature,4,behavex/global_vars.py:35,no,self._execution_end_time = None,pass,no,step 5,,no
+behavex,tests/features/partial_hook_failures.feature,4,behavex/outputs/report_xml.py:161,no,"_export_feature_to_xml(feature, isobject)",pass,yes,step 5,yes,no
+behavex,tests/features/partial_hook_failures.feature,4,behavex/outputs/report_utils.py:283,no,if not get_env('behave_tags'):,if False:,no,step 5,,no
+behavex,tests/features/partial_hook_failures.feature,4,behavex/runner.py:84,no,"os.environ.setdefault('EXECUTION_CODE', '1')",pass,no,step 5,,no
+behavex,tests/features/partial_hook_failures.feature,4,behavex/__init__.py:13,no,"os.environ['FEATURES_PATH'] = os.environ.get('FEATURES_PATH', 'features')",pass,no,step 5,,no
+behavex,tests/features/partial_hook_failures.feature,4,behavex/conf_mgr.py:88,no,return CONFIG,pass,yes,step 5,yes,no
+behavex,tests/features/partial_hook_failures.feature,18,behavex/conf_mgr.py:127,no,dictionary = result,pass,no,step 19,,no
+behavex,tests/features/partial_hook_failures.feature,18,behavex/utils.py:714,no,return attempts,pass,no,step 19,,no
+behavex,tests/features/partial_hook_failures.feature,18,behavex/runner.py:85,no,match_include = None,pass,no,step 19,,no
+behavex,tests/features/partial_hook_failures.feature,18,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 19,yes,no
+behavex,tests/features/partial_hook_failures.feature,18,behavex/utils.py:543,no,"if include_outline_example_tags and isinstance(scenario, ScenarioOutline):",if False:,no,step 19,,no
+behavex,tests/features/partial_hook_failures.feature,18,behavex/runner.py:86,no,include_path_match = None,pass,no,step 19,,no

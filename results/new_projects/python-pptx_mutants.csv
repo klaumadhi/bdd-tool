@@ -1,0 +1,73 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+python-pptx,features/prs-default-template.feature,6,src/pptx/opc/constants.py:24,no,"JPEG = ""image/jpeg""",pass,yes,step 7,yes,no
+python-pptx,features/prs-default-template.feature,6,src/pptx/enum/lang.py:316,no,"HUNGARIAN = (1038, ""hu-HU"", ""The Hungarian language."")",pass,no,step 7,,no
+python-pptx,features/prs-default-template.feature,6,src/pptx/enum/action.py:46,no,"NEXT_SLIDE = (1, ""Moves to the next slide."")",pass,no,step 7,,no
+python-pptx,features/prs-default-template.feature,6,src/pptx/enum/shapes.py:713,no,"WAVE = (103, ""wave"", ""Wave"")",pass,yes,step 7,yes,no
+python-pptx,features/prs-default-template.feature,6,src/pptx/enum/shapes.py:695,no,"UP_ARROW_CALLOUT = (55, ""upArrowCallout"", ""Callout with arrow that points up"")",pass,yes,step 7,yes,no
+python-pptx,features/prs-default-template.feature,6,src/pptx/oxml/chart/chart.py:100,no,"txPr = ZeroOrOne(""c:txPr"", successors=_tag_seq[10:])",pass,no,step 7,,no
+python-pptx,features/prs-open-save.feature,6,src/pptx/oxml/presentation.py:17,no,"get_or_add_sldSz: Callable[[], CT_SlideSize]",pass,no,step 7,,no
+python-pptx,features/prs-open-save.feature,6,src/pptx/oxml/shapes/autoshape.py:168,no,"_remove_avLst: Callable[[], None]",pass,no,step 7,,no
+python-pptx,features/prs-open-save.feature,6,src/pptx/opc/package.py:259,no,"target_partname = PackURI.from_rel_ref(base_uri, rel.target_ref)",pass,yes,step 7,yes,no
+python-pptx,features/prs-open-save.feature,6,src/pptx/oxml/__init__.py:313,no,"register_element_cls(""a:moveTo"", CT_Path2DMoveTo)",pass,no,step 7,,no
+python-pptx,features/prs-open-save.feature,6,src/pptx/oxml/slide.py:102,no,del _tag_seq,pass,no,step 7,,no
+python-pptx,features/prs-open-save.feature,6,src/pptx/oxml/text.py:401,no,r_lst: list[CT_RegularTextRun],pass,no,step 7,,no
+python-pptx,features/prs-open-save.feature,12,src/pptx/opc/constants.py:172,no,"X_FONTDATA = ""application/x-fontdata""",pass,yes,step 13,yes,no
+python-pptx,features/prs-open-save.feature,12,src/pptx/oxml/presentation.py:18,no,"get_or_add_sldIdLst: Callable[[], CT_SlideIdList]",pass,no,step 13,,no
+python-pptx,features/prs-open-save.feature,12,src/pptx/enum/shapes.py:649,no,"STAR_16_POINT = (94, ""star16"", ""16-point star"")",pass,yes,step 13,yes,no
+python-pptx,features/prs-open-save.feature,12,src/pptx/opc/serialized.py:189,no,return self._blobs[pack_uri],pass,yes,step 13,yes,no
+python-pptx,features/prs-open-save.feature,12,src/pptx/oxml/__init__.py:266,no,"register_element_cls(""a:solidFill"", CT_SolidColorFillProperties)",pass,no,step 13,,no
+python-pptx,features/prs-open-save.feature,12,src/pptx/opc/serialized.py:272,no,"for ext, content_type in sorted(defaults.items()):","for ext, content_type in []:",no,step 13,,no
+python-pptx,features/prs-open-save.feature,18,src/pptx/oxml/shapes/autoshape.py:62,no,"name: str = RequiredAttribute(""name"", XsdString)  # pyright: ignore[reportAssignmentType]",pass,no,step 19,,no
+python-pptx,features/prs-open-save.feature,18,src/pptx/enum/lang.py:187,no,"ENGLISH_JAMAICA = (8201, ""en-JA"", ""The English Jamaica language."")",pass,no,step 19,,no
+python-pptx,features/prs-open-save.feature,18,src/pptx/oxml/slide.py:345,no,"_tag_seq = (""p:cMediaNode"",)",pass,yes,step 19,yes,no
+python-pptx,features/prs-open-save.feature,18,src/pptx/enum/dml.py:326,no,MSO_PATTERN = MSO_PATTERN_TYPE,pass,yes,step 19,yes,no
+python-pptx,features/prs-open-save.feature,18,src/pptx/enum/chart.py:104,no,"THREE_D_LINE = (-4101, ""3D Line."")",pass,no,step 19,,no
+python-pptx,features/prs-open-save.feature,18,src/pptx/oxml/xmlchemy.py:528,no,"self._add_to_class(self._public_add_method_name, add_child)",pass,no,step 19,,no
+python-pptx,features/prs-open-save.feature,24,src/pptx/oxml/shapes/picture.py:24,no,"nvPicPr = OneAndOnlyOne(""p:nvPicPr"")",pass,no,step 25,,no
+python-pptx,features/prs-open-save.feature,24,src/pptx/oxml/text.py:55,no,"t: BaseOxmlElement = OneAndOnlyOne(""a:t"")  # pyright: ignore[reportAssignmentType]",pass,no,step 25,,no
+python-pptx,features/prs-open-save.feature,24,src/pptx/oxml/xmlchemy.py:387,no,return get_child_element,pass,no,step 25,,no
+python-pptx,features/prs-open-save.feature,24,src/pptx/oxml/chart/plot.py:243,no,del _tag_seq,pass,no,step 25,,no
+python-pptx,features/prs-open-save.feature,24,src/pptx/enum/shapes.py:561,no,"PENTAGON = (51, ""homePlate"", ""Pentagon"")",pass,yes,step 25,yes,no
+python-pptx,features/prs-open-save.feature,24,src/pptx/oxml/__init__.py:80,no,"register_element_cls(""c:tickLblPos"", CT_TickLblPos)",pass,no,step 25,,no
+python-pptx,features/shp-shapes.feature,12,src/pptx/shapes/shapetree.py:165,yes,enable = bool(value),pass,yes,step 14,no (the line does not run),yes
+python-pptx,features/shp-shapes.feature,12,src/pptx/shapes/shapetree.py:216,yes,self._cached_max_shape_id += 1,pass,no,step 14,,no
+python-pptx,features/shp-shapes.feature,12,src/pptx/shapes/shapetree.py:217,yes,return self._cached_max_shape_id,pass,no,step 14,,no
+python-pptx,features/shp-shapes.feature,12,src/pptx/shapes/autoshape.py:263,no,"super(Shape, self).__init__(sp, parent)",pass,yes,step 14,yes,no
+python-pptx,features/shp-shapes.feature,12,src/pptx/oxml/__init__.py:185,no,"register_element_cls(""c:autoTitleDeleted"", CT_Boolean_Explicit)",pass,no,step 14,,no
+python-pptx,features/shp-shapes.feature,12,src/pptx/oxml/shapes/shared.py:302,no,"hlinkClick: CT_Hyperlink | None = ZeroOrOne(""a:hlinkClick"", successors=_tag_seq[1:])",pass,no,step 14,,no
+python-pptx,features/shp-shapes.feature,218,src/pptx/opc/serialized.py:86,yes,self._write_parts(phys_writer),pass,no,step 221,,no
+python-pptx,features/shp-shapes.feature,218,src/pptx/opc/oxml.py:137,yes,return self._insert_relationship(relationship),pass,no,step 221,,no
+python-pptx,features/shp-shapes.feature,218,src/pptx/opc/package.py:615,yes,for rel in iter_rels_in_numerical_order():,for rel in []:,no,step 221,,no
+python-pptx,features/shp-shapes.feature,218,src/pptx/enum/chart.py:203,no,"LINE_MARKERS_STACKED = (66, ""Stacked Line with Markers."")",pass,no,step 221,,no
+python-pptx,features/shp-shapes.feature,218,src/pptx/enum/shapes.py:366,no,"HALF_FRAME = (159, ""halfFrame"", ""Half Frame"")",pass,yes,step 221,yes,no
+python-pptx,features/shp-shapes.feature,218,src/pptx/oxml/__init__.py:333,no,"register_element_cls(""p:cxnSp"", CT_Connector)",pass,no,step 221,,no
+python-pptx,features/tbl-cell.feature,7,src/pptx/oxml/shapes/shared.py:332,no,"y: Length = RequiredAttribute(""y"", ST_Coordinate)  # pyright: ignore[reportAssignmentType]",pass,no,step 9,,no
+python-pptx,features/tbl-cell.feature,7,src/pptx/enum/shapes.py:208,no,"DOUBLE_BRACE = (27, ""bracePair"", ""Double brace"")",pass,yes,step 9,yes,no
+python-pptx,features/tbl-cell.feature,7,src/pptx/oxml/shapes/autoshape.py:147,no,"path = ZeroOrMore(""a:path"", successors=())",pass,no,step 9,,no
+python-pptx,features/tbl-cell.feature,7,src/pptx/enum/lang.py:651,no,"URDU = (1056, ""ur-PK"", ""The Urdu language."")",pass,no,step 9,,no
+python-pptx,features/tbl-cell.feature,7,src/pptx/enum/lang.py:226,no,"FRANCH_CONGO_DRC = (9228, ""fr-CD"", ""The French Congo DRC language."")",pass,no,step 9,,no
+python-pptx,features/tbl-cell.feature,7,src/pptx/oxml/xmlchemy.py:460,no,"start = self._nsptagname.index("":"") + 1",pass,yes,step 9,yes,no
+python-pptx,features/tbl-table.feature,23,src/pptx/oxml/table.py:78,yes,"self._set_boolean_property(""firstRow"", value)",pass,no,step 25,,no
+python-pptx,features/tbl-table.feature,23,src/pptx/oxml/simpletypes.py:150,yes,"if value not in (True, False):",if False:,no,step 25,,no
+python-pptx,features/tbl-table.feature,23,src/pptx/oxml/table.py:162,yes,"setattr(tblPr, propname, value)",pass,no,step 25,,no
+python-pptx,features/tbl-table.feature,23,src/pptx/oxml/chart/plot.py:162,no,"barDir = OneAndOnlyOne(""c:barDir"")",pass,no,step 25,,no
+python-pptx,features/tbl-table.feature,23,src/pptx/enum/dml.py:301,no,"UPWARD_DIAGONAL = (53, ""upDiag"", ""Upward Diagonal"")",pass,no,step 25,,no
+python-pptx,features/tbl-table.feature,23,src/pptx/enum/lang.py:104,no,"BENGALI = (1093, ""bn-IN"", ""The Bengali language."")",pass,no,step 25,,no
+python-pptx,features/tbl-table.feature,29,src/pptx/oxml/simpletypes.py:26,yes,cls.validate(value),pass,no,step 31,,no
+python-pptx,features/tbl-table.feature,29,src/pptx/oxml/simpletypes.py:28,yes,return str_value,pass,yes,step 31,no (the line does not run),yes
+python-pptx,features/tbl-table.feature,29,src/pptx/oxml/simpletypes.py:146,yes,"return {True: ""1"", False: ""0""}[value]",pass,yes,step 31,no (the line does not run),yes
+python-pptx,features/tbl-table.feature,29,src/pptx/enum/lang.py:23,no,"NONE = (0, """", ""No language specified."")",pass,no,step 31,,no
+python-pptx,features/tbl-table.feature,29,src/pptx/oxml/__init__.py:462,no,"register_element_cls(""a:bodyPr"", CT_TextBodyProperties)",pass,no,step 31,,no
+python-pptx,features/tbl-table.feature,29,src/pptx/enum/action.py:34,no,"LAST_SLIDE = (4, ""Moves to the last slide."")",pass,no,step 31,,no
+python-pptx,features/txt-font-color.feature,34,src/pptx/opc/package.py:118,yes,continue,pass,yes,step 37,no (the line does not run),yes
+python-pptx,features/txt-font-color.feature,34,src/pptx/opc/serialized.py:290,yes,ext = partname.ext,pass,yes,step 37,no (the line does not run),yes
+python-pptx,features/txt-font-color.feature,34,src/pptx/opc/oxml.py:119,yes,relationship.targetMode = target_mode,pass,no,step 37,,no
+python-pptx,features/txt-font-color.feature,34,src/pptx/enum/shapes.py:531,no,"MATH_NOT_EQUAL = (168, ""mathNotEqual"", ""Not Equal"")",pass,yes,step 37,yes,no
+python-pptx,features/txt-font-color.feature,34,src/pptx/opc/constants.py:96,no,"PNG = ""image/png""",pass,yes,step 37,yes,no
+python-pptx,features/txt-font-color.feature,34,src/pptx/oxml/shapes/shared.py:95,no,"ph_elms = self.xpath(""./*[1]/p:nvPr/p:ph"")",pass,yes,step 37,yes,no
+python-pptx,features/txt-font-color.feature,45,src/pptx/opc/oxml.py:119,yes,relationship.targetMode = target_mode,pass,no,step 48,,no
+python-pptx,features/txt-font-color.feature,45,src/pptx/opc/serialized.py:68,yes,self._parts = parts,pass,yes,step 48,no (the line does not run),yes
+python-pptx,features/txt-font-color.feature,45,src/pptx/opc/oxml.py:151,yes,"return oxml_to_encoded_bytes(self, encoding=""UTF-8"", standalone=True)",pass,yes,step 48,no (the line does not run),yes
+python-pptx,features/txt-font-color.feature,45,src/pptx/oxml/shapes/groupshape.py:261,no,"get_or_add_xfrm: Callable[[], CT_Transform2D]",pass,no,step 48,,no
+python-pptx,features/txt-font-color.feature,45,src/pptx/enum/lang.py:537,no,"SPANISH_COSTA_RICA = (5130, ""es-CR"", ""The Spanish Costa Rica language."")",pass,no,step 48,,no
+python-pptx,features/txt-font-color.feature,45,src/pptx/oxml/chart/datalabel.py:154,no,"showLegendKey = ZeroOrOne(""c:showLegendKey"", successors=_tag_seq[6:])",pass,no,step 48,,no

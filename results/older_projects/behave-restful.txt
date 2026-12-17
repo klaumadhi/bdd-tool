@@ -1,0 +1,509 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\behave-restful
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_br\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.16.2
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/application_initialization.feature:6  The context is initialized with application directories
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/application_initialization.feature:11  The context is initialized with the specified definition
+  left out: does not pass when run alone ('failed',)
+
+features/application_initialization.feature:16  Environment hooks are registered
+  removable together: none
+  cost: 3 runs 8.3 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/features_lang/given/a_request_form_data_payload.feature:5  Sets the specified form-data payload in the context
+  line   6  not redundant  Given a request form-data payload
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'request_files'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 1 runs 1.8 s alone, 0 runs 0.0 s groups
+
+features/features_lang/given/a_request_json_payload.feature:5  Sets the specified payload in the context
+  line   6  not redundant  Given a request json payload
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'request_json_payload'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/features_lang/given/a_request_json_payload.feature:22  Resolves variables in the payload
+  left out: does not pass when run alone ('error',)
+
+features/features_lang/given/a_request_url.feature:5  Sets the specified url in the context
+  line   6  not redundant  Given a request url http://my.server.com/api/resource
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'request_url'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.0 s alone, 0 runs 0.0 s groups
+
+features/features_lang/given/a_request_url.feature:10  Resolves variables in url
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/given/request_headers.feature:5  Sets the specified headers in the context
+  line   6  not redundant  Given request headers
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'request_headers'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/features_lang/given/request_headers.feature:16  Resolves request parameter values
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/given/request_headers.feature:27  Resolves request parameter names
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/given/request_params.feature:5  Sets the specified parameters in the context
+  line   6  not redundant  Given request parameters
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'request_params'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups
+
+features/features_lang/given/request_params.feature:16  Resolves request parameter values
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/given/request_params.feature:27  Resolves request parameter names
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_header_is_equal_to.feature:16  The retrieved value with the specified value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains headers like
+            without it, line 17 crashes: AttributeError: 'NoneType' object has no attribute 'get'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 3.7 s alone, 1 runs 2.0 s groups
+
+features/features_lang/then/the_response_header_is_equal_to.feature:20  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_header_is_equal_to.feature:24  Variables can be used in expected value
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_contains.feature:51  The retrieved value with the specified value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 52 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 9.1 s baseline, 2 runs 5.3 s alone, 1 runs 2.8 s groups
+
+features/features_lang/then/the_response_json_at_contains.feature:55  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 56 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 5.9 s baseline, 2 runs 4.3 s alone, 1 runs 2.0 s groups
+
+features/features_lang/then/the_response_json_at_contains.feature:59  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_contains.feature:63  Variables can be used in expected value
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_does_not_contain.feature:51  The retrieved value with the specified value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 52 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 2 runs 4.2 s alone, 1 runs 3.2 s groups
+
+features/features_lang/then/the_response_json_at_does_not_contain.feature:55  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 56 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 5.6 s alone, 1 runs 4.2 s groups
+
+features/features_lang/then/the_response_json_at_does_not_contain.feature:59  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_does_not_contain.feature:63  Variables can be used in expected value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 64 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 4.3 s alone, 1 runs 3.6 s groups
+
+features/features_lang/then/the_response_json_at_ends_with.feature:51  The retrieved value with the specified value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 52 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 6.4 s alone, 1 runs 3.3 s groups
+
+features/features_lang/then/the_response_json_at_ends_with.feature:55  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 56 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 5.9 s alone, 1 runs 3.0 s groups
+
+features/features_lang/then/the_response_json_at_ends_with.feature:59  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_ends_with.feature:63  Variables can be used in expected value
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_is_equal_to.feature:52  Validates value of specific string property
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 55 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 9.7 s baseline, 2 runs 5.1 s alone, 1 runs 2.0 s groups
+
+features/features_lang/then/the_response_json_at_is_equal_to.feature:58  Validates value of specific integer property
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 61 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 2 runs 5.5 s alone, 1 runs 1.6 s groups
+
+features/features_lang/then/the_response_json_at_is_equal_to.feature:64  Validates value of specific double property
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 67 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 6.2 s baseline, 2 runs 3.4 s alone, 1 runs 2.9 s groups
+
+features/features_lang/then/the_response_json_at_is_equal_to.feature:70  Validates all values in specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 71 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 3.3 s alone, 1 runs 2.9 s groups
+
+features/features_lang/then/the_response_json_at_is_equal_to.feature:74  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_is_equal_to.feature:80  Variables can be used in expected value
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_is_equal_to.feature:84  Filters are supported in json path
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 85 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 6.1 s baseline, 2 runs 6.6 s alone, 1 runs 2.4 s groups
+
+features/features_lang/then/the_response_json_at_is_equal_to.feature:88  Variables can be used in Filters
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_is_false.feature:35  The retrieved value is true
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 36 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 6.4 s alone, 1 runs 2.9 s groups
+
+features/features_lang/then/the_response_json_at_is_false.feature:39  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 40 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 6.0 s baseline, 2 runs 3.7 s alone, 1 runs 2.0 s groups
+
+features/features_lang/then/the_response_json_at_is_false.feature:43  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_is_not_equal_to.feature:51  The retrieved value is not equal to the specified value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 52 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 2 runs 7.1 s alone, 1 runs 3.5 s groups
+
+features/features_lang/then/the_response_json_at_is_not_equal_to.feature:55  The retrieved value is not equal to specified integer value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 56 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 8.8 s baseline, 2 runs 5.5 s alone, 1 runs 2.3 s groups
+
+features/features_lang/then/the_response_json_at_is_not_equal_to.feature:59  The retrieved value is not equal to specified double value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 60 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 4.4 s alone, 1 runs 2.1 s groups
+
+features/features_lang/then/the_response_json_at_is_not_equal_to.feature:62  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 63 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 6.7 s baseline, 2 runs 5.2 s alone, 1 runs 2.2 s groups
+
+features/features_lang/then/the_response_json_at_is_not_equal_to.feature:66  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_is_not_equal_to.feature:70  Variables can be used in expected value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 71 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 2 runs 5.2 s alone, 1 runs 3.0 s groups
+
+features/features_lang/then/the_response_json_at_is_not_null.feature:35  The retrieved value is not null
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 36 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 9.7 s baseline, 2 runs 5.9 s alone, 1 runs 4.2 s groups
+
+features/features_lang/then/the_response_json_at_is_not_null.feature:39  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 40 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 2 runs 6.7 s alone, 1 runs 1.4 s groups
+
+features/features_lang/then/the_response_json_at_is_not_null.feature:43  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_is_null.feature:35  The retrieved value is null
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 36 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 2.7 s alone, 1 runs 1.7 s groups
+
+features/features_lang/then/the_response_json_at_is_null.feature:39  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 40 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 3.9 s alone, 1 runs 1.3 s groups
+
+features/features_lang/then/the_response_json_at_is_null.feature:43  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_is_true.feature:35  The retrieved value is true
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 36 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 4.1 s baseline, 2 runs 4.2 s alone, 1 runs 2.1 s groups
+
+features/features_lang/then/the_response_json_at_is_true.feature:39  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 40 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 2.2 s alone, 1 runs 1.4 s groups
+
+features/features_lang/then/the_response_json_at_is_true.feature:43  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_starts_with.feature:51  The retrieved value with the specified value
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 52 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 3.9 s baseline, 2 runs 2.9 s alone, 1 runs 1.3 s groups
+
+features/features_lang/then/the_response_json_at_starts_with.feature:55  Validates all values in a specified range
+  line   6  not redundant  Given a test response
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   7  not redundant  And the response contains a json body like
+            without it, line 56 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 4.0 s baseline, 2 runs 2.9 s alone, 1 runs 1.4 s groups
+
+features/features_lang/then/the_response_json_at_starts_with.feature:59  Variables can be used in json path
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_at_starts_with.feature:63  Variables can be used in expected value
+  left out: does not pass when run alone ('failed',)
+
+features/features_lang/then/the_response_json_matches.feature:15  Validates the response against specified schema
+  line   5  not redundant  Given a test response
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   6  not redundant  And the response contains a json body like
+            without it, line 16 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 3.4 s alone, 1 runs 1.2 s groups
+
+features/features_lang/then/the_response_json_matches.feature:29  Supports specifying variables in the schema
+  left out: does not pass when run alone ('error',)
+
+features/features_lang/then/the_response_json_matches_defined_schema.feature:15  Validates the response against the specified schema id
+  line   5  not redundant  Given a test response
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   6  not redundant  And the response contains a json body like
+            without it, line 16 crashes: ValueError: No JSON object could be decoded  [check crashes]
+  removable together: none
+  cost: 3 runs 2.4 s baseline, 2 runs 1.6 s alone, 1 runs 0.8 s groups
+
+features/features_lang/then/the_response_json_matches_defined_schema.feature:19  Resolves the schema id to retrieve the defined schema
+  left out: does not pass when run alone ('error',)
+
+features/features_lang/then/the_response_status_is.feature:9  Supports specifying expected status as numeric
+  line   5  not redundant  Given a test response
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   6  not redundant  And a response status of 404
+            without it, line 10 fails: Expected <200> to be equal to <404>, but was not.  [check fails]
+  removable together: none
+  cost: 3 runs 2.5 s baseline, 2 runs 1.7 s alone, 1 runs 0.8 s groups
+
+features/features_lang/then/the_response_status_is.feature:13  Support specifying the expected status as constant name
+  line   5  not redundant  Given a test response
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   6  not redundant  And a response status of 404
+            without it, line 14 fails: Expected <200> to be equal to <404>, but was not.  [check fails]
+  removable together: none
+  cost: 3 runs 2.4 s baseline, 2 runs 1.6 s alone, 1 runs 0.8 s groups
+
+features/features_lang/then/the_response_status_is.feature:17  Supports specifying the expected status with spaces
+  line   5  not redundant  Given a test response
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   6  not redundant  And a response status of 404
+            without it, line 18 fails: Expected <200> to be equal to <404>, but was not.  [check fails]
+  removable together: none
+  cost: 3 runs 2.4 s baseline, 2 runs 1.6 s alone, 1 runs 0.8 s groups
+
+features/features_lang/then/the_response_status_is.feature:21  Supportss specifying the expected status with any casing
+  line   5  not redundant  Given a test response
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'response'  [step breaks]
+  line   6  not redundant  And a response status of 404
+            without it, line 22 fails: Expected <200> to be equal to <404>, but was not.  [check fails]
+  removable together: none
+  cost: 3 runs 2.4 s baseline, 2 runs 1.6 s alone, 1 runs 0.8 s groups
+
+features/features_lang/when/the_request_sends.feature:16  Supports get requests
+  line   5  not redundant  Given a test session
+            without it, line 17 crashes: requests.exceptions.ConnectionError: HTTPConnectionPool(host='my.server.com', port=80): Max retries exceeded with url: /api/resource (Caused by NameRe  [step breaks]
+  line   6  not redundant  And a request url http://my.server.com/api/resource
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'request_url'  [step breaks]
+  line   7  redundant      And a request json payload
+            coverage: weak, 2 product lines run only because of it: behave_restful/_lang_imp/request_builder.py:15, 16
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  17  not redundant  When the request sends get
+            without it, line 18 fails: Expected <False> to be equal to <True>, but was not.  [check fails]
+  removable together: line 7
+  cost: 3 runs 2.5 s baseline, 4 runs 3.4 s alone, 11 runs 9.3 s groups, 2 runs 4.3 s coverage, 7 runs 6.4 s mutation
+
+features/features_lang/when/the_request_sends.feature:21  Supports post requests
+  line   5  not redundant  Given a test session
+            without it, line 22 crashes: requests.exceptions.ConnectionError: HTTPConnectionPool(host='my.server.com', port=80): Max retries exceeded with url: /api/resource (Caused by NameRe  [step breaks]
+  line   6  not redundant  And a request url http://my.server.com/api/resource
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'request_url'  [step breaks]
+  line   7  not redundant  And a request json payload
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'request_json_payload'  [step breaks]
+  line  22  not redundant  When the request sends post
+            without it, line 23 fails: Expected <False> to be equal to <True>, but was not.  [check fails]
+  removable together: none
+  cost: 3 runs 2.4 s baseline, 4 runs 3.3 s alone, 11 runs 8.8 s groups
+
+features/features_lang/when/the_request_sends.feature:26  Supports put requests
+  line   5  not redundant  Given a test session
+            without it, line 27 crashes: requests.exceptions.ConnectionError: HTTPConnectionPool(host='my.server.com', port=80): Max retries exceeded with url: /api/resource (Caused by NameRe  [step breaks]
+  line   6  not redundant  And a request url http://my.server.com/api/resource
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'request_url'  [step breaks]
+  line   7  not redundant  And a request json payload
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'request_json_payload'  [step breaks]
+  line  27  not redundant  When the request sends put
+            without it, line 28 fails: Expected <False> to be equal to <True>, but was not.  [check fails]
+  removable together: none
+  cost: 3 runs 2.5 s baseline, 4 runs 3.4 s alone, 11 runs 9.1 s groups
+
+features/features_lang/when/the_request_sends.feature:31  Support patch requests
+  line   5  not redundant  Given a test session
+            without it, line 32 crashes: requests.exceptions.ConnectionError: HTTPConnectionPool(host='my.server.com', port=80): Max retries exceeded with url: /api/resource (Caused by NameRe  [step breaks]
+  line   6  not redundant  And a request url http://my.server.com/api/resource
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'request_url'  [step breaks]
+  line   7  not redundant  And a request json payload
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'request_json_payload'  [step breaks]
+  line  32  not redundant  When the request sends patch
+            without it, line 33 fails: Expected <False> to be equal to <True>, but was not.  [check fails]
+  removable together: none
+  cost: 3 runs 2.3 s baseline, 4 runs 3.4 s alone, 11 runs 8.9 s groups
+
+features/features_lang/when/the_request_sends.feature:36  Supports delete requests
+  line   5  not redundant  Given a test session
+            without it, line 37 crashes: requests.exceptions.ConnectionError: HTTPConnectionPool(host='my.server.com', port=80): Max retries exceeded with url: /api/resource (Caused by NameRe  [step breaks]
+  line   6  not redundant  And a request url http://my.server.com/api/resource
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'request_url'  [step breaks]
+  line   7  redundant      And a request json payload
+            coverage: weak, 2 product lines run only because of it: behave_restful/_lang_imp/request_builder.py:15, 16
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  37  not redundant  When the request sends delete
+            without it, line 38 fails: Expected <False> to be equal to <True>, but was not.  [check fails]
+  removable together: line 7
+  cost: 3 runs 2.5 s baseline, 4 runs 3.3 s alone, 11 runs 9.1 s groups, 2 runs 3.7 s coverage, 8 runs 6.7 s mutation
+
+features/features_lang/when/the_request_sends.feature:41  Method name can have any capitalization
+  line   5  not redundant  Given a test session
+            without it, line 42 crashes: requests.exceptions.ConnectionError: HTTPConnectionPool(host='my.server.com', port=80): Max retries exceeded with url: /api/resource (Caused by NameRe  [step breaks]
+  line   6  not redundant  And a request url http://my.server.com/api/resource
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'request_url'  [step breaks]
+  line   7  not redundant  And a request json payload
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'request_json_payload'  [step breaks]
+  line  42  not redundant  When the request sends Put
+            without it, line 43 fails: Expected <False> to be equal to <True>, but was not.  [check fails]
+  removable together: none
+  cost: 3 runs 2.3 s baseline, 4 runs 3.6 s alone, 11 runs 9.3 s groups
+
+features/openapi_schemas.feature:6  Can validate a response using a JSON based OpenAPI file
+  left out: does not pass when run alone ('error',)
+
+features/openapi_schemas.feature:26  Can validate a response using a YAML based OpenAPI file
+  left out: does not pass when run alone ('error',)
+
+features/project_creation.feature:6  Creates project in default features folder
+  line  10  not redundant  Given br-init is run with no parameters
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'project_created_dir'  [check crashes]
+  line  11  not redundant  When the application executes
+            without it, line 12 crashes: FileNotFoundError: [WinError 3] The system cannot find the path specified: 'C:\\gh\\night_15_Dec\\tool\\temp\\run_d5h_mu7_\\project\\sandbox\\features  [check crashes]
+  removable together: none
+  cost: 3 runs 2.4 s baseline, 2 runs 1.7 s alone, 1 runs 0.8 s groups
+
+features/project_creation.feature:15  Creates project in specified location
+  line  19  not redundant  Given br-init is run with project_dir
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'project_created_dir'  [check crashes]
+  line  20  not redundant  When the application executes
+            without it, line 21 crashes: FileNotFoundError: [WinError 3] The system cannot find the path specified: 'C:\\gh\\night_15_Dec\\tool\\temp\\run_d5h_mu7_\\project\\sandbox\\project_  [check crashes]
+  removable together: none
+  cost: 3 runs 2.5 s baseline, 2 runs 1.6 s alone, 1 runs 0.8 s groups
+
+features/project_creation.feature:24  An exception is raised if specified folder exists
+  line  28  redundant      Given br-init is run with existent
+            coverage: weak, 9 product lines run only because of it: behave_restful/app.py:73, 74, 75, 76, 81, 82, 90, 102, 103
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  29  not redundant  When the application executes
+            without it, line 30 fails: Fail: Exception not raised!  [check fails]
+  removable together: line 28
+  cost: 3 runs 2.3 s baseline, 2 runs 1.6 s alone, 1 runs 0.8 s groups, 2 runs 3.9 s coverage, 9 runs 8.1 s mutation
+
+=== 78 scenarios, 50 analysed, 28 left out
+103 steps checked, 3 redundant alone, 100 not redundant, 3 removable together
+why the needed steps are needed: 50 step breaks, 39 check crashes, 11 check fails
+group search: 48 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 3 redundant steps: 3 weak; 0 groups: -
+mutation: 18 mutants, 8 found by the unchanged scenario; finds lost without a redundant step: 3 of 8, without the group: 0 of 0
+
+cost: 234 runs 455.8 s baseline, 103 runs 179.8 s alone, 103 runs 130.8 s groups, 6 runs 12.0 s coverage, 24 runs 21.2 s mutation
+total: 470 runs of Behave in 799.6 s

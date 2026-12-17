@@ -1,0 +1,655 @@
+Project:   C:\gh\jvm\markdown-to-asciidoc
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources
+Maven compiled the copy once in 16.9 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:8  Render a code block without language
+  line   9  not redundant  Given the Markdown source
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  16  not redundant  When it is converted to AsciiDoc
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 2 runs 6.0 s alone, 1 runs 3.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:25  Render a code block without language containing HTML
+  line  26  not redundant  Given the Markdown source
+            without it, line 33 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  33  not redundant  When it is converted to AsciiDoc
+            without it, line 34 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 9.9 s baseline, 2 runs 6.1 s alone, 1 runs 2.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:42  Render a javascript code block
+  line  43  not redundant  Given the Markdown source
+            without it, line 50 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  50  not redundant  When it is converted to AsciiDoc
+            without it, line 51 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 2 runs 5.6 s alone, 1 runs 3.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:60  Render a python code block
+  line  61  not redundant  Given the Markdown source
+            without it, line 68 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  68  not redundant  When it is converted to AsciiDoc
+            without it, line 69 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 2 runs 6.2 s alone, 1 runs 3.4 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:78  Render an indented code block
+  line  79  not redundant  Given the Markdown source
+            without it, line 83 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  83  not redundant  When it is converted to AsciiDoc
+            without it, line 84 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.6 s baseline, 2 runs 6.9 s alone, 1 runs 5.0 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:91  Render code block adjacent to preceding paragraph
+  line  92  not redundant  Given the Markdown source
+            without it, line 100 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 100  not redundant  When it is converted to AsciiDoc
+            without it, line 101 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.9 s baseline, 2 runs 7.1 s alone, 1 runs 3.4 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:112  Render inline code
+  line 113  not redundant  Given the Markdown source
+            without it, line 117 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 117  not redundant  When it is converted to AsciiDoc
+            without it, line 118 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 2 runs 6.1 s alone, 1 runs 4.9 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:123  Render inline code with ellipsis using pass-through
+  line 124  not redundant  Given the Markdown source
+            without it, line 128 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 128  not redundant  When it is converted to AsciiDoc
+            without it, line 129 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.0 s baseline, 2 runs 7.8 s alone, 1 runs 3.0 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:134  Render inline code with arrow using pass-through
+  line 135  not redundant  Given the Markdown source
+            without it, line 139 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 139  not redundant  When it is converted to AsciiDoc
+            without it, line 140 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.1 s baseline, 2 runs 7.2 s alone, 1 runs 2.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:145  Render inline code with double plus using pass macro
+  line 146  not redundant  Given the Markdown source
+            without it, line 150 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 150  not redundant  When it is converted to AsciiDoc
+            without it, line 151 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.9 s baseline, 2 runs 6.0 s alone, 1 runs 3.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:156  Render inline code with attribute reference using pass-through
+  line 157  not redundant  Given the Markdown source
+            without it, line 161 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 161  not redundant  When it is converted to AsciiDoc
+            without it, line 162 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.5 s baseline, 2 runs 8.7 s alone, 1 runs 5.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:167  Render inline code adjacent to text with doubled markers
+  line 168  not redundant  Given the Markdown source
+            without it, line 172 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 172  not redundant  When it is converted to AsciiDoc
+            without it, line 173 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.0 s baseline, 2 runs 7.9 s alone, 1 runs 4.0 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:178  Render inline code with space separation uses single markers
+  line 179  not redundant  Given the Markdown source
+            without it, line 183 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 183  not redundant  When it is converted to AsciiDoc
+            without it, line 184 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 2 runs 8.9 s alone, 1 runs 3.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/code.feature:189  Render no extra lines
+  line 190  not redundant  Given the Markdown source
+            without it, line 204 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 204  not redundant  When it is converted to AsciiDoc
+            without it, line 205 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 2 runs 7.3 s alone, 1 runs 3.4 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/descriptionlists.feature:8  Render a description list
+  line   9  not redundant  Given the Markdown source
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  15  not redundant  When it is converted to AsciiDoc
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 14.1 s baseline, 2 runs 8.1 s alone, 1 runs 2.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/descriptionlists.feature:23  Render a multiple description lists
+  line  24  not redundant  Given the Markdown source
+            without it, line 33 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  33  not redundant  When it is converted to AsciiDoc
+            without it, line 34 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 2 runs 7.3 s alone, 1 runs 3.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:8  Render a level 1 heading
+  line   9  not redundant  Given the Markdown source
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  13  not redundant  When it is converted to AsciiDoc
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 7.7 s alone, 1 runs 3.4 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:19  Render a level 1 underscored heading
+  line  20  not redundant  Given the Markdown source
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  25  not redundant  When it is converted to AsciiDoc
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.7 s baseline, 2 runs 6.7 s alone, 1 runs 5.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:31  Render a level 2 heading
+  line  32  not redundant  Given the Markdown source
+            without it, line 36 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  36  not redundant  When it is converted to AsciiDoc
+            without it, line 37 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 7.3 s alone, 1 runs 3.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:42  Render a level 2 underscored heading
+  line  43  not redundant  Given the Markdown source
+            without it, line 48 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  48  not redundant  When it is converted to AsciiDoc
+            without it, line 49 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.9 s baseline, 2 runs 6.9 s alone, 1 runs 3.1 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:54  Render a level 3 heading
+  line  55  not redundant  Given the Markdown source
+            without it, line 59 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  59  not redundant  When it is converted to AsciiDoc
+            without it, line 60 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 2 runs 7.5 s alone, 1 runs 4.1 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:65  Render a level 4 heading
+  line  66  not redundant  Given the Markdown source
+            without it, line 70 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  70  not redundant  When it is converted to AsciiDoc
+            without it, line 71 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.7 s baseline, 2 runs 7.9 s alone, 1 runs 2.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:76  Render a level 5 heading
+  line  77  not redundant  Given the Markdown source
+            without it, line 81 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  81  not redundant  When it is converted to AsciiDoc
+            without it, line 82 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 7.1 s alone, 1 runs 4.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:87  Render a level 6 heading
+  line  88  not redundant  Given the Markdown source
+            without it, line 92 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  92  not redundant  When it is converted to AsciiDoc
+            without it, line 93 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 2 runs 7.9 s alone, 1 runs 2.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:98  Render a heading with different styling
+  line  99  not redundant  Given the Markdown source
+            without it, line 103 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 103  not redundant  When it is converted to AsciiDoc
+            without it, line 104 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.9 s baseline, 2 runs 7.7 s alone, 1 runs 4.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/headings.feature:109  Render a heading with backticks
+  line 110  not redundant  Given the Markdown source
+            without it, line 114 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 114  not redundant  When it is converted to AsciiDoc
+            without it, line 115 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 2 runs 8.7 s alone, 1 runs 4.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lines.feature:8  Create 4 horizontal lines
+  line   9  not redundant  Given the Markdown source
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  19  not redundant  When it is converted to AsciiDoc
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 7.9 s alone, 1 runs 2.5 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:8  Render an implicit inline link
+  line   9  not redundant  Given the Markdown source
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  13  not redundant  When it is converted to AsciiDoc
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.0 s baseline, 2 runs 7.0 s alone, 1 runs 4.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:19  Render an inline link
+  line  20  not redundant  Given the Markdown source
+            without it, line 24 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  24  not redundant  When it is converted to AsciiDoc
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.8 s baseline, 2 runs 7.4 s alone, 1 runs 3.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:30  Render linked text with comma
+  line  31  not redundant  Given the Markdown source
+            without it, line 35 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  35  not redundant  When it is converted to AsciiDoc
+            without it, line 36 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 2 runs 6.5 s alone, 1 runs 3.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:41  Render a reference style link with link definition
+  line  42  not redundant  Given the Markdown source
+            without it, line 48 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  48  not redundant  When it is converted to AsciiDoc
+            without it, line 49 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.8 s baseline, 2 runs 6.9 s alone, 1 runs 3.5 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:54  Render a reference style link with link text
+  line  55  not redundant  Given the Markdown source
+            without it, line 61 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  61  not redundant  When it is converted to AsciiDoc
+            without it, line 62 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.2 s baseline, 2 runs 6.7 s alone, 1 runs 3.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:67  Render an internal link using the cross reference syntax
+  line  68  not redundant  Given the Markdown source
+            without it, line 72 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  72  not redundant  When it is converted to AsciiDoc
+            without it, line 73 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.1 s baseline, 2 runs 7.2 s alone, 1 runs 4.0 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:78  Render an reference style image
+  line  79  not redundant  Given the Markdown source
+            without it, line 85 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  85  not redundant  When it is converted to AsciiDoc
+            without it, line 86 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 2 runs 8.1 s alone, 1 runs 2.5 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:91  Render an inline image with parameters
+  line  92  not redundant  Given the Markdown source
+            without it, line 98 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  98  not redundant  When it is converted to AsciiDoc
+            without it, line 99 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 7.2 s alone, 1 runs 4.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:106  Render an inline image with comma in alt text
+  line 107  not redundant  Given the Markdown source
+            without it, line 111 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 111  not redundant  When it is converted to AsciiDoc
+            without it, line 112 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 6.3 s alone, 1 runs 3.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/links.feature:117  Render a hyperlinked inline image with alt text
+  line 118  not redundant  Given the Markdown source
+            without it, line 122 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 122  not redundant  When it is converted to AsciiDoc
+            without it, line 123 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.7 s baseline, 2 runs 8.1 s alone, 1 runs 4.0 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:8  Render an unordered list
+  line   9  not redundant  Given the Markdown source
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  15  not redundant  When it is converted to AsciiDoc
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.7 s baseline, 2 runs 7.4 s alone, 1 runs 4.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:23  Render an unordered list of paragraphs
+  line  24  not redundant  Given the Markdown source
+            without it, line 30 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  30  not redundant  When it is converted to AsciiDoc
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.5 s baseline, 2 runs 7.7 s alone, 1 runs 3.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:38  Render an unordered nested list
+  line  39  not redundant  Given the Markdown source
+            without it, line 45 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  45  not redundant  When it is converted to AsciiDoc
+            without it, line 46 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 7.7 s alone, 1 runs 4.1 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:53  Render an ordered list
+  line  54  not redundant  Given the Markdown source
+            without it, line 60 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  60  not redundant  When it is converted to AsciiDoc
+            without it, line 61 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 8.2 s alone, 1 runs 3.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:68  Render a nested ordered list
+  line  69  not redundant  Given the Markdown source
+            without it, line 75 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  75  not redundant  When it is converted to AsciiDoc
+            without it, line 76 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.8 s baseline, 2 runs 9.3 s alone, 1 runs 4.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:83  Render a nested ordered list combined with unordered list
+  line  84  not redundant  Given the Markdown source
+            without it, line 95 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  95  not redundant  When it is converted to AsciiDoc
+            without it, line 96 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 2 runs 8.2 s alone, 1 runs 4.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:108  Render an ordered list combined with a nested unordered list
+  line 109  not redundant  Given the Markdown source
+            without it, line 119 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 119  not redundant  When it is converted to AsciiDoc
+            without it, line 120 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.8 s baseline, 2 runs 7.9 s alone, 1 runs 5.0 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:131  Render an ordered list of paragraphs
+  line 132  not redundant  Given the Markdown source
+            without it, line 138 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 138  not redundant  When it is converted to AsciiDoc
+            without it, line 139 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 15.5 s baseline, 2 runs 7.6 s alone, 1 runs 4.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:146  Render an unordered list with a link
+  line 147  not redundant  Given the Markdown source
+            without it, line 153 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 153  not redundant  When it is converted to AsciiDoc
+            without it, line 154 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 2 runs 8.3 s alone, 1 runs 3.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:161  Render a list item that ends with a blank
+  line 162  not redundant  Given the Markdown source
+            without it, line 166 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 166  not redundant  When it is converted to AsciiDoc
+            without it, line 167 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 9.0 s alone, 1 runs 3.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:172  Render a multi-line list item with left-aligned continuation
+  line 173  not redundant  Given the Markdown source
+            without it, line 179 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 179  not redundant  When it is converted to AsciiDoc
+            without it, line 180 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 14.3 s baseline, 2 runs 16.4 s alone, 1 runs 7.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/lists.feature:187  Render a list without separating blank line
+  line 188  not redundant  Given the Markdown source
+            without it, line 195 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 195  not redundant  When it is converted to AsciiDoc
+            without it, line 196 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 17.4 s baseline, 2 runs 8.7 s alone, 1 runs 2.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:8  Don't apply formatting
+  line   9  not redundant  Given the Markdown source
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  13  not redundant  When it is converted to AsciiDoc
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 14.6 s baseline, 2 runs 8.1 s alone, 1 runs 2.9 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:19  Don't apply formatting for one line over multiple lines
+  line  20  not redundant  Given the Markdown source
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  25  not redundant  When it is converted to AsciiDoc
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 2 runs 6.4 s alone, 1 runs 4.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:32  Don't apply formatting for multiple lines
+  line  33  not redundant  Given the Markdown source
+            without it, line 39 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  39  not redundant  When it is converted to AsciiDoc
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 6.3 s alone, 1 runs 2.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:47  Text, lists, text
+  line  48  not redundant  Given the Markdown source
+            without it, line 58 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  58  not redundant  When it is converted to AsciiDoc
+            without it, line 59 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 6.4 s alone, 1 runs 2.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:82  Make text bold
+  line  83  not redundant  Given the Markdown source
+            without it, line 88 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  88  not redundant  When it is converted to AsciiDoc
+            without it, line 89 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 2 runs 7.1 s alone, 1 runs 3.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:95  Make text italic
+  line  96  not redundant  Given the Markdown source
+            without it, line 101 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 101  not redundant  When it is converted to AsciiDoc
+            without it, line 102 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 2 runs 6.2 s alone, 1 runs 3.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:108  Make text mono
+  line 109  not redundant  Given the Markdown source
+            without it, line 113 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 113  not redundant  When it is converted to AsciiDoc
+            without it, line 114 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 2 runs 6.0 s alone, 1 runs 2.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:119  Make text bold and italic
+  line 120  not redundant  Given the Markdown source
+            without it, line 124 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 124  not redundant  When it is converted to AsciiDoc
+            without it, line 125 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.9 s baseline, 2 runs 7.4 s alone, 1 runs 3.3 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:130  Blockquotes
+  line 131  not redundant  Given the Markdown source
+            without it, line 140 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 140  not redundant  When it is converted to AsciiDoc
+            without it, line 141 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.2 s baseline, 2 runs 6.0 s alone, 1 runs 2.9 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:160  Nested Blockquotes
+  line 161  not redundant  Given the Markdown source
+            without it, line 177 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 177  not redundant  When it is converted to AsciiDoc
+            without it, line 178 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.7 s baseline, 2 runs 6.3 s alone, 1 runs 3.4 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:211  Superscript
+  line 212  not redundant  Given the Markdown source
+            without it, line 216 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 216  not redundant  When it is converted to AsciiDoc
+            without it, line 217 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.8 s baseline, 2 runs 6.5 s alone, 1 runs 3.9 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:222  Subscript
+  line 223  not redundant  Given the Markdown source
+            without it, line 227 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 227  not redundant  When it is converted to AsciiDoc
+            without it, line 228 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 9.7 s baseline, 2 runs 7.2 s alone, 1 runs 2.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:233  Double angle bracket quoting
+  line 234  not redundant  Given the Markdown source
+            without it, line 238 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 238  not redundant  When it is converted to AsciiDoc
+            without it, line 239 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.9 s baseline, 2 runs 6.9 s alone, 1 runs 2.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:244  Double quoting
+  line 245  not redundant  Given the Markdown source
+            without it, line 249 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 249  not redundant  When it is converted to AsciiDoc
+            without it, line 250 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.1 s baseline, 2 runs 6.4 s alone, 1 runs 3.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:256  Single quoting
+  line 257  not redundant  Given the Markdown source
+            without it, line 261 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 261  not redundant  When it is converted to AsciiDoc
+            without it, line 262 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.7 s baseline, 2 runs 5.7 s alone, 1 runs 2.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:267  Apostroph
+  line 268  not redundant  Given the Markdown source
+            without it, line 272 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 272  not redundant  When it is converted to AsciiDoc
+            without it, line 273 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 2 runs 6.7 s alone, 1 runs 3.6 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:278  Ellipsis two
+  line 279  not redundant  Given the Markdown source
+            without it, line 284 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 284  not redundant  When it is converted to AsciiDoc
+            without it, line 285 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 9.8 s baseline, 2 runs 6.2 s alone, 1 runs 4.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:291  Em Dash
+  line 292  not redundant  Given the Markdown source
+            without it, line 296 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 296  not redundant  When it is converted to AsciiDoc
+            without it, line 297 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 2 runs 6.7 s alone, 1 runs 4.1 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:302  En Dash
+  line 303  not redundant  Given the Markdown source
+            without it, line 307 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 307  not redundant  When it is converted to AsciiDoc
+            without it, line 308 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.1 s baseline, 2 runs 6.6 s alone, 1 runs 3.4 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:313  Nbsp
+  line 314  not redundant  Given the Markdown source
+            without it, line 318 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 318  not redundant  When it is converted to AsciiDoc
+            without it, line 319 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.2 s baseline, 2 runs 6.8 s alone, 1 runs 3.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:324  Should recognize a hard line break
+  line 325  not redundant  Given the Markdown source
+            without it, line 332 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 332  not redundant  When it is converted to AsciiDoc
+            without it, line 333 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 2 runs 6.4 s alone, 1 runs 2.0 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/markup.feature:341  Strikethrough
+  line 342  not redundant  Given the Markdown source
+            without it, line 346 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 346  not redundant  When it is converted to AsciiDoc
+            without it, line 347 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.2 s baseline, 2 runs 5.8 s alone, 1 runs 3.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/paragraphs.feature:8  Render a paragraph with a single line
+  line   9  not redundant  Given the Markdown source
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  13  not redundant  When it is converted to AsciiDoc
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 9.6 s baseline, 2 runs 6.4 s alone, 1 runs 3.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/paragraphs.feature:19  Render a paragraph with multiple lines
+  line  20  not redundant  Given the Markdown source
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  25  not redundant  When it is converted to AsciiDoc
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 2 runs 5.9 s alone, 1 runs 4.1 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/paragraphs.feature:32  Render multiple paragraphs seperated by a blank line
+  line  33  not redundant  Given the Markdown source
+            without it, line 39 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  39  not redundant  When it is converted to AsciiDoc
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 2 runs 7.0 s alone, 1 runs 3.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/paragraphs.feature:47  Render special characters as is
+  line  48  not redundant  Given the Markdown source
+            without it, line 52 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  52  not redundant  When it is converted to AsciiDoc
+            without it, line 53 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 2 runs 7.9 s alone, 1 runs 4.9 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/tables.feature:8  Render a table
+  line   9  not redundant  Given the Markdown source
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  16  not redundant  When it is converted to AsciiDoc
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.5 s baseline, 2 runs 7.5 s alone, 1 runs 3.8 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/tables.feature:27  Render a table under a paragraph
+  line  28  not redundant  Given the Markdown source
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  41  not redundant  When it is converted to AsciiDoc
+            without it, line 42 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 10.0 s baseline, 2 runs 5.9 s alone, 1 runs 2.9 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/tables.feature:58  Leave a trailing space at the end of each adjacent cell
+  line  59  not redundant  Given the Markdown source
+            without it, line 65 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  65  not redundant  When it is converted to AsciiDoc
+            without it, line 66 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.9 s baseline, 2 runs 6.7 s alone, 1 runs 2.2 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/tables.feature:75  Render a table with left, center and right align columns
+  line  76  not redundant  Given the Markdown source
+            without it, line 84 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line  84  not redundant  When it is converted to AsciiDoc
+            without it, line 85 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 2 runs 7.0 s alone, 1 runs 3.7 s groups
+
+src/test/resources/nl/jworks/markdown_to_asciidoc/tables.feature:97  Render a markdown HTML table
+  line  98  not redundant  Given the Markdown source
+            without it, line 110 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.markdown" is null  [step breaks]
+  line 110  not redundant  When it is converted to AsciiDoc
+            without it, line 111 crashes: java.lang.NullPointerException: Cannot invoke "String.replaceAll(String, String)" because "this.asciiDoc" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 11.8 s baseline, 2 runs 5.8 s alone, 1 runs 2.8 s groups
+
+=== 80 scenarios, 80 analysed, 0 left out
+160 steps checked, 0 redundant alone, 160 not redundant, 0 removable together
+why the needed steps are needed: 80 step breaks, 80 check crashes
+group search: 80 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 240 runs 946.5 s baseline, 160 runs 578.3 s alone, 80 runs 289.5 s groups
+total: 480 runs of Cucumber-JVM in 1814.2 s

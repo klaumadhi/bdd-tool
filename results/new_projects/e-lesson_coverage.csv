@@ -1,0 +1,11 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/attendance/CheckAttendance.feature,44,step 46,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/attendance/CheckAttendance.feature,52,step 54,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/attendance/IsNotTooLate.feature,13,step 16,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/attendance/IsNotTooLate.feature,13,group 14 15 16,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/StartLesson.feature,14,step 17,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/StudentUnprepared.feature,11,step 13,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/StudentUnprepared.feature,19,step 21,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/StudentUnprepared.feature,19,step 22,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/StudentUnprepared.feature,19,group 21 22,not measurable,0,0,
+e-lesson,src/test/resources/com/krzykrucz/elesson/currentlesson/domain/topic/ChooseTopic.feature,3,step 5,not measurable,0,0,

@@ -1,0 +1,65 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/execution_ordering.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/execution_ordering.feature:4  Validate execution ordering by <parallel_scheme> with <parallel_processes> parallel processes
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   6  not redundant  When I run the behavex command with execution ordering enabled using "<parallel_processes>" parallel processes and parallel scheme set as "<parallel_scheme>"
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 19.6 s baseline, 2 runs 7.8 s alone, 1 runs 1.4 s groups, 2 runs 18.3 s coverage, 8 runs 29.7 s mutation
+
+tests/features/execution_ordering.feature:20  Validate execution ordering with custom order tag prefix using <parallel_scheme> and <parallel_processes> parallel processes
+  line  21  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  22  not redundant  When I run the behavex command with execution ordering enabled using custom prefix "PRIORITY" with "<parallel_processes>" parallel processes and parallel scheme set as "<parallel_scheme>"
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 21
+  cost: 3 runs 18.6 s baseline, 2 runs 7.7 s alone, 1 runs 1.3 s groups, 2 runs 18.0 s coverage, 8 runs 40.0 s mutation
+
+tests/features/execution_ordering.feature:36  Validate execution ordering with mixed order and unordered scenarios using <parallel_scheme> and <parallel_processes> parallel processes
+  line  37  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  38  not redundant  When I run the behavex command with execution ordering enabled for mixed scenarios using "<parallel_processes>" parallel processes and parallel scheme set as "<parallel_scheme>"
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 37
+  cost: 3 runs 19.4 s baseline, 2 runs 8.0 s alone, 1 runs 1.3 s groups, 2 runs 18.6 s coverage, 8 runs 40.4 s mutation
+
+tests/features/execution_ordering.feature:52  Validate that ordering is ignored with single process execution
+  line  53  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  54  not redundant  When I run the behavex command with execution ordering enabled using "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 55 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 53
+  cost: 3 runs 9.1 s baseline, 2 runs 4.3 s alone, 1 runs 1.4 s groups, 2 runs 11.2 s coverage, 8 runs 18.6 s mutation
+
+tests/features/execution_ordering.feature:64  Validate strict execution ordering with --order-tests-strict using <parallel_scheme> and <parallel_processes> parallel processes
+  line  65  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  66  not redundant  When I run the behavex command with strict execution ordering enabled using "<parallel_processes>" parallel processes and parallel scheme set as "<parallel_scheme>"
+            without it, line 67 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 65
+  cost: 3 runs 19.2 s baseline, 2 runs 7.7 s alone, 1 runs 1.4 s groups, 2 runs 18.3 s coverage, 8 runs 63.2 s mutation
+
+tests/features/execution_ordering.feature:80  Match order tags against the custom prefix regardless of case (<tag> with prefix <prefix>)
+  removable together: none
+  cost: 3 runs 4.2 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+=== 6 scenarios, 6 analysed, 0 left out
+10 steps checked, 5 redundant alone, 5 not redundant, 5 removable together
+why the needed steps are needed: 5 check crashes
+group search: 5 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 5 redundant steps: 5 strong; 0 groups: -
+mutation: 30 mutants, 10 found by the unchanged scenario; finds lost without a redundant step: 0 of 10, without the group: 0 of 0
+
+cost: 18 runs 90.2 s baseline, 10 runs 35.5 s alone, 5 runs 6.9 s groups, 10 runs 84.4 s coverage, 40 runs 191.9 s mutation
+total: 83 runs of Behave in 408.8 s

@@ -1,0 +1,397 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Registration.java:147,no,this.password = password;,;,no,step 12,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,step 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,group 12 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,step 12,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Registration.java:139,no,this.email = email;,;,no,step 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,group 12 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/BeneficiaryUser.java:148,no,settingFlag=false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/BeneficiaryUser.java:148,no,settingFlag=false;,;,no,step 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/BeneficiaryUser.java:148,no,settingFlag=false;,;,no,group 12 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Admin.java:45,no,recipesFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Admin.java:45,no,recipesFlag = false;,;,no,step 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Admin.java:45,no,recipesFlag = false;,;,no,group 12 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,group 12 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,step 13,,no
+Sweet_mgt_sys,cases/login.feature,11,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,group 12 13,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,step 20,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:139,no,this.email = email;,;,no,step 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,group 20 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:147,no,this.password = password;,;,no,step 20,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,step 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,group 20 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Order.java:62,no,productManager = new Product();,;,no,step 20,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Order.java:62,no,productManager = new Product();,;,no,step 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Order.java:62,no,productManager = new Product();,;,no,group 20 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:27,no,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,no,step 20,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:27,no,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,no,step 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:27,no,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,no,group 20 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Owner.java:52,no,bestSellingProductsFlag = false;,;,no,step 20,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Owner.java:52,no,bestSellingProductsFlag = false;,;,no,step 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Owner.java:52,no,bestSellingProductsFlag = false;,;,no,group 20 21,,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:205,no,"String[] loginCustomer = s.split("","");",String[] loginCustomer = null;,yes,step 20,yes,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:205,no,"String[] loginCustomer = s.split("","");",String[] loginCustomer = null;,yes,step 21,yes,no
+Sweet_mgt_sys,cases/login.feature,19,src/main/java/najah/edu/Registration.java:205,no,"String[] loginCustomer = s.split("","");",String[] loginCustomer = null;,yes,group 20 21,yes,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:147,no,this.password = password;,;,no,step 36,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,step 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,group 36 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,step 36,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:139,no,this.email = email;,;,no,step 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,group 36 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:25,no,BeneficiaryUser customer = new BeneficiaryUser();,BeneficiaryUser customer;,no,step 36,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:25,no,BeneficiaryUser customer = new BeneficiaryUser();,BeneficiaryUser customer;,no,step 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:25,no,BeneficiaryUser customer = new BeneficiaryUser();,BeneficiaryUser customer;,no,group 36 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Owner.java:56,no,gmail = new Gmail();,;,no,step 36,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Owner.java:56,no,gmail = new Gmail();,;,no,step 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Owner.java:56,no,gmail = new Gmail();,;,no,group 36 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Product.java:40,no,this.price = price;,;,no,step 36,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Product.java:40,no,this.price = price;,;,no,step 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Product.java:40,no,this.price = price;,;,no,group 36 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:27,no,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,no,step 36,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:27,no,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,no,step 37,,no
+Sweet_mgt_sys,cases/login.feature,35,src/main/java/najah/edu/Registration.java:27,no,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,no,group 36 37,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Registration.java:147,no,this.password = password;,;,no,step 44,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,step 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,group 44 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,step 44,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Registration.java:139,no,this.email = email;,;,no,step 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,group 44 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Product.java:223,no,String weight = values[4];,;,no,step 44,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Product.java:223,no,String weight = values[4];,;,no,step 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Product.java:223,no,String weight = values[4];,;,no,group 44 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Admin.java:20,no,Product product = new Product();,;,no,step 44,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Admin.java:20,no,Product product = new Product();,;,no,step 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Admin.java:20,no,Product product = new Product();,;,no,group 44 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Product.java:217,no,"String[] values = line.split("","");",String[] values = null;,yes,step 44,yes,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Product.java:217,no,"String[] values = line.split("","");",String[] values = null;,yes,step 45,yes,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Product.java:217,no,"String[] values = line.split("","");",String[] values = null;,yes,group 44 45,yes,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Owner.java:48,no,emailMessages = new ArrayList<>();,;,no,step 44,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Owner.java:48,no,emailMessages = new ArrayList<>();,;,no,step 45,,no
+Sweet_mgt_sys,cases/login.feature,43,src/main/java/najah/edu/Owner.java:48,no,emailMessages = new ArrayList<>();,;,no,group 44 45,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,step 60,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:139,no,this.email = email;,;,no,step 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,group 60 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:147,no,this.password = password;,;,no,step 60,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,step 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,group 60 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:25,no,BeneficiaryUser customer = new BeneficiaryUser();,BeneficiaryUser customer;,no,step 60,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:25,no,BeneficiaryUser customer = new BeneficiaryUser();,BeneficiaryUser customer;,no,step 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Registration.java:25,no,BeneficiaryUser customer = new BeneficiaryUser();,BeneficiaryUser customer;,no,group 60 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Product.java:38,no,this.productName = productName;,;,no,step 60,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Product.java:38,no,this.productName = productName;,;,no,step 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Product.java:38,no,this.productName = productName;,;,no,group 60 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Product.java:225,no,int quantity = Integer.parseInt(values[6]);,;,no,step 60,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Product.java:225,no,int quantity = Integer.parseInt(values[6]);,;,no,step 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Product.java:225,no,int quantity = Integer.parseInt(values[6]);,;,no,group 60 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Admin.java:19,no,Order order = new Order();,;,no,step 60,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Admin.java:19,no,Order order = new Order();,;,no,step 61,,no
+Sweet_mgt_sys,cases/login.feature,59,src/main/java/najah/edu/Admin.java:19,no,Order order = new Order();,;,no,group 60 61,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:147,no,this.password = password;,;,no,step 68,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,step 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:147,yes,this.password = password;,;,no,group 68 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,step 68,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:139,no,this.email = email;,;,no,step 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,group 68 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Order.java:43,no,private static String customerName = null;,private static String customerName;,no,step 68,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Order.java:43,no,private static String customerName = null;,private static String customerName;,no,step 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Order.java:43,no,private static String customerName = null;,private static String customerName;,no,group 68 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:311,no,while ((s = ref.readLine()) != null) {,if (false) {,no,step 68,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:311,no,while ((s = ref.readLine()) != null) {,if (false) {,no,step 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:311,no,while ((s = ref.readLine()) != null) {,if (false) {,no,group 68 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Product.java:43,no,this.quantity = quantity;,;,no,step 68,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Product.java:43,no,this.quantity = quantity;,;,no,step 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Product.java:43,no,this.quantity = quantity;,;,no,group 68 69,,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:315,no,TrueEmail = loginCustomer[1];,;,yes,step 68,yes,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:315,no,TrueEmail = loginCustomer[1];,;,yes,step 69,yes,no
+Sweet_mgt_sys,cases/login.feature,67,src/main/java/najah/edu/Registration.java:315,no,TrueEmail = loginCustomer[1];,;,yes,group 68 69,yes,no
+Sweet_mgt_sys,cases/Orders.feature,3,src/main/java/najah/edu/Admin.java:76,yes,return adminLogin;,return false;,yes,step 4,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,3,src/main/java/najah/edu/Owner.java:45,no,private Product productManager = new Product();,;,no,step 4,,no
+Sweet_mgt_sys,cases/Orders.feature,3,src/main/java/najah/edu/Product.java:43,no,this.quantity = quantity;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Orders.feature,3,src/main/java/najah/edu/Admin.java:41,no,productFlag = false;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Orders.feature,3,src/main/java/najah/edu/BeneficiaryUser.java:147,no,makePurchasesFlag=false;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Orders.feature,3,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Order.java:544,no,"return true; // Placeholder, replace with actual logic",return false;,no,step 9,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Order.java:544,no,"return true; // Placeholder, replace with actual logic",return false;,no,step 10,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Order.java:544,no,"return true; // Placeholder, replace with actual logic",return false;,no,step 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Order.java:544,yes,"return true; // Placeholder, replace with actual logic",return false;,no,group 9 10 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Product.java:220,no,String name = values[1];,;,no,step 9,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Product.java:220,no,String name = values[1];,;,no,step 10,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Product.java:220,no,String name = values[1];,;,no,step 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Product.java:220,no,String name = values[1];,;,no,group 9 10 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 9,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 10,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,group 9 10 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,step 9,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,step 10,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,step 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,group 9 10 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Product.java:221,no,String description = values[2];,;,no,step 9,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Product.java:221,no,String description = values[2];,;,no,step 10,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Product.java:221,no,String description = values[2];,;,no,step 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Product.java:221,no,String description = values[2];,;,no,group 9 10 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Order.java:29,no,private Scanner scanner = new Scanner(System.in);,private Scanner scanner;,no,step 9,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Order.java:29,no,private Scanner scanner = new Scanner(System.in);,private Scanner scanner;,no,step 10,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Order.java:29,no,private Scanner scanner = new Scanner(System.in);,private Scanner scanner;,no,step 11,,no
+Sweet_mgt_sys,cases/Orders.feature,8,src/main/java/najah/edu/Order.java:29,no,private Scanner scanner = new Scanner(System.in);,private Scanner scanner;,no,group 9 10 11,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Registration.java:27,no,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,yes,step 15,yes,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Registration.java:27,yes,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,yes,step 16,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Registration.java:27,yes,static Logger logger = Logger.getLogger(Registration.class.getName());,static Logger logger;,yes,group 15 16,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:552,no,return true;,return false;,no,step 15,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:552,yes,return true;,return false;,no,step 16,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:552,yes,return true;,return false;,no,group 15 16,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:139,yes,return PendingOrderflag;,return false;,yes,step 15,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:139,no,return PendingOrderflag;,return false;,yes,step 16,yes,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:139,yes,return PendingOrderflag;,return false;,yes,group 15 16,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,step 15,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,step 16,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,group 15 16,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:170,no,if (!orderFound) {,if (false) {,no,step 15,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:170,no,if (!orderFound) {,if (false) {,no,step 16,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Order.java:170,no,if (!orderFound) {,if (false) {,no,group 15 16,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Admin.java:23,no,Owner owner = new Owner();,;,no,step 15,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Admin.java:23,no,Owner owner = new Owner();,;,no,step 16,,no
+Sweet_mgt_sys,cases/Orders.feature,14,src/main/java/najah/edu/Admin.java:23,no,Owner owner = new Owner();,;,no,group 15 16,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Admin.java:76,yes,return adminLogin;,return false;,yes,step 20,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Admin.java:76,no,return adminLogin;,return false;,yes,step 21,yes,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Admin.java:76,no,return adminLogin;,return false;,yes,step 22,yes,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Admin.java:76,yes,return adminLogin;,return false;,yes,group 20 21 22,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Order.java:216,no,this.status = newStatus;,;,no,step 20,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Order.java:216,no,this.status = newStatus;,;,no,step 21,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Order.java:216,yes,this.status = newStatus;,;,no,step 22,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Order.java:216,yes,this.status = newStatus;,;,no,group 20 21 22,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Order.java:194,no,this.ifOrderExist = flag;,;,no,step 20,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Order.java:194,yes,this.ifOrderExist = flag;,;,no,step 21,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Order.java:194,no,this.ifOrderExist = flag;,;,no,step 22,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Order.java:194,yes,this.ifOrderExist = flag;,;,no,group 20 21 22,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:25,no,private List<Product> products = new ArrayList<>();,private List<Product> products;,yes,step 20,yes,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:25,no,private List<Product> products = new ArrayList<>();,private List<Product> products;,yes,step 21,yes,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:25,no,private List<Product> products = new ArrayList<>();,private List<Product> products;,yes,step 22,yes,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:25,no,private List<Product> products = new ArrayList<>();,private List<Product> products;,yes,group 20 21 22,yes,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:227,no,products.add(product);,;,no,step 20,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:227,no,products.add(product);,;,no,step 21,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:227,no,products.add(product);,;,no,step 22,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:227,no,products.add(product);,;,no,group 20 21 22,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:40,no,this.price = price;,;,no,step 20,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:40,no,this.price = price;,;,no,step 21,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:40,no,this.price = price;,;,no,step 22,,no
+Sweet_mgt_sys,cases/Orders.feature,19,src/main/java/najah/edu/Product.java:40,no,this.price = price;,;,no,group 20 21 22,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Order.java:143,yes,this.PendingOrderflag = flag;,;,yes,step 26,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Order.java:143,no,this.PendingOrderflag = flag;,;,yes,step 27,yes,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Order.java:143,yes,this.PendingOrderflag = flag;,;,yes,group 26 27,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Order.java:139,yes,return PendingOrderflag;,return false;,yes,step 26,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Order.java:139,no,return PendingOrderflag;,return false;,yes,step 27,yes,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Order.java:139,yes,return PendingOrderflag;,return false;,yes,group 26 27,no (the line does not run),yes
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:43,no,this.quantity = quantity;,;,no,step 26,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:43,no,this.quantity = quantity;,;,no,step 27,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:43,no,this.quantity = quantity;,;,no,group 26 27,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:222,no,double price = Double.parseDouble(values[3]);,;,no,step 26,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:222,no,double price = Double.parseDouble(values[3]);,;,no,step 27,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:222,no,double price = Double.parseDouble(values[3]);,;,no,group 26 27,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:216,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 26,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:216,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 27,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:216,no,while ((line = reader.readLine()) != null) {,if (false) {,no,group 26 27,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:213,no,String headerLine = reader.readLine();,String headerLine = null;,no,step 26,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:213,no,String headerLine = reader.readLine();,String headerLine = null;,no,step 27,,no
+Sweet_mgt_sys,cases/Orders.feature,25,src/main/java/najah/edu/Product.java:213,no,String headerLine = reader.readLine();,String headerLine = null;,no,group 26 27,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:72,no,return price;,return 0;,no,step 14,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:72,no,return price;,return 0;,no,step 15,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:72,no,return price;,return 0;,no,step 16,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:72,yes,return price;,return 0;,no,step 17,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:72,no,return price;,return 0;,no,step 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:72,yes,return price;,return 0;,no,group 14 15 16 17 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:64,no,return description;,return null;,no,step 14,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:64,no,return description;,return null;,no,step 15,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:64,yes,return description;,return null;,no,step 16,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:64,no,return description;,return null;,no,step 17,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:64,no,return description;,return null;,no,step 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:64,yes,return description;,return null;,no,group 14 15 16 17 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:88,no,return availability;,return null;,no,step 14,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:88,no,return availability;,return null;,no,step 15,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:88,no,return availability;,return null;,no,step 16,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:88,no,return availability;,return null;,no,step 17,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:88,yes,return availability;,return null;,no,step 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:88,yes,return availability;,return null;,no,group 14 15 16 17 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 14,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 15,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 16,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 17,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,group 14 15 16 17 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:48,no,return productId;,return null;,yes,step 14,yes,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:48,no,return productId;,return null;,yes,step 15,yes,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:48,no,return productId;,return null;,yes,step 16,yes,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:48,no,return productId;,return null;,yes,step 17,yes,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:48,no,return productId;,return null;,yes,step 18,yes,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Product.java:48,no,return productId;,return null;,yes,group 14 15 16 17 18,yes,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 14,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 15,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 16,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 17,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 18,,no
+Sweet_mgt_sys,cases/Product.feature,13,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,group 14 15 16 17 18,,no
+Sweet_mgt_sys,cases/Product.feature,23,src/main/java/najah/edu/Product.java:42,no,this.availability = availability;,;,no,step 24,,no
+Sweet_mgt_sys,cases/Product.feature,23,src/main/java/najah/edu/Product.java:216,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 24,yes,no
+Sweet_mgt_sys,cases/Product.feature,23,src/main/java/najah/edu/Product.java:37,no,this.productId = productId;,;,yes,step 24,yes,no
+Sweet_mgt_sys,cases/Product.feature,23,src/main/java/najah/edu/Owner.java:49,no,manageProductsFlag = false;,;,no,step 24,,no
+Sweet_mgt_sys,cases/Product.feature,23,src/main/java/najah/edu/Product.java:265,no,"writer.write(""id,name,description,price,weight,availability,quantity""); // Write header",;,no,step 24,,no
+Sweet_mgt_sys,cases/Product.feature,23,src/main/java/najah/edu/BeneficiaryUser.java:148,no,settingFlag=false;,;,yes,step 24,yes,no
+Sweet_mgt_sys,cases/Product.feature,27,src/main/java/najah/edu/Product.java:48,yes,return productId;,return null;,no,step 28,,no
+Sweet_mgt_sys,cases/Product.feature,27,src/main/java/najah/edu/Owner.java:54,no,notificationsFlag = false;,;,no,step 28,,no
+Sweet_mgt_sys,cases/Product.feature,27,src/main/java/najah/edu/Owner.java:55,no,trackOrdersFlag = false;,;,no,step 28,,no
+Sweet_mgt_sys,cases/Product.feature,27,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,step 28,,no
+Sweet_mgt_sys,cases/Product.feature,27,src/main/java/najah/edu/Admin.java:19,no,Order order = new Order();,;,no,step 28,,no
+Sweet_mgt_sys,cases/Product.feature,27,src/main/java/najah/edu/Order.java:31,no,"private Map<Integer, Integer> cart = new HashMap<>();","private Map<Integer, Integer> cart;",no,step 28,,no
+Sweet_mgt_sys,cases/Product.feature,36,src/main/java/najah/edu/Product.java:48,yes,return productId;,return null;,no,step 37,,no
+Sweet_mgt_sys,cases/Product.feature,36,src/main/java/najah/edu/Admin.java:23,no,Owner owner = new Owner();,;,no,step 37,,no
+Sweet_mgt_sys,cases/Product.feature,36,src/main/java/najah/edu/Product.java:25,no,private List<Product> products = new ArrayList<>();,private List<Product> products;,yes,step 37,yes,no
+Sweet_mgt_sys,cases/Product.feature,36,src/main/java/najah/edu/Admin.java:40,no,adminLogin = true;,;,no,step 37,,no
+Sweet_mgt_sys,cases/Product.feature,36,src/main/java/najah/edu/Owner.java:49,no,manageProductsFlag = false;,;,no,step 37,,no
+Sweet_mgt_sys,cases/Product.feature,36,src/main/java/najah/edu/Admin.java:44,no,PostsFlag = false;,;,no,step 37,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,3,src/main/java/najah/edu/Product.java:149,yes,List<Product> result = new ArrayList<>();,List<Product> result = null;,yes,step 4,no (the line does not run),yes
+Sweet_mgt_sys,cases/ProductSearch.feature,3,src/main/java/najah/edu/Product.java:155,yes,searchProductFlag = !result.isEmpty();,;,no,step 4,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,3,src/main/java/najah/edu/Product.java:156,yes,return result;,return null;,yes,step 4,no (the line does not run),yes
+Sweet_mgt_sys,cases/ProductSearch.feature,3,src/main/java/najah/edu/BeneficiaryUser.java:22,no,Owner owner = new Owner();,;,no,step 4,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,3,src/main/java/najah/edu/Product.java:215,no,if (headerLine != null && !headerLine.trim().isEmpty()) {,if (false) {,no,step 4,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,3,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 4,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,11,src/main/java/najah/edu/Order.java:36,no,"private String orderStatus = ""pending"";",private String orderStatus;,no,step 12,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,11,src/main/java/najah/edu/Admin.java:46,no,generateReportsFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,11,src/main/java/najah/edu/BeneficiaryUser.java:146,no,browseProductsFlag=false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,11,src/main/java/najah/edu/Owner.java:49,no,manageProductsFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,11,src/main/java/najah/edu/Order.java:40,no,private double totalAmount = 0.0;,;,no,step 12,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,11,src/main/java/najah/edu/Product.java:33,no,loadProductsFromFile(CONTENT_FILE_PATH);,;,no,step 12,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,15,src/main/java/najah/edu/Product.java:166,yes,searchProductFlag = !result.isEmpty();,;,no,step 16,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,15,src/main/java/najah/edu/Product.java:160,yes,List<Product> result = new ArrayList<>();,List<Product> result = null;,yes,step 16,no (the line does not run),yes
+Sweet_mgt_sys,cases/ProductSearch.feature,15,src/main/java/najah/edu/Product.java:167,yes,return result;,return null;,yes,step 16,no (the line does not run),yes
+Sweet_mgt_sys,cases/ProductSearch.feature,15,src/main/java/najah/edu/Admin.java:44,no,PostsFlag = false;,;,no,step 16,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,15,src/main/java/najah/edu/Order.java:29,no,private Scanner scanner = new Scanner(System.in);,private Scanner scanner;,no,step 16,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,15,src/main/java/najah/edu/Order.java:40,no,private double totalAmount = 0.0;,;,no,step 16,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,19,src/main/java/najah/edu/Admin.java:20,no,Product product = new Product();,;,no,step 20,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,19,src/main/java/najah/edu/Product.java:166,no,searchProductFlag = !result.isEmpty();,;,no,step 20,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,19,src/main/java/najah/edu/Owner.java:51,no,monitorSalesFlag = false;,;,no,step 20,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,19,src/main/java/najah/edu/Admin.java:40,no,adminLogin = true;,;,no,step 20,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,19,src/main/java/najah/edu/Product.java:167,no,return result;,return null;,yes,step 20,yes,no
+Sweet_mgt_sys,cases/ProductSearch.feature,19,src/main/java/najah/edu/Order.java:31,no,"private Map<Integer, Integer> cart = new HashMap<>();","private Map<Integer, Integer> cart;",no,step 20,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,23,src/main/java/najah/edu/Product.java:177,yes,searchProductFlag = !result.isEmpty();,;,no,step 24,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,23,src/main/java/najah/edu/Product.java:171,yes,List<Product> result = new ArrayList<>();,List<Product> result = null;,yes,step 24,no (the line does not run),yes
+Sweet_mgt_sys,cases/ProductSearch.feature,23,src/main/java/najah/edu/Product.java:178,yes,return result;,return null;,yes,step 24,no (the line does not run),yes
+Sweet_mgt_sys,cases/ProductSearch.feature,23,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 24,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,23,src/main/java/najah/edu/Admin.java:40,no,adminLogin = true;,;,no,step 24,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,23,src/main/java/najah/edu/Admin.java:46,no,generateReportsFlag = false;,;,no,step 24,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,27,src/main/java/najah/edu/BeneficiaryUser.java:14,no,private static final Logger logger = Logger.getLogger(BeneficiaryUser.class.getName());,private static final Logger logger = null;,no,step 28,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,27,src/main/java/najah/edu/Admin.java:22,no,BeneficiaryUser beneficiaryUser = new BeneficiaryUser();,;,no,step 28,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,27,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 28,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,27,src/main/java/najah/edu/Order.java:43,no,private static String customerName = null;,private static String customerName;,no,step 28,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,27,src/main/java/najah/edu/Order.java:36,no,"private String orderStatus = ""pending"";",private String orderStatus;,no,step 28,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,27,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 28,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,31,src/main/java/najah/edu/Product.java:188,yes,searchProductFlag = !result.isEmpty();,;,no,step 32,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,31,src/main/java/najah/edu/Product.java:189,yes,return result;,return null;,yes,step 32,no (the line does not run),yes
+Sweet_mgt_sys,cases/ProductSearch.feature,31,src/main/java/najah/edu/Product.java:182,yes,List<Product> result = new ArrayList<>();,List<Product> result = null;,yes,step 32,no (the line does not run),yes
+Sweet_mgt_sys,cases/ProductSearch.feature,31,src/main/java/najah/edu/Owner.java:56,no,gmail = new Gmail();,;,no,step 32,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,31,src/main/java/najah/edu/Owner.java:55,no,trackOrdersFlag = false;,;,no,step 32,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,31,src/main/java/najah/edu/Admin.java:40,no,adminLogin = true;,;,no,step 32,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,35,src/main/java/najah/edu/Owner.java:55,no,trackOrdersFlag = false;,;,no,step 36,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,35,src/main/java/najah/edu/Admin.java:40,no,adminLogin = true;,;,no,step 36,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,35,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 36,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,35,src/main/java/najah/edu/Owner.java:50,no,manageOrdersFlag=false;,;,no,step 36,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,35,src/main/java/najah/edu/Owner.java:51,no,monitorSalesFlag = false;,;,no,step 36,,no
+Sweet_mgt_sys,cases/ProductSearch.feature,35,src/main/java/najah/edu/Product.java:233,no,"System.err.println(""Header line is missing or invalid."");",;,no,step 36,,no
+Sweet_mgt_sys,cases/Roles.feature,3,src/main/java/najah/edu/Admin.java:76,yes,return adminLogin;,return false;,yes,step 4,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,3,src/main/java/najah/edu/Admin.java:22,no,BeneficiaryUser beneficiaryUser = new BeneficiaryUser();,;,no,step 4,,no
+Sweet_mgt_sys,cases/Roles.feature,3,src/main/java/najah/edu/Admin.java:20,no,Product product = new Product();,;,no,step 4,,no
+Sweet_mgt_sys,cases/Roles.feature,3,src/main/java/najah/edu/Admin.java:256,no,"writer.write(""<head>"");",;,no,step 4,,no
+Sweet_mgt_sys,cases/Roles.feature,3,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Roles.feature,3,src/main/java/najah/edu/Admin.java:116,no,return generateReportsFlag;,return false;,yes,step 4,yes,no
+Sweet_mgt_sys,cases/Roles.feature,7,src/main/java/najah/edu/Admin.java:76,yes,return adminLogin;,return false;,yes,step 8,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,7,src/main/java/najah/edu/Product.java:33,no,loadProductsFromFile(CONTENT_FILE_PATH);,;,no,step 8,,no
+Sweet_mgt_sys,cases/Roles.feature,7,src/main/java/najah/edu/Admin.java:22,no,BeneficiaryUser beneficiaryUser = new BeneficiaryUser();,;,no,step 8,,no
+Sweet_mgt_sys,cases/Roles.feature,7,src/main/java/najah/edu/Admin.java:20,no,Product product = new Product();,;,no,step 8,,no
+Sweet_mgt_sys,cases/Roles.feature,7,src/main/java/najah/edu/BeneficiaryUser.java:22,no,Owner owner = new Owner();,;,no,step 8,,no
+Sweet_mgt_sys,cases/Roles.feature,7,src/main/java/najah/edu/Order.java:43,no,private static String customerName = null;,private static String customerName;,no,step 8,,no
+Sweet_mgt_sys,cases/Roles.feature,11,src/main/java/najah/edu/Admin.java:76,yes,return adminLogin;,return false;,yes,step 12,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,11,src/main/java/najah/edu/Admin.java:184,no,return recipesFlag;,return false;,yes,step 12,yes,no
+Sweet_mgt_sys,cases/Roles.feature,11,src/main/java/najah/edu/Owner.java:55,no,trackOrdersFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/Roles.feature,11,src/main/java/najah/edu/Order.java:36,no,"private String orderStatus = ""pending"";",private String orderStatus;,no,step 12,,no
+Sweet_mgt_sys,cases/Roles.feature,11,src/main/java/najah/edu/Owner.java:53,no,dynamicDiscountFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/Roles.feature,11,src/main/java/najah/edu/Order.java:62,no,productManager = new Product();,;,no,step 12,,no
+Sweet_mgt_sys,cases/Roles.feature,15,src/main/java/najah/edu/Admin.java:76,yes,return adminLogin;,return false;,yes,step 16,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,15,src/main/java/najah/edu/Order.java:44,no,private static String idCustomer = null;,private static String idCustomer;,no,step 16,,no
+Sweet_mgt_sys,cases/Roles.feature,15,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,step 16,,no
+Sweet_mgt_sys,cases/Roles.feature,15,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 16,,no
+Sweet_mgt_sys,cases/Roles.feature,15,src/main/java/najah/edu/BeneficiaryUser.java:14,no,private static final Logger logger = Logger.getLogger(BeneficiaryUser.class.getName());,private static final Logger logger = null;,no,step 16,,no
+Sweet_mgt_sys,cases/Roles.feature,15,src/main/java/najah/edu/Order.java:40,no,private double totalAmount = 0.0;,;,no,step 16,,no
+Sweet_mgt_sys,cases/Roles.feature,19,src/main/java/najah/edu/Admin.java:76,yes,return adminLogin;,return false;,yes,step 20,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,19,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 20,,no
+Sweet_mgt_sys,cases/Roles.feature,19,src/main/java/najah/edu/Product.java:215,no,if (headerLine != null && !headerLine.trim().isEmpty()) {,if (false) {,no,step 20,,no
+Sweet_mgt_sys,cases/Roles.feature,19,src/main/java/najah/edu/Product.java:33,no,loadProductsFromFile(CONTENT_FILE_PATH);,;,no,step 20,,no
+Sweet_mgt_sys,cases/Roles.feature,19,src/main/java/najah/edu/Product.java:12,no,private static final Logger logger = Logger.getLogger(Product.class.getName());,private static final Logger logger = null;,no,step 20,,no
+Sweet_mgt_sys,cases/Roles.feature,19,src/main/java/najah/edu/Order.java:40,no,private double totalAmount = 0.0;,;,no,step 20,,no
+Sweet_mgt_sys,cases/Roles.feature,23,src/main/java/najah/edu/BeneficiaryUser.java:152,yes,return customerLogin;,return false;,yes,step 24,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,23,src/main/java/najah/edu/Product.java:233,no,"System.err.println(""Header line is missing or invalid."");",;,no,step 24,,no
+Sweet_mgt_sys,cases/Roles.feature,23,src/main/java/najah/edu/Product.java:12,no,private static final Logger logger = Logger.getLogger(Product.class.getName());,private static final Logger logger = null;,no,step 24,,no
+Sweet_mgt_sys,cases/Roles.feature,23,src/main/java/najah/edu/BeneficiaryUser.java:148,no,settingFlag=false;,;,no,step 24,,no
+Sweet_mgt_sys,cases/Roles.feature,23,src/main/java/najah/edu/Owner.java:55,no,trackOrdersFlag = false;,;,no,step 24,,no
+Sweet_mgt_sys,cases/Roles.feature,23,src/main/java/najah/edu/Order.java:31,no,"private Map<Integer, Integer> cart = new HashMap<>();","private Map<Integer, Integer> cart;",no,step 24,,no
+Sweet_mgt_sys,cases/Roles.feature,27,src/main/java/najah/edu/BeneficiaryUser.java:152,yes,return customerLogin;,return false;,yes,step 28,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,27,src/main/java/najah/edu/Order.java:38,no,"private static final Map<Integer, String> ORDER_STATUS = new HashMap<>();",;,no,step 28,,no
+Sweet_mgt_sys,cases/Roles.feature,27,src/main/java/najah/edu/BeneficiaryUser.java:21,no,Order order =new Order();,;,no,step 28,,no
+Sweet_mgt_sys,cases/Roles.feature,27,src/main/java/najah/edu/Product.java:33,no,loadProductsFromFile(CONTENT_FILE_PATH);,;,no,step 28,,no
+Sweet_mgt_sys,cases/Roles.feature,27,src/main/java/najah/edu/Order.java:44,no,private static String idCustomer = null;,private static String idCustomer;,no,step 28,,no
+Sweet_mgt_sys,cases/Roles.feature,27,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 28,,no
+Sweet_mgt_sys,cases/Roles.feature,31,src/main/java/najah/edu/BeneficiaryUser.java:152,yes,return customerLogin;,return false;,yes,step 32,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,31,src/main/java/najah/edu/Admin.java:45,no,recipesFlag = false;,;,no,step 32,,no
+Sweet_mgt_sys,cases/Roles.feature,31,src/main/java/najah/edu/Admin.java:42,no,feedbackFlagFlag = false;,;,no,step 32,,no
+Sweet_mgt_sys,cases/Roles.feature,31,src/main/java/najah/edu/Owner.java:56,no,gmail = new Gmail();,;,no,step 32,,no
+Sweet_mgt_sys,cases/Roles.feature,31,src/main/java/najah/edu/BeneficiaryUser.java:21,no,Order order =new Order();,;,no,step 32,,no
+Sweet_mgt_sys,cases/Roles.feature,31,src/main/java/najah/edu/BeneficiaryUser.java:148,no,settingFlag=false;,;,no,step 32,,no
+Sweet_mgt_sys,cases/Roles.feature,37,src/main/java/najah/edu/BeneficiaryUser.java:152,yes,return customerLogin;,return false;,yes,step 38,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,37,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,yes,step 38,no,yes
+Sweet_mgt_sys,cases/Roles.feature,37,src/main/java/najah/edu/BeneficiaryUser.java:21,no,Order order =new Order();,;,no,step 38,,no
+Sweet_mgt_sys,cases/Roles.feature,37,src/main/java/najah/edu/Owner.java:49,no,manageProductsFlag = false;,;,no,step 38,,no
+Sweet_mgt_sys,cases/Roles.feature,37,src/main/java/najah/edu/Owner.java:23,no,private List<String> emailMessages = new ArrayList<>();,private List<String> emailMessages;,no,step 38,,no
+Sweet_mgt_sys,cases/Roles.feature,37,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 38,,no
+Sweet_mgt_sys,cases/Roles.feature,43,src/main/java/najah/edu/Owner.java:98,yes,"if (username.equals(""Yara@gmail.com"") && password.equals(""121"")) {",if (false) {,yes,step 44,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,43,src/main/java/najah/edu/Owner.java:99,yes,setOwnerLogin(true);,;,yes,step 44,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,43,src/main/java/najah/edu/Owner.java:92,yes,this.ownerLogin = ownerLogin;,;,yes,step 44,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,43,src/main/java/najah/edu/Admin.java:23,no,Owner owner = new Owner();,;,no,step 44,,no
+Sweet_mgt_sys,cases/Roles.feature,43,src/main/java/najah/edu/Owner.java:152,no,"String subject = ""Order Status Changed"";",String subject = null;,no,step 44,,no
+Sweet_mgt_sys,cases/Roles.feature,43,src/main/java/najah/edu/Owner.java:171,no,if (gmail != null) {,if (false) {,yes,step 44,yes,no
+Sweet_mgt_sys,cases/Roles.feature,47,src/main/java/najah/edu/Owner.java:98,yes,"if (username.equals(""Yara@gmail.com"") && password.equals(""121"")) {",if (false) {,yes,step 48,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,47,src/main/java/najah/edu/Owner.java:92,yes,this.ownerLogin = ownerLogin;,;,yes,step 48,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,47,src/main/java/najah/edu/Owner.java:89,yes,return ownerLogin;,return false;,yes,step 48,no (the line does not run),yes
+Sweet_mgt_sys,cases/Roles.feature,47,src/main/java/najah/edu/Order.java:44,no,private static String idCustomer = null;,private static String idCustomer;,no,step 48,,no
+Sweet_mgt_sys,cases/Roles.feature,47,src/main/java/najah/edu/Admin.java:42,no,feedbackFlagFlag = false;,;,no,step 48,,no
+Sweet_mgt_sys,cases/Roles.feature,47,src/main/java/najah/edu/Admin.java:20,no,Product product = new Product();,;,no,step 48,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:163,no,this.id = id;,;,no,step 3,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:163,no,this.id = id;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:163,yes,this.id = id;,;,no,step 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:163,yes,this.id = id;,;,no,group 3 4 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:127,yes,this.name = name;,;,no,step 3,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:127,no,this.name = name;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:127,no,this.name = name;,;,no,step 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:127,yes,this.name = name;,;,no,group 3 4 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:139,no,this.email = email;,;,no,step 3,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:139,no,this.email = email;,;,no,step 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:139,yes,this.email = email;,;,no,group 3 4 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,step 3,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,step 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/BeneficiaryUser.java:145,no,customerLogin = true;,;,no,group 3 4 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:143,no,return password;,return null;,yes,step 3,yes,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:143,no,return password;,return null;,yes,step 4,yes,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:143,no,return password;,return null;,yes,step 7,yes,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Registration.java:143,no,return password;,return null;,yes,group 3 4 7,yes,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 3,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 4,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,step 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,2,src/main/java/najah/edu/Admin.java:47,no,viewUserStatsFlag = false;,;,no,group 3 4 7,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,10,src/main/java/najah/edu/Registration.java:155,yes,this.comPassword = comPassword;,;,no,step 12,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,10,src/main/java/najah/edu/Admin.java:45,no,recipesFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,10,src/main/java/najah/edu/Owner.java:54,no,notificationsFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,10,src/main/java/najah/edu/Admin.java:44,no,PostsFlag = false;,;,no,step 12,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,10,src/main/java/najah/edu/Product.java:213,no,String headerLine = reader.readLine();,String headerLine = null;,no,step 12,,no
+Sweet_mgt_sys,cases/Rsgistration.feature,10,src/main/java/najah/edu/Admin.java:43,no,userAccountsFlag = false;,;,no,step 12,,no

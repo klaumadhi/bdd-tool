@@ -1,0 +1,313 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+reek,features/command_line_interface/options.feature,22,lib/reek/cli/silencer.rb:29,no,$VERBOSE = false,nil,no,step 23,,no
+reek,features/command_line_interface/options.feature,22,lib/reek/configuration/schema.rb:26,no,optional(:enabled).filled(:bool),nil,no,step 23,,no
+reek,features/command_line_interface/options.feature,22,lib/reek/smell_detectors/uncommunicative_method_name.rb:25,no,"DEFAULT_REJECT_PATTERNS = [/^[a-z]$/, /[0-9]$/, /[A-Z]/].freeze",nil,no,step 23,,no
+reek,features/command_line_interface/options.feature,22,lib/reek/cli/command/todo_list_command.rb:17,no,"NO_SMELLS_FOUND_MESSAGE = ""\nNo smells found - nothing to do, exiting.\n""",nil,no,step 23,,no
+reek,features/command_line_interface/options.feature,22,lib/reek.rb:13,no,DETECTORS_KEY = 'detectors',nil,yes,step 23,yes,no
+reek,features/command_line_interface/options.feature,22,lib/reek/configuration/schema.rb:85,no,optional(:enabled).filled(:bool),nil,no,step 23,,no
+reek,features/command_line_interface/smell_selection.feature,6,lib/reek/smell_detectors/uncommunicative_parameter_name.rb:25,no,"DEFAULT_REJECT_PATTERNS = [/^.$/, /[0-9]$/, /[A-Z]/, /^_/].freeze",nil,no,step 8,,no
+reek,features/command_line_interface/smell_selection.feature,6,lib/reek/configuration/schema.rb:139,no,optional(:accept).array(:string),nil,no,step 8,,no
+reek,features/command_line_interface/smell_selection.feature,6,lib/reek/configuration/schema.rb:74,no,optional(:exclude).array(:string),nil,no,step 8,,no
+reek,features/command_line_interface/smell_selection.feature,6,lib/reek/configuration/schema.rb:153,no,optional(:exclude).array(:string),nil,no,step 8,,no
+reek,features/command_line_interface/smell_selection.feature,6,lib/reek/configuration/schema.rb:36,no,optional(:max_copies).filled(:integer),nil,no,step 8,,no
+reek,features/command_line_interface/smell_selection.feature,6,lib/reek/documentation_link.rb:8,no,module_function,nil,yes,step 8,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,7,lib/reek/cli/command/todo_list_command.rb:16,no,"EXISTING_FILE_MESSAGE = ""\nExisting '#{DEFAULT_CONFIGURATION_FILE_NAME}' detected - aborting.\n"".freeze",nil,no,step 34,,no
+reek,features/configuration_files/directory_specific_directives.feature,7,lib/reek/smell_detectors/nested_iterators.rb:29,no,"DEFAULT_IGNORE_ITERATORS = ['tap', 'Tempfile.create'].freeze",nil,yes,step 34,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,7,lib/reek.rb:15,no,DIRECTORIES_KEY = 'directories',nil,yes,step 34,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,7,lib/reek.rb:13,no,DETECTORS_KEY = 'detectors',nil,yes,step 34,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,7,lib/reek/configuration/schema.rb:100,no,optional(:enabled).filled(:bool),nil,no,step 34,,no
+reek,features/configuration_files/directory_specific_directives.feature,7,lib/reek/ast/sexp_extensions/arguments.rb:39,no,include ArgNodeBase,nil,yes,step 34,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/configuration/schema.rb:50,no,optional(:enabled).filled(:bool),nil,no,step 62,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/configuration/schema.rb:50,no,optional(:enabled).filled(:bool),nil,no,step 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/configuration/schema.rb:50,no,optional(:enabled).filled(:bool),nil,no,group 62 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/smell_detectors/manual_dispatch.rb:15,no,MESSAGE = 'manually dispatches method call',nil,no,step 62,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/smell_detectors/manual_dispatch.rb:15,no,MESSAGE = 'manually dispatches method call',nil,no,step 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/smell_detectors/manual_dispatch.rb:15,no,MESSAGE = 'manually dispatches method call',nil,no,group 62 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/source/source_code.rb:20,no,STRING_IDENTIFIER = 'string',nil,no,step 62,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/source/source_code.rb:20,no,STRING_IDENTIFIER = 'string',nil,no,step 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/source/source_code.rb:20,no,STRING_IDENTIFIER = 'string',nil,no,group 62 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/smell_detectors/boolean_parameter.rb:17,no,"BOOLEAN_VALUES = [:true, :false].freeze",nil,no,step 62,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/smell_detectors/boolean_parameter.rb:17,no,"BOOLEAN_VALUES = [:true, :false].freeze",nil,no,step 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/smell_detectors/boolean_parameter.rb:17,no,"BOOLEAN_VALUES = [:true, :false].freeze",nil,no,group 62 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/cli/command/todo_list_command.rb:15,no,"HEADER = ""# Auto generated by Reeks --todo flag\n""",nil,no,step 62,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/cli/command/todo_list_command.rb:15,no,"HEADER = ""# Auto generated by Reeks --todo flag\n""",nil,no,step 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/cli/command/todo_list_command.rb:15,no,"HEADER = ""# Auto generated by Reeks --todo flag\n""",nil,no,group 62 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/configuration/configuration_converter.rb:11,no,include ConfigurationValidator,nil,no,step 62,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/configuration/configuration_converter.rb:11,no,include ConfigurationValidator,nil,no,step 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,61,lib/reek/configuration/configuration_converter.rb:11,no,include ConfigurationValidator,nil,no,group 62 70,,no
+reek,features/configuration_files/directory_specific_directives.feature,80,lib/reek/cli/status.rb:6,no,DEFAULT_SUCCESS_EXIT_CODE  = 0,nil,yes,step 107,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,80,lib/reek/context/code_context.rb:20,no,include Enumerable,nil,yes,step 107,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,80,lib/reek/smell_detectors/too_many_methods.rb:20,no,MAX_ALLOWED_METHODS_KEY = 'max_methods',nil,yes,step 107,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,80,lib/reek/smell_detectors/base_detector.rb:29,no,DEFAULT_EXCLUDE_SET = [].freeze,nil,yes,step 107,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,80,lib/reek/configuration/schema.rb:18,no,optional(:enabled).filled(:bool),nil,no,step 107,,no
+reek,features/configuration_files/directory_specific_directives.feature,80,lib/reek/ast/sexp_extensions/variables.rb:20,no,include VariableBase,nil,yes,step 107,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,183,lib/reek/ast/sexp_extensions/arguments.rb:44,no,include ArgNodeBase,nil,no,step 193,,no
+reek,features/configuration_files/directory_specific_directives.feature,183,lib/reek/context/code_context.rb:21,no,extend Forwardable,nil,yes,step 193,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,183,lib/reek/ast/sexp_extensions/logical_operators.rb:24,no,include LogicOperatorBase,nil,no,step 193,,no
+reek,features/configuration_files/directory_specific_directives.feature,183,lib/reek.rb:12,no,DEFAULT_CONFIGURATION_FILE_NAME = '.reek.yml',nil,yes,step 193,yes,no
+reek,features/configuration_files/directory_specific_directives.feature,183,lib/reek/context_builder.rb:349,no,alias process_until process_while,nil,no,step 193,,no
+reek,features/configuration_files/directory_specific_directives.feature,183,lib/reek/configuration/schema.rb:119,no,optional(:enabled).filled(:bool),nil,no,step 193,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/base_detector.rb:108,no,descendants << subclass,nil,yes,step 7,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/base_detector.rb:108,no,descendants << subclass,nil,yes,step 8,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/base_detector.rb:108,no,descendants << subclass,nil,yes,step 9,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/base_detector.rb:108,no,descendants << subclass,nil,yes,group 7 8,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/uncommunicative_variable_name.rb:38,no,DEFAULT_ACCEPT_SET = [/^_$/].freeze,nil,yes,step 7,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/uncommunicative_variable_name.rb:38,no,DEFAULT_ACCEPT_SET = [/^_$/].freeze,nil,yes,step 8,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/uncommunicative_variable_name.rb:38,no,DEFAULT_ACCEPT_SET = [/^_$/].freeze,nil,yes,step 9,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/uncommunicative_variable_name.rb:38,no,DEFAULT_ACCEPT_SET = [/^_$/].freeze,nil,yes,group 7 8,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/configuration/configuration_converter.rb:10,no,REGEXABLE_ATTRIBUTES = %w(accept reject exclude).freeze,nil,no,step 7,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/configuration/configuration_converter.rb:10,no,REGEXABLE_ATTRIBUTES = %w(accept reject exclude).freeze,nil,no,step 8,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/configuration/configuration_converter.rb:10,no,REGEXABLE_ATTRIBUTES = %w(accept reject exclude).freeze,nil,no,step 9,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/configuration/configuration_converter.rb:10,no,REGEXABLE_ATTRIBUTES = %w(accept reject exclude).freeze,nil,no,group 7 8,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/nested_iterators.rb:28,no,IGNORE_ITERATORS_KEY = 'ignore_iterators',nil,yes,step 7,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/nested_iterators.rb:28,no,IGNORE_ITERATORS_KEY = 'ignore_iterators',nil,yes,step 8,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/nested_iterators.rb:28,no,IGNORE_ITERATORS_KEY = 'ignore_iterators',nil,yes,step 9,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/smell_detectors/nested_iterators.rb:28,no,IGNORE_ITERATORS_KEY = 'ignore_iterators',nil,yes,group 7 8,yes,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/cli/silencer.rb:29,no,$VERBOSE = false,nil,no,step 7,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/cli/silencer.rb:29,no,$VERBOSE = false,nil,no,step 8,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/cli/silencer.rb:29,no,$VERBOSE = false,nil,no,step 9,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/cli/silencer.rb:29,no,$VERBOSE = false,nil,no,group 7 8,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/documentation_link.rb:23,no,name.split(/([A-Z][a-z][a-z]*)/).map(&:strip).reject(&:empty?).join('-'),nil,no,step 7,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/documentation_link.rb:23,no,name.split(/([A-Z][a-z][a-z]*)/).map(&:strip).reject(&:empty?).join('-'),nil,no,step 8,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/documentation_link.rb:23,no,name.split(/([A-Z][a-z][a-z]*)/).map(&:strip).reject(&:empty?).join('-'),nil,no,step 9,,no
+reek,features/configuration_files/exclude_paths_directives.feature,6,lib/reek/documentation_link.rb:23,no,name.split(/([A-Z][a-z][a-z]*)/).map(&:strip).reject(&:empty?).join('-'),nil,no,group 7 8,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:22,no,optional(:enabled).filled(:bool),nil,no,step 7,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:22,no,optional(:enabled).filled(:bool),nil,no,step 10,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:22,no,optional(:enabled).filled(:bool),nil,no,step 14,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:22,no,optional(:enabled).filled(:bool),nil,no,step 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:22,no,optional(:enabled).filled(:bool),nil,no,group 8 9 10 14 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek.rb:13,no,DETECTORS_KEY = 'detectors',nil,no,step 7,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek.rb:13,no,DETECTORS_KEY = 'detectors',nil,no,step 10,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek.rb:13,no,DETECTORS_KEY = 'detectors',nil,no,step 14,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek.rb:13,no,DETECTORS_KEY = 'detectors',nil,no,step 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek.rb:13,no,DETECTORS_KEY = 'detectors',nil,no,group 8 9 10 14 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:85,no,optional(:enabled).filled(:bool),nil,no,step 7,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:85,no,optional(:enabled).filled(:bool),nil,no,step 10,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:85,no,optional(:enabled).filled(:bool),nil,no,step 14,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:85,no,optional(:enabled).filled(:bool),nil,no,step 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:85,no,optional(:enabled).filled(:bool),nil,no,group 8 9 10 14 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:26,no,optional(:enabled).filled(:bool),nil,no,step 7,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:26,no,optional(:enabled).filled(:bool),nil,no,step 10,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:26,no,optional(:enabled).filled(:bool),nil,no,step 14,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:26,no,optional(:enabled).filled(:bool),nil,no,step 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:26,no,optional(:enabled).filled(:bool),nil,no,group 8 9 10 14 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:133,no,optional(:accept).array(:string),nil,no,step 7,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:133,no,optional(:accept).array(:string),nil,no,step 10,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:133,no,optional(:accept).array(:string),nil,no,step 14,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:133,no,optional(:accept).array(:string),nil,no,step 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/configuration/schema.rb:133,no,optional(:accept).array(:string),nil,no,group 8 9 10 14 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/smell_detectors/uncommunicative_parameter_name.rb:27,no,ACCEPT_KEY = 'accept',nil,no,step 7,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/smell_detectors/uncommunicative_parameter_name.rb:27,no,ACCEPT_KEY = 'accept',nil,no,step 10,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/smell_detectors/uncommunicative_parameter_name.rb:27,no,ACCEPT_KEY = 'accept',nil,no,step 14,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/smell_detectors/uncommunicative_parameter_name.rb:27,no,ACCEPT_KEY = 'accept',nil,no,step 15,,no
+reek,features/configuration_files/masking_smells.feature,6,lib/reek/smell_detectors/uncommunicative_parameter_name.rb:27,no,ACCEPT_KEY = 'accept',nil,no,group 8 9 10 14 15,,no
+reek,features/configuration_files/masking_smells.feature,21,lib/reek/ast/sexp_extensions/send.rb:67,no,Op_AsgnNode = SendNode,nil,no,step 22,,no
+reek,features/configuration_files/masking_smells.feature,21,lib/reek/cli/silencer.rb:22,no,$VERBOSE = old_verbose,nil,no,step 22,,no
+reek,features/configuration_files/masking_smells.feature,21,lib/reek/smell_detectors/uncommunicative_parameter_name.rb:28,no,DEFAULT_ACCEPT_PATTERNS = [].freeze,nil,no,step 22,,no
+reek,features/configuration_files/masking_smells.feature,21,lib/reek/smell_detectors/repeated_conditional.rb:31,no,MAX_IDENTICAL_IFS_KEY = 'max_ifs',nil,no,step 22,,no
+reek,features/configuration_files/masking_smells.feature,21,lib/reek/configuration/schema.rb:46,no,optional(:enabled).filled(:bool),nil,no,step 22,,no
+reek,features/configuration_files/masking_smells.feature,21,lib/reek/ast/sexp_extensions/arguments.rb:39,no,include ArgNodeBase,nil,no,step 22,,no
+reek,features/configuration_files/masking_smells.feature,39,lib/reek/context/code_context.rb:23,no,"delegate [:name, :type] => :exp",nil,no,step 40,,no
+reek,features/configuration_files/masking_smells.feature,39,lib/reek/smell_detectors/nested_iterators.rb:29,no,"DEFAULT_IGNORE_ITERATORS = ['tap', 'Tempfile.create'].freeze",nil,no,step 40,,no
+reek,features/configuration_files/masking_smells.feature,39,lib/reek/cli/status.rb:6,no,DEFAULT_SUCCESS_EXIT_CODE  = 0,nil,yes,step 40,yes,no
+reek,features/configuration_files/masking_smells.feature,39,lib/reek/smell_detectors/too_many_constants.rb:19,no,DEFAULT_MAX_CONSTANTS = 5,nil,no,step 40,,no
+reek,features/configuration_files/masking_smells.feature,39,lib/reek/configuration/schema.rb:55,no,optional(:exclude).array(:string),nil,no,step 40,,no
+reek,features/configuration_files/masking_smells.feature,39,lib/reek/source/source_code.rb:20,no,STRING_IDENTIFIER = 'string',nil,no,step 40,,no
+reek,features/configuration_files/schema_validation.feature,6,lib/reek/ast/sexp_extensions/arguments.rb:67,no,include ArgNodeBase,nil,no,step 8,,no
+reek,features/configuration_files/schema_validation.feature,6,lib/reek/ast/sexp_extensions/arguments.rb:39,no,include ArgNodeBase,nil,no,step 8,,no
+reek,features/configuration_files/schema_validation.feature,6,lib/reek/configuration/schema.rb:85,no,optional(:enabled).filled(:bool),nil,yes,step 8,yes,no
+reek,features/configuration_files/schema_validation.feature,6,lib/reek/source/source_code.rb:5,no,Reek::CLI::Silencer.silently { require 'parser/current' },nil,yes,step 8,no,yes
+reek,features/configuration_files/schema_validation.feature,6,lib/reek/configuration/configuration_converter.rb:10,no,REGEXABLE_ATTRIBUTES = %w(accept reject exclude).freeze,nil,yes,step 8,yes,no
+reek,features/configuration_files/schema_validation.feature,6,lib/reek/configuration/schema.rb:114,no,optional(:enabled).filled(:bool),nil,yes,step 8,yes,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:18,no,optional(:enabled).filled(:bool),nil,no,step 39,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:18,no,optional(:enabled).filled(:bool),nil,no,step 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:18,no,optional(:enabled).filled(:bool),nil,no,group 39 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:144,no,optional(:reject).array(:string),nil,no,step 39,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:144,no,optional(:reject).array(:string),nil,no,step 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:144,no,optional(:reject).array(:string),nil,no,group 39 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/excluded_paths.rb:12,no,include ConfigurationValidator,nil,no,step 39,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/excluded_paths.rb:12,no,include ConfigurationValidator,nil,no,step 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/excluded_paths.rb:12,no,include ConfigurationValidator,nil,no,group 39 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:111,no,optional(:max_instance_variables).filled(:integer),nil,no,step 39,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:111,no,optional(:max_instance_variables).filled(:integer),nil,no,step 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/configuration/schema.rb:111,no,optional(:max_instance_variables).filled(:integer),nil,no,group 39 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/cli/silencer.rb:32,no,$VERBOSE = old_verbose,nil,no,step 39,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/cli/silencer.rb:32,no,$VERBOSE = old_verbose,nil,no,step 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek/cli/silencer.rb:32,no,$VERBOSE = old_verbose,nil,no,group 39 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek.rb:11,no,"DEFAULT_SMELL_CONFIGURATION = File.join(__dir__, '../docs/defaults.reek.yml').freeze",nil,no,step 39,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek.rb:11,no,"DEFAULT_SMELL_CONFIGURATION = File.join(__dir__, '../docs/defaults.reek.yml').freeze",nil,no,step 40,,no
+reek,features/configuration_files/schema_validation.feature,13,lib/reek.rb:11,no,"DEFAULT_SMELL_CONFIGURATION = File.join(__dir__, '../docs/defaults.reek.yml').freeze",nil,no,group 39 40,,no
+reek,features/configuration_files/schema_validation.feature,45,lib/reek/configuration/schema.rb:125,no,optional(:exclude).array(:string),nil,no,step 53,,no
+reek,features/configuration_files/schema_validation.feature,45,lib/reek/smell_detectors/subclassed_from_core_class.rb:16,no,"CORE_CLASSES = ['Array', 'Hash', 'String'].freeze",nil,no,step 53,,no
+reek,features/configuration_files/schema_validation.feature,45,lib/reek/configuration/schema.rb:47,no,optional(:exclude).array(:string),nil,no,step 53,,no
+reek,features/configuration_files/schema_validation.feature,45,lib/reek/configuration/schema.rb:96,no,optional(:exclude).array(:string),nil,no,step 53,,no
+reek,features/configuration_files/schema_validation.feature,45,lib/reek/configuration/schema.rb:109,no,optional(:enabled).filled(:bool),nil,no,step 53,,no
+reek,features/configuration_files/schema_validation.feature,45,lib/reek/documentation_link.rb:23,no,name.split(/([A-Z][a-z][a-z]*)/).map(&:strip).reject(&:empty?).join('-'),nil,no,step 53,,no
+reek,features/configuration_files/show_configuration_file.feature,9,lib/reek/configuration/configuration_converter.rb:11,no,include ConfigurationValidator,nil,no,step 10,,no
+reek,features/configuration_files/show_configuration_file.feature,9,lib/reek/cli/status.rb:6,no,DEFAULT_SUCCESS_EXIT_CODE  = 0,nil,yes,step 10,yes,no
+reek,features/configuration_files/show_configuration_file.feature,9,lib/reek/ast/sexp_extensions/arguments.rb:76,no,include ArgNodeBase,nil,no,step 10,,no
+reek,features/configuration_files/show_configuration_file.feature,9,lib/reek/smell_detectors/uncommunicative_module_name.rb:31,no,DEFAULT_ACCEPT_PATTERNS = [].freeze,nil,no,step 10,,no
+reek,features/configuration_files/show_configuration_file.feature,9,lib/reek/cli/silencer.rb:9,no,module_function,nil,yes,step 10,yes,no
+reek,features/configuration_files/show_configuration_file.feature,9,lib/reek/ast/node.rb:13,no,"NodeLookupRule = Struct.new(:target_types, :ignoring)",nil,yes,step 10,yes,no
+reek,features/configuration_files/show_configuration_file.feature,18,lib/reek/ast/sexp_extensions/logical_operators.rb:19,no,include LogicOperatorBase,nil,no,step 19,,no
+reek,features/configuration_files/show_configuration_file.feature,18,lib/reek/smell_detectors/data_clump.rb:27,no,MAX_COPIES_KEY = 'max_copies',nil,no,step 19,,no
+reek,features/configuration_files/show_configuration_file.feature,18,lib/reek/configuration/schema.rb:58,no,optional(:enabled).filled(:bool),nil,no,step 19,,no
+reek,features/configuration_files/show_configuration_file.feature,18,lib/reek/configuration/schema.rb:26,no,optional(:enabled).filled(:bool),nil,no,step 19,,no
+reek,features/configuration_files/show_configuration_file.feature,18,lib/reek/code_comment.rb:25,no,MINIMUM_CONTENT_LENGTH         = 2,nil,no,step 19,,no
+reek,features/configuration_files/show_configuration_file.feature,18,lib/reek/configuration/schema.rb:46,no,optional(:enabled).filled(:bool),nil,no,step 19,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/errors/incomprehensible_source_error.rb:9,no,TEMPLATE = 'Source %<source>s cannot be processed by Reek.',nil,no,step 28,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/errors/incomprehensible_source_error.rb:9,no,TEMPLATE = 'Source %<source>s cannot be processed by Reek.',nil,no,step 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/errors/incomprehensible_source_error.rb:9,no,TEMPLATE = 'Source %<source>s cannot be processed by Reek.',nil,no,group 28 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/ast/sexp_extensions/arguments.rb:100,no,include ArgNodeBase,nil,no,step 28,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/ast/sexp_extensions/arguments.rb:100,no,include ArgNodeBase,nil,no,step 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/ast/sexp_extensions/arguments.rb:100,no,include ArgNodeBase,nil,no,group 28 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/configuration/schema.rb:35,no,optional(:exclude).array(:string),nil,no,step 28,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/configuration/schema.rb:35,no,optional(:exclude).array(:string),nil,no,step 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/configuration/schema.rb:35,no,optional(:exclude).array(:string),nil,no,group 28 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/configuration/schema.rb:111,no,optional(:max_instance_variables).filled(:integer),nil,no,step 28,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/configuration/schema.rb:111,no,optional(:max_instance_variables).filled(:integer),nil,no,step 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/configuration/schema.rb:111,no,optional(:max_instance_variables).filled(:integer),nil,no,group 28 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,samples/paths.rb:4,no,SMELLY_FILE = SAMPLES_DIR.join('smelly_source').join('smelly.rb'),nil,no,step 28,,no
+reek,features/configuration_files/show_configuration_file.feature,27,samples/paths.rb:4,no,SMELLY_FILE = SAMPLES_DIR.join('smelly_source').join('smelly.rb'),nil,no,step 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,samples/paths.rb:4,no,SMELLY_FILE = SAMPLES_DIR.join('smelly_source').join('smelly.rb'),nil,no,group 28 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/cli/status.rb:7,no,DEFAULT_ERROR_EXIT_CODE    = 1,nil,no,step 28,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/cli/status.rb:7,no,DEFAULT_ERROR_EXIT_CODE    = 1,nil,no,step 29,,no
+reek,features/configuration_files/show_configuration_file.feature,27,lib/reek/cli/status.rb:7,no,DEFAULT_ERROR_EXIT_CODE    = 1,nil,no,group 28 29,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:73,no,optional(:enabled).filled(:bool),nil,no,step 38,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:73,no,optional(:enabled).filled(:bool),nil,no,step 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:73,no,optional(:enabled).filled(:bool),nil,no,group 38 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:50,no,optional(:enabled).filled(:bool),nil,no,step 38,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:50,no,optional(:enabled).filled(:bool),nil,no,step 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:50,no,optional(:enabled).filled(:bool),nil,no,group 38 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/excluded_paths.rb:12,no,include ConfigurationValidator,nil,no,step 38,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/excluded_paths.rb:12,no,include ConfigurationValidator,nil,no,step 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/excluded_paths.rb:12,no,include ConfigurationValidator,nil,no,group 38 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:77,no,optional(:enabled).filled(:bool),nil,no,step 38,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:77,no,optional(:enabled).filled(:bool),nil,no,step 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/configuration/schema.rb:77,no,optional(:enabled).filled(:bool),nil,no,group 38 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/cli/status.rb:6,no,DEFAULT_SUCCESS_EXIT_CODE  = 0,nil,yes,step 38,yes,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/cli/status.rb:6,no,DEFAULT_SUCCESS_EXIT_CODE  = 0,nil,yes,step 39,yes,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/cli/status.rb:6,no,DEFAULT_SUCCESS_EXIT_CODE  = 0,nil,yes,group 38 39,yes,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/smell_detectors/too_many_instance_variables.rb:18,no,MAX_ALLOWED_IVARS_KEY = 'max_instance_variables',nil,no,step 38,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/smell_detectors/too_many_instance_variables.rb:18,no,MAX_ALLOWED_IVARS_KEY = 'max_instance_variables',nil,no,step 39,,no
+reek,features/configuration_files/show_configuration_file.feature,37,lib/reek/smell_detectors/too_many_instance_variables.rb:18,no,MAX_ALLOWED_IVARS_KEY = 'max_instance_variables',nil,no,group 38 39,,no
+reek,features/configuration_loading.feature,46,lib/reek/configuration/schema.rb:144,no,optional(:reject).array(:string),nil,no,step 55,,no
+reek,features/configuration_loading.feature,46,lib/reek/configuration/schema.rb:111,no,optional(:max_instance_variables).filled(:integer),nil,no,step 55,,no
+reek,features/configuration_loading.feature,46,lib/reek/cli/silencer.rb:9,no,module_function,nil,yes,step 55,yes,no
+reek,features/configuration_loading.feature,46,lib/reek/context_builder.rb:202,no,alias process_ivasgn process_ivar,nil,no,step 55,,no
+reek,features/configuration_loading.feature,46,lib/reek/report/progress_formatter.rb:35,no,NO_WARNINGS_COLOR = :green,nil,no,step 55,,no
+reek,features/configuration_loading.feature,46,lib/reek/smell_detectors/too_many_constants.rb:20,no,"IGNORED_NODES = [:module, :class].freeze",nil,no,step 55,,no
+reek,features/configuration_loading.feature,69,lib/reek/smell_detectors/nested_iterators.rb:24,no,DEFAULT_MAX_ALLOWED_NESTING = 1,nil,yes,step 71,yes,no
+reek,features/configuration_loading.feature,69,lib/reek/ast/sexp_extensions/variables.rb:41,no,CvasgnNode = CvarNode,nil,no,step 71,,no
+reek,features/configuration_loading.feature,69,lib/reek/configuration/schema.rb:157,no,optional(:exclude).array(:string),nil,no,step 71,,no
+reek,features/configuration_loading.feature,69,lib/reek/smell_detectors/nil_check.rb:51,no,private_constant :NodeFinder,nil,no,step 71,,no
+reek,features/configuration_loading.feature,69,lib/reek/configuration/app_configuration.rb:17,no,include ConfigurationValidator,nil,no,step 71,,no
+reek,features/configuration_loading.feature,69,lib/reek/configuration/schema.rb:69,no,optional(:exclude).array(:string),nil,no,step 71,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,5,lib/reek/report/base_report.rb:20,no,WARNINGS_COLOR = :red,nil,no,step 6,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,5,lib/reek/smell_detectors/duplicate_method_call.rb:148,no,private_constant :CallCollector,nil,no,step 6,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,5,lib/reek/configuration/schema.rb:105,no,optional(:exclude).array(:string),nil,no,step 6,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,5,lib/reek/configuration/schema.rb:27,no,optional(:exclude).array(:string),nil,no,step 6,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,5,lib/reek/configuration/schema.rb:35,no,optional(:exclude).array(:string),nil,no,step 6,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,5,lib/reek/ast/sexp_extensions/nested_assignables.rb:21,no,include NestedAssignables,nil,no,step 6,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,20,lib/reek/configuration/schema.rb:36,no,optional(:max_copies).filled(:integer),nil,no,step 21,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,20,lib/reek/cli/silencer.rb:15,no,old_stdout = $stdout,nil,yes,step 21,yes,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,20,lib/reek/configuration/schema.rb:78,no,optional(:exclude).array(:string),nil,no,step 21,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,20,lib/reek/configuration/schema.rb:37,no,optional(:min_clump_size).filled(:integer),nil,no,step 21,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,20,lib/reek/configuration/schema.rb:68,no,optional(:enabled).filled(:bool),nil,no,step 21,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,20,lib/reek/configuration/schema.rb:145,no,optional(:accept).array(:string),nil,no,step 21,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,54,lib/reek/ast/sexp_extensions/arguments.rb:76,no,include ArgNodeBase,nil,no,step 55,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,54,lib/reek/configuration/schema.rb:42,no,optional(:max_calls).filled(:integer),nil,no,step 55,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,54,lib/reek/smell_detectors/subclassed_from_core_class.rb:16,no,"CORE_CLASSES = ['Array', 'Hash', 'String'].freeze",nil,no,step 55,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,54,lib/reek/configuration/schema.rb:23,no,optional(:exclude).array(:string),nil,no,step 55,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,54,lib/reek/smell_detectors/too_many_methods.rb:21,no,DEFAULT_MAX_METHODS = 15,nil,no,step 55,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,54,lib/reek/report/base_report.rb:20,no,WARNINGS_COLOR = :red,nil,no,step 55,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,69,lib/reek/smell_detectors/nested_iterators.rb:23,no,MAX_ALLOWED_NESTING_KEY = 'max_allowed_nesting',nil,no,step 70,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,69,lib/reek/smell_detectors/nested_iterators.rb:29,no,"DEFAULT_IGNORE_ITERATORS = ['tap', 'Tempfile.create'].freeze",nil,no,step 70,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,69,lib/reek/configuration/schema.rb:138,no,optional(:reject).array(:string),nil,no,step 70,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,69,lib/reek/report/base_report.rb:20,no,WARNINGS_COLOR = :red,nil,no,step 70,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,69,lib/reek/configuration/schema.rb:143,no,optional(:exclude).array(:string),nil,no,step 70,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,69,lib/reek/smell_detectors/uncommunicative_module_name.rb:31,no,DEFAULT_ACCEPT_PATTERNS = [].freeze,nil,no,step 70,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,84,lib/reek/ast/sexp_extensions/variables.rb:15,no,include VariableBase,nil,no,step 85,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,84,lib/reek/smell_detectors/nil_check.rb:84,no,module_function,nil,no,step 85,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,84,lib/reek/report/location_formatter.rb:9,no,module_function,nil,no,step 85,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,84,lib/reek/configuration/schema.rb:40,no,optional(:enabled).filled(:bool),nil,no,step 85,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,84,samples/paths.rb:4,no,SMELLY_FILE = SAMPLES_DIR.join('smelly_source').join('smelly.rb'),nil,no,step 85,,no
+reek,features/configuration_via_source_comments/well_formed_source_comments.feature,84,lib/reek/smell_detectors/too_many_instance_variables.rb:19,no,DEFAULT_MAX_IVARS = 4,nil,no,step 85,,no
+reek,features/locales.feature,6,lib/reek/ast/sexp_extensions/methods.rb:67,no,include MethodNodeBase,nil,no,step 7,,no
+reek,features/locales.feature,6,lib/reek/configuration/configuration_file_finder.rb:22,no,DEFAULT_FILE_NAME = '.reek.yml',nil,yes,step 7,yes,no
+reek,features/locales.feature,6,lib/reek/cli/silencer.rb:20,no,yield,nil,yes,step 7,yes,no
+reek,features/locales.feature,6,lib/reek/configuration/schema.rb:60,no,optional(:max_params).filled(:integer),nil,no,step 7,,no
+reek,features/locales.feature,6,lib/reek/smell_detectors/too_many_methods.rb:21,no,DEFAULT_MAX_METHODS = 15,nil,no,step 7,,no
+reek,features/locales.feature,6,lib/reek/configuration/schema.rb:87,no,optional(:max_allowed_nesting).filled(:integer),nil,no,step 7,,no
+reek,features/locales.feature,20,lib/reek/cli/silencer.rb:15,no,old_stdout = $stdout,nil,yes,step 21,yes,no
+reek,features/locales.feature,20,lib/reek/ast/sexp_extensions/variables.rb:42,no,CvdeclNode = CvarNode,nil,no,step 21,,no
+reek,features/locales.feature,20,lib/reek/ast/sexp_extensions/send.rb:68,no,CSendNode = SendNode,nil,no,step 21,,no
+reek,features/locales.feature,20,lib/reek/ast/node.rb:4,no,Reek::CLI::Silencer.without_warnings { require 'parser' },nil,yes,step 21,yes,no
+reek,features/locales.feature,20,lib/reek/smell_detectors/uncommunicative_parameter_name.rb:24,no,REJECT_KEY = 'reject',nil,no,step 21,,no
+reek,features/locales.feature,20,lib/reek/configuration/schema.rb:143,no,optional(:exclude).array(:string),nil,no,step 21,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/smell_detectors/data_clump.rb:36,no,DEFAULT_MIN_CLUMP_SIZE = 2,nil,no,step 103,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/smell_detectors/data_clump.rb:36,no,DEFAULT_MIN_CLUMP_SIZE = 2,nil,no,step 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/smell_detectors/data_clump.rb:36,no,DEFAULT_MIN_CLUMP_SIZE = 2,nil,no,group 103 104 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/source/source_code.rb:20,no,STRING_IDENTIFIER = 'string',nil,no,step 103,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/source/source_code.rb:20,no,STRING_IDENTIFIER = 'string',nil,no,step 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/source/source_code.rb:20,no,STRING_IDENTIFIER = 'string',nil,no,group 103 104 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/ast/sexp_extensions/methods.rb:67,no,include MethodNodeBase,nil,no,step 103,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/ast/sexp_extensions/methods.rb:67,no,include MethodNodeBase,nil,no,step 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/ast/sexp_extensions/methods.rb:67,no,include MethodNodeBase,nil,no,group 103 104 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/configuration/schema.rb:34,no,optional(:enabled).filled(:bool),nil,no,step 103,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/configuration/schema.rb:34,no,optional(:enabled).filled(:bool),nil,no,step 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/configuration/schema.rb:34,no,optional(:enabled).filled(:bool),nil,no,group 103 104 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/smell_detectors/nested_iterators.rb:23,no,MAX_ALLOWED_NESTING_KEY = 'max_allowed_nesting',nil,no,step 103,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/smell_detectors/nested_iterators.rb:23,no,MAX_ALLOWED_NESTING_KEY = 'max_allowed_nesting',nil,no,step 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/smell_detectors/nested_iterators.rb:23,no,MAX_ALLOWED_NESTING_KEY = 'max_allowed_nesting',nil,no,group 103 104 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/ast/sexp_extensions/arguments.rb:44,no,include ArgNodeBase,nil,no,step 103,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/ast/sexp_extensions/arguments.rb:44,no,include ArgNodeBase,nil,no,step 105,,no
+reek,features/rake_task/rake_task.feature,102,lib/reek/ast/sexp_extensions/arguments.rb:44,no,include ArgNodeBase,nil,no,group 103 104 105,,no
+reek,features/rake_task/rake_task.feature,118,lib/reek/smell_detectors/nil_check.rb:84,no,module_function,nil,no,step 120,,no
+reek,features/rake_task/rake_task.feature,118,lib/reek/configuration/schema.rb:47,no,optional(:exclude).array(:string),nil,no,step 120,,no
+reek,features/rake_task/rake_task.feature,118,lib/reek/smell_detectors/duplicate_method_call.rb:94,no,private_constant :FoundCall,nil,no,step 120,,no
+reek,features/rake_task/rake_task.feature,118,lib/reek/smell_detectors/too_many_methods.rb:21,no,DEFAULT_MAX_METHODS = 15,nil,yes,step 120,yes,no
+reek,features/rake_task/rake_task.feature,118,lib/reek/cli/silencer.rb:29,no,$VERBOSE = false,nil,no,step 120,,no
+reek,features/rake_task/rake_task.feature,118,lib/reek/code_comment.rb:25,no,MINIMUM_CONTENT_LENGTH         = 2,nil,yes,step 120,yes,no
+reek,features/rake_task/rake_task.feature,140,lib/reek/configuration/configuration_file_finder.rb:25,no,include ConfigurationValidator,nil,no,step 143,,no
+reek,features/rake_task/rake_task.feature,140,lib/reek/configuration/schema.rb:114,no,optional(:enabled).filled(:bool),nil,no,step 143,,no
+reek,features/rake_task/rake_task.feature,140,lib/reek/smell_detectors/uncommunicative_method_name.rb:23,no,REJECT_KEY = 'reject',nil,yes,step 143,yes,no
+reek,features/rake_task/rake_task.feature,140,lib/reek/configuration/schema.rb:127,no,optional(:accept).array(:string),nil,no,step 143,,no
+reek,features/rake_task/rake_task.feature,140,lib/reek/cli/silencer.rb:29,no,$VERBOSE = false,nil,no,step 143,,no
+reek,features/rake_task/rake_task.feature,140,lib/reek/configuration/schema.rb:121,no,optional(:max_statements).filled(:integer),nil,no,step 143,,no
+reek,features/reports/codeclimate.feature,5,lib/reek/report/progress_formatter.rb:35,no,NO_WARNINGS_COLOR = :green,nil,no,step 6,,no
+reek,features/reports/codeclimate.feature,5,lib/reek/ast/node.rb:15,no,private_constant :NodeLookupRule,nil,no,step 6,,no
+reek,features/reports/codeclimate.feature,5,lib/reek/smell_detectors/uncommunicative_module_name.rb:30,no,ACCEPT_KEY = 'accept',nil,no,step 6,,no
+reek,features/reports/codeclimate.feature,5,lib/reek/smell_detectors/control_parameter_helpers/control_parameter_finder.rb:11,no,"CONDITIONAL_NODE_TYPES = [:if, :case, :and, :or].freeze",nil,no,step 6,,no
+reek,features/reports/codeclimate.feature,5,lib/reek/ast/sexp_extensions/module.rb:94,no,include ModuleNodeBase,nil,no,step 6,,no
+reek,features/reports/codeclimate.feature,5,lib/reek/configuration/schema.rb:119,no,optional(:enabled).filled(:bool),nil,no,step 6,,no
+reek,features/reports/json.feature,5,lib/reek/configuration/schema.rb:43,no,optional(:allow_calls).array(:string),nil,no,step 6,,no
+reek,features/reports/json.feature,5,lib/reek/errors/syntax_error.rb:9,no,"TEMPLATE = ""Source '%<source>s' cannot be processed by Reek due to a syntax error in the source file.""",nil,no,step 6,,no
+reek,features/reports/json.feature,5,lib/reek/configuration/schema.rb:149,no,optional(:exclude).array(:string),nil,no,step 6,,no
+reek,features/reports/json.feature,5,lib/reek/configuration/schema.rb:96,no,optional(:exclude).array(:string),nil,no,step 6,,no
+reek,features/reports/json.feature,5,lib/reek/documentation_link.rb:17,no,"Kernel.format(HELP_LINK_TEMPLATE, version: Version::STRING, item: name_to_param(subject))",nil,no,step 6,,no
+reek,features/reports/json.feature,5,lib/reek/cli/command/todo_list_command.rb:15,no,"HEADER = ""# Auto generated by Reeks --todo flag\n""",nil,no,step 6,,no
+reek,features/reports/yaml.feature,5,lib/reek/configuration/schema.rb:18,no,optional(:enabled).filled(:bool),nil,no,step 6,,no
+reek,features/reports/yaml.feature,5,lib/reek/smell_detectors/data_clump.rb:36,no,DEFAULT_MIN_CLUMP_SIZE = 2,nil,no,step 6,,no
+reek,features/reports/yaml.feature,5,lib/reek/configuration/schema.rb:132,no,optional(:reject).array(:string),nil,no,step 6,,no
+reek,features/reports/yaml.feature,5,lib/reek/smell_detectors/too_many_instance_variables.rb:18,no,MAX_ALLOWED_IVARS_KEY = 'max_instance_variables',nil,no,step 6,,no
+reek,features/reports/yaml.feature,5,samples/paths.rb:1,no,SAMPLES_DIR = Pathname.new(__dir__).relative_path_from(Pathname.pwd),nil,yes,step 6,yes,no
+reek,features/reports/yaml.feature,5,lib/reek/ast/sexp_extensions/arguments.rb:119,no,include ArgNodeBase,nil,no,step 6,,no
+reek,features/rspec_matcher.feature,20,lib/reek/context/code_context.rb:21,no,extend Forwardable,nil,yes,step 7,yes,no
+reek,features/rspec_matcher.feature,20,lib/reek/code_comment.rb:24,no,DISABLE_DETECTOR_CONFIGURATION = '{ enabled: false }',nil,no,step 7,,no
+reek,features/rspec_matcher.feature,20,lib/reek/configuration/schema.rb:50,no,optional(:enabled).filled(:bool),nil,no,step 7,,no
+reek,features/rspec_matcher.feature,20,samples/paths.rb:3,no,CLEAN_FILE = SAMPLES_DIR.join('clean_source').join('clean.rb'),nil,no,step 7,,no
+reek,features/rspec_matcher.feature,20,lib/reek/configuration/excluded_paths.rb:12,no,include ConfigurationValidator,nil,no,step 7,,no
+reek,features/rspec_matcher.feature,20,lib/reek/report/location_formatter.rb:33,no,module_function,nil,no,step 7,,no
+reek,features/todo_list.feature,8,lib/reek/cli/silencer.rb:20,no,yield,nil,yes,step 37,yes,no
+reek,features/todo_list.feature,8,lib/reek/configuration/schema.rb:81,no,optional(:enabled).filled(:bool),nil,no,step 37,,no
+reek,features/todo_list.feature,8,lib/reek/context/code_context.rb:23,no,"delegate [:name, :type] => :exp",nil,yes,step 37,yes,no
+reek,features/todo_list.feature,8,lib/reek/configuration/schema.rb:104,no,optional(:enabled).filled(:bool),nil,no,step 37,,no
+reek,features/todo_list.feature,8,lib/reek/smell_detectors/duplicate_method_call.rb:148,no,private_constant :CallCollector,nil,no,step 37,,no
+reek,features/todo_list.feature,8,lib/reek/smell_detectors/data_clump.rb:28,no,DEFAULT_MAX_COPIES = 2,nil,yes,step 37,yes,no
+reek,features/todo_list.feature,40,lib/reek/context_builder.rb:349,no,alias process_until process_while,nil,no,step 41,,no
+reek,features/todo_list.feature,40,lib/reek/configuration/schema.rb:95,no,optional(:enabled).filled(:bool),nil,no,step 41,,no
+reek,features/todo_list.feature,40,lib/reek/configuration/schema.rb:152,no,optional(:enabled).filled(:bool),nil,no,step 41,,no
+reek,features/todo_list.feature,40,lib/reek/configuration/schema.rb:110,no,optional(:exclude).array(:string),nil,no,step 41,,no
+reek,features/todo_list.feature,40,lib/reek/cli/silencer.rb:23,no,$stderr = old_stderr,nil,no,step 41,,no
+reek,features/todo_list.feature,40,lib/reek/context/module_context.rb:73,no,"CONSTANT_SEXP_TYPES = [:casgn, :class, :module].freeze",nil,no,step 41,,no

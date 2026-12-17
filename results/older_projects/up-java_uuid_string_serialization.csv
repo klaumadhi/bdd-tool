@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,scenario,line,keyword,text,verdict,in_group,kind,reason,search,all_hidden_passes,coverage,lost_lines,mutants_found,mutants_lost,code,theme,note
+up-java,up-spec/basics/uuid_string_serialization.feature,16,,23,Given,a UUID having MSB <uuid_msb> and LSB <uuid_lsb>,not redundant,no,step breaks,line 24 crashes: java.lang.NullPointerException,exact,no,,,,,,,
+up-java,up-spec/basics/uuid_string_serialization.feature,16,,24,When,serializing the UUID to a hyphenated string,not redundant,no,check fails,line 25 fails: java.lang.AssertionError: expected:<null> but was:<00000000-0001-7000-8010-101010101a1a>,exact,no,,,,,,,
+up-java,up-spec/basics/uuid_string_serialization.feature,32,,41,Given,a UUID string representation <uuid_string>,redundant,yes,same,,exact,no,weak,18,0,0,,,
+up-java,up-spec/basics/uuid_string_serialization.feature,32,,42,When,deserializing the hyphenated string to a UUID,not redundant,no,check fails,line 43 fails: org.opentest4j.AssertionFailedError: expected: not <null>,exact,no,,,,,,,

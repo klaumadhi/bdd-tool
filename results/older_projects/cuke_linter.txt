@@ -1,0 +1,830 @@
+Project:   C:\gh\rb\cuke_linter
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  testing/cucumber/features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+testing/cucumber/features/command_line.feature:6  Linting features
+  line  10  redundant      Given the cuke_linter executable is available
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  11  not redundant  When the following command is executed:
+            without it, line 15 fails: expected nil to match /\d+ issues found/ (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 10
+  cost: 3 runs 29.1 s baseline, 2 runs 14.7 s alone, 1 runs 7.9 s groups, 2 runs 25.4 s coverage, 9 runs 81.6 s mutation
+
+testing/cucumber/features/command_line.feature:17  Accessing command line help
+  line  18  redundant      Given the cuke_linter executable is available
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  19  not redundant  When the following command is executed:
+            without it, line 23 crashes: undefined method 'chomp' for nil (NoMethodError)  [check crashes]
+  removable together: line 18
+  cost: 3 runs 36.6 s baseline, 2 runs 19.5 s alone, 1 runs 8.1 s groups, 2 runs 24.6 s coverage, 6 runs 74.6 s mutation
+
+testing/cucumber/features/command_line.feature:48  Checking the version of CukeLinter
+  line  49  redundant      Given the cuke_linter executable is available
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  50  not redundant  When the following command is executed:
+            without it, line 54 crashes: undefined method 'chomp' for nil (NoMethodError)  [check crashes]
+  removable together: line 49
+  cost: 3 runs 36.0 s baseline, 2 runs 20.0 s alone, 1 runs 6.5 s groups, 2 runs 36.0 s coverage, 9 runs 80.3 s mutation
+
+testing/cucumber/features/command_line.feature:59  Specifying directories and files to lint
+  line  60  not redundant  Given the following feature file "some_feature.feature":
+            without it, line 78 fails: expected: "FeatureWithoutDescriptionLinter\n  Feature has no description\n    C:/gh/night_15_Dec/tmp/cuke_linte..._Dec/tmp/cuke_linter/d20261217-16088  [check fails]
+  line  67  not redundant  And the following feature file "a_directory/with/some_feature.feature":
+            without it, line 78 fails: expected: "FeatureWithoutDescriptionLinter\n  Feature has no description\n    C:/gh/night_15_Dec/tmp/cuke_linte..._Dec/tmp/cuke_linter/d20261217-30372  [check fails]
+  line  74  not redundant  When the following command is executed:
+            without it, line 78 crashes: undefined method 'strip' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 37.5 s baseline, 3 runs 30.2 s alone, 4 runs 27.7 s groups
+
+testing/cucumber/features/command_line.feature:88  Loading additional files
+  line  89  not redundant  Given the following file "some_important_file.rb":
+            without it, line 97 fails: expected "" to include "I got loaded!" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  93  not redundant  When the following command is executed:
+            without it, line 97 crashes: undefined method 'chomp' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 27.9 s baseline, 2 runs 17.7 s alone, 1 runs 6.3 s groups
+
+testing/cucumber/features/command_line.feature:102  Specifying a formatter to use
+  line 107  redundant      Given the following feature file "some.feature":
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 111  not redundant  And the following file "my_custom_formatter.rb":
+            without it, line 123 fails: expected: "Formatting done by MyCustomFormatter"  [check fails]
+  line 119  not redundant  When the following command is executed:
+            without it, line 123 crashes: undefined method 'strip' for nil (NoMethodError)  [check crashes]
+  removable together: line 107
+  cost: 3 runs 29.1 s baseline, 3 runs 32.6 s alone, 4 runs 37.6 s groups, 2 runs 25.3 s coverage, 7 runs 77.3 s mutation
+
+testing/cucumber/features/command_line.feature:128  Redirecting output
+  line 129  redundant      Given the cuke_linter executable is available
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 130  not redundant  When the following command is executed:
+            without it, line 134 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_linter/d20261217-14984-y869hu/test_directory/my_report.txt (Errno::ENOENT)  [check crashes]
+  removable together: line 129
+  cost: 3 runs 36.7 s baseline, 2 runs 19.5 s alone, 1 runs 8.1 s groups, 2 runs 25.8 s coverage, 9 runs 84.8 s mutation
+
+testing/cucumber/features/command_line.feature:136  Redirecting output for specific formatters
+  line 142  redundant      Given the following feature file "some.feature":
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 146  not redundant  And the following file "my_custom_formatters.rb":
+            without it, line 164 fails: expected: "Formatting done by MyOtherCustomFormatter"  [check fails]
+  line 160  not redundant  When the following command is executed:
+            without it, line 164 crashes: undefined method 'strip' for nil (NoMethodError)  [check crashes]
+  removable together: line 142
+  cost: 3 runs 36.2 s baseline, 3 runs 32.9 s alone, 4 runs 36.9 s groups, 2 runs 24.2 s coverage, 8 runs 83.2 s mutation
+
+testing/cucumber/features/command_line.feature:173  Specifying a configuration file
+  line 177  redundant      Given the following feature file "has_no_scenarios.feature":
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 182  not redundant  And the following configuration file "my_config.file":
+            without it, line 191 fails: expected: "0 issues found"  [check fails]
+  line 187  not redundant  When the following command is executed:
+            without it, line 191 crashes: undefined method 'strip' for nil (NoMethodError)  [check crashes]
+  removable together: line 177
+  cost: 3 runs 27.6 s baseline, 3 runs 23.9 s alone, 4 runs 25.9 s groups, 2 runs 20.2 s coverage, 8 runs 89.3 s mutation
+
+testing/cucumber/features/command_line.feature:196  Interpreting exit codes
+  line 197  not redundant  When the executable finds no linting problems
+            without it, line 198 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 199  not redundant  When the executable finds linting problems
+            without it, line 200 fails: expected: 1  [check fails]
+  line 201  not redundant  When the executable has a problem
+            without it, line 202 fails: expected: 2  [check fails]
+  removable together: none
+  cost: 3 runs 47.0 s baseline, 3 runs 25.2 s alone, 4 runs 24.4 s groups
+
+testing/cucumber/features/configuration/configuring_linters.feature:8  Disabling a linter
+  line   9  redundant      Given a linter registered as "AlwaysFindsAProblem"
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:30, 31, 33, 36, 38, lib/cuke_linter/linter_registration.rb:13, 18, testing/linter_factory.rb:12, 14, 27 and 3 more
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  10  not redundant  And the following configuration file:
+            without it, line 19 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  15  not redundant  And the following feature:
+            without it, line 20 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  19  not redundant  When the configuration file is used
+            without it, line 21 fails: expected `[{linter: "AlwaysFindsAProblem", location: "path_to_file:1", problem: "AlwaysFindsAProblem problem"}].empty?` to be truthy, got false (RSpec  [check fails]
+  line  20  not redundant  And the feature is linted
+            without it, line 21 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 9, 10 and 19
+  together: coverage weak, 28 product lines run only because of the group: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 18 more
+  together: mutants: without the group the scenario misses 2 of the 4 it finds
+  cost: 3 runs 16.3 s baseline, 5 runs 27.3 s alone, 13 runs 70.7 s groups, 3 runs 16.9 s coverage, 11 runs 56.9 s mutation
+
+testing/cucumber/features/configuration/configuring_linters.feature:23  Setting a common configuration for all linters
+  line  28  redundant      Given a linter registered as "AlwaysFindsAProblem"
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:30, 31, 33, 36, 38, lib/cuke_linter/linter_registration.rb:13, 18, testing/linter_factory.rb:12, 14, 27 and 3 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  29  not redundant  And the following configuration file:
+            without it, line 38 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  34  not redundant  And the following feature:
+            without it, line 39 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  38  not redundant  When the configuration file is used
+            without it, line 40 fails: expected `[{linter: "AlwaysFindsAProblem", location: "path_to_file:1", problem: "AlwaysFindsAProblem problem"}].empty?` to be truthy, got false (RSpec  [check fails]
+  line  39  not redundant  And the feature is linted
+            without it, line 40 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 28, 29 and 38
+  together: coverage weak, 28 product lines run only because of the group: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 18 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 16.2 s baseline, 5 runs 27.3 s alone, 13 runs 75.2 s groups, 3 runs 17.3 s coverage, 6 runs 46.3 s mutation
+
+testing/cucumber/features/configuration/configuring_linters.feature:42  Overriding a common configuration
+  line  43  not redundant  Given a linter registered as "AlwaysFindsAProblem"
+            without it, line 58 fails: expected `[].empty?` to be falsey, got true (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  44  not redundant  And the following configuration file:
+            without it, line 56 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  52  not redundant  And the following feature:
+            without it, line 57 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  56  redundant      When the configuration file is used
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 3 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  57  not redundant  And the feature is linted
+            without it, line 58 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 44 and 56
+  together: coverage weak, 21 product lines run only because of the group: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 11 more
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 21.4 s baseline, 5 runs 34.5 s alone, 15 runs 101.0 s groups, 3 runs 18.5 s coverage, 9 runs 53.4 s mutation
+
+testing/cucumber/features/configuration/locally_scoping_linters.feature:14  Enabling/disabling a linter within a feature file
+  line  19  redundant      Given the default linters are being used
+            coverage: weak, 119 product lines run only because of it: lib/cuke_linter/linter_registration.rb:8, lib/cuke_linter/linters/background_does_more_than_setup_linter.rb:14, lib/cuke_linter/linters/element_with_common_tags_linter.rb:8, 10, 11, 13, 14, 16, 18, 23 and 109 more
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line  20  not redundant  And a feature file model based on the following text:
+            without it, line 46 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  46  not redundant  When the feature is linted
+            without it, line 47 fails: expected nil to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 6 tags found (max 5).", location: "C:/gh/night_  [check fails]
+  removable together: line 19
+  cost: 3 runs 18.3 s baseline, 3 runs 17.1 s alone, 4 runs 22.2 s groups, 2 runs 11.9 s coverage, 8 runs 45.0 s mutation
+
+testing/cucumber/features/configuration/using_configurations.feature:7  Providing a configuration directly
+  line   8  redundant      Given a linter registered as "SomeLinter"
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:30, 31, 33, 36, 38, lib/cuke_linter/linter_registration.rb:13, 18, testing/linter_factory.rb:12, 14, 27 and 3 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line   9  not redundant  When the following code is used:
+            without it, line 13 fails: expected `{"SomeLinter" => #<Object:0x000001e214dbc7a0>}.has_key?("SomeLinter")` to be falsey, got true (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 8 and 9
+  together: coverage weak, 20 product lines run only because of the group: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 10 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.3 s baseline, 2 runs 12.1 s alone, 1 runs 6.0 s groups, 3 runs 18.9 s coverage, 8 runs 48.7 s mutation
+
+testing/cucumber/features/configuration/using_configurations.feature:15  Loading a configuration from a file
+  line  16  redundant      Given a linter registered as "SomeLinter"
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:30, 31, 33, 36, 38, lib/cuke_linter/linter_registration.rb:13, 18, testing/linter_factory.rb:12, 14, 27 and 3 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  17  not redundant  And the following configuration file "my_config.file":
+            without it, line 22 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_linter/d20261217-23856-awfltp/test_directory/my_config.file (Errno::ENOENT)  [step breaks]
+  line  22  not redundant  When the following code is used:
+            without it, line 26 fails: expected `{"SomeLinter" => #<Object:0x00000211ebbe9f70>}.has_key?("SomeLinter")` to be falsey, got true (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 16, 17 and 22
+  together: coverage weak, 28 product lines run only because of the group: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 18 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.8 s baseline, 3 runs 18.1 s alone, 1 runs 5.9 s groups, 3 runs 17.8 s coverage, 9 runs 49.9 s mutation
+
+testing/cucumber/features/configuration/using_configurations.feature:28  Using the default configuration file
+  line  29  redundant      Given a directory "test_directory"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  30  not redundant  And the following configuration file "test_directory/.cuke_linter":
+            without it, line 37 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  35  redundant      And a linter registered as "SomeLinter"
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:30, 31, 33, 36, 38, lib/cuke_linter/linter_registration.rb:13, 18, testing/linter_factory.rb:12, 14, 27 and 3 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  36  not redundant  When "test_directory" is the current directory
+            without it, line 37 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  37  not redundant  And the following code is used:
+            without it, line 41 fails: expected `{"SomeLinter" => #<Object:0x0000019768102308>}.has_key?("SomeLinter")` to be falsey, got true (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 29, 30, 35, 36 and 37
+  together: coverage weak, 31 product lines run only because of the group: lib/cuke_linter/configuration.rb:11, 12, 13, 14, 17, 18, 26, 27, 29, 30 and 21 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.6 s baseline, 5 runs 31.4 s alone, 1 runs 7.3 s groups, 4 runs 27.6 s coverage, 10 runs 78.2 s mutation
+
+testing/cucumber/features/custom_linters.feature:8  Creating a custom linter object
+  line   9  not redundant  Given the following custom linter object:
+            without it, line 24 fails: expected [] to include {linter: "MyCustomLinter", problem: "My custom message", location: "path_to_file:"}  [check fails]
+  line  22  not redundant  And a model to lint
+            without it, line 23 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  23  not redundant  When the model is linted
+            without it, line 24 fails: expected nil to include {linter: "MyCustomLinter", problem: "My custom message", location: "path_to_file:"}, but it does not respond to `include?` (RS  [check fails]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 3 runs 21.2 s alone, 4 runs 25.5 s groups
+
+testing/cucumber/features/custom_linters.feature:28  Creating a custom linter class
+  line  29  not redundant  Given the following custom linter class:
+            without it, line 48 crashes: uninitialized constant MyCustomLinter (NameError)  [step breaks]
+  line  48  not redundant  And the following code is used:
+            without it, line 54 fails: expected [] to include {linter: "MyCustomLinter", problem: "My custom message", location: "path_to_file:"}  [check fails]
+  line  52  not redundant  And a model to lint
+            without it, line 53 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  53  not redundant  When the model is linted
+            without it, line 54 fails: expected nil to include {linter: "MyCustomLinter", problem: "My custom message", location: "path_to_file:"}, but it does not respond to `include?` (RS  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 4 runs 22.0 s alone, 11 runs 59.1 s groups
+
+testing/cucumber/features/default_linters.feature:8  Using the default linters
+  line   9  not redundant  Given no other linters have been registered or unregistered
+            without it, line 10 fails: expected collection contained:  ["BackgroundDoesMoreThanSetupLinter", "ElementWithCommonTagsLinter", "ElementWithDuplicateTagsLinter"...tepAfterVerifi  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 1 runs 5.5 s alone, 0 runs 0.0 s groups
+
+testing/cucumber/features/default_linters.feature:38  Registering new linters
+  line  39  redundant      Given no linters are currently registered
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  40  not redundant  When the following code is used:
+            without it, line 46 fails: expected collection contained:  ["MyNewLinter"]  [check fails]
+  removable together: line 39
+  cost: 3 runs 16.0 s baseline, 2 runs 10.7 s alone, 1 runs 5.3 s groups, 2 runs 11.1 s coverage, 7 runs 38.9 s mutation
+
+testing/cucumber/features/default_linters.feature:49  Unregistering existing linters
+  line  50  redundant      Given a linter registered as "SomeLinter"
+            coverage: weak, 1 product line runs only because of it: lib/cuke_linter/linter_registration.rb:13
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  51  not redundant  When the following code is used:
+            without it, line 57 fails: expected `{"SomeLinter" => #<Object:0x000002143bb594f0>}.has_key?("SomeLinter")` to be falsey, got true (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 50 and 51
+  together: coverage weak, 7 product lines run only because of the group: lib/cuke_linter/linter_registration.rb:13, 18, testing/linter_factory.rb:12, 14, 27, 31, 35
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.2 s baseline, 2 runs 10.7 s alone, 1 runs 5.3 s groups, 3 runs 16.4 s coverage, 10 runs 51.4 s mutation
+
+testing/cucumber/features/formatters/pretty_formatter.feature:5  Formatting linter data
+  line   6  not redundant  Given the following linter data:
+            without it, line 12 crashes: undefined method 'each' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  When it is formatted by the "pretty" formatter
+            without it, line 13 crashes: undefined method 'strip' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 16.4 s baseline, 2 runs 10.7 s alone, 1 runs 5.4 s groups
+
+testing/cucumber/features/linters/background_does_more_than_setup.feature:8  Linting backgrounds with action steps
+  line   9  not redundant  Given a linter for backgrounds that do more than setup
+            without it, line 19 fails: expected [] to include {linter: "BackgroundDoesMoreThanSetupLinter", problem: "Background has non-setup steps", location: "path_to_file:3"}  [check fails]
+  line  10  not redundant  And the following feature:
+            without it, line 18 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  When it is linted
+            without it, line 19 fails: expected nil to include {linter: "BackgroundDoesMoreThanSetupLinter", problem: "Background has non-setup steps", location: "path_to_file:3"}, but it d  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 3 runs 16.5 s alone, 4 runs 21.3 s groups
+
+testing/cucumber/features/linters/background_does_more_than_setup.feature:23  Linting backgrounds with verification steps
+  line  24  not redundant  Given a linter for backgrounds that do more than setup
+            without it, line 34 fails: expected [] to include {linter: "BackgroundDoesMoreThanSetupLinter", problem: "Background has non-setup steps", location: "path_to_file:3"}  [check fails]
+  line  25  not redundant  And the following feature:
+            without it, line 33 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  33  not redundant  When it is linted
+            without it, line 34 fails: expected nil to include {linter: "BackgroundDoesMoreThanSetupLinter", problem: "Background has non-setup steps", location: "path_to_file:3"}, but it d  [check fails]
+  removable together: none
+  cost: 3 runs 16.4 s baseline, 3 runs 19.9 s alone, 4 runs 28.6 s groups
+
+testing/cucumber/features/linters/background_does_more_than_setup.feature:38  Linting backgrounds with only setup steps
+  line  39  redundant      Given a linter for backgrounds that do more than setup
+            coverage: weak, 9 product lines run only because of it: lib/cuke_linter.rb:91, 93, lib/cuke_linter/linters/background_does_more_than_setup_linter.rb:14, 16, 27, 31, lib/cuke_linter/linters/linter.rb:18, 20, 22
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  40  not redundant  And the following feature:
+            without it, line 49 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  49  not redundant  When it is linted
+            without it, line 50 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 39
+  cost: 3 runs 19.6 s baseline, 3 runs 20.5 s alone, 4 runs 25.2 s groups, 2 runs 17.7 s coverage, 7 runs 51.4 s mutation
+
+testing/cucumber/features/linters/background_does_more_than_setup.feature:52  Configuration of keywords for different dialect
+  line  53  not redundant  Given a linter for backgrounds that do more than setup has been registered
+            without it, line 76 fails: expected [] to include {linter: "BackgroundDoesMoreThanSetupLinter", problem: "Background has non-setup steps", location: "path_to_file:4"}  [check fails]
+  line  54  not redundant  And the following configuration file:
+            without it, line 74 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  65  not redundant  And the following feature:
+            without it, line 75 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  74  not redundant  When the configuration file is loaded
+            without it, line 76 fails: expected [] to include {linter: "BackgroundDoesMoreThanSetupLinter", problem: "Background has non-setup steps", location: "path_to_file:4"}  [check fails]
+  line  75  not redundant  And it is linted
+            without it, line 76 fails: expected nil to include {linter: "BackgroundDoesMoreThanSetupLinter", problem: "Background has non-setup steps", location: "path_to_file:4"}, but it d  [check fails]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 5 runs 28.1 s alone, 18 runs 97.1 s groups
+
+testing/cucumber/features/linters/element_with_common_tags.feature:8  Linting
+  line  12  not redundant  Given a linter for elements with common tags
+            without it, line 26 fails: expected [] to include {linter: "ElementWithCommonTagsLinter", problem: "All tests in Feature have tag '@same_tag'. Move tag to Feature level.", locat  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 25 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  When it is linted
+            without it, line 26 fails: expected nil to include {linter: "ElementWithCommonTagsLinter", problem: "All tests in Feature have tag '@same_tag'. Move tag to Feature level.", loca  [check fails]
+  removable together: none
+  cost: 3 runs 16.3 s baseline, 3 runs 16.4 s alone, 4 runs 22.1 s groups
+
+testing/cucumber/features/linters/element_with_duplicate_tags.feature:8  Linting
+  line  12  not redundant  Given a linter for elements with duplicate tags
+            without it, line 22 fails: expected [] to include {linter: "ElementWithDuplicateTagsLinter", problem: "Scenario has duplicate tag '@same_tag'.", location: "path_to_file:4"}  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 21 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  When it is linted
+            without it, line 22 fails: expected nil to include {linter: "ElementWithDuplicateTagsLinter", problem: "Scenario has duplicate tag '@same_tag'.", location: "path_to_file:4"}, bu  [check fails]
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 3 runs 16.3 s alone, 4 runs 21.6 s groups
+
+testing/cucumber/features/linters/element_with_duplicate_tags.feature:27  Configuration of indirect tag inclusion (turned off)
+  line  31  redundant      Given a linter for elements with duplicate tags has been registered
+            coverage: weak, 20 product lines run only because of it: lib/cuke_linter.rb:91, 93, lib/cuke_linter/configuration.rb:30, 31, 33, 36, 38, lib/cuke_linter/linter_registration.rb:13, lib/cuke_linter/linters/element_with_duplicate_tags_linter.rb:8, 13 and 10 more
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  32  not redundant  And the following configuration file:
+            without it, line 46 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  37  not redundant  And the following feature:
+            without it, line 47 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  46  redundant      When the configuration file is loaded
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 3 more
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  47  not redundant  And it is linted
+            without it, line 48 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 31, 32 and 46
+  together: coverage weak, 35 product lines run only because of the group: lib/cuke_linter.rb:91, 93, lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31 and 25 more
+  together: mutants: without the group the scenario misses 1 of the 4 it finds
+  cost: 3 runs 16.1 s baseline, 5 runs 27.4 s alone, 13 runs 70.1 s groups, 4 runs 22.2 s coverage, 17 runs 114.2 s mutation
+
+testing/cucumber/features/linters/element_with_duplicate_tags.feature:51  Configuration of indirect tag inclusion (turned on)
+  line  52  not redundant  Given a linter for elements with duplicate tags has been registered
+            without it, line 69 fails: expected [] to include {linter: "ElementWithDuplicateTagsLinter", problem: "Scenario has duplicate tag '@same_tag'.", location: "path_to_file:5"}  [check fails]
+  line  53  not redundant  And the following configuration file:
+            without it, line 67 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  58  not redundant  And the following feature:
+            without it, line 68 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  67  not redundant  When the configuration file is loaded
+            without it, line 69 fails: expected [] to include {linter: "ElementWithDuplicateTagsLinter", problem: "Scenario has duplicate tag '@same_tag'.", location: "path_to_file:5"}  [check fails]
+  line  68  not redundant  And it is linted
+            without it, line 69 fails: expected nil to include {linter: "ElementWithDuplicateTagsLinter", problem: "Scenario has duplicate tag '@same_tag'.", location: "path_to_file:5"}, bu  [check fails]
+  removable together: none
+  cost: 3 runs 25.0 s baseline, 5 runs 40.3 s alone, 18 runs 110.3 s groups
+
+testing/cucumber/features/linters/element_with_too_many_tags.feature:8  Linting
+  line  13  not redundant  Given a linter for elements with too many tags
+            without it, line 24 fails: expected [] to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 6 tags found (max 5).", location: "path_to_file:  [check fails]
+  line  14  not redundant  And the following feature:
+            without it, line 23 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  23  not redundant  When it is linted
+            without it, line 24 fails: expected nil to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 6 tags found (max 5).", location: "path_to_file  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 3 runs 16.3 s alone, 4 runs 22.1 s groups
+
+testing/cucumber/features/linters/element_with_too_many_tags.feature:29  Configuration of tag count threshold
+  line  30  not redundant  Given a linter for elements with too many tags has been registered
+            without it, line 46 fails: expected [] to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 4 tags found (max 3).", location: "path_to_file:  [check fails]
+  line  31  not redundant  And the following configuration file:
+            without it, line 44 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  36  not redundant  And the following feature:
+            without it, line 45 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  44  not redundant  When the configuration file is loaded
+            without it, line 46 fails: expected [] to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 4 tags found (max 3).", location: "path_to_file:  [check fails]
+  line  45  not redundant  And it is linted
+            without it, line 46 fails: expected nil to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 4 tags found (max 3).", location: "path_to_file  [check fails]
+  removable together: none
+  cost: 3 runs 15.8 s baseline, 5 runs 27.7 s alone, 18 runs 97.6 s groups
+
+testing/cucumber/features/linters/element_with_too_many_tags.feature:50  Configuration of indirect tag count
+  line  51  not redundant  Given a linter for elements with too many tags has been registered
+            without it, line 68 fails: expected [] to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 6 tags found (max 5).", location: "path_to_file:  [check fails]
+  line  52  not redundant  And the following configuration file:
+            without it, line 66 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  57  not redundant  And the following feature:
+            without it, line 67 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  66  not redundant  When the configuration file is loaded
+            without it, line 68 fails: expected [] to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 6 tags found (max 5).", location: "path_to_file:  [check fails]
+  line  67  not redundant  And it is linted
+            without it, line 68 fails: expected nil to include {linter: "ElementWithTooManyTagsLinter", problem: "Scenario has too many tags. 6 tags found (max 5).", location: "path_to_file  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 5 runs 27.4 s alone, 18 runs 98.9 s groups
+
+testing/cucumber/features/linters/example_without_name.feature:8  Linting
+  line   9  not redundant  Given a linter for examples without names
+            without it, line 27 fails: expected [] to include {linter: "ExampleWithoutNameLinter", problem: "Example grouping has no name", location: "path_to_file:11"}  [check fails]
+  line  10  not redundant  And the following feature:
+            without it, line 26 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  26  not redundant  When it is linted
+            without it, line 27 fails: expected nil to include {linter: "ExampleWithoutNameLinter", problem: "Example grouping has no name", location: "path_to_file:11"}, but it does not re  [check fails]
+  removable together: none
+  cost: 3 runs 16.3 s baseline, 3 runs 16.6 s alone, 4 runs 22.2 s groups
+
+testing/cucumber/features/linters/example_without_name.feature:32  Configuration
+  left out: does not pass when run alone ()
+
+testing/cucumber/features/linters/feature_file_with_invalid_name.feature:7  Linting
+  line   8  not redundant  Given a feature file model named "<name>.feature"
+            without it, line 10 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  And a linter for features with invalid file names
+            without it, line 11 fails: expected [] to include {linter: "FeatureFileWithInvalidNameLinter", problem: "Feature files should be snake_cased.", location: "Lint.feature"}  [check fails]
+  line  10  not redundant  When it is linted
+            without it, line 11 fails: expected nil to include {linter: "FeatureFileWithInvalidNameLinter", problem: "Feature files should be snake_cased.", location: "Lint.feature"}, but i  [check fails]
+  removable together: none
+  cost: 3 runs 22.7 s baseline, 3 runs 23.5 s alone, 4 runs 27.7 s groups
+
+testing/cucumber/features/linters/feature_file_with_mismatched_name.feature:7  Linting files with mismatched names
+  line   8  not redundant  Given a feature file model based on the file "some_name" with the following text:
+            without it, line 13 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  And a linter for features with mismatched file names
+            without it, line 14 fails: expected [] to include {linter: "FeatureFileWithMismatchedNameLinter", problem: "Feature file name does not match feature name.", location: "C:/gh/nig  [check fails]
+  line  13  not redundant  When it is linted
+            without it, line 14 fails: expected nil to include {linter: "FeatureFileWithMismatchedNameLinter", problem: "Feature file name does not match feature name.", location: "C:/gh/ni  [check fails]
+  removable together: none
+  cost: 3 runs 21.0 s baseline, 3 runs 24.3 s alone, 4 runs 24.4 s groups
+
+testing/cucumber/features/linters/feature_file_with_mismatched_name.feature:18  Linting files with matching names
+  line  19  not redundant  Given a feature file model based on the file "<file name>" with the following text:
+            without it, line 24 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  23  redundant      And a linter for features with mismatched file names
+            coverage: weak, 11 product lines run only because of it: lib/cuke_linter.rb:91, 93, lib/cuke_linter/linters/feature_file_with_mismatched_name_linter.rb:8, 10, 11, 13, 14, 16, lib/cuke_linter/linters/linter.rb:18, 20 and 1 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  24  not redundant  When it is linted
+            without it, line 25 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 23
+  cost: 3 runs 22.7 s baseline, 3 runs 20.9 s alone, 4 runs 24.0 s groups, 2 runs 16.0 s coverage, 7 runs 53.1 s mutation
+
+testing/cucumber/features/linters/feature_with_too_many_different_tags.feature:8  Linting
+  line   9  not redundant  Given a linter for features with too many different tags
+            without it, line 33 fails: expected [] to include {linter: "FeatureWithTooManyDifferentTagsLinter", problem: "Feature contains too many different tags. 11 tags found (max 10).",  [check fails]
+  line  10  not redundant  And the following feature:
+            without it, line 32 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  32  not redundant  When it is linted
+            without it, line 33 fails: expected nil to include {linter: "FeatureWithTooManyDifferentTagsLinter", problem: "Feature contains too many different tags. 11 tags found (max 10)."  [check fails]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 3 runs 16.4 s alone, 4 runs 31.2 s groups
+
+testing/cucumber/features/linters/feature_with_too_many_different_tags.feature:37  Configuration of tag count threshold
+  line  38  not redundant  Given a linter for features with too many different tags has been registered
+            without it, line 54 fails: expected [] to include {linter: "FeatureWithTooManyDifferentTagsLinter", problem: "Feature contains too many different tags. 3 tags found (max 2).", l  [check fails]
+  line  39  not redundant  And the following configuration file:
+            without it, line 52 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  44  not redundant  And the following feature:
+            without it, line 53 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  52  not redundant  When the configuration file is loaded
+            without it, line 54 fails: expected [] to include {linter: "FeatureWithTooManyDifferentTagsLinter", problem: "Feature contains too many different tags. 3 tags found (max 2).", l  [check fails]
+  line  53  not redundant  And it is linted
+            without it, line 54 fails: expected nil to include {linter: "FeatureWithTooManyDifferentTagsLinter", problem: "Feature contains too many different tags. 3 tags found (max 2).",   [check fails]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 5 runs 37.3 s alone, 18 runs 122.6 s groups
+
+testing/cucumber/features/linters/feature_without_description.feature:8  Linting
+  line   9  not redundant  Given a linter for features without a description
+            without it, line 15 fails: expected [] to include {linter: "FeatureWithoutDescriptionLinter", problem: "Feature has no description", location: "path_to_file:1"}  [check fails]
+  line  10  not redundant  And the following feature:
+            without it, line 14 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  14  not redundant  When it is linted
+            without it, line 15 fails: expected nil to include {linter: "FeatureWithoutDescriptionLinter", problem: "Feature has no description", location: "path_to_file:1"}, but it does no  [check fails]
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 3 runs 16.1 s alone, 4 runs 21.4 s groups
+
+testing/cucumber/features/linters/feature_without_name.feature:8  Linting
+  line   9  not redundant  Given a linter for features without a name
+            without it, line 16 fails: expected [] to include {linter: "FeatureWithoutNameLinter", problem: "Feature does not have a name.", location: "path_to_file:1"}  [check fails]
+  line  10  not redundant  And the following feature:
+            without it, line 15 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  15  not redundant  When it is linted
+            without it, line 16 fails: expected nil to include {linter: "FeatureWithoutNameLinter", problem: "Feature does not have a name.", location: "path_to_file:1"}, but it does not re  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 3 runs 16.7 s alone, 4 runs 23.5 s groups
+
+testing/cucumber/features/linters/feature_without_scenarios.feature:8  Linting (Bad)
+  line   9  not redundant  Given a linter for features without scenarios
+            without it, line 15 fails: expected [] to include {linter: "FeatureWithoutScenariosLinter", problem: "Feature has no scenarios", location: "path_to_file:1"}  [check fails]
+  line  10  not redundant  And the following feature:
+            without it, line 14 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  14  not redundant  When it is linted
+            without it, line 15 fails: expected nil to include {linter: "FeatureWithoutScenariosLinter", problem: "Feature has no scenarios", location: "path_to_file:1"}, but it does not re  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 3 runs 20.3 s alone, 4 runs 27.9 s groups
+
+testing/cucumber/features/linters/feature_without_scenarios.feature:19  Linting (Good)
+  line  20  redundant      Given a linter for features without scenarios
+            coverage: weak, 9 product lines run only because of it: lib/cuke_linter.rb:91, 93, lib/cuke_linter/linters/feature_without_scenarios_linter.rb:8, 10, 11, 14, lib/cuke_linter/linters/linter.rb:18, 20, 22
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  21  not redundant  And the following feature:
+            without it, line 26 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  26  not redundant  When it is linted
+            without it, line 27 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 20
+  cost: 3 runs 22.3 s baseline, 3 runs 24.1 s alone, 4 runs 25.8 s groups, 2 runs 11.7 s coverage, 7 runs 38.2 s mutation
+
+testing/cucumber/features/linters/feature_without_scenarios.feature:30  Linting (Good, with Rules)
+  line  31  redundant      Given a linter for features without scenarios
+            coverage: weak, 10 product lines run only because of it: lib/cuke_linter.rb:91, 93, lib/cuke_linter/linters/feature_without_scenarios_linter.rb:8, 10, 11, 12, 14, lib/cuke_linter/linters/linter.rb:18, 20, 22
+            mutants: without it the scenario misses 2 of the 5 it finds (6 made)
+  line  32  not redundant  And the following feature:
+            without it, line 38 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  38  not redundant  When it is linted
+            without it, line 39 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 31
+  cost: 3 runs 16.4 s baseline, 3 runs 16.3 s alone, 4 runs 21.8 s groups, 2 runs 11.4 s coverage, 9 runs 49.7 s mutation
+
+testing/cucumber/features/linters/outline_with_single_example_row.feature:8  Linting
+  line   9  not redundant  Given a linter for outlines with only one example row
+            without it, line 21 fails: expected [] to include {linter: "OutlineWithSingleExampleRowLinter", problem: "Outline has only one example row", location: "path_to_file:3"}  [check fails]
+  line  10  not redundant  And the following feature:
+            without it, line 20 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  When it is linted
+            without it, line 21 fails: expected nil to include {linter: "OutlineWithSingleExampleRowLinter", problem: "Outline has only one example row", location: "path_to_file:3"}, but it  [check fails]
+  removable together: none
+  cost: 3 runs 16.3 s baseline, 3 runs 16.8 s alone, 4 runs 22.1 s groups
+
+testing/cucumber/features/linters/single_test_background.feature:9  Linting
+  line  10  not redundant  Given a linter for backgrounds applied to only one test
+            without it, line 22 fails: expected [] to include {linter: "SingleTestBackgroundLinter", problem: "Background used with only one test", location: "path_to_file:3"}  [check fails]
+  line  11  not redundant  And the following feature:
+            without it, line 21 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  When it is linted
+            without it, line 22 fails: expected nil to include {linter: "SingleTestBackgroundLinter", problem: "Background used with only one test", location: "path_to_file:3"}, but it does  [check fails]
+  removable together: none
+  cost: 3 runs 16.7 s baseline, 3 runs 17.1 s alone, 4 runs 26.4 s groups
+
+testing/cucumber/features/linters/step_too_long.feature:8  Linting
+  line  10  not redundant  Given a linter for test steps with too many characters
+            without it, line 19 fails: expected [] to include {linter: "StepWithTooManyCharactersLinter", problem: "Step is too long. 121 characters found (max 80)", location: "path_to_file  [check fails]
+  line  11  not redundant  And the following feature:
+            without it, line 18 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  When it is linted
+            without it, line 19 fails: expected nil to include {linter: "StepWithTooManyCharactersLinter", problem: "Step is too long. 121 characters found (max 80)", location: "path_to_fil  [check fails]
+  removable together: none
+  cost: 3 runs 18.0 s baseline, 3 runs 22.1 s alone, 4 runs 27.0 s groups
+
+testing/cucumber/features/linters/step_too_long.feature:24  Configuration of step count threshold
+  line  26  not redundant  Given a linter for test steps with too many characters has been registered
+            without it, line 41 fails: expected [] to include {linter: "StepWithTooManyCharactersLinter", problem: "Step is too long. 56 characters found (max 55)", location: "path_to_file:  [check fails]
+  line  27  not redundant  And the following configuration file:
+            without it, line 39 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  32  not redundant  And the following feature:
+            without it, line 40 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  39  not redundant  When the configuration file is loaded
+            without it, line 41 fails: expected [] to include {linter: "StepWithTooManyCharactersLinter", problem: "Step is too long. 56 characters found (max 55)", location: "path_to_file:  [check fails]
+  line  40  not redundant  And the feature is linted
+            without it, line 41 fails: expected nil to include {linter: "StepWithTooManyCharactersLinter", problem: "Step is too long. 56 characters found (max 55)", location: "path_to_file  [check fails]
+  removable together: none
+  cost: 3 runs 21.7 s baseline, 5 runs 36.5 s alone, 18 runs 105.0 s groups
+
+testing/cucumber/features/linters/step_with_end_period.feature:8  Linting
+  line   9  not redundant  Given a linter for steps the end with a period
+            without it, line 19 fails: expected [] to include {linter: "StepWithEndPeriodLinter", problem: "Step ends with a period", location: "path_to_file:5"}  [check fails]
+  line  10  not redundant  And the following feature:
+            without it, line 18 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  When it is linted
+            without it, line 19 fails: expected nil to include {linter: "StepWithEndPeriodLinter", problem: "Step ends with a period", location: "path_to_file:5"}, but it does not respond t  [check fails]
+  removable together: none
+  cost: 3 runs 17.2 s baseline, 3 runs 17.7 s alone, 4 runs 23.6 s groups
+
+testing/cucumber/features/linters/test_name_too_long.feature:8  Linter
+  line  10  not redundant  Given a linter for test names with too many characters
+            without it, line 18 fails: expected [] to include {linter: "TestNameWithTooManyCharactersLinter", problem: "Scenario name is too long. 121 characters found (max 80)", location:   [check fails]
+  line  11  not redundant  And the following feature:
+            without it, line 17 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  When it is linted
+            without it, line 18 fails: expected nil to include {linter: "TestNameWithTooManyCharactersLinter", problem: "Scenario name is too long. 121 characters found (max 80)", location:  [check fails]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 3 runs 14.9 s alone, 4 runs 19.6 s groups
+
+testing/cucumber/features/linters/test_name_too_long.feature:23  Configuration of test name count threshold
+  line  25  not redundant  Given a linter for test names with too many characters has been registered
+            without it, line 39 fails: expected [] to include {linter: "TestNameWithTooManyCharactersLinter", problem: "Scenario name is too long. 92 characters found (max 30)", location: "  [check fails]
+  line  26  not redundant  And the following configuration file:
+            without it, line 37 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  31  not redundant  And the following feature:
+            without it, line 38 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  37  not redundant  When the configuration file is loaded
+            without it, line 39 fails: expected [{linter: "TestNameWithTooManyCharactersLinter", location: "path_to_file:3", problem: "Scenario name is too long. 92 characters found (max 80  [check fails]
+  line  38  not redundant  And the feature is linted
+            without it, line 39 fails: expected nil to include {linter: "TestNameWithTooManyCharactersLinter", problem: "Scenario name is too long. 92 characters found (max 30)", location:   [check fails]
+  removable together: none
+  cost: 3 runs 14.8 s baseline, 5 runs 24.8 s alone, 18 runs 105.6 s groups
+
+testing/cucumber/features/linters/test_should_use_background.feature:8  Linting
+  line  12  not redundant  Given a linter for tests that should use a background
+            without it, line 26 fails: expected [] to include {linter: "TestShouldUseBackgroundLinter", problem: "Test shares steps with all other tests in feature. Use a background.", loca  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 25 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  When it is linted
+            without it, line 26 fails: expected nil to include {linter: "TestShouldUseBackgroundLinter", problem: "Test shares steps with all other tests in feature. Use a background.", loc  [check fails]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 3 runs 16.5 s alone, 4 runs 25.0 s groups
+
+testing/cucumber/features/linters/test_with_action_as_final_step.feature:8  Linting
+  line  12  not redundant  Given a linter for tests with an action step as the final step
+            without it, line 21 fails: expected [] to include {linter: "TestWithActionStepAsFinalStepLinter", problem: "Test has 'When' as the final step.", location: "path_to_file:3"}  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 20 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  When it is linted
+            without it, line 21 fails: expected nil to include {linter: "TestWithActionStepAsFinalStepLinter", problem: "Test has 'When' as the final step.", location: "path_to_file:3"}, bu  [check fails]
+  removable together: none
+  cost: 3 runs 16.7 s baseline, 3 runs 15.2 s alone, 4 runs 20.1 s groups
+
+testing/cucumber/features/linters/test_with_action_as_final_step.feature:25  Configuration of keywords for different dialect
+  line  26  not redundant  Given a linter for tests with an action step as the final step has been registered
+            without it, line 48 fails: expected [] to include {linter: "TestWithActionStepAsFinalStepLinter", problem: "Test has 'When' as the final step.", location: "path_to_file:4"}  [check fails]
+  line  27  not redundant  And the following configuration file:
+            without it, line 46 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  38  not redundant  And the following feature:
+            without it, line 47 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  46  not redundant  When the configuration file is loaded
+            without it, line 48 fails: expected [] to include {linter: "TestWithActionStepAsFinalStepLinter", problem: "Test has 'When' as the final step.", location: "path_to_file:4"}  [check fails]
+  line  47  not redundant  And it is linted
+            without it, line 48 fails: expected nil to include {linter: "TestWithActionStepAsFinalStepLinter", problem: "Test has 'When' as the final step.", location: "path_to_file:4"}, bu  [check fails]
+  removable together: none
+  cost: 3 runs 14.8 s baseline, 5 runs 24.6 s alone, 18 runs 89.2 s groups
+
+testing/cucumber/features/linters/test_with_bad_name.feature:8  Flag a test with a bad name
+  line  12  not redundant  Given a linter for tests with bad names
+            without it, line 21 fails: expected [] to include {linter: "TestWithBadNameLinter", problem: "\"Test\", \"Verify\" and \"Check\" should not be used in scenario names.", location  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 20 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  When it is linted
+            without it, line 21 fails: expected nil to include {linter: "TestWithBadNameLinter", problem: "\"Test\", \"Verify\" and \"Check\" should not be used in scenario names.", locatio  [check fails]
+  removable together: none
+  cost: 3 runs 14.7 s baseline, 3 runs 15.0 s alone, 4 runs 20.5 s groups
+
+testing/cucumber/features/linters/test_with_no_action_step.feature:8  Linting
+  line  12  not redundant  Given a linter for tests with no action step
+            without it, line 22 fails: expected [] to include {linter: "TestWithNoActionStepLinter", problem: "Test does not have a 'When' step.", location: "path_to_file:3"}  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 21 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  When it is linted
+            without it, line 22 fails: expected nil to include {linter: "TestWithNoActionStepLinter", problem: "Test does not have a 'When' step.", location: "path_to_file:3"}, but it does   [check fails]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 3 runs 16.2 s alone, 4 runs 22.3 s groups
+
+testing/cucumber/features/linters/test_with_no_action_step.feature:26  Configuration of keywords for different dialect
+  line  27  not redundant  Given a linter for tests with no action step has been registered
+            without it, line 49 fails: expected [] to include {linter: "TestWithNoActionStepLinter", problem: "Test does not have a 'When' step.", location: "path_to_file:4"}  [check fails]
+  line  28  not redundant  And the following configuration file:
+            without it, line 47 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  38  not redundant  And the following feature:
+            without it, line 48 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  47  redundant      When the configuration file is loaded
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 3 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  48  not redundant  And it is linted
+            without it, line 49 fails: expected nil to include {linter: "TestWithNoActionStepLinter", problem: "Test does not have a 'When' step.", location: "path_to_file:4"}, but it does   [check fails]
+  removable together: lines 28 and 47
+  together: coverage weak, 21 product lines run only because of the group: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 11 more
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 16.4 s baseline, 5 runs 30.2 s alone, 15 runs 83.7 s groups, 3 runs 15.3 s coverage, 10 runs 50.3 s mutation
+
+testing/cucumber/features/linters/test_with_no_action_step.feature:54  Configuration
+  left out: does not pass when run alone ()
+
+testing/cucumber/features/linters/test_with_no_name.feature:8  Linting
+  line  12  not redundant  Given a linter for tests with no name
+            without it, line 21 fails: expected [] to include {linter: "TestWithNoNameLinter", problem: "Test does not have a name.", location: "path_to_file:3"}  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 20 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  When it is linted
+            without it, line 21 fails: expected nil to include {linter: "TestWithNoNameLinter", problem: "Test does not have a name.", location: "path_to_file:3"}, but it does not respond t  [check fails]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 3 runs 14.8 s alone, 4 runs 19.8 s groups
+
+testing/cucumber/features/linters/test_with_no_verification_step.feature:8  Linting
+  line  12  not redundant  Given a linter for tests with no verification step
+            without it, line 23 fails: expected [] to include {linter: "TestWithNoVerificationStepLinter", problem: "Test does not have a 'Then' step.", location: "path_to_file:3"}  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 22 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  22  not redundant  When it is linted
+            without it, line 23 fails: expected nil to include {linter: "TestWithNoVerificationStepLinter", problem: "Test does not have a 'Then' step.", location: "path_to_file:3"}, but it  [check fails]
+  removable together: none
+  cost: 3 runs 14.6 s baseline, 3 runs 14.7 s alone, 4 runs 19.5 s groups
+
+testing/cucumber/features/linters/test_with_no_verification_step.feature:27  Configuration of keywords for different dialect
+  line  28  not redundant  Given a linter for tests with no verification step has been registered
+            without it, line 51 fails: expected [] to include {linter: "TestWithNoVerificationStepLinter", problem: "Test does not have a 'Then' step.", location: "path_to_file:4"}  [check fails]
+  line  29  not redundant  And the following configuration file:
+            without it, line 49 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  39  not redundant  And the following feature:
+            without it, line 50 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  49  redundant      When the configuration file is loaded
+            coverage: weak, 13 product lines run only because of it: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 3 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  50  not redundant  And it is linted
+            without it, line 51 fails: expected nil to include {linter: "TestWithNoVerificationStepLinter", problem: "Test does not have a 'Then' step.", location: "path_to_file:4"}, but it  [check fails]
+  removable together: lines 29 and 49
+  together: coverage weak, 21 product lines run only because of the group: lib/cuke_linter/configuration.rb:11, 17, 18, 26, 27, 29, 30, 31, 33, 36 and 11 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 14.7 s baseline, 5 runs 26.8 s alone, 15 runs 87.8 s groups, 3 runs 20.1 s coverage, 10 runs 58.0 s mutation
+
+testing/cucumber/features/linters/test_with_no_verification_step.feature:56  Configuration
+  left out: does not pass when run alone ()
+
+testing/cucumber/features/linters/test_with_setup_step_after_action_step.feature:8  Linting
+  line  12  not redundant  Given a linter for tests with a setup step after an action step
+            without it, line 22 fails: expected [] to include {linter: "TestWithSetupStepAfterActionStepLinter", problem: "Test has 'Given' step after 'When' step.", location: "path_to_file  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 21 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  When it is linted
+            without it, line 22 fails: expected nil to include {linter: "TestWithSetupStepAfterActionStepLinter", problem: "Test has 'Given' step after 'When' step.", location: "path_to_fil  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 3 runs 16.3 s alone, 4 runs 22.5 s groups
+
+testing/cucumber/features/linters/test_with_setup_step_after_action_step.feature:26  Configuration of keywords for different dialect
+  line  27  not redundant  Given a linter for tests with a setup step after an action step has been registered
+            without it, line 50 fails: expected [] to include {linter: "TestWithSetupStepAfterActionStepLinter", problem: "Test has 'Given' step after 'When' step.", location: "path_to_file  [check fails]
+  line  28  not redundant  And the following configuration file:
+            without it, line 48 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  39  not redundant  And the following feature:
+            without it, line 49 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  When the configuration file is loaded
+            without it, line 50 fails: expected [] to include {linter: "TestWithSetupStepAfterActionStepLinter", problem: "Test has 'Given' step after 'When' step.", location: "path_to_file  [check fails]
+  line  49  not redundant  And it is linted
+            without it, line 50 fails: expected nil to include {linter: "TestWithSetupStepAfterActionStepLinter", problem: "Test has 'Given' step after 'When' step.", location: "path_to_fil  [check fails]
+  removable together: none
+  cost: 3 runs 16.6 s baseline, 5 runs 27.8 s alone, 18 runs 98.3 s groups
+
+testing/cucumber/features/linters/test_with_setup_step_after_action_step.feature:55  Configuration
+  left out: does not pass when run alone ()
+
+testing/cucumber/features/linters/test_with_setup_step_after_verification_step.feature:8  Linting
+  line  12  not redundant  Given a linter for tests with a setup step after a verification step
+            without it, line 22 fails: expected [] to include {linter: "TestWithSetupStepAfterVerificationStepLinter", problem: "Test has 'Given' step after 'Then' step.", location: "path_t  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 21 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  When it is linted
+            without it, line 22 fails: expected nil to include {linter: "TestWithSetupStepAfterVerificationStepLinter", problem: "Test has 'Given' step after 'Then' step.", location: "path_  [check fails]
+  removable together: none
+  cost: 3 runs 16.1 s baseline, 3 runs 18.7 s alone, 4 runs 22.1 s groups
+
+testing/cucumber/features/linters/test_with_setup_step_after_verification_step.feature:26  Configuration of keywords for different dialect
+  line  27  not redundant  Given a linter for tests with a setup step after a verification step has been registered
+            without it, line 50 fails: expected [] to include {linter: "TestWithSetupStepAfterVerificationStepLinter", problem: "Test has 'Given' step after 'Then' step.", location: "path_t  [check fails]
+  line  28  not redundant  And the following configuration file:
+            without it, line 48 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  39  not redundant  And the following feature:
+            without it, line 49 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  When the configuration file is loaded
+            without it, line 50 fails: expected [] to include {linter: "TestWithSetupStepAfterVerificationStepLinter", problem: "Test has 'Given' step after 'Then' step.", location: "path_t  [check fails]
+  line  49  not redundant  And it is linted
+            without it, line 50 fails: expected nil to include {linter: "TestWithSetupStepAfterVerificationStepLinter", problem: "Test has 'Given' step after 'Then' step.", location: "path_  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 5 runs 30.0 s alone, 18 runs 98.3 s groups
+
+testing/cucumber/features/linters/test_with_setup_step_after_verification_step.feature:55  Configuration
+  left out: does not pass when run alone ()
+
+testing/cucumber/features/linters/test_with_setup_step_as_final_step.feature:8  Linting
+  line  12  not redundant  Given a linter for tests with a setup step as the final step
+            without it, line 21 fails: expected [] to include {linter: "TestWithSetupStepAsFinalStepLinter", problem: "Test has 'Given' as the final step.", location: "path_to_file:3"}  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 20 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  When it is linted
+            without it, line 21 fails: expected nil to include {linter: "TestWithSetupStepAsFinalStepLinter", problem: "Test has 'Given' as the final step.", location: "path_to_file:3"}, bu  [check fails]
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 3 runs 16.6 s alone, 4 runs 21.9 s groups
+
+testing/cucumber/features/linters/test_with_setup_step_as_final_step.feature:25  Configuration of keywords for different dialect
+  line  26  not redundant  Given a linter for tests with a setup step as the final step has been registered
+            without it, line 48 fails: expected [] to include {linter: "TestWithSetupStepAsFinalStepLinter", problem: "Test has 'Given' as the final step.", location: "path_to_file:4"}  [check fails]
+  line  27  not redundant  And the following configuration file:
+            without it, line 46 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  38  not redundant  And the following feature:
+            without it, line 47 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  46  not redundant  When the configuration file is loaded
+            without it, line 48 fails: expected [] to include {linter: "TestWithSetupStepAsFinalStepLinter", problem: "Test has 'Given' as the final step.", location: "path_to_file:4"}  [check fails]
+  line  47  not redundant  And it is linted
+            without it, line 48 fails: expected nil to include {linter: "TestWithSetupStepAsFinalStepLinter", problem: "Test has 'Given' as the final step.", location: "path_to_file:4"}, bu  [check fails]
+  removable together: none
+  cost: 3 runs 16.6 s baseline, 5 runs 31.2 s alone, 18 runs 104.3 s groups
+
+testing/cucumber/features/linters/test_with_too_many_steps.feature:8  Linting
+  line  12  not redundant  Given a linter for tests with too many steps
+            without it, line 31 fails: expected [] to include {linter: "TestWithTooManyStepsLinter", problem: "Test has too many steps. 11 steps found (max 10).", location: "path_to_file:3"  [check fails]
+  line  13  not redundant  And the following feature:
+            without it, line 30 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  30  not redundant  When it is linted
+            without it, line 31 fails: expected nil to include {linter: "TestWithTooManyStepsLinter", problem: "Test has too many steps. 11 steps found (max 10).", location: "path_to_file:3  [check fails]
+  removable together: none
+  cost: 3 runs 14.6 s baseline, 3 runs 14.9 s alone, 4 runs 19.9 s groups
+
+testing/cucumber/features/linters/test_with_too_many_steps.feature:35  Configuration of step count threshold
+  line  36  not redundant  Given a linter for tests with too many steps has been registered
+            without it, line 54 fails: expected [] to include {linter: "TestWithTooManyStepsLinter", problem: "Test has too many steps. 4 steps found (max 3).", location: "path_to_file:3"}  [check fails]
+  line  37  not redundant  And the following configuration file:
+            without it, line 52 crashes: No configuration or configuration file given and no .cuke_linter file found (RuntimeError)  [step breaks]
+  line  42  not redundant  And the following feature:
+            without it, line 53 crashes: undefined method 'each_model' for nil (NoMethodError)  [step breaks]
+  line  52  not redundant  When the configuration file is loaded
+            without it, line 54 fails: expected [] to include {linter: "TestWithTooManyStepsLinter", problem: "Test has too many steps. 4 steps found (max 3).", location: "path_to_file:3"}  [check fails]
+  line  53  not redundant  And the feature is linted
+            without it, line 54 fails: expected nil to include {linter: "TestWithTooManyStepsLinter", problem: "Test has too many steps. 4 steps found (max 3).", location: "path_to_file:3"}  [check fails]
+  removable together: none
+  cost: 3 runs 14.8 s baseline, 5 runs 24.7 s alone, 18 runs 98.3 s groups
+
+testing/cucumber/features/linters/test_with_too_many_steps.feature:59  Configuration
+  left out: does not pass when run alone ()
+
+=== 75 scenarios, 69 analysed, 6 left out
+235 steps checked, 25 redundant alone, 210 not redundant, 40 removable together
+why the needed steps are needed: 125 check fails, 75 step breaks, 10 check crashes
+group search: 50 scenarios with the exact search (every set tried: the largest group), 19 with ddmin + pair check (more Given/When steps)
+4 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 25 redundant steps: 9 strong, 16 weak; 10 groups: 10 weak
+mutation: 138 mutants, 64 found by the unchanged scenario; finds lost without a redundant step: 25 of 70, without the group: 20 of 30
+
+cost: 225 runs 1452.0 s baseline, 235 runs 1478.1 s alone, 474 runs 2768.4 s groups, 58 runs 452.3 s coverage, 201 runs 1454.6 s mutation
+total: 1193 runs of Cucumber-Ruby in 7605.3 s

@@ -1,0 +1,25 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+citeproc-ruby,features/choose.feature,51,lib/citeproc/ruby/renderer/state.rb:63,no,self,nil,no,step 75,,no
+citeproc-ruby,features/choose.feature,51,.simplecov:4,no,c.output_directory = 'coverage',nil,no,step 75,,no
+citeproc-ruby,features/choose.feature,51,lib/citeproc/ruby/renderer/label.rb:44,no,options = node.attributes_for :form,nil,yes,step 75,yes,no
+citeproc-ruby,features/choose.feature,51,lib/citeproc/ruby/renderer/text.rb:32,no,if !was_short_form.nil? || node[:form] == 'short',if false,no,step 75,,no
+citeproc-ruby,features/choose.feature,51,lib/citeproc/ruby/format.rb:195,no,"locale && locale.t('close-quote') ||  '""'",nil,yes,step 75,yes,no
+citeproc-ruby,features/choose.feature,51,lib/citeproc/ruby/renderer/locale.rb:9,no,localize(base_locale),nil,yes,step 75,yes,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/names.rb:327,yes,name = CSL::Style::Name.new,nil,yes,step 23,no (the line does not run),yes
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/names.rb:327,yes,name = CSL::Style::Name.new,nil,yes,step 32,no (the line does not run),yes
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/names.rb:327,yes,name = CSL::Style::Name.new,nil,yes,group 23 32,no (the line does not run),yes
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer.rb:94,no,language = item.language.to_s,nil,no,step 23,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer.rb:94,no,language = item.language.to_s,nil,no,step 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer.rb:94,no,language = item.language.to_s,nil,no,group 23 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/format.rb:174,no,finalize_content!,nil,no,step 23,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/format.rb:174,no,finalize_content!,nil,no,step 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/format.rb:174,no,finalize_content!,nil,no,group 23 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/format.rb:30,no,return new unless name,nil,no,step 23,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/format.rb:30,no,return new unless name,nil,no,step 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/format.rb:30,no,return new unless name,nil,no,group 23 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/state.rb:37,no,"@history, @authors = History.new(self, 3), []",nil,no,step 23,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/state.rb:37,no,"@history, @authors = History.new(self, 3), []",nil,no,step 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/state.rb:37,no,"@history, @authors = History.new(self, 3), []",nil,no,group 23 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/history.rb:10,no,@state.add_observer(self),nil,no,step 23,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/history.rb:10,no,@state.add_observer(self),nil,no,step 32,,no
+citeproc-ruby,features/name_options.feature,6,lib/citeproc/ruby/renderer/history.rb:10,no,@state.add_observer(self),nil,no,group 23 32,,no

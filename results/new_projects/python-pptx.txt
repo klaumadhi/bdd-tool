@@ -1,0 +1,2618 @@
+Project:   C:\gh\cand_11_Dec\python-pptx
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_11_Dec\python-pptx\.venv\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/act-action.feature:7  Get ActionSetting.action
+  line   8  not redundant  Given a shape having click action <action>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'click_action'  [check crashes]
+  removable together: none
+  cost: 3 runs 14.2 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/act-action.feature:31  Get ActionSetting.hyperlink
+  line  32  not redundant  Given a shape having click action <action>
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'click_action'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.3 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/act-action.feature:54  Get ActionSetting.target_slide
+  line  55  not redundant  Given a shape having click action <action>
+            without it, line 56 crashes: AttributeError: 'Context' object has no attribute 'click_action'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/act-action.feature:77  Set ActionSetting.target_slide
+  line  78  not redundant  Given an ActionSetting object having action <action> as click_action
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'slides'  [step breaks]
+  line  79  not redundant  And another slide in the deck as slide
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line  80  not redundant  When I assign <rhs> to click_action.target_slide
+            without it, line 81 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 3 runs 7.7 s alone, 4 runs 10.1 s groups
+
+features/act-hyperlink.feature:7  Get hyperlink URL
+  line   8  not redundant  Given a shape having click action <action>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'click_action'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/act-hyperlink.feature:24  Add hyperlink
+  line  25  not redundant  Given a shape having click action <action>
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'click_action'  [step breaks]
+  line  26  not redundant  When I assign <value> to click_action.hyperlink.address
+            without it, line 27 fails: expected http://foobar.com, got None  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 5.1 s alone, 1 runs 2.3 s groups
+
+features/act-hyperlink.feature:38  Remove hyperlink
+  line  39  not redundant  Given a shape having click action <action>
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'click_action'  [step breaks]
+  line  40  not redundant  When I assign None to click_action.hyperlink.address
+            without it, line 41 fails: expected None, got slide3.xml  [check fails]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 2 runs 5.2 s alone, 1 runs 2.3 s groups
+
+features/cht-axis-props.feature:7  Get Axis.axis_title
+  line   8  not redundant  Given an axis
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:12  Get Axis.category_type
+  line  13  not redundant  Given an axis of type <axis-type>
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:22  Get value_axis.crosses
+  line  23  not redundant  Given a value axis having category axis crossing of <crossing>
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'value_axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:34  Set value_axis.crosses
+  line  35  not redundant  Given a value axis having category axis crossing of <crossing>
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'value_axis'  [step breaks]
+  line  36  not redundant  When I assign <member> to value_axis.crosses
+            without it, line 37 fails: got AUTOMATIC (-4105)  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 2 runs 5.0 s alone, 1 runs 2.5 s groups
+
+features/cht-axis-props.feature:47  Get value_axis.crosses_at
+  line  48  not redundant  Given a value axis having category axis crossing of <crossing>
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'value_axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:60  Set value_axis.crosses_at
+  line  61  not redundant  Given a value axis having category axis crossing of <crossing>
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'value_axis'  [step breaks]
+  line  62  not redundant  When I assign <value> to value_axis.crosses_at
+            without it, line 63 fails: got None  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.2 s alone, 1 runs 2.6 s groups
+
+features/cht-axis-props.feature:73  Get Axis.format
+  line  74  not redundant  Given a <axis-type> axis
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:85  Get Axis.has_[major/minor]_gridlines
+  line  86  not redundant  Given an axis <having-or-not> <major-or-minor> gridlines
+            without it, line 87 crashes: AttributeError: 'Context' object has no attribute 'axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:97  Set Axis.has_[major/minor]_gridlines
+  line  98  not redundant  Given an axis <having-or-not> <major-or-minor> gridlines
+            without it, line 99 crashes: AttributeError: 'Context' object has no attribute 'axis'  [step breaks]
+  line  99  not redundant  When I assign <value> to axis.has_<major-or-minor>_gridlines
+            without it, line 100 fails: got True  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 5.2 s alone, 1 runs 2.3 s groups
+
+features/cht-axis-props.feature:110  Get Axis.has_title
+  line 111  not redundant  Given an axis having <a-or-no> title
+            without it, line 112 crashes: AttributeError: 'Context' object has no attribute 'axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:120  Set Axis.has_title
+  line 121  not redundant  Given an axis having <a-or-no> title
+            without it, line 122 crashes: AttributeError: 'Context' object has no attribute 'axis'  [step breaks]
+  line 122  not redundant  When I assign <value> to axis.has_title
+            without it, line 123 fails: got True  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.1 s alone, 1 runs 2.6 s groups
+
+features/cht-axis-props.feature:133  Get Axis.major/minor_unit
+  line 134  not redundant  Given an axis having <major-or-minor> unit of <value>
+            without it, line 135 crashes: AttributeError: 'Context' object has no attribute 'axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:145  Set Axis.major/minor_unit
+  line 146  not redundant  Given an axis having <major-or-minor> unit of <value>
+            without it, line 147 crashes: AttributeError: 'Context' object has no attribute 'axis'  [step breaks]
+  line 147  not redundant  When I assign <new-value> to axis.<major-or-minor>_unit
+            without it, line 148 fails: got 20.0  [check fails]
+  removable together: none
+  cost: 3 runs 8.3 s baseline, 2 runs 5.1 s alone, 1 runs 2.6 s groups
+
+features/cht-axis-props.feature:162  Get Axis.major_gridlines
+  line 163  not redundant  Given an axis
+            without it, line 164 crashes: AttributeError: 'Context' object has no attribute 'axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:167  Get Axis.reverse_order
+  line 168  not redundant  Given an axis having reverse-order turned <status>
+            without it, line 169 crashes: AttributeError: 'Context' object has no attribute 'axis'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-axis-props.feature:177  Set Axis.reverse_order
+  line 178  not redundant  Given an axis having reverse-order turned <status>
+            without it, line 179 crashes: AttributeError: 'Context' object has no attribute 'axis'  [step breaks]
+  line 179  not redundant  When I assign <value> to axis.reverse_order
+            without it, line 180 fails: got False  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 5.3 s alone, 1 runs 2.7 s groups
+
+features/cht-axistitle-props.feature:7  AxisTitle.format
+  line   8  not redundant  Given an axis title
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'axis_title'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-axistitle-props.feature:14  Get AxisTitle.has_text_frame
+  line  15  not redundant  Given an axis title having <a-or-no> text frame
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'axis_title'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/cht-axistitle-props.feature:24  Set AxisTitle.has_text_frame
+  line  25  not redundant  Given an axis title having <a-or-no> text frame
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'axis_title'  [step breaks]
+  line  26  not redundant  When I assign <new-value> to axis_title.has_text_frame
+            without it, line 27 fails: got False  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 4.8 s alone, 1 runs 2.2 s groups
+
+features/cht-axistitle-props.feature:37  Get AxisTitle.text_frame
+  line  38  not redundant  Given an axis title having <a-or-no> text frame
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'axis_title'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:7  Categories.__len__()
+  line   8  not redundant  Given a Categories object containing 3 categories
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'categories'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:12  Categories.__getitem__()
+  line  13  not redundant  Given a Categories object containing 3 categories
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'categories'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:17  Categories.__iter__()
+  line  18  not redundant  Given a Categories object containing 3 categories
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'categories'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:23  Categories.depth
+  line  24  not redundant  Given a Categories object having <depth> category levels
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'categories'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:35  Categories.levels
+  line  36  not redundant  Given a Categories object having <depth> category levels
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'categories'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:47  Categories.flattened_labels
+  line  48  not redundant  Given a Categories object having <leafs> categories and <levels> levels
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'categories'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:60  CategoryLevel.__len__()
+  line  61  not redundant  Given a CategoryLevel object containing 4 categories
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'category_level'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:65  CategoryLevel.__getitem__()
+  line  66  not redundant  Given a CategoryLevel object containing 4 categories
+            without it, line 67 crashes: AttributeError: 'Context' object has no attribute 'category_level'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-category-access.feature:70  CategoryLevel.__iter__()
+  line  71  not redundant  Given a CategoryLevel object containing 4 categories
+            without it, line 72 crashes: AttributeError: 'Context' object has no attribute 'category_level'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/cht-category-props.feature:7  Category.idx
+  line   8  not redundant  Given a Category object having idx value <idx>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'category'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-category-props.feature:17  Category.label
+  line  18  not redundant  Given a Category object having <label>
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'category'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-chart.feature:7  Chart.chart_title
+  line   8  not redundant  Given a chart having <a-or-no> title
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+features/cht-chart.feature:17  Get Chart.chart_type
+  line  18  not redundant  Given a chart of type <chart-type>
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 14.1 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/cht-chart.feature:55  Get Chart.category_axis
+  line  56  not redundant  Given a chart of type <chart-type>
+            without it, line 57 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-chart.feature:67  Chart.font
+  line  68  not redundant  Given a Chart object as chart
+            without it, line 69 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-chart.feature:72  Get Chart.has_title
+  line  73  not redundant  Given a chart having <a-or-no> title
+            without it, line 74 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-chart.feature:82  Set Chart.has_title
+  line  83  not redundant  Given a chart having <a-or-no> title
+            without it, line 84 crashes: AttributeError: 'Context' object has no attribute 'chart'  [step breaks]
+  line  84  not redundant  When I assign <value> to chart.has_title
+            without it, line 85 fails: got True  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 5.4 s alone, 1 runs 3.2 s groups
+
+features/cht-chart.feature:95  Get Chart.value_axis
+  line  96  not redundant  Given a chart of type <chart-type>
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-chart.feature:106  Chart.series
+  line 107  not redundant  Given a Chart object as chart
+            without it, line 108 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-charttitle-props.feature:7  ChartTitle.format
+  line   8  not redundant  Given a chart title
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'chart_title'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-charttitle-props.feature:14  Get ChartTitle.has_text_frame
+  line  15  not redundant  Given a chart title having <a-or-no> text frame
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'chart_title'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-charttitle-props.feature:24  Set ChartTitle.has_text_frame
+  line  25  not redundant  Given a chart title having <a-or-no> text frame
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'chart_title'  [step breaks]
+  line  26  not redundant  When I assign <new-value> to chart_title.has_text_frame
+            without it, line 27 fails: got False  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 4.7 s alone, 1 runs 2.5 s groups
+
+features/cht-charttitle-props.feature:37  Get ChartTitle.text_frame
+  line  38  not redundant  Given a chart title having <a-or-no> text frame
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'chart_title'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-data-props.feature:7  CategoryChartData.categories getter
+  line   8  not redundant  Given a CategoryChartData object
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'chart_data'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+features/cht-data-props.feature:12  CategoryChartData.categories setter
+  line  13  not redundant  Given a CategoryChartData object
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'chart_data'  [step breaks]
+  line  14  not redundant  When I assign ['a', 'b', 'c'] to chart_data.categories
+            without it, line 15 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 5.0 s alone, 1 runs 2.6 s groups
+
+features/cht-data-props.feature:18  CategoryChartData.add_category()
+  line  19  not redundant  Given a CategoryChartData object
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'chart_data'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-data-props.feature:24  CategoryChartData.add_series()
+  line  25  not redundant  Given a CategoryChartData object
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'chart_data'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-data-props.feature:30  Category.add_sub_category()
+  line  31  not redundant  Given a Category object
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'category'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/cht-data-props.feature:36  CategoryChartData number format
+  line  37  not redundant  Given a CategoryChartData object with number format <cht-nf>
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'chart_data'  [step breaks]
+  line  38  not redundant  When I add a series with number format <ser-nf>
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'series_data'  [step breaks]
+  line  39  not redundant  And I add a data point with number format <dp-nf>
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'data_point'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 3 runs 7.6 s alone, 4 runs 10.3 s groups
+
+features/cht-data-props.feature:56  XyChartData number format
+  line  57  not redundant  Given a XyChartData object with number format <cht-nf>
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'chart_data'  [step breaks]
+  line  58  not redundant  When I add a series with number format <ser-nf>
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'series_data'  [step breaks]
+  line  59  not redundant  And I add an XY data point with number format <dp-nf>
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'data_point'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 3 runs 7.6 s alone, 4 runs 10.2 s groups
+
+features/cht-data-props.feature:76  BubbleChartData number format
+  line  77  not redundant  Given a BubbleChartData object with number format <cht-nf>
+            without it, line 78 crashes: AttributeError: 'Context' object has no attribute 'chart_data'  [step breaks]
+  line  78  not redundant  When I add a series with number format <ser-nf>
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'series_data'  [step breaks]
+  line  79  not redundant  And I add a bubble data point with number format <dp-nf>
+            without it, line 82 crashes: AttributeError: 'Context' object has no attribute 'data_point'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 3 runs 7.5 s alone, 4 runs 9.7 s groups
+
+features/cht-data-props.feature:96  Get Categories.number format
+  line  97  not redundant  Given a Categories object with number format <initial-nf>
+            without it, line 98 crashes: AttributeError: 'Context' object has no attribute 'categories'  [step breaks]
+  line  98  not redundant  And the categories are of type <cat-type>
+            without it, line 99 fails: got General  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 5.0 s alone, 1 runs 2.5 s groups
+
+features/cht-datalabels.feature:8  DataLabel.show_category_name getter
+  line   9  not redundant  Given a DataLabels object <showing-or-not> category-name as data_labels
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:18  DataLabel.show_category_name setter
+  line  19  not redundant  Given a DataLabels object <showing-or-not> category-name as data_labels
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [step breaks]
+  line  20  not redundant  When I assign <value> to data_labels.show_category_name
+            without it, line 21 fails: data_labels.show_category_name is False  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 2 runs 4.9 s alone, 1 runs 2.4 s groups
+
+features/cht-datalabels.feature:31  DataLabel.show_legend_key getter
+  line  32  not redundant  Given a DataLabels object <showing-or-not> legend-key as data_labels
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:41  DataLabel.show_legend_key setter
+  line  42  not redundant  Given a DataLabels object <showing-or-not> legend-key as data_labels
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [step breaks]
+  line  43  not redundant  When I assign <value> to data_labels.show_legend_key
+            without it, line 44 fails: data_labels.show_legend_key is False  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 5.1 s alone, 1 runs 2.7 s groups
+
+features/cht-datalabels.feature:54  DataLabel.show_percentage getter
+  line  55  not redundant  Given a DataLabels object <showing-or-not> percentage as data_labels
+            without it, line 56 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:64  DataLabel.show_percentage setter
+  line  65  not redundant  Given a DataLabels object <showing-or-not> percentage as data_labels
+            without it, line 66 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [step breaks]
+  line  66  not redundant  When I assign <value> to data_labels.show_percentage
+            without it, line 67 fails: data_labels.show_percentage is False  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 4.7 s alone, 1 runs 2.4 s groups
+
+features/cht-datalabels.feature:77  DataLabel.show_series_name getter
+  line  78  not redundant  Given a DataLabels object <showing-or-not> series-name as data_labels
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:87  DataLabel.show_series_name setter
+  line  88  not redundant  Given a DataLabels object <showing-or-not> series-name as data_labels
+            without it, line 89 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [step breaks]
+  line  89  not redundant  When I assign <value> to data_labels.show_series_name
+            without it, line 90 fails: data_labels.show_series_name is False  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 5.1 s alone, 1 runs 2.3 s groups
+
+features/cht-datalabels.feature:100  DataLabel.show_value getter
+  line 101  not redundant  Given a DataLabels object <showing-or-not> value as data_labels
+            without it, line 102 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:110  DataLabel.show_value setter
+  line 111  not redundant  Given a DataLabels object <showing-or-not> value as data_labels
+            without it, line 112 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [step breaks]
+  line 112  not redundant  When I assign <value> to data_labels.show_value
+            without it, line 113 fails: data_labels.show_value is False  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 5.0 s alone, 1 runs 2.7 s groups
+
+features/cht-datalabels.feature:123  DataLabels.position getter
+  line 124  not redundant  Given a DataLabels object with <position> position as data_labels
+            without it, line 125 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:133  DataLabels.position setter
+  line 134  not redundant  Given a DataLabels object with <position> position as data_labels
+            without it, line 135 crashes: AttributeError: 'Context' object has no attribute 'data_labels'  [step breaks]
+  line 135  not redundant  When I assign <new-value> to data_labels.position
+            without it, line 136 fails: got None  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 4.9 s alone, 1 runs 2.6 s groups
+
+features/cht-datalabels.feature:146  DataLabel.font
+  line 147  not redundant  Given a data label <having-or-not> custom font as data_label
+            without it, line 148 crashes: AttributeError: 'Context' object has no attribute 'data_label'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:156  DataLabel.has_text_frame getter
+  line 157  not redundant  Given a data label <having-or-not> custom text as data_label
+            without it, line 158 crashes: AttributeError: 'Context' object has no attribute 'data_label'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:166  DataLabel.has_text_frame setter
+  line 167  not redundant  Given a data label <having-or-not> custom text as data_label
+            without it, line 168 crashes: AttributeError: 'Context' object has no attribute 'data_label'  [step breaks]
+  line 168  not redundant  When I assign <new-value> to data_label.has_text_frame
+            without it, line 169 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 5.1 s alone, 1 runs 2.2 s groups
+
+features/cht-datalabels.feature:179  DataLabel.position getter
+  line 180  not redundant  Given a data label with <position> position as data_label
+            without it, line 181 crashes: AttributeError: 'Context' object has no attribute 'data_label'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-datalabels.feature:189  DataLabel.position setter
+  line 190  not redundant  Given a data label with <position> position as data_label
+            without it, line 191 crashes: AttributeError: 'Context' object has no attribute 'data_label'  [step breaks]
+  line 191  not redundant  When I assign <value> to data_label.position
+            without it, line 192 fails: got None  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.0 s alone, 1 runs 2.5 s groups
+
+features/cht-datalabels.feature:201  DataLabel.text_frame
+  line 202  not redundant  Given a data label <having-or-not> custom text as data_label
+            without it, line 203 crashes: AttributeError: 'Context' object has no attribute 'data_label'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-gridlines-props.feature:7  Get gridlines.format
+  line   8  not redundant  Given a major gridlines
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'gridlines'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-legend-access.feature:6  Determine presence of legend
+  line   7  not redundant  Given a chart <having-or-not> a legend
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-legend-access.feature:16  Adding a legend
+  line  17  not redundant  Given a chart <having-or-not> a legend
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'chart'  [step breaks]
+  line  18  not redundant  When I assign <value> to chart.has_legend
+            without it, line 19 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 4.8 s alone, 1 runs 2.2 s groups
+
+features/cht-legend-access.feature:29  Access legend object of chart
+  line  30  not redundant  Given a chart having a legend
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-legend-props.feature:7  Access legend font
+  line   8  not redundant  Given a legend
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'legend'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-legend-props.feature:12  Determine legend horizontal offset
+  line  13  not redundant  Given a legend having horizontal offset of <value>
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'legend'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-legend-props.feature:23  Change legend horizontal offset
+  line  24  not redundant  Given a legend having horizontal offset of <value>
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'legend'  [step breaks]
+  line  25  not redundant  When I assign <new-value> to legend.horz_offset
+            without it, line 26 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 2 runs 4.7 s alone, 1 runs 2.5 s groups
+
+features/cht-legend-props.feature:36  Determine whether the legend is beside or overlays the chart
+  line  37  not redundant  Given a legend with overlay setting of <setting>
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'legend'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-legend-props.feature:47  Change whether the legend is beside or overlays the chart
+  line  48  not redundant  Given a legend with overlay setting of <setting>
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'legend'  [step breaks]
+  line  49  not redundant  When I assign <value> to legend.include_in_layout
+            without it, line 50 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.2 s alone, 1 runs 2.4 s groups
+
+features/cht-legend-props.feature:62  Determine legend position
+  line  63  not redundant  Given a legend positioned <location> the chart
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'legend'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-legend-props.feature:73  Change legend position
+  line  74  not redundant  Given a legend positioned <location> the chart
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'legend'  [step breaks]
+  line  75  not redundant  When I assign <new-value> to legend.position
+            without it, line 76 fails: got BOTTOM (-4107)  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 4.9 s alone, 1 runs 2.5 s groups
+
+features/cht-marker-props.feature:7  Get Marker.format
+  line   8  not redundant  Given a marker
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'marker'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-marker-props.feature:14  Get Marker.size
+  line  15  not redundant  Given a marker having size of <size>
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'marker'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-marker-props.feature:25  Set Marker.size
+  line  26  not redundant  Given a marker having size of <size>
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'marker'  [step breaks]
+  line  27  not redundant  When I assign <value> to marker.size
+            without it, line 28 fails: got None  [check fails]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 2 runs 5.4 s alone, 1 runs 2.4 s groups
+
+features/cht-marker-props.feature:38  Get Marker.style
+  line  39  not redundant  Given a marker having style of <shape>
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'marker'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-marker-props.feature:49  Set Marker.style
+  line  50  not redundant  Given a marker having style of <style>
+            without it, line 51 crashes: AttributeError: 'Context' object has no attribute 'marker'  [step breaks]
+  line  51  not redundant  When I assign <value> to marker.style
+            without it, line 52 fails: got None  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 4.9 s alone, 1 runs 2.3 s groups
+
+features/cht-plot-props.feature:7  Get bubble_plot.bubble_scale
+  line   8  not redundant  Given a bubble plot having bubble scale of <percent>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'bubble_plot'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-plot-props.feature:17  Set bubble_plot.bubble_scale
+  line  18  not redundant  Given a bubble plot having bubble scale of <percent>
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'bubble_plot'  [step breaks]
+  line  19  not redundant  When I assign <new-value> to bubble_plot.bubble_scale
+            without it, line 20 fails: got 100  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 5.3 s alone, 1 runs 2.4 s groups
+
+features/cht-plot-props.feature:30  Get category_plot.categories
+  line  31  not redundant  Given a category plot
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'plot'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-plot-props.feature:35  Get plot.has_data_labels
+  line  36  not redundant  Given a bar plot <having-or-not> data labels
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'plot'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-plot-props.feature:45  Set plot.has_data_labels
+  line  46  not redundant  Given a bar plot <having-or-not> data labels
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'plot'  [step breaks]
+  line  47  not redundant  When I assign <value> to plot.has_data_labels
+            without it, line 48 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 5.1 s alone, 1 runs 2.5 s groups
+
+features/cht-plot-props.feature:58  Get bar_plot.gap_width
+  line  59  not redundant  Given a bar plot having gap width of <gap-width>
+            without it, line 60 crashes: AttributeError: 'Context' object has no attribute 'plot'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-plot-props.feature:68  Set bar_plot.gap_width
+  line  69  not redundant  Given a bar plot having gap width of <gap-width>
+            without it, line 70 crashes: AttributeError: 'Context' object has no attribute 'plot'  [step breaks]
+  line  70  not redundant  When I assign <new-value> to plot.gap_width
+            without it, line 71 fails: got 150  [check fails]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 2 runs 4.8 s alone, 1 runs 2.3 s groups
+
+features/cht-plot-props.feature:79  Get bar_plot.overlap
+  line  80  not redundant  Given a bar plot having overlap of <overlap>
+            without it, line 81 crashes: AttributeError: 'Context' object has no attribute 'plot'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-plot-props.feature:90  Set bar_plot.overlap
+  line  91  not redundant  Given a bar plot having overlap of <overlap>
+            without it, line 92 crashes: AttributeError: 'Context' object has no attribute 'plot'  [step breaks]
+  line  92  not redundant  When I assign <new-value> to plot.overlap
+            without it, line 93 fails: got 0  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.0 s alone, 1 runs 2.5 s groups
+
+features/cht-plot-props.feature:101  Get plot.vary_by_categories
+  line 102  not redundant  Given a bar plot having vary color by category set to <setting>
+            without it, line 103 crashes: AttributeError: 'Context' object has no attribute 'plot'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-plot-props.feature:112  Set plot.vary_by_categories
+  line 113  not redundant  Given a bar plot having vary color by category set to <setting>
+            without it, line 114 crashes: AttributeError: 'Context' object has no attribute 'plot'  [step breaks]
+  line 114  not redundant  When I assign <value> to plot.vary_by_categories
+            without it, line 115 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 5.1 s alone, 1 runs 2.6 s groups
+
+features/cht-point-access.feature:7  Points.__len__()
+  line   8  not redundant  Given a <type> object containing 3 points
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'points'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-point-access.feature:18  Points.__getitem__()
+  line  19  not redundant  Given a <type> object containing 3 points
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'points'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-point-access.feature:29  Points.__iter__()
+  line  30  not redundant  Given a <type> object containing 3 points
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'points'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/cht-point-props.feature:7  Get Point.data_label
+  line   8  not redundant  Given a point
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'point'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-point-props.feature:12  Get Point.format
+  line  13  not redundant  Given a point
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'point'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-point-props.feature:19  Get Point.marker
+  line  20  not redundant  Given a point
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'point'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/cht-replace-data.feature:7  Replace category chart data
+  line   8  not redundant  Given a chart of size and type <spec>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'chart'  [step breaks]
+  line   9  not redundant  When I replace its data with <cats> categories and <sers> series
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 2 runs 4.7 s alone, 1 runs 2.5 s groups
+
+features/cht-replace-data.feature:25  Replace XY chart data
+  line  26  not redundant  Given a chart of size and type 3x2 XY
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'chart'  [step breaks]
+  line  27  not redundant  When I replace its data with 3 series of 3 points each
+            without it, line 28 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 4.8 s alone, 1 runs 2.4 s groups
+
+features/cht-replace-data.feature:34  Replace Bubble chart data
+  line  35  not redundant  Given a chart of size and type 3x2 Bubble
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'chart'  [step breaks]
+  line  36  not redundant  When I replace its data with 3 series of 3 bubble points each
+            without it, line 37 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 5.0 s alone, 1 runs 2.4 s groups
+
+features/cht-series.feature:7  SeriesCollection.__len__()
+  line   8  not redundant  Given a SeriesCollection object for a <container> having <count> series
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'series_collection'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:18  SeriesCollection.__getitem__()
+  line  19  not redundant  Given a SeriesCollection object for a <container> having <count> series
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'series_collection'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:29  SeriesCollection.__iter__()
+  line  30  not redundant  Given a SeriesCollection object for a <container> having <count> series
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'series_collection'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:40  series.data_labels
+  line  41  not redundant  Given a <series-type>Series object as series
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:54  BarSeries.invert_if_negative value
+  line  55  not redundant  Given a BarSeries object having invert_if_negative of <setting> as series
+            without it, line 56 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:65  BarSeries.invert_if_negative setter
+  line  66  not redundant  Given a BarSeries object having invert_if_negative of <setting> as series
+            without it, line 67 crashes: AttributeError: 'Context' object has no attribute 'series'  [step breaks]
+  line  67  not redundant  When I assign <new-value> to series.invert_if_negative
+            without it, line 68 fails  [check fails]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 2 runs 5.0 s alone, 1 runs 2.8 s groups
+
+features/cht-series.feature:78  series.format
+  line  79  not redundant  Given a series
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:83  series.format.fill.type
+  line  84  not redundant  Given a BarSeries object having <fill> fill as series
+            without it, line 85 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:95  series.format.fill.fore_color.rgb
+  line  96  not redundant  Given a BarSeries object having Orange fill as series
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:100  series.format.fill.fore_color.theme_color
+  line 101  not redundant  Given a BarSeries object having Accent 1 fill as series
+            without it, line 102 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:105  series.format.line.width
+  line 106  not redundant  Given a BarSeries object having <width> line as series
+            without it, line 107 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:115  series.marker
+  line 116  not redundant  Given a <series-type>Series object as series
+            without it, line 117 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:126  series.points
+  line 127  not redundant  Given a <series-type>Series object as series
+            without it, line 128 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-series.feature:137  series.values
+  line 138  not redundant  Given a BarSeries object having values <values> as series
+            without it, line 139 crashes: AttributeError: 'Context' object has no attribute 'series'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/cht-ticklabels-props.feature:7  Access tick label offset for an axis
+  line   8  not redundant  Given tick labels having an offset of <xml-value>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'tick_labels'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/cht-ticklabels-props.feature:17  Change tick label offset
+  line  18  not redundant  Given tick labels having an offset of <xml-value>
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'tick_labels'  [step breaks]
+  line  19  not redundant  When I assign <new-value> to tick_labels.offset
+            without it, line 20 fails: got 100  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 2 runs 4.7 s alone, 1 runs 2.4 s groups
+
+features/dml-color.feature:7  ColorFormat.rgb
+  line   8  not redundant  Given a ColorFormat object as color
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'color'  [step breaks]
+  line   9  not redundant  When I assign RGBColor(12, 34, 56) to color.rgb
+            without it, line 10 fails: expected (12, 34, 56), got (44, 183, 49)  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 4.8 s alone, 1 runs 2.3 s groups
+
+features/dml-color.feature:13  ColorFormat.theme_color
+  line  14  not redundant  Given a ColorFormat object as color
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'color'  [step breaks]
+  line  15  not redundant  When I assign MSO_THEME_COLOR.ACCENT_6 to color.theme_color
+            without it, line 16 fails: expected ACCENT_6 (10), got NOT_THEME_COLOR (0)  [check fails]
+  removable together: none
+  cost: 3 runs 10.5 s baseline, 2 runs 4.9 s alone, 1 runs 2.4 s groups
+
+features/dml-color.feature:19  ColorFormat.brightness
+  line  20  not redundant  Given a ColorFormat object as color
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'color'  [step breaks]
+  line  21  not redundant  When I assign 0.42 to color.brightness
+            without it, line 22 fails: expected 0.42, got 0  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 4.8 s alone, 1 runs 2.2 s groups
+
+features/dml-effect.feature:7  ShadowFormat.inherit getter
+  line   8  not redundant  Given a ShadowFormat object that <inherits-or-not> as shadow
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'shadow'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/dml-effect.feature:17  ShadowFormat.inherit setter
+  line  18  not redundant  Given a ShadowFormat object that <inherits-or-not> as shadow
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'shadow'  [step breaks]
+  line  19  not redundant  When I assign <new-value> to shadow.inherit
+            without it, line 20 fails: shadow.inherit is True  [check fails]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 2 runs 4.8 s alone, 1 runs 2.6 s groups
+
+features/dml-fill.feature:7  FillFormat type getters
+  line   8  not redundant  Given <type> FillFormat object as fill
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'fill'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/dml-fill.feature:21  FillFormat type setters
+  line  22  not redundant  Given a FillFormat object as fill
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'fill'  [step breaks]
+  line  23  not redundant  When I call fill.<type-setter>()
+            without it, line 24 fails: fill.type is None  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.4 s alone, 1 runs 2.7 s groups
+
+features/dml-fill.feature:34  FillFormat.back_color
+  line  35  not redundant  Given a FillFormat object as fill
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'fill'  [step breaks]
+  line  36  not redundant  When I call fill.patterned()
+            without it, line 37 crashes: TypeError: fill type _NoneFill has no background color, call .patterned() first  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 2 runs 5.4 s alone, 1 runs 2.4 s groups
+
+features/dml-fill.feature:40  FillFormat.fore_color
+  line  41  not redundant  Given a FillFormat object as fill
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'fill'  [step breaks]
+  line  42  not redundant  When I call fill.<type-setter>()
+            without it, line 43 crashes: TypeError: fill type _NoneFill has no foreground color, call .solid() or .patterned() first  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 5.0 s alone, 1 runs 2.6 s groups
+
+features/dml-fill.feature:51  FillFormat.gradient_angle getter
+  line  52  not redundant  Given a gradient FillFormat object as fill
+            without it, line 53 crashes: AttributeError: 'Context' object has no attribute 'fill'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/dml-fill.feature:56  FillFormat.gradient_angle setter
+  line  57  not redundant  Given a gradient FillFormat object as fill
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'fill'  [step breaks]
+  line  58  not redundant  When I assign <new-value> to fill.gradient_angle
+            without it, line 59 fails: fill.gradient_angle == 90.0  [check fails]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 2 runs 5.1 s alone, 1 runs 2.7 s groups
+
+features/dml-fill.feature:70  FillFormat.gradient_stops
+  line  71  not redundant  Given a gradient FillFormat object as fill
+            without it, line 72 crashes: AttributeError: 'Context' object has no attribute 'fill'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/dml-fill.feature:75  FillFormat.pattern getter
+  line  76  not redundant  Given a FillFormat object as fill having <pattern> fill
+            without it, line 77 crashes: AttributeError: 'Context' object has no attribute 'fill'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/dml-fill.feature:86  FillFormat.pattern setter
+  line  87  not redundant  Given a FillFormat object as fill
+            without it, line 88 crashes: AttributeError: 'Context' object has no attribute 'fill'  [step breaks]
+  line  88  not redundant  When I call fill.patterned()
+            without it, line 89 crashes: AttributeError: property 'pattern' of '_NoneFill' object has no setter  [step breaks]
+  line  89  not redundant  And I assign MSO_PATTERN.CROSS to fill.pattern
+            without it, line 90 fails: expected fill pattern CROSS (51), got None  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 3 runs 7.5 s alone, 4 runs 9.1 s groups
+
+features/dml-fill.feature:93  _GradientStop.color
+  line  94  not redundant  Given a _GradientStop object as stop
+            without it, line 95 crashes: AttributeError: 'Context' object has no attribute 'stop'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/dml-fill.feature:98  _GradientStop.position getter
+  line  99  not redundant  Given a _GradientStop object as stop
+            without it, line 100 crashes: AttributeError: 'Context' object has no attribute 'stop'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/dml-fill.feature:103  _GradientStop.position setter
+  line 104  not redundant  Given a _GradientStop object as stop
+            without it, line 105 crashes: AttributeError: 'Context' object has no attribute 'stop'  [step breaks]
+  line 105  not redundant  When I assign 0.42 to stop.position
+            without it, line 106 fails: stop.position == 0.2  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 4.8 s alone, 1 runs 2.4 s groups
+
+features/dml-line.feature:7  LineFormat.color
+  line   8  not redundant  Given a LineFormat object as line
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'line'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/dml-line.feature:12  LineFormat.dash_style getter
+  line  13  not redundant  Given a LineFormat object as line having <current> dash style
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'line'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/dml-line.feature:24  LineFormat.width setter
+  line  25  not redundant  Given a LineFormat object as line having <current> dash style
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'line'  [step breaks]
+  line  26  not redundant  When I assign <dash-style> to line.dash_style
+            without it, line 27 fails: expected DASH (4), got None  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.0 s alone, 1 runs 2.6 s groups
+
+features/dml-line.feature:36  LineFormat.fill
+  line  37  not redundant  Given a LineFormat object as line
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'line'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/dml-line.feature:41  LineFormat.width getter
+  line  42  not redundant  Given a LineFormat object as line having <line width> width
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'line'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/dml-line.feature:51  LineFormat.width setter
+  line  52  not redundant  Given a LineFormat object as line having <line width> width
+            without it, line 53 crashes: AttributeError: 'Context' object has no attribute 'line'  [step breaks]
+  line  53  not redundant  When I assign <new line width> to line.width
+            without it, line 54 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 2 runs 4.9 s alone, 1 runs 2.5 s groups
+
+features/ph-inherit-props.feature:6  Master placeholder property values
+  line   7  not redundant  Given a master placeholder
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'master_placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/ph-inherit-props.feature:11  Layout placeholder direct property settings
+  line  12  not redundant  Given a layout placeholder having directly set position and size
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/ph-inherit-props.feature:15  Layout placeholder inherited property settings
+  line  16  not redundant  Given a layout placeholder having no direct position or size settings
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/ph-inherit-props.feature:19  NotesSlide placeholder direct property settings
+  line  20  not redundant  Given a notes slide placeholder having directly set position and size
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/ph-inherit-props.feature:23  NotesSlide placeholder inherited property settings
+  line  24  not redundant  Given a notes slide placeholder having no direct position or size settings
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/ph-inherit-props.feature:27  Slide placeholder direct property settings
+  line  28  not redundant  Given a slide placeholder having directly set position and size
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.6 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/ph-inherit-props.feature:31  Slide placeholder inherited property settings
+  line  32  not redundant  Given a slide placeholder having no direct position or size settings
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/ph-insert-shape.feature:7  Insert an image into a picture placeholder
+  line   8  not redundant  Given an unpopulated picture placeholder shape
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line   9  not redundant  When I call placeholder.insert_picture('<filename>')
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 4.7 s alone, 1 runs 2.3 s groups
+
+features/ph-insert-shape.feature:20  Insert a table into a table placeholder
+  line  21  not redundant  Given an unpopulated table placeholder shape
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line  22  not redundant  When I call placeholder.insert_table(rows=2, cols=3)
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 4.8 s alone, 1 runs 2.4 s groups
+
+features/ph-insert-shape.feature:28  Insert a chart into a chart placeholder
+  line  29  not redundant  Given an unpopulated chart placeholder shape
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line  30  not redundant  When I call placeholder.insert_chart(XL_CHART_TYPE.PIE, chart_data)
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'placeholder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 4.8 s alone, 1 runs 2.3 s groups
+
+features/ph-phfmt-props.feature:7  Get placeholder idx
+  line   8  not redundant  Given a known <type> placeholder shape
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/ph-phfmt-props.feature:17  Get placeholder type
+  line  18  not redundant  Given a known <type> placeholder shape
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/ph-placeholder-props.feature:7  Get placeholder shape type
+  line   8  not redundant  Given an unpopulated <type> placeholder shape
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/ph-placeholder-props.feature:24  Get placeholder position and size
+  line  25  not redundant  Given an unpopulated <type> placeholder shape
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/ph-placeholder-props.feature:40  Get placeholder format
+  line  41  not redundant  Given an unpopulated <type> placeholder shape
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/prs-coreprops.feature:6  round-trip Dublin Core metadata describing a presentation
+  line   7  not redundant  Given I have a reference to the core properties of a presentation
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line   8  not redundant  When I set the core properties to valid values
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'propvals'  [check crashes]
+  line   9  not redundant  And I save the presentation
+            without it, line 10 fails: for core property 'author'  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 3 runs 7.1 s alone, 4 runs 9.2 s groups
+
+features/prs-coreprops.feature:12  default core props part added if deck doesn't have one
+  line  13  not redundant  When I open a presentation having no core properties part
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'prs'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/prs-coreprops.feature:16  added core props part is saved
+  line  17  not redundant  When I open a presentation having no core properties part
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line  18  not redundant  And I set the core properties to valid values
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'propvals'  [check crashes]
+  line  19  not redundant  And I save the presentation
+            without it, line 20 fails: for core property 'author'  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 3 runs 7.0 s alone, 4 runs 9.5 s groups
+
+features/prs-default-template.feature:6  Create a minimal presentation from the default template
+  line   7  redundant      Given an initialized pptx environment
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   8  not redundant  When I construct a Presentation instance with no path argument
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'prs'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 6.9 s baseline, 2 runs 5.0 s alone, 1 runs 2.3 s groups, 2 runs 32.2 s coverage, 9 runs 19.1 s mutation
+
+features/prs-open-save.feature:6  Round-trip a basic presentation
+  line   7  redundant      Given a clean working directory
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   8  not redundant  When I open a basic PowerPoint presentation
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line   9  not redundant  And I save the presentation
+            without it, line 10 fails  [check fails]
+  removable together: line 7
+  cost: 3 runs 8.7 s baseline, 3 runs 8.0 s alone, 4 runs 10.7 s groups, 2 runs 34.8 s coverage, 7 runs 21.7 s mutation
+
+features/prs-open-save.feature:12  Start presentation from package stream
+  line  13  redundant      Given a clean working directory
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  14  not redundant  When I open a presentation contained in a stream
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line  15  not redundant  And I save the presentation
+            without it, line 16 fails  [check fails]
+  removable together: line 13
+  cost: 3 runs 8.3 s baseline, 3 runs 7.9 s alone, 4 runs 10.4 s groups, 2 runs 34.7 s coverage, 9 runs 22.7 s mutation
+
+features/prs-open-save.feature:18  Start presentation from package extracted into directory
+  line  19  redundant      Given a clean working directory
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  20  not redundant  When I open a presentation extracted into a directory
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line  21  not redundant  And I save the presentation
+            without it, line 22 fails  [check fails]
+  removable together: line 19
+  cost: 3 runs 8.2 s baseline, 3 runs 8.1 s alone, 4 runs 10.0 s groups, 2 runs 36.8 s coverage, 8 runs 21.8 s mutation
+
+features/prs-open-save.feature:24  Save presentation to package stream
+  line  25  redundant      Given a clean working directory
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  26  not redundant  When I open a basic PowerPoint presentation
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line  27  not redundant  And I save the presentation to a stream
+            without it, line 28 crashes: AttributeError: 'Context' object has no attribute 'stream'  [step breaks]
+  line  28  not redundant  And I save that stream to a file
+            without it, line 29 fails  [check fails]
+  removable together: line 25
+  cost: 3 runs 7.7 s baseline, 4 runs 10.5 s alone, 11 runs 29.1 s groups, 2 runs 32.5 s coverage, 7 runs 19.4 s mutation
+
+features/prs-open-save.feature:31  Round-trip external relationships
+  line  32  not redundant  Given a presentation with external relationships
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line  33  not redundant  When I save and reload the presentation
+            without it, line 35 crashes: FileNotFoundError: [Errno 2] No such file or directory: 'C:\\gh\\night_14_Dec\\tool\\temp\\run_0pwysaq_\\project\\features\\_scratch\\test_out.pptx'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 2 runs 5.2 s alone, 1 runs 2.5 s groups
+
+features/prs-open-save.feature:37  Load presentation with invalid image/jpg MIME-type
+  line  38  not redundant  Given a presentation with an image/jpg MIME-type
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'prs'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/prs-presentation-props.feature:7  Get Presentation.slide_width, .slide_height
+  line   8  not redundant  Given a presentation
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'presentation'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/prs-presentation-props.feature:13  Set Presentation.slide_width, .slide_height
+  line  14  not redundant  Given a presentation
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'presentation'  [step breaks]
+  line  15  not redundant  When I change the slide width and height
+            without it, line 16 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 2 runs 5.1 s alone, 1 runs 2.7 s groups
+
+features/prs-presentation-props.feature:20  Presentation.notes_master
+  line  21  not redundant  Given a presentation having <a-or-no> notes master
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'prs'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/prs-presentation-props.feature:31  Presentation.slides
+  line  32  not redundant  Given a presentation
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'presentation'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/prs-presentation-props.feature:36  Presentation.slide_masters
+  line  37  not redundant  Given a presentation
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'presentation'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-autoshape.feature:7  Shape.adjustments setter
+  line   8  not redundant  Given a chevron shape
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line   9  not redundant  When I assign 0.15 to shape.adjustments[0]
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 2 runs 4.6 s alone, 1 runs 2.5 s groups
+
+features/shp-autoshape.feature:13  Shape.line
+  line  14  not redundant  Given a Shape object as shape
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-autoshape.feature:18  Shape.text getter
+  line  19  not redundant  Given a Shape object having text as shape
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-autoshape.feature:23  Shape.text setter
+  line  24  not redundant  Given a Shape object having text as shape
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line  25  not redundant  When I assign shape.text = "F\xf8o\vBar\nBaz\x1b"
+            without it, line 26 fails: shape.text == "Fee Fi  [check fails]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 2 runs 4.7 s alone, 1 runs 2.5 s groups
+
+features/shp-connector.feature:7  Connector.begin_connect()
+  line   8  not redundant  Given a connector and a 1 inch square picture at 0, 0
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'connector'  [step breaks]
+  line   9  not redundant  When I call connector.begin_connect(picture, 3)
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 2 runs 5.1 s alone, 1 runs 2.2 s groups
+
+features/shp-connector.feature:14  Get Connector.begin_x/y
+  line  15  not redundant  Given a connector having its begin point at (<x>, <y>)
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'connector'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-connector.feature:24  Get Connector.end_x/y
+  line  25  not redundant  Given a connector having its end point at (<x>, <y>)
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'connector'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-connector.feature:34  Set Connector.begin_x
+  line  35  not redundant  Given a connector having its begin point at (<x>, <y>)
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'connector'  [step breaks]
+  line  36  not redundant  When I assign <value> to connector.begin_x
+            without it, line 37 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 4.7 s alone, 1 runs 2.3 s groups
+
+features/shp-connector.feature:44  Set Connector.begin_y
+  line  45  not redundant  Given a connector having its begin point at (<x>, <y>)
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'connector'  [step breaks]
+  line  46  not redundant  When I assign <value> to connector.begin_y
+            without it, line 47 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 2 runs 4.6 s alone, 1 runs 2.2 s groups
+
+features/shp-connector.feature:54  Connector.end_connect()
+  line  55  not redundant  Given a connector and a 1 inch square picture at 0, 0
+            without it, line 56 crashes: AttributeError: 'Context' object has no attribute 'connector'  [step breaks]
+  line  56  not redundant  When I call connector.end_connect(picture, 3)
+            without it, line 57 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 4.8 s alone, 1 runs 2.3 s groups
+
+features/shp-connector.feature:61  Set Connector.end_x
+  line  62  not redundant  Given a connector having its end point at (<x>, <y>)
+            without it, line 63 crashes: AttributeError: 'Context' object has no attribute 'connector'  [step breaks]
+  line  63  not redundant  When I assign <value> to connector.end_x
+            without it, line 64 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 4.7 s alone, 1 runs 2.3 s groups
+
+features/shp-connector.feature:71  Set Connector.end_y
+  line  72  not redundant  Given a connector having its end point at (<x>, <y>)
+            without it, line 73 crashes: AttributeError: 'Context' object has no attribute 'connector'  [step breaks]
+  line  73  not redundant  When I assign <value> to connector.end_y
+            without it, line 74 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 4.6 s alone, 1 runs 2.3 s groups
+
+features/shp-connector.feature:81  Connector.line
+  line  82  not redundant  Given a Connector object as shape
+            without it, line 83 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-freeform.feature:7  FreeformBuilder.add_vertices()
+  line   8  not redundant  Given a FreeformBuilder object as builder
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'builder'  [step breaks]
+  line   9  not redundant  And (builder._start_x, builder._start_y) is (<start_x>, <start_y>)
+            without it, line 13 fails: shape.left == 0  [check fails]
+  line  10  not redundant  And (builder._x_scale, builder._y_scale) is (<x_scale>, <y_scale>)
+            without it, line 15 fails: shape.width == 100  [check fails]
+  line  11  not redundant  When I call builder.add_line_segments([(100, 25), (25, 100)])
+            without it, line 15 fails: shape.width == 0  [check fails]
+  line  12  not redundant  And I assign builder.convert_to_shape() to shape
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 5 runs 12.6 s alone, 18 runs 43.7 s groups
+
+features/shp-freeform.feature:27  FreeformBuilder.convert_to_shape()
+  line  28  not redundant  Given a FreeformBuilder object as builder
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'builder'  [step breaks]
+  line  29  not redundant  And (builder._start_x, builder._start_y) is (<start_x>, <start_y>)
+            without it, line 32 fails: shape.left == 24  [check fails]
+  line  30  not redundant  When I call builder.add_line_segments([(100, 25), (25, 100)])
+            without it, line 34 fails: shape.width == 0  [check fails]
+  line  31  not redundant  And I assign builder.convert_to_shape(<origin_x>, <origin_y>) to shape
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 4 runs 10.4 s alone, 11 runs 26.7 s groups
+
+features/shp-graphicframe.feature:7  GraphicFrame.chart
+  line   8  not redundant  Given a GraphicFrame object containing a chart as shape
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-graphicframe.feature:12  GraphicFrame.has_chart
+  line  13  not redundant  Given a GraphicFrame object containing a <graphical-object> as shape
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/shp-graphicframe.feature:22  GraphicFrame.ole_format
+  line  23  not redundant  Given a GraphicFrame object containing an OLE object as shape
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-graphicframe.feature:27  GraphicFrame.shape_type
+  line  28  not redundant  Given a GraphicFrame object containing <graphical-object> as shape
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-graphicframe.feature:38  _OleFormat.blob
+  line  39  not redundant  Given an _OleFormat object for an embedded XLSX as ole_format
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'ole_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-graphicframe.feature:43  _OleFormat.prog_id
+  line  44  not redundant  Given an _OleFormat object for an embedded XLSX as ole_format
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'ole_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-graphicframe.feature:48  _OleFormat.show_as_icon
+  line  49  not redundant  Given an _OleFormat object for an OLE object as ole_format
+            without it, line 50 crashes: AttributeError: 'Context' object has no attribute 'ole_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-groupshape.feature:7  Get GroupShape.click_action raises TypeError
+  line   8  not redundant  Given a GroupShape object as shape
+            without it, line 9 fails: Accessing GroupShape.click_action raised AttributeError  [check fails]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-groupshape.feature:12  GroupShape.shape_type
+  line  13  not redundant  Given a GroupShape object as shape
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/shp-groupshape.feature:17  GroupShape.shapes
+  line  18  not redundant  Given a GroupShape object as group_shape
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'group_shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-groupshape.feature:22  GroupShape position and size, 0 shapes
+  line  23  not redundant  Given an empty GroupShape object as shape
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-groupshape.feature:30  GroupShape position and size, 1 shapes
+  line  31  not redundant  Given an empty GroupShape object as shape
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line  32  not redundant  When I add a 100 x 200 shape at (300, 400)
+            without it, line 33 fails: shape.left == 0  [check fails]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 2 runs 4.6 s alone, 1 runs 2.5 s groups
+
+features/shp-groupshape.feature:39  GroupShape position and size, 2 shapes
+  line  40  not redundant  Given an empty GroupShape object as shape
+            without it, line 41 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line  41  not redundant  When I add a 100 x 200 shape at (300, 400)
+            without it, line 43 fails: shape.left == 450  [check fails]
+  line  42  not redundant  And I add a 150 x 250 shape at (450, 650)
+            without it, line 45 fails: shape.width == 100  [check fails]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 3 runs 7.6 s alone, 4 runs 9.7 s groups
+
+features/shp-movie-props.feature:7  Movie shape
+  line   8  not redundant  Given a movie shape
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'movie'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-movie-props.feature:12  Movie.shape_type
+  line  13  not redundant  Given a movie shape
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'movie'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/shp-movie-props.feature:17  Movie.media_type
+  line  18  not redundant  Given a movie shape
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'movie'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-movie-props.feature:22  Movie.media_format
+  line  23  not redundant  Given a movie shape
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'movie'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-picture.feature:7  Picture.auto_shape_type getter
+  line   8  not redundant  Given a Picture object masked by a <shape> as picture
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'picture'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-picture.feature:17  Picture.auto_shape_type setter
+  line  18  not redundant  Given a Picture object masked by a <shape> as picture
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'picture'  [step breaks]
+  line  19  not redundant  When I assign MSO_AUTO_SHAPE_TYPE.<member> to picture.auto_shape_type
+            without it, line 20 fails: shape.auto_shape_type == RECTANGLE (1)  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 2 runs 4.8 s alone, 1 runs 2.4 s groups
+
+features/shp-picture.feature:28  Picture.crop_x() getters
+  line  29  not redundant  Given a Picture object with <crop-or-no> as picture
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'picture'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-picture.feature:41  Picture.crop_x() setters
+  line  42  not redundant  Given a Picture object with <crop-or-no> as picture
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'picture'  [step breaks]
+  line  43  not redundant  When I assign <value> to picture.crop_<side>
+            without it, line 44 fails: picture.crop_left == 0.0  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.0 s alone, 1 runs 2.5 s groups
+
+features/shp-picture.feature:66  Picture.image
+  line  67  not redundant  Given a Picture object as picture
+            without it, line 68 crashes: AttributeError: 'Context' object has no attribute 'picture'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/shp-picture.feature:71  Picture.line
+  line  72  not redundant  Given a Picture object as shape
+            without it, line 73 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-placeholder.feature:6  Set the title of a title slide
+  line   7  not redundant  Given a slide having a title
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line   8  not redundant  When I set the title text of the slide
+            without it, line 10 fails  [check fails]
+  line   9  not redundant  And I save the presentation
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 3 runs 7.2 s alone, 4 runs 9.3 s groups
+
+features/shp-placeholder.feature:12  Round-trip paragraph level setting
+  line  13  not redundant  Given a bullet body placeholder
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'body'  [step breaks]
+  line  14  not redundant  When I indent the first paragraph
+            without it, line 16 fails  [check fails]
+  line  15  not redundant  And I save the presentation
+            without it, line 16 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 3 runs 7.1 s alone, 4 runs 9.3 s groups
+
+features/shp-shapes.feature:7  _BaseShapes.turbo_add_enabled default
+  line   8  not redundant  Given a _BaseShapes object as shapes
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:12  _BaseShapes.turbo_add_enabled turned on
+  line  13  not redundant  Given a _BaseShapes object as shapes
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line  14  redundant      When I assign True to shapes.turbo_add_enabled
+            coverage: weak, 4 product lines run only because of it: src/pptx/shapes/shapetree.py:165, 166, 216, 217
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  15  not redundant  And I add 100 shapes
+            without it, line 16 fails: len(shapes) == 0  [check fails]
+  removable together: line 14
+  cost: 3 runs 7.9 s baseline, 3 runs 7.8 s alone, 4 runs 10.0 s groups, 2 runs 33.4 s coverage, 7 runs 21.1 s mutation
+
+features/shp-shapes.feature:19  GroupShapes is a sequence
+  line  20  not redundant  Given a GroupShapes object of length 3 as shapes
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:27  GroupShapes.add_chart()
+  line  28  not redundant  Given a GroupShapes object as shapes
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line  29  not redundant  When I assign shapes.add_chart() to shape
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 5.2 s alone, 1 runs 2.7 s groups
+
+features/shp-shapes.feature:34  GroupShapes.add_connector()
+  line  35  not redundant  Given a GroupShapes object as shapes
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line  36  not redundant  When I assign shapes.add_connector() to shape
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 2 runs 5.1 s alone, 1 runs 2.9 s groups
+
+features/shp-shapes.feature:41  GroupShapes.add_group_shape()
+  line  42  not redundant  Given a GroupShapes object as shapes
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line  43  not redundant  When I assign shapes.add_group_shape() to shape
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 5.0 s alone, 1 runs 2.6 s groups
+
+features/shp-shapes.feature:48  GroupShapes.add_picture()
+  line  49  not redundant  Given a GroupShapes object as shapes
+            without it, line 50 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line  50  not redundant  When I assign shapes.add_picture() to shape
+            without it, line 51 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 4.9 s alone, 1 runs 2.6 s groups
+
+features/shp-shapes.feature:55  GroupShapes.add_shape()
+  line  56  not redundant  Given a GroupShapes object as shapes
+            without it, line 57 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line  57  not redundant  When I assign shapes.add_shape() to shape
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 2 runs 5.0 s alone, 1 runs 2.6 s groups
+
+features/shp-shapes.feature:62  GroupShapes.add_textbox()
+  line  63  not redundant  Given a GroupShapes object as shapes
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line  64  not redundant  When I assign shapes.add_textbox() to shape
+            without it, line 65 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 5.0 s alone, 1 runs 2.6 s groups
+
+features/shp-shapes.feature:69  GroupShapes.build_freeform()
+  line  70  not redundant  Given a GroupShapes object as shapes
+            without it, line 71 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line  71  not redundant  When I assign shapes.build_freeform() to builder
+            without it, line 72 crashes: AttributeError: 'Context' object has no attribute 'builder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 2 runs 5.0 s alone, 1 runs 2.5 s groups
+
+features/shp-shapes.feature:75  LayoutPlaceholders is a sequence
+  line  76  not redundant  Given a LayoutPlaceholders object of length 2 as shapes
+            without it, line 77 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:83  LayoutShapes is a sequence
+  line  84  not redundant  Given a LayoutShapes object of length 3 as shapes
+            without it, line 85 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:90  MasterPlaceholders is a sequence
+  line  91  not redundant  Given a MasterPlaceholders object of length 2 as shapes
+            without it, line 92 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.9 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:98  MasterShapes is a sequence
+  line  99  not redundant  Given a MasterShapes object of length 2 as shapes
+            without it, line 100 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:105  SlideShapes is a sequence
+  line 106  not redundant  Given a SlideShapes object of length 6 shapes as shapes
+            without it, line 107 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:113  SlideShapes.add_chart() (category chart)
+  line 114  not redundant  Given a blank slide
+            without it, line 115 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line 115  not redundant  When I add a <type> chart with <cats> categories and <sers> series
+            without it, line 116 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 2 runs 5.5 s alone, 1 runs 2.6 s groups
+
+features/shp-shapes.feature:148  SlideShapes.add_chart() (category chart with date axis)
+  line 149  not redundant  Given a SlideShapes object as shapes
+            without it, line 151 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 150  not redundant  And a CategoryChartData object having date categories
+            without it, line 151 crashes: AttributeError: 'Context' object has no attribute 'chart_data'  [step breaks]
+  line 151  not redundant  When I call shapes.add_chart(<chart-type>, chart_data)
+            without it, line 152 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 3 runs 7.9 s alone, 4 runs 10.2 s groups
+
+features/shp-shapes.feature:162  SlideShapes.add_chart() (multi-level category chart)
+  line 163  not redundant  Given a blank slide
+            without it, line 164 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line 164  not redundant  When I add a Clustered bar chart with multi-level categories
+            without it, line 165 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 4.9 s alone, 1 runs 2.4 s groups
+
+features/shp-shapes.feature:170  SlideShapes.add_chart() (XY chart)
+  line 171  not redundant  Given a blank slide
+            without it, line 172 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line 172  not redundant  When I add an <chart-type> chart having 2 series of 3 points each
+            without it, line 173 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 5.1 s alone, 1 runs 2.6 s groups
+
+features/shp-shapes.feature:187  SlideShapes.add_chart() (bubble chart)
+  line 188  not redundant  Given a blank slide
+            without it, line 189 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line 189  not redundant  When I add a <chart-type> chart having 2 series of 3 points each
+            without it, line 190 crashes: AttributeError: 'Context' object has no attribute 'chart'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 5.2 s alone, 1 runs 2.6 s groups
+
+features/shp-shapes.feature:201  SlideShapes.add_connector()
+  line 202  not redundant  Given a SlideShapes object as shapes
+            without it, line 203 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 203  not redundant  When I call shapes.add_connector(MSO_CONNECTOR.STRAIGHT, 1, 2, 3, 4)
+            without it, line 204 crashes: AttributeError: 'Context' object has no attribute 'connector'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 2 runs 5.1 s alone, 1 runs 2.8 s groups
+
+features/shp-shapes.feature:211  SlideShapes.add_group_shape()
+  line 212  not redundant  Given a SlideShapes object as shapes
+            without it, line 213 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 213  not redundant  When I assign shapes.add_group_shape() to shape
+            without it, line 214 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 5.2 s alone, 1 runs 2.7 s groups
+
+features/shp-shapes.feature:218  SlideShapes.add_movie()
+  line 219  not redundant  Given a SlideShapes object containing <a-or-no> movies
+            without it, line 220 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 220  not redundant  When I call shapes.add_movie(file, x, y, cx, cy, poster_frame)
+            without it, line 222 crashes: AttributeError: 'Context' object has no attribute 'movie'  [check crashes]
+  line 221  redundant      And I save the presentation
+            coverage: weak, 87 product lines run only because of it: src/pptx/opc/oxml.py:42, 61, 115, 116, 117, 118, 119, 120, 135, 136 and 77 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 221
+  cost: 3 runs 8.3 s baseline, 3 runs 8.1 s alone, 4 runs 10.5 s groups, 2 runs 33.7 s coverage, 7 runs 20.2 s mutation
+
+features/shp-shapes.feature:233  SlideShapes.add_ole_object()
+  line 234  not redundant  Given a SlideShapes object as shapes
+            without it, line 236 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 235  not redundant  And a <prog-id> file as ole_object_file
+            without it, line 236 crashes: AttributeError: 'Context' object has no attribute 'ole_object_file'  [step breaks]
+  line 236  not redundant  When I assign shapes.add_ole_object(ole_object_file) to shape
+            without it, line 237 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line 237  not redundant  And I assign shape.ole_format to ole_format
+            without it, line 242 crashes: AttributeError: 'Context' object has no attribute 'ole_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 9.8 s baseline, 4 runs 10.5 s alone, 11 runs 28.5 s groups
+
+features/shp-shapes.feature:253  SlideShapes.add_picture() (using filename)
+  line 254  not redundant  Given a blank slide
+            without it, line 255 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line 255  not redundant  When I add the image <filename> using shapes.add_picture()
+            without it, line 257 fails: got []  [check fails]
+  line 256  not redundant  And I save the presentation
+            without it, line 257 fails: got []  [check fails]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 3 runs 8.6 s alone, 4 runs 10.6 s groups
+
+features/shp-shapes.feature:271  SlideShapes.add_picture() (using file-like object)
+  line 272  not redundant  Given a blank slide
+            without it, line 273 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line 273  not redundant  When I add the stream image <filename> using shapes.add_picture()
+            without it, line 275 fails: got []  [check fails]
+  line 274  not redundant  And I save the presentation
+            without it, line 275 fails: got []  [check fails]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 3 runs 8.7 s alone, 4 runs 10.6 s groups
+
+features/shp-shapes.feature:289  SlideShapes.add_shape()
+  line 290  not redundant  Given a SlideShapes object as shapes
+            without it, line 291 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 291  not redundant  When I assign shapes.add_shape() to shape
+            without it, line 292 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 5.0 s alone, 1 runs 2.8 s groups
+
+features/shp-shapes.feature:296  SlideShapes.add_table()
+  line 297  not redundant  Given a blank slide
+            without it, line 298 crashes: AttributeError: 'Context' object has no attribute 'slide'  [step breaks]
+  line 298  not redundant  When I add a table to the slide's shape collection
+            without it, line 300 crashes: IndexError: shape index out of range  [check crashes]
+  line 299  not redundant  And I save the presentation
+            without it, line 300 crashes: IndexError: shape index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 3 runs 7.4 s alone, 4 runs 10.0 s groups
+
+features/shp-shapes.feature:303  SlideShapes.add_textbox()
+  line 304  not redundant  Given a SlideShapes object as shapes
+            without it, line 305 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 305  not redundant  When I assign shapes.add_textbox() to shape
+            without it, line 306 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 4.9 s alone, 1 runs 2.7 s groups
+
+features/shp-shapes.feature:310  SlideShapes.build_freeform() (no parameters)
+  line 311  not redundant  Given a SlideShapes object as shapes
+            without it, line 312 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 312  not redundant  When I assign shapes.build_freeform() to builder
+            without it, line 313 crashes: AttributeError: 'Context' object has no attribute 'builder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 5.2 s alone, 1 runs 2.5 s groups
+
+features/shp-shapes.feature:318  SlideShapes.build_freeform() (with pen start position)
+  line 319  not redundant  Given a SlideShapes object as shapes
+            without it, line 320 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 320  not redundant  When I assign shapes.build_freeform(start_x=25, start_y=125) to builder
+            without it, line 321 crashes: AttributeError: 'Context' object has no attribute 'builder'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 2 runs 5.0 s alone, 1 runs 2.5 s groups
+
+features/shp-shapes.feature:325  SlideShapes.build_freeform() (square scaling)
+  line 326  not redundant  Given a SlideShapes object as shapes
+            without it, line 327 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 327  not redundant  When I assign shapes.build_freeform(scale=100.0) to builder
+            without it, line 328 crashes: AttributeError: 'Context' object has no attribute 'builder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 5.1 s alone, 1 runs 2.6 s groups
+
+features/shp-shapes.feature:332  SlideShapes.build_freeform() (rectangular scaling)
+  line 333  not redundant  Given a SlideShapes object as shapes
+            without it, line 334 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [step breaks]
+  line 334  not redundant  When I assign shapes.build_freeform(scale=(200.0, 100.0)) to builder
+            without it, line 335 crashes: AttributeError: 'Context' object has no attribute 'builder'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 5.3 s alone, 1 runs 2.5 s groups
+
+features/shp-shapes.feature:339  SlideShapes.title
+  line 340  not redundant  Given a SlideShapes object as shapes
+            without it, line 341 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:344  SlidePlaceholders is a sequence
+  line 345  not redundant  Given a SlidePlaceholders object of length 2 as shapes
+            without it, line 346 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:351  Access unpopulated placeholder shape
+  line 352  not redundant  Given a slide with an unpopulated <type> placeholder
+            without it, line 353 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:363  Access populated placeholder shape
+  line 364  not redundant  Given a slide with a <type> placeholder populated with <content>
+            without it, line 365 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/shp-shapes.feature:375  ShapeFactory contructs appropriate proxy object
+  line 376  not redundant  Given a SlideShapes object having a <type> shape at offset <idx>
+            without it, line 377 crashes: AttributeError: 'Context' object has no attribute 'shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:7  Get shape.click_action
+  line   8  not redundant  Given a <shape-type> object as shape
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:19  shape.has_chart for shapes that never contain a chart
+  line  20  not redundant  Given a <shape-type> object as shape
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:31  shape.has_table for shapes that never contain a table
+  line  32  not redundant  Given a <shape-type> object as shape
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:43  Get shape.has_text_frame
+  line  44  not redundant  Given a <shape-type> object as shape
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:56  Get shape.left and shape.top
+  line  57  not redundant  Given a <shape-type> object as shape
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:70  Set shape.left and shape.top
+  line  71  not redundant  Given a <shape-type> object as shape
+            without it, line 72 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line  72  not redundant  When I assign <left> to shape.left
+            without it, line 74 fails: shape.left == 1339552  [check fails]
+  line  73  not redundant  And I assign <top> to shape.top
+            without it, line 75 fails: shape.top == 692696  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 3 runs 7.8 s alone, 4 runs 10.3 s groups
+
+features/shp-shared.feature:86  Get shape.name
+  line  87  not redundant  Given a <shape-type> object as shape
+            without it, line 88 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:99  Set shape.name
+  line 100  not redundant  Given a <shape-type> object as shape
+            without it, line 101 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line 101  not redundant  When I assign '<value>' to shape.name
+            without it, line 102 fails: expected shape name 'Rounded Rectangle 1', got 'New Shape 42'  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.0 s alone, 1 runs 2.6 s groups
+
+features/shp-shared.feature:113  Get shape.part
+  line 114  not redundant  Given a <shape-type> object on a slide as shape
+            without it, line 115 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:127  Get shape.rotation
+  line 128  not redundant  Given a rotated <shape-type> object as shape
+            without it, line 129 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:140  Set shape.rotation
+  line 141  not redundant  Given a <shape-type> object as shape
+            without it, line 142 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line 142  not redundant  When I assign <value> to shape.rotation
+            without it, line 143 fails: got 12.3  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.0 s alone, 1 runs 2.2 s groups
+
+features/shp-shared.feature:154  shape.shadow
+  line 155  not redundant  Given a <shape-type> object as shape
+            without it, line 156 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:166  GraphicFrame.shadow (not-implemented)
+  line 167  not redundant  Given a GraphicFrame object as shape
+            without it, line 168 fails: shape.shadow raises AttributeError  [check fails]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:171  Get shape.shape_id
+  line 172  not redundant  Given a <shape-type> object as shape
+            without it, line 173 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:184  Get shape.width and shape.height
+  line 185  not redundant  Given a <shape-type> object as shape
+            without it, line 186 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/shp-shared.feature:198  Set shape.width and shape.height
+  line 199  not redundant  Given a <shape-type> object as shape
+            without it, line 200 crashes: AttributeError: 'Context' object has no attribute 'shape'  [step breaks]
+  line 200  not redundant  When I assign <width> to shape.width
+            without it, line 202 fails: shape.width == 928192  [check fails]
+  line 201  not redundant  And I assign <height> to shape.height
+            without it, line 203 fails: shape.height == 914400  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 3 runs 7.8 s alone, 4 runs 9.7 s groups
+
+features/sld-background.feature:7  _Background.fill
+  line   8  not redundant  Given a _Background object having <type> background as background
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'background'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:7  Slide.background
+  line   8  not redundant  Given a Slide object having <default-or-overridden> background as slide
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:17  Slide.follow_master_background
+  line  18  not redundant  Given a Slide object having <default-or-overridden> background as slide
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:27  Slide.has_notes_slide
+  line  28  not redundant  Given a slide having <a-or-no> notes slide
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:37  Slide.name
+  line  38  not redundant  Given a slide having name <name>
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:47  Slide.notes_slide
+  line  48  not redundant  Given a slide having <a-or-no> notes slide
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:58  Slide.shapes
+  line  59  not redundant  Given a slide
+            without it, line 60 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:63  Slide.placeholders
+  line  64  not redundant  Given a slide
+            without it, line 65 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:68  Slide.slide_id
+  line  69  not redundant  Given a slide having slide id 256
+            without it, line 70 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:73  SlideLayout.name
+  line  74  not redundant  Given a SlideLayout object having name <name> as slide
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:83  SlideLayout.shapes
+  line  84  not redundant  Given a SlideLayout object as slide
+            without it, line 85 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:88  SlideLayout.placeholders
+  line  89  not redundant  Given a SlideLayout object as slide
+            without it, line 90 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:93  SlideLayout.slide_master
+  line  94  not redundant  Given a SlideLayout object as slide_layout
+            without it, line 95 crashes: AttributeError: 'Context' object has no attribute 'slide_layout'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:98  SlideLayout.used_by_slides
+  line  99  not redundant  Given a SlideLayout object used by a slide as slide_layout
+            without it, line 100 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line 100  not redundant  And a Slide object based on slide_layout as slide
+            without it, line 101 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 2 runs 5.2 s alone, 1 runs 2.3 s groups
+
+features/sld-slide.feature:104  SlideLayout.used_by_slides
+  line 105  not redundant  Given a SlideLayout object used by no slides as slide_layout
+            without it, line 106 crashes: AttributeError: 'Context' object has no attribute 'slide_layout'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:109  SlideMaster.background
+  line 110  not redundant  Given a SlideMaster object as slide
+            without it, line 111 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:114  SlideMaster.shapes
+  line 115  not redundant  Given a SlideMaster object as slide
+            without it, line 116 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:119  SlideMaster.placeholders
+  line 120  not redundant  Given a SlideMaster object as slide
+            without it, line 121 crashes: AttributeError: 'Context' object has no attribute 'slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:124  SlideMaster.slide_layouts
+  line 125  not redundant  Given a SlideMaster object as slide_master
+            without it, line 126 crashes: AttributeError: 'Context' object has no attribute 'slide_master'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:129  NotesSlide.placeholders
+  line 130  not redundant  Given a notes slide
+            without it, line 131 crashes: AttributeError: 'Context' object has no attribute 'notes_slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:135  NotesSlide.notes_placeholder
+  line 136  not redundant  Given a notes slide
+            without it, line 137 crashes: AttributeError: 'Context' object has no attribute 'notes_slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slide.feature:140  NotesSlide.notes_text_frame
+  line 141  not redundant  Given a notes slide
+            without it, line 142 crashes: AttributeError: 'Context' object has no attribute 'notes_slide'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:7  Slides.__getitem__()
+  line   8  not redundant  Given a Slides object containing 3 slides
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'slides'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:12  Slides.__iter__()
+  line  13  not redundant  Given a Slides object containing 3 slides
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'slides'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:17  Slides.__len__()
+  line  18  not redundant  Given a Slides object containing 3 slides
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'slides'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:22  Slides.add_slide()
+  line  23  not redundant  Given a Slides object containing 3 slides
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'prs'  [step breaks]
+  line  24  not redundant  When I call slides.add_slide()
+            without it, line 25 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 2 runs 4.6 s alone, 1 runs 2.3 s groups
+
+features/sld-slides.feature:29  Slides.get()
+  line  30  not redundant  Given a Slides object containing 3 slides
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'slides'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:35  SlideLayouts.__getitem__()
+  line  36  not redundant  Given a SlideLayouts object containing 2 layouts as slide_layouts
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'slide_layouts'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:40  SlideLayouts.__iter__()
+  line  41  not redundant  Given a SlideLayouts object containing 2 layouts as slide_layouts
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'slide_layouts'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:45  SlideLayouts.__len__()
+  line  46  not redundant  Given a SlideLayouts object containing 2 layouts as slide_layouts
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'slide_layouts'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:50  SlideLayouts.get_by_name()
+  line  51  not redundant  Given a SlideLayouts object containing 2 layouts as slide_layouts
+            without it, line 52 crashes: AttributeError: 'Context' object has no attribute 'slide_layouts'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:55  SlideLayouts.index()
+  line  56  not redundant  Given a SlideLayouts object containing 2 layouts as slide_layouts
+            without it, line 57 crashes: AttributeError: 'Context' object has no attribute 'slide_layouts'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:60  SlideLayouts.remove()
+  line  61  not redundant  Given a SlideLayouts object containing 2 layouts as slide_layouts
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'slide_layouts'  [step breaks]
+  line  62  not redundant  When I call slide_layouts.remove(slide_layouts[1])
+            without it, line 63 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 2 runs 4.7 s alone, 1 runs 2.7 s groups
+
+features/sld-slides.feature:66  SlideMasters.__getitem__()
+  line  67  not redundant  Given a SlideMasters object containing 2 masters
+            without it, line 68 crashes: AttributeError: 'Context' object has no attribute 'slide_masters'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.1 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:71  SlideMasters.__iter__()
+  line  72  not redundant  Given a SlideMasters object containing 2 masters
+            without it, line 73 crashes: AttributeError: 'Context' object has no attribute 'slide_masters'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/sld-slides.feature:76  SlideMasters.__len__()
+  line  77  not redundant  Given a SlideMasters object containing 2 masters
+            without it, line 78 crashes: AttributeError: 'Context' object has no attribute 'slide_masters'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell.feature:7  Cell objects proxying same a:tc element compare equal
+  line   8  not redundant  Given a <role> _Cell object as cell
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'other_cell'  [step breaks]
+  line   9  redundant      And a second proxy instance for that cell as other_cell
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 9
+  cost: 3 runs 7.9 s baseline, 2 runs 5.1 s alone, 1 runs 2.5 s groups, 2 runs 34.5 s coverage, 8 runs 19.7 s mutation
+
+features/tbl-cell.feature:19  _Cell.fill
+  line  20  not redundant  Given a _Cell object as cell
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell.feature:24  Cell role discovery
+  line  25  not redundant  Given a <role> _Cell object as cell
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell.feature:36  _Cell.margin_{x} getters
+  line  37  not redundant  Given a _Cell object with known margins as cell
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell.feature:44  _Cell.margin_{x} setters
+  line  45  not redundant  Given a _Cell object as cell
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'cell'  [step breaks]
+  line  46  not redundant  When I assign cell.margin_<side> = <value>
+            without it, line 47 fails: cell.margin_left == 0.1  [check fails]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 2 runs 4.9 s alone, 1 runs 2.5 s groups
+
+features/tbl-cell.feature:57  _Cell.merge()
+  line  58  not redundant  Given a 3x3 Table object with cells a to i as table
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  59  not redundant  When I assign origin_cell = table.cell(0, 0)
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'origin_cell'  [step breaks]
+  line  60  not redundant  And I assign other_cell = table.cell(1, 1)
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'other_cell'  [step breaks]
+  line  61  not redundant  And I call origin_cell.merge(other_cell)
+            without it, line 62 fails: origin_cell.is_merge_origin is False  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 4 runs 10.3 s alone, 11 runs 27.3 s groups
+
+features/tbl-cell.feature:68  Merged cell size
+  line  69  not redundant  Given a 2x3 _MergeOriginCell object as cell
+            without it, line 70 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell.feature:74  _Cell.split()
+  line  75  not redundant  Given a merge-origin _Cell object as cell
+            without it, line 76 crashes: AttributeError: 'Context' object has no attribute 'cell'  [step breaks]
+  line  76  not redundant  When I call cell.split()
+            without it, line 77 fails: cell.is_merge_origin is True  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 5.1 s alone, 1 runs 2.2 s groups
+
+features/tbl-cell.feature:82  _Cell.text getter
+  line  83  not redundant  Given a _Cell object containing "unladen swallows" as cell
+            without it, line 84 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell.feature:87  _Cell.text setter
+  line  88  not redundant  Given a _Cell object as cell
+            without it, line 89 crashes: AttributeError: 'Context' object has no attribute 'cell'  [step breaks]
+  line  89  not redundant  When I assign cell.text = "test text"
+            without it, line 90 fails: cell.text == "shapes[3]"  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 2 runs 5.1 s alone, 1 runs 2.7 s groups
+
+features/tbl-cell.feature:93  _Cell.vertical_anchor getter
+  line  94  not redundant  Given a _Cell object with <setting> vertical alignment as cell
+            without it, line 95 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell.feature:104  _Cell.vertical_anchor setter
+  line 105  not redundant  Given a _Cell object with <setting> vertical alignment as cell
+            without it, line 106 crashes: AttributeError: 'Context' object has no attribute 'cell'  [step breaks]
+  line 106  not redundant  When I assign cell.vertical_anchor = <value>
+            without it, line 107 fails: cell.vertical_anchor == None  [check fails]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 2 runs 4.5 s alone, 1 runs 2.2 s groups
+
+features/tbl-column.feature:7  _Column.width setter
+  line   8  not redundant  Given a _Column object as column
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'column'  [step breaks]
+  line   9  not redundant  When I assign column.width = Inches(1.5)
+            without it, line 10 fails: column.width.inches == 2.086846019247594  [check fails]
+  removable together: none
+  cost: 3 runs 6.4 s baseline, 2 runs 4.5 s alone, 1 runs 2.3 s groups
+
+features/tbl-table.feature:7  Table.cell()
+  line   8  not redundant  Given a 2x2 Table object as table
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.0 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/tbl-table.feature:12  Table.columns
+  line  13  not redundant  Given a Table object as table
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.0 s alone, 0 runs 0.0 s groups
+
+features/tbl-table.feature:17  Table.first_col setter
+  line  18  not redundant  Given a 2x2 Table object as table
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  19  not redundant  When I assign table.first_col = True
+            without it, line 20 fails: table.first_col is False  [check fails]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 2 runs 4.3 s alone, 1 runs 2.2 s groups
+
+features/tbl-table.feature:23  Table.first_row setter
+  line  24  not redundant  Given a 2x2 Table object as table
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  25  redundant      When I assign table.first_row = True
+            coverage: weak, 13 product lines run only because of it: src/pptx/oxml/simpletypes.py:26, 27, 28, 146, 150, src/pptx/oxml/table.py:78, 159, 161, 162, src/pptx/oxml/xmlchemy.py:221 and 3 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 25
+  cost: 3 runs 6.6 s baseline, 2 runs 4.2 s alone, 1 runs 2.3 s groups, 2 runs 27.6 s coverage, 6 runs 16.3 s mutation
+
+features/tbl-table.feature:29  Table.horz_banding setter
+  line  30  not redundant  Given a 2x2 Table object as table
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  31  redundant      When I assign table.horz_banding = True
+            coverage: weak, 13 product lines run only because of it: src/pptx/oxml/simpletypes.py:26, 27, 28, 146, 150, src/pptx/oxml/table.py:62, 159, 161, 162, src/pptx/oxml/xmlchemy.py:221 and 3 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 31
+  cost: 3 runs 6.7 s baseline, 2 runs 4.3 s alone, 1 runs 2.0 s groups, 2 runs 26.1 s coverage, 6 runs 16.3 s mutation
+
+features/tbl-table.feature:35  Table.iter_cells()
+  line  36  not redundant  Given a 3x3 Table object as table
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.5 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/tbl-table.feature:40  Table.last_col setter
+  line  41  not redundant  Given a 2x2 Table object as table
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  42  not redundant  When I assign table.last_col = True
+            without it, line 43 fails: table.last_col is False  [check fails]
+  removable together: none
+  cost: 3 runs 6.6 s baseline, 2 runs 4.3 s alone, 1 runs 2.5 s groups
+
+features/tbl-table.feature:46  Table.last_row setter
+  line  47  not redundant  Given a 2x2 Table object as table
+            without it, line 48 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  48  not redundant  When I assign table.last_row = True
+            without it, line 49 fails: table.last_row is False  [check fails]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 2 runs 4.2 s alone, 1 runs 2.2 s groups
+
+features/tbl-table.feature:52  Table.rows
+  line  53  not redundant  Given a Table object as table
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.1 s alone, 0 runs 0.0 s groups
+
+features/tbl-table.feature:57  Table.vert_banding setter
+  line  58  not redundant  Given a 2x2 Table object as table
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  59  not redundant  When I assign table.vert_banding = True
+            without it, line 60 fails: table.vert_banding is False  [check fails]
+  removable together: none
+  cost: 3 runs 6.7 s baseline, 2 runs 4.7 s alone, 1 runs 2.2 s groups
+
+features/txt-fit-text.feature:6  Set text size to best-fit point size
+  line   7  not redundant  Given a text frame with more text than will fit
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'text_frame'  [step breaks]
+  line   8  not redundant  When I call TextFrame.fit_text()
+            without it, line 9 fails: got SHAPE_TO_FIT_TEXT (1)  [check fails]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 2 runs 4.2 s alone, 1 runs 2.0 s groups
+
+features/txt-font-color.feature:6  Get font color type
+  line   7  not redundant  Given a font with <color type> color
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'prs'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.6 s baseline, 1 runs 2.1 s alone, 0 runs 0.0 s groups
+
+features/txt-font-color.feature:16  Get font RGB color
+  line  17  not redundant  Given a font with an RGB color
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/txt-font-color.feature:20  Get font theme color
+  line  21  not redundant  Given a font with a theme color
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.7 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/txt-font-color.feature:24  Get font color brightness
+  line  25  not redundant  Given a font with a color brightness setting of <setting>
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/txt-font-color.feature:34  Set font color
+  line  35  not redundant  Given a font with no color
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  36  not redundant  When I set the font <color type> value
+            without it, line 38 crashes: AttributeError: no .rgb property on color type '_NoneColor'  [check crashes]
+  line  37  redundant      And I save and reload the presentation
+            coverage: weak, 102 product lines run only because of it: src/pptx/opc/oxml.py:42, 61, 115, 116, 117, 118, 119, 120, 135, 136 and 92 more
+            mutants: without it the scenario misses 2 of the 5 it finds (6 made)
+  removable together: line 37
+  cost: 3 runs 7.1 s baseline, 3 runs 6.8 s alone, 4 runs 9.1 s groups, 2 runs 25.1 s coverage, 9 runs 20.0 s mutation
+
+features/txt-font-color.feature:45  Set font color brightness
+  line  46  not redundant  Given a font with <color type> color
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  47  not redundant  When I set the font color brightness to <value>
+            without it, line 49 fails  [check fails]
+  line  48  redundant      And I save and reload the presentation
+            coverage: weak, 104 product lines run only because of it: src/pptx/opc/oxml.py:42, 61, 115, 116, 117, 118, 119, 120, 135, 136 and 94 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 48
+  cost: 3 runs 7.1 s baseline, 3 runs 6.8 s alone, 4 runs 9.3 s groups, 2 runs 26.6 s coverage, 6 runs 17.2 s mutation
+
+features/txt-font-props.feature:7  Get Font.bold
+  line   8  not redundant  Given a font with bold set <bold-state>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.2 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:18  Set Font.bold
+  line  19  not redundant  Given a font with bold set <initial-state>
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  20  not redundant  When I assign <new-value> to font.bold
+            without it, line 21 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 2 runs 4.5 s alone, 1 runs 2.3 s groups
+
+features/txt-font-props.feature:36  Get Font.italic
+  line  37  not redundant  Given a font with italic set <italic-state>
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.6 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:47  Set Font.italic
+  line  48  not redundant  Given a font with italic set <initial-state>
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  49  not redundant  When I assign <new-value> to font.italic
+            without it, line 50 fails  [check fails]
+  removable together: none
+  cost: 3 runs 6.7 s baseline, 2 runs 4.6 s alone, 1 runs 2.3 s groups
+
+features/txt-font-props.feature:65  Get Font.language_id
+  line  66  not redundant  Given a font having language id <lang-id-state>
+            without it, line 67 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:75  Set Font.language_id
+  line  76  not redundant  Given a font having language id <initial-state>
+            without it, line 77 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  77  not redundant  When I assign <new-value> to font.language_id
+            without it, line 78 fails  [check fails]
+  removable together: none
+  cost: 3 runs 6.6 s baseline, 2 runs 4.6 s alone, 1 runs 2.4 s groups
+
+features/txt-font-props.feature:88  Get Font.underline
+  line  89  not redundant  Given a font with underline set <underline-state>
+            without it, line 90 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:101  Set Font.underline
+  line 102  not redundant  Given a font with underline set <initial-state>
+            without it, line 103 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line 103  not redundant  When I assign <new-value> to font.underline
+            without it, line 104 fails: got False  [check fails]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 2 runs 4.7 s alone, 1 runs 2.4 s groups
+
+features/txt-font-props.feature:118  Get Font.size
+  line 119  not redundant  Given a font having size of <value>
+            without it, line 120 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 1 runs 2.1 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:128  Set Font.name
+  line 129  not redundant  Given a font
+            without it, line 130 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line 130  not redundant  When I assign a typeface name to the font
+            without it, line 131 fails  [check fails]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 2 runs 4.5 s alone, 1 runs 2.1 s groups
+
+features/txt-font-props.feature:134  Add hyperlink
+  line 135  not redundant  Given a text run
+            without it, line 136 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line 136  not redundant  When I set the hyperlink address
+            without it, line 137 crashes: AttributeError: 'Context' object has no attribute 'run_text'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.7 s baseline, 2 runs 4.4 s alone, 1 runs 2.1 s groups
+
+features/txt-font-props.feature:140  Add hyperlink in table cell
+  line 141  not redundant  Given a text run in a table cell
+            without it, line 142 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line 142  not redundant  When I set the hyperlink address
+            without it, line 143 crashes: AttributeError: 'Context' object has no attribute 'run_text'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.3 s baseline, 2 runs 4.2 s alone, 1 runs 2.4 s groups
+
+features/txt-font-props.feature:146  Remove hyperlink
+  line 147  not redundant  Given a text run having a hyperlink
+            without it, line 148 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line 148  not redundant  When I assign None to hyperlink.address
+            without it, line 149 fails  [check fails]
+  removable together: none
+  cost: 3 runs 6.5 s baseline, 2 runs 4.8 s alone, 1 runs 2.4 s groups
+
+features/txt-paragraph.feature:7  _Paragraph.alignment setter
+  line   8  not redundant  Given a _Paragraph object as paragraph
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line   9  not redundant  When I assign paragraph.alignment = PP_ALIGN.CENTER
+            without it, line 10 fails: paragraph.alignment == None  [check fails]
+  removable together: none
+  cost: 3 runs 6.7 s baseline, 2 runs 4.6 s alone, 1 runs 2.4 s groups
+
+features/txt-paragraph.feature:13  _Paragraph.level setter
+  line  14  not redundant  Given a _Paragraph object as paragraph
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line  15  not redundant  When I assign paragraph.level = 1
+            without it, line 16 fails: paragraph.level == 0  [check fails]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 2 runs 4.5 s alone, 1 runs 2.3 s groups
+
+features/txt-paragraph.feature:19  _Paragraph.line_spacing getter
+  line  20  not redundant  Given a paragraph having line spacing of <setting>
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/txt-paragraph.feature:31  _Paragraph.line_spacing setter
+  line  32  not redundant  Given a paragraph having line spacing of <setting>
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line  33  not redundant  When I assign <new-value> to paragraph.line_spacing
+            without it, line 34 fails  [check fails]
+  removable together: none
+  cost: 3 runs 6.7 s baseline, 2 runs 4.5 s alone, 1 runs 2.2 s groups
+
+features/txt-paragraph.feature:47  _Paragraph.space_before/after getter
+  line  48  not redundant  Given a paragraph having space <before-after> of <setting>
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 1 runs 2.1 s alone, 0 runs 0.0 s groups
+
+features/txt-paragraph.feature:60  _Paragraph.space_before/after setter
+  line  61  not redundant  Given a paragraph having space <before-after> of <setting>
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line  62  not redundant  When I assign <new-value> to paragraph.space_<before-after>
+            without it, line 63 fails  [check fails]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 2 runs 4.6 s alone, 1 runs 2.4 s groups
+
+features/txt-paragraph.feature:75  _Paragraph.text getter
+  line  76  not redundant  Given a _Paragraph object containing <value> as paragraph
+            without it, line 77 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 1 runs 2.1 s alone, 0 runs 0.0 s groups
+
+features/txt-paragraph.feature:85  _Paragraph.text setter
+  line  86  not redundant  Given a _Paragraph object as paragraph
+            without it, line 87 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line  87  not redundant  When I assign paragraph.text = <value>
+            without it, line 88 fails: paragraph.text == " Foo Bar  [check fails]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 2 runs 4.8 s alone, 1 runs 2.2 s groups
+
+features/txt-text.feature:7  _Run.text getter
+  line   8  not redundant  Given a _Run object containing text as run
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'run'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.5 s baseline, 1 runs 2.4 s alone, 0 runs 0.0 s groups
+
+features/txt-text.feature:12  _Run.text setter
+  line  13  not redundant  Given a _Run object as run
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  14  not redundant  When I assign run.text = <value>
+            without it, line 15 fails: run.text ==  Foo Bar  [check fails]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 2 runs 4.3 s alone, 1 runs 2.2 s groups
+
+features/txt-textframe.feature:7  TextFrame.auto_size getter
+  line   8  not redundant  Given a TextFrame object having auto-size of <setting> as text_frame
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'text_frame'  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups
+
+features/txt-textframe.feature:19  TextFrame.auto_size setter
+  line  20  not redundant  Given a TextFrame object as text_frame
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'text_frame'  [step breaks]
+  line  21  not redundant  When I assign <value> to text_frame.auto_size
+            without it, line 22 fails: got SHAPE_TO_FIT_TEXT (1)  [check fails]
+  removable together: none
+  cost: 3 runs 7.0 s baseline, 2 runs 4.7 s alone, 1 runs 2.1 s groups
+
+features/txt-textframe.feature:32  TextFrame.margin_x setter
+  line  33  not redundant  Given a TextFrame object as text_frame
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'text_frame'  [step breaks]
+  line  34  not redundant  When I assign text_frame.margin_<side> = Inches(<value>)
+            without it, line 35 fails: text_frame.margin_top.inches == 0.05  [check fails]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 2 runs 4.5 s alone, 1 runs 2.3 s groups
+
+features/txt-textframe.feature:45  TextFrame.text getter
+  line  46  not redundant  Given a TextFrame object containing <value> as text_frame
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'text_frame'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.3 s baseline, 1 runs 2.3 s alone, 0 runs 0.0 s groups
+
+features/txt-textframe.feature:55  TextFrame.text setter
+  line  56  not redundant  Given a TextFrame object as text_frame
+            without it, line 57 crashes: AttributeError: 'Context' object has no attribute 'text_frame'  [step breaks]
+  line  57  not redundant  When I assign text_frame.text = <value>
+            without it, line 58 fails: text_frame.text == " Foo Bar  [check fails]
+  removable together: none
+  cost: 3 runs 6.7 s baseline, 2 runs 4.6 s alone, 1 runs 2.1 s groups
+
+features/txt-textframe.feature:66  TextFrame.word_wrap setter
+  line  67  not redundant  Given a TextFrame object as text_frame
+            without it, line 68 crashes: AttributeError: 'Context' object has no attribute 'text_frame'  [step breaks]
+  line  68  not redundant  When I assign <value> to text_frame.word_wrap
+            without it, line 69 fails  [check fails]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 2 runs 4.7 s alone, 1 runs 2.2 s groups
+
+=== 371 scenarios, 371 analysed, 0 left out
+553 steps checked, 12 redundant alone, 541 not redundant, 12 removable together
+why the needed steps are needed: 263 check crashes, 158 step breaks, 120 check fails
+group search: 370 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+coverage: 12 redundant steps: 6 strong, 6 weak; 0 groups: -
+mutation: 72 mutants, 24 found by the unchanged scenario; finds lost without a redundant step: 7 of 24, without the group: 0 of 0
+
+cost: 1113 runs 2785.9 s baseline, 553 runs 1361.1 s alone, 274 runs 674.6 s groups, 24 runs 378.2 s coverage, 89 runs 235.5 s mutation
+total: 2053 runs of Behave in 5435.3 s

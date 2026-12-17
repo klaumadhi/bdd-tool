@@ -1,0 +1,3 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/output_folder.feature,3,step 4,strong,556,0,
+behavex,tests/features/output_folder.feature,15,step 16,strong,556,0,

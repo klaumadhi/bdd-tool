@@ -1,0 +1,876 @@
+Project:   C:\gh\rb\cql
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  testing/cucumber/features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+testing/cucumber/features/clauses/as_clause.feature:48  Using 'as' to change the name under which values are returned
+  line  25  not redundant  Given a repository to query
+            without it, line 26 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  26  not redundant  And the following feature has been modeled in the repository:
+            without it, line 55 fails: expected collection contained:  [{"scenario_name" => "Test 1"}, {"scenario_name" => "Test 2"}, {"scenario_name" => "Test 3"}]  [check fails]
+  line  49  not redundant  When the following query is executed:
+            without it, line 55 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 21.2 s baseline, 3 runs 15.3 s alone, 4 runs 21.7 s groups
+
+testing/cucumber/features/clauses/as_clause.feature:61  Renaming multiple attributes
+  line  25  not redundant  Given a repository to query
+            without it, line 26 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  26  not redundant  And the following feature has been modeled in the repository:
+            without it, line 68 fails: expected collection contained:  [{"scenario_line" => 3, "scenario_name" => "Test 1"}, {"scenario_line" => 7, "scenario_name" => "Test 2"}, {"scenario_  [check fails]
+  line  62  not redundant  When the following query is executed:
+            without it, line 68 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 3 runs 14.2 s alone, 4 runs 21.0 s groups
+
+testing/cucumber/features/clauses/as_clause.feature:74  Selectively renaming attributes
+  line  25  not redundant  Given a repository to query
+            without it, line 26 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  26  not redundant  And the following feature has been modeled in the repository:
+            without it, line 81 fails: expected collection contained:  [{"name" => "Test 1", "scenario_line" => 3}, {"name" => "Test 2", "scenario_line" => 7}, {"name" => "Test 3", "scenari  [check fails]
+  line  75  not redundant  When the following query is executed:
+            without it, line 81 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 3 runs 16.5 s alone, 4 runs 22.4 s groups
+
+testing/cucumber/features/clauses/as_clause.feature:87  Using the 'as' clause multiple times
+  line  25  not redundant  Given a repository to query
+            without it, line 26 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  26  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 17 product lines run only because of it: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 7 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  88  not redundant  When the following query is executed:
+            without it, line 95 fails: expected: [{"scenario_line" => 3, "scenario_name" => "Test 1"}, {"scenario_line" => 7, "scenario_name" => "Test 2"}, {"scenario_line" => 10, "scenario  [check fails]
+  line 101  redundant      When the following query is executed:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 108  redundant      And the result is the same as the result of the following query:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 26, 101 and 108
+  together: coverage weak, 27 product lines run only because of the group: lib/cql/dsl.rb:168, 170, 171, 174, lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51 and 17 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 17.1 s baseline, 5 runs 26.7 s alone, 9 runs 50.2 s groups, 5 runs 25.8 s coverage, 10 runs 48.5 s mutation
+
+testing/cucumber/features/clauses/as_clause.feature:116  Renaming duplicate attributes
+  line  25  not redundant  Given a repository to query
+            without it, line 26 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  26  not redundant  And the following feature has been modeled in the repository:
+            without it, line 127 fails: expected collection contained:  [{"name 1" => "Test 1", "name 2" => "Test 1", "scenario_line" => 3}, {"name 1" => "Test 2", "name 2" ...Test 2", "scen  [check fails]
+  line 121  not redundant  When the following query is executed:
+            without it, line 127 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 132  not redundant  When the following query is executed:
+            without it, line 139 fails: expected collection contained:  [{"name 1" => "Test 1", "name 2" => "Test 1", "source_line" => 3}, {"name 1" => "Test 2", "name 2" => "Test 2", "sourc  [check fails]
+  removable together: none
+  cost: 3 runs 13.9 s baseline, 4 runs 18.1 s alone, 11 runs 51.2 s groups
+
+testing/cucumber/features/clauses/from_clause.feature:51  Using 'from' to specify what kind of objects from which to return attributes
+  line  28  not redundant  Given a repository to query
+            without it, line 29 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  29  not redundant  And the following feature has been modeled in the repository:
+            without it, line 57 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "Test 2"}]  [check fails]
+  line  52  not redundant  When the following query is executed:
+            without it, line 57 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  61  not redundant  When the following query is executed:
+            without it, line 66 fails: expected collection contained:  [{"name" => "Test 3"}]  [check fails]
+  removable together: none
+  cost: 3 runs 14.7 s baseline, 4 runs 19.9 s alone, 11 runs 57.7 s groups
+
+testing/cucumber/features/clauses/from_clause.feature:70  Gathering from multiple sources
+  line  28  not redundant  Given a repository to query
+            without it, line 29 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  29  not redundant  And the following feature has been modeled in the repository:
+            without it, line 76 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "Test 2"}, {"name" => "Test 3"}]  [check fails]
+  line  71  not redundant  When the following query is executed:
+            without it, line 76 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.7 s baseline, 3 runs 15.0 s alone, 4 runs 19.5 s groups
+
+testing/cucumber/features/clauses/from_clause.feature:82  Using the shorthand form of class names
+  line  28  not redundant  Given a repository to query
+            without it, line 29 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  29  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 13 product lines run only because of it: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 3 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  83  not redundant  When the following query is executed:
+            without it, line 88 fails: expected: [{"name" => "Test 1"}, {"name" => "Test 2"}]  [check fails]
+  removable together: line 29
+  cost: 3 runs 14.0 s baseline, 3 runs 15.4 s alone, 4 runs 20.7 s groups, 2 runs 10.5 s coverage, 7 runs 33.0 s mutation
+
+testing/cucumber/features/clauses/from_clause.feature:99  Using the 'from' clause multiple times
+  line  28  not redundant  Given a repository to query
+            without it, line 29 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  29  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 13 product lines run only because of it: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 3 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 104  not redundant  When the following query is executed:
+            without it, line 110 fails: expected: [{"name" => "Test 1"}, {"name" => "Test 2"}, {"name" => "Test 3"}]  [step breaks]
+  line 110  redundant      And the result is the same as the result of the following query:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 28, 29, 104 and 110
+  together: coverage weak, 54 product lines run only because of the group: lib/cql/dsl.rb:9, 33, 35, 36, 41, 53, 55, 57, 157, 185 and 44 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 14.9 s baseline, 4 runs 19.9 s alone, 1 runs 5.0 s groups, 4 runs 18.8 s coverage, 11 runs 50.1 s mutation
+
+testing/cucumber/features/clauses/from_clause.feature:116  Gathering from everything
+  line  28  not redundant  Given a repository to query
+            without it, line 29 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  29  not redundant  And the following feature has been modeled in the repository:
+            without it, line 125 fails: expected: > 1  [check fails]
+  line 120  not redundant  When the following query is executed:
+            without it, line 125 crashes: undefined method 'count' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.9 s baseline, 3 runs 13.9 s alone, 4 runs 17.7 s groups
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:135  Filtering by tags
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 142 fails: expected collection contained:  [{"name" => "Test 1"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 136  not redundant  When the following query is executed:
+            without it, line 142 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 13.5 s baseline, 6 runs 27.9 s alone, 21 runs 97.7 s groups, 5 runs 23.6 s coverage, 18 runs 84.2 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:146  Filtering by tag count
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 153 fails: expected collection contained:  [{"name" => "Test 3"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 147  not redundant  When the following query is executed:
+            without it, line 153 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 13.6 s baseline, 6 runs 27.8 s alone, 21 runs 94.8 s groups, 5 runs 23.5 s coverage, 22 runs 103.1 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:157  Filtering by name (exact match)
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 164 fails: expected collection contained:  [{"name" => "Test 3"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 158  not redundant  When the following query is executed:
+            without it, line 164 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 13.8 s baseline, 6 runs 30.6 s alone, 21 runs 105.0 s groups, 5 runs 25.4 s coverage, 22 runs 118.2 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:168  Filtering by name (regular expression)
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 175 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "Test 2"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 169  not redundant  When the following query is executed:
+            without it, line 175 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 15.1 s baseline, 6 runs 30.9 s alone, 21 runs 104.5 s groups, 5 runs 25.9 s coverage, 22 runs 114.1 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:180  Filtering by line (exact match)
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 187 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "Test 3"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 181  not redundant  When the following query is executed:
+            without it, line 187 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 17.3 s baseline, 6 runs 31.9 s alone, 21 runs 153.5 s groups, 5 runs 34.9 s coverage, 18 runs 98.2 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:192  Filtering by line (regular expression)
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 199 fails: expected collection contained:  [{"name" => "Test 2"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 193  not redundant  When the following query is executed:
+            without it, line 199 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 16.2 s baseline, 6 runs 31.4 s alone, 21 runs 190.7 s groups, 5 runs 51.1 s coverage, 18 runs 114.2 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:203  Filtering by line count
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 210 fails: expected collection contained:  [{"name" => "Test 3"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 204  not redundant  When the following query is executed:
+            without it, line 210 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 19.6 s baseline, 6 runs 34.3 s alone, 21 runs 115.6 s groups, 5 runs 26.5 s coverage, 22 runs 128.3 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:214  Filtering by scenario count
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 221 fails: expected collection contained:  [{"name" => "A test feature"}, {"name" => "A feature with lots of scenarios"}]  [check fails]
+  line  77  not redundant  And the following feature has been modeled in the repository:
+            without it, line 221 fails: expected collection contained:  [{"name" => "A test feature"}, {"name" => "A feature with lots of scenarios"}]  [check fails]
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 215  not redundant  When the following query is executed:
+            without it, line 221 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 1 of the 4 it finds
+  cost: 3 runs 21.5 s baseline, 6 runs 33.3 s alone, 25 runs 127.4 s groups, 4 runs 21.7 s coverage, 18 runs 93.3 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:226  Filtering by outline count
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  93  not redundant  And the following feature has been modeled in the repository:
+            without it, line 233 fails: expected collection contained:  [{"name" => "A feature with lots of outlines"}]  [check fails]
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 227  not redundant  When the following query is executed:
+            without it, line 233 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 48, 77 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 14.1 s baseline, 6 runs 28.5 s alone, 15 runs 70.8 s groups, 5 runs 24.4 s coverage, 18 runs 85.6 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:237  Filtering by combined test count
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 118  not redundant  And the following feature has been modeled in the repository:
+            without it, line 244 fails: expected collection contained:  [{"name" => "A feature with a mix of tests"}]  [check fails]
+  line 238  not redundant  When the following query is executed:
+            without it, line 244 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 48, 77 and 93
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 1 of the 5 it finds
+  cost: 3 runs 13.6 s baseline, 6 runs 30.2 s alone, 13 runs 68.5 s groups, 5 runs 26.7 s coverage, 26 runs 169.0 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:248  Using the 'lt' count filter
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 118  not redundant  And the following feature has been modeled in the repository:
+            without it, line 255 fails: expected collection contained:  [{"name" => "A feature with a mix of tests"}]  [check fails]
+  line 249  not redundant  When the following query is executed:
+            without it, line 255 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 48, 77 and 93
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 1 of the 5 it finds
+  cost: 3 runs 20.6 s baseline, 6 runs 42.0 s alone, 13 runs 88.4 s groups, 5 runs 37.7 s coverage, 26 runs 189.8 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:259  Using the 'lte' count filter
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 266 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "Test 4"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 260  not redundant  When the following query is executed:
+            without it, line 266 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 5 it finds
+  cost: 3 runs 21.3 s baseline, 6 runs 41.6 s alone, 21 runs 137.5 s groups, 5 runs 31.2 s coverage, 26 runs 160.1 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:271  Using the 'gt' count filter
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 278 fails: expected collection contained:  [{"name" => "Test 3"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 272  not redundant  When the following query is executed:
+            without it, line 278 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 20.0 s baseline, 6 runs 43.0 s alone, 21 runs 191.5 s groups, 5 runs 52.8 s coverage, 22 runs 219.6 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:282  Using the 'gte' count filter
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 289 fails: expected collection contained:  [{"name" => "Test 2"}, {"name" => "Test 3"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 283  not redundant  When the following query is executed:
+            without it, line 289 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 30.0 s baseline, 6 runs 58.3 s alone, 21 runs 200.4 s groups, 5 runs 41.3 s coverage, 22 runs 214.3 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:294  Using the 'eq' count filter
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 301 fails: expected collection contained:  [{"name" => "Test 3"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 295  not redundant  When the following query is executed:
+            without it, line 301 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 5 it finds
+  cost: 3 runs 28.0 s baseline, 6 runs 65.9 s alone, 21 runs 203.5 s groups, 5 runs 52.5 s coverage, 26 runs 209.8 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:306  Using multiple filters
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 314 fails: expected collection contained:  [{"name" => "Test 2"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 307  not redundant  When the following query is executed:
+            without it, line 314 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77, 93 and 118
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 19.1 s baseline, 6 runs 38.3 s alone, 21 runs 160.2 s groups, 5 runs 37.3 s coverage, 18 runs 124.3 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:318  Using the 'with' clause multiple times
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 13 product lines run only because of it: lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67, 72 and 3 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 322  not redundant  When the following query is executed:
+            without it, line 329 fails: expected: [{"name" => "Test 2"}]  [check fails]
+  removable together: lines 48, 77, 93 and 118
+  together: coverage weak, 16 product lines run only because of the group: lib/cql/filters.rb:74, 100, lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61 and 6 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 21.5 s baseline, 6 runs 44.3 s alone, 12 runs 82.0 s groups, 6 runs 42.1 s coverage, 11 runs 83.5 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:337  Selectively filtering models
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 344 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "A test feature"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A fea  [check fails]
+  line  77  not redundant  And the following feature has been modeled in the repository:
+            without it, line 344 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "A test feature"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A fea  [check fails]
+  line  93  not redundant  And the following feature has been modeled in the repository:
+            without it, line 344 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "A test feature"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A fea  [check fails]
+  line 118  not redundant  And the following feature has been modeled in the repository:
+            without it, line 344 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "A test feature"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A fea  [check fails]
+  line 338  not redundant  When the following query is executed:
+            without it, line 344 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 22.1 s baseline, 6 runs 40.3 s alone, 26 runs 193.6 s groups
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:353  Mixing targeted and blanket filters
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 361 fails: expected collection contained:  [{"name" => "Test 4"}, {"name" => "A test feature"}, {"name" => "A feature with a mix of tests"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 118  not redundant  And the following feature has been modeled in the repository:
+            without it, line 361 fails: expected collection contained:  [{"name" => "Test 4"}, {"name" => "A test feature"}, {"name" => "A feature with a mix of tests"}]  [check fails]
+  line 354  not redundant  When the following query is executed:
+            without it, line 361 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77 and 93
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 23.3 s baseline, 6 runs 44.0 s alone, 24 runs 207.0 s groups, 4 runs 30.7 s coverage, 18 runs 134.6 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:367  Using 'without' for negation
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 118  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 368  not redundant  When the following query is executed:
+            without it, line 374 fails: expected: [{"name" => "A test feature"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A feature with lots of outlines"}]  [check fails]
+  removable together: lines 48, 77, 93 and 118
+  together: coverage weak, 15 product lines run only because of the group: lib/cql/feature_filters.rb:11, lib/cql/filters.rb:74, lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61 and 5 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 23.8 s baseline, 6 runs 58.0 s alone, 12 runs 90.6 s groups, 6 runs 40.1 s coverage, 21 runs 135.0 s mutation
+
+testing/cucumber/features/clauses/predefined_with_filters.feature:381  Mixing predefined filters and regular filters
+  line  47  not redundant  Given a repository to query
+            without it, line 48 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And the following feature has been modeled in the repository:
+            without it, line 389 fails: expected collection contained:  [{"name" => "Test 4"}, {"name" => "A test feature"}, {"name" => "A feature with a mix of tests"}]  [check fails]
+  line  77  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  93  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 118  not redundant  And the following feature has been modeled in the repository:
+            without it, line 389 fails: expected collection contained:  [{"name" => "Test 4"}, {"name" => "A test feature"}, {"name" => "A feature with a mix of tests"}]  [check fails]
+  line 382  not redundant  When the following query is executed:
+            without it, line 389 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 77 and 93
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 5 it finds
+  cost: 3 runs 19.5 s baseline, 6 runs 46.9 s alone, 24 runs 182.1 s groups, 4 runs 26.1 s coverage, 21 runs 131.2 s mutation
+
+testing/cucumber/features/clauses/select_clause.feature:46  Using 'select' to specify which attributes of an object to return
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the following feature has been modeled in the repository:
+            without it, line 52 fails: expected collection contained:  [{"name" => "Test 1"}, {"name" => "Test 2"}]  [check fails]
+  line  47  not redundant  When the following query is executed:
+            without it, line 52 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 18.8 s baseline, 3 runs 18.0 s alone, 4 runs 24.8 s groups
+
+testing/cucumber/features/clauses/select_clause.feature:57  Selection of multiple attributes
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the following feature has been modeled in the repository:
+            without it, line 63 fails: expected collection contained:  [{"name" => "Test 1", "source_line" => 3}, {"name" => "Test 2", "source_line" => 7}]  [check fails]
+  line  58  not redundant  When the following query is executed:
+            without it, line 63 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 3 runs 17.6 s alone, 4 runs 21.2 s groups
+
+testing/cucumber/features/clauses/select_clause.feature:68  Selection of the same attribute multiple times
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the following feature has been modeled in the repository:
+            without it, line 79 fails: expected collection contained:  [{"name1" => "Test 1", "name2" => "Test 1"}, {"name1" => "Test 2", "name2" => "Test 2"}]  [check fails]
+  line  73  not redundant  When the following query is executed:
+            without it, line 79 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 17.2 s baseline, 3 runs 18.1 s alone, 4 runs 23.6 s groups
+
+testing/cucumber/features/clauses/select_clause.feature:84  Selection of the underlying models
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the following feature has been modeled in the repository:
+            without it, line 93 fails: expected collection contained:  ["Test 1", "Test 2"]  [check fails]
+  line  88  not redundant  When the following query is executed:
+            without it, line 93 crashes: undefined method 'collect' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 3 runs 17.6 s alone, 4 runs 24.1 s groups
+
+testing/cucumber/features/clauses/select_clause.feature:102  Using the 'select' clause multiple times
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 13 product lines run only because of it: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 3 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 103  not redundant  When the following query is executed:
+            without it, line 109 fails: expected: [{"name" => "Test 1", "source_line" => 3}, {"name" => "Test 2", "source_line" => 7}]  [check fails]
+  removable together: line 24
+  cost: 3 runs 18.7 s baseline, 3 runs 17.8 s alone, 4 runs 25.5 s groups, 2 runs 13.9 s coverage, 6 runs 44.9 s mutation
+
+testing/cucumber/features/clauses/select_clause.feature:115  Default selection
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 14 product lines run only because of it: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 4 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 116  not redundant  When the following query is executed:
+            without it, line 121 fails: expected: [{self: #<CukeModeler::Scenario:1784 @name: "Test 1">}, {self: #<CukeModeler::Scenario:1792 @name: "Test 2">}]  [check fails]
+  removable together: line 24
+  cost: 3 runs 21.6 s baseline, 3 runs 22.0 s alone, 4 runs 26.6 s groups, 2 runs 14.5 s coverage, 7 runs 65.8 s mutation
+
+testing/cucumber/features/clauses/transform_clause.feature:47  Using 'transform' to change values after they are gathered
+  line  24  not redundant  Given a repository to query
+            without it, line 25 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  And the following feature has been modeled in the repository:
+            without it, line 54 fails: expected collection contained:  [{"name" => "TEST 1"}, {"name" => "TEST 2"}, {"name" => "TEST 3"}]  [check fails]
+  line  48  not redundant  When the following query is executed:
+            without it, line 54 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.5 s baseline, 3 runs 20.5 s alone, 4 runs 39.1 s groups
+
+testing/cucumber/features/clauses/transform_clause.feature:60  Single transformation shorthand
+  line  24  not redundant  Given a repository to query
+            without it, line 25 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  25  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 18 product lines run only because of it: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 8 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  61  not redundant  When the following query is executed:
+            without it, line 67 fails: expected: [{"name" => "TEST 1"}, {"name" => "TEST 2"}, {"name" => "TEST 3"}]  [check fails]
+  removable together: line 25
+  cost: 3 runs 29.9 s baseline, 3 runs 30.4 s alone, 4 runs 30.5 s groups, 2 runs 12.0 s coverage, 8 runs 51.7 s mutation
+
+testing/cucumber/features/clauses/transform_clause.feature:74  Transformation of multiple values
+  line  24  not redundant  Given a repository to query
+            without it, line 25 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  And the following feature has been modeled in the repository:
+            without it, line 82 fails: expected collection contained:  [{"name" => "TEST 1", "tags" => 9}, {"name" => "TEST 2", "tags" => 9}, {"name" => "TEST 3", "tags" => 9}]  [check fails]
+  line  75  not redundant  When the following query is executed:
+            without it, line 82 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 27.5 s baseline, 3 runs 19.4 s alone, 4 runs 23.1 s groups
+
+testing/cucumber/features/clauses/transform_clause.feature:88  Selectively transforming attributes
+  line  24  not redundant  Given a repository to query
+            without it, line 25 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  And the following feature has been modeled in the repository:
+            without it, line 95 fails: expected collection contained:  [{"name" => "Test 1", "tags" => 9}, {"name" => "Test 2", "tags" => 9}, {"name" => "Test 3", "tags" => 9}]  [check fails]
+  line  89  not redundant  When the following query is executed:
+            without it, line 95 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 3 runs 16.2 s alone, 4 runs 21.2 s groups
+
+testing/cucumber/features/clauses/transform_clause.feature:101  Using the 'transform' clause multiple times
+  line  24  not redundant  Given a repository to query
+            without it, line 25 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  25  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 19 product lines run only because of it: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 9 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 102  not redundant  When the following query is executed:
+            without it, line 109 fails: expected: [{"name" => "TEST 1", "tags" => 9}, {"name" => "TEST 2", "tags" => 9}, {"name" => "TEST 3", "tags" => 9}]  [check fails]
+  line 116  redundant      When the following query is executed:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 25 and 116
+  together: coverage weak, 19 product lines run only because of the group: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 9 more
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 17.0 s baseline, 4 runs 21.6 s alone, 10 runs 55.4 s groups, 4 runs 25.3 s coverage, 15 runs 112.7 s mutation
+
+testing/cucumber/features/clauses/transform_clause.feature:131  Transforming duplicate attributes
+  line  24  not redundant  Given a repository to query
+            without it, line 25 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  And the following feature has been modeled in the repository:
+            without it, line 147 fails: expected collection contained:  [{"name1" => "TEST 1", "name2" => "test 1", "tags" => 9}, {"name1" => "TEST 2", "name2" => "test 2", "tags" => 9}, {"n  [check fails]
+  line 138  not redundant  When the following query is executed:
+            without it, line 147 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 152  not redundant  When the following query is executed:
+            without it, line 160 fails: expected collection contained:  [{"name1" => "TEST 1", "name2" => "test 1", "source_line" => 3}, {"name1" => "TEST 2", "name2" => "test 2", "source_li  [check fails]
+  removable together: none
+  cost: 3 runs 18.0 s baseline, 4 runs 31.7 s alone, 11 runs 60.8 s groups
+
+testing/cucumber/features/clauses/with_clause.feature:97  Using 'with' to limit the objects from which to return attributes
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the following feature has been modeled in the repository:
+            without it, line 104 fails: expected collection contained:  [{"name" => "Test 2"}]  [check fails]
+  line  47  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  60  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  82  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  98  not redundant  When the following query is executed:
+            without it, line 104 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 47, 60 and 82
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 15.5 s baseline, 6 runs 31.7 s alone, 21 runs 116.4 s groups, 5 runs 30.3 s coverage, 22 runs 140.2 s mutation
+
+testing/cucumber/features/clauses/with_clause.feature:108  Single filter shorthand
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  47  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  60  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  82  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 109  not redundant  When the following query is executed:
+            without it, line 115 fails: expected: []  [check fails]
+  removable together: lines 24, 47, 60 and 82
+  together: coverage weak, 1 product line runs only because of the group: lib/cql/map_reduce.rb:92
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 22.7 s baseline, 6 runs 36.9 s alone, 12 runs 66.3 s groups, 6 runs 32.6 s coverage, 11 runs 57.4 s mutation
+
+testing/cucumber/features/clauses/with_clause.feature:122  Using multiple filters
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the following feature has been modeled in the repository:
+            without it, line 130 fails: expected collection contained:  [{"name" => "Second examples"}]  [check fails]
+  line  47  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  60  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  82  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 123  not redundant  When the following query is executed:
+            without it, line 130 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 47, 60 and 82
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 15.4 s baseline, 6 runs 30.4 s alone, 21 runs 135.0 s groups, 5 runs 27.1 s coverage, 22 runs 115.0 s mutation
+
+testing/cucumber/features/clauses/with_clause.feature:134  Selectively filtering models
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the following feature has been modeled in the repository:
+            without it, line 141 fails: expected collection contained:  [{"name" => "A test feature"}, {"name" => "Test 1"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A fea  [check fails]
+  line  47  not redundant  And the following feature has been modeled in the repository:
+            without it, line 141 fails: expected collection contained:  [{"name" => "A test feature"}, {"name" => "Test 1"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A fea  [check fails]
+  line  60  not redundant  And the following feature has been modeled in the repository:
+            without it, line 141 fails: expected collection contained:  [{"name" => "A test feature"}, {"name" => "Test 1"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A fea  [check fails]
+  line  82  not redundant  And the following feature has been modeled in the repository:
+            without it, line 141 fails: expected collection contained:  [{"name" => "A test feature"}, {"name" => "Test 1"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A fea  [check fails]
+  line 135  not redundant  When the following query is executed:
+            without it, line 141 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.1 s baseline, 6 runs 30.5 s alone, 26 runs 144.5 s groups
+
+testing/cucumber/features/clauses/with_clause.feature:149  Using the 'with' clause multiple times
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  47  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  60  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  82  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 150  not redundant  When the following query is executed:
+            without it, line 157 fails: expected: [{"name" => "Second examples"}]  [check fails]
+  line 164  not redundant  When the following query is executed:
+            without it, line 171 fails: expected: [{"name" => "A test feature"}, {"name" => "A feature with lots of scenarios"}, {"name" => "A feature with lots of outlines"}, {"name" => "A   [check fails]
+  removable together: lines 24, 47, 60, 82 and 164
+  together: coverage weak, 17 product lines run only because of the group: lib/cql/map_reduce.rb:36, 39, 40, 49, 92, lib/cql/query.rb:46, 47, 48, 49, 51 and 7 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 13.8 s baseline, 7 runs 32.6 s alone, 13 runs 60.1 s groups, 6 runs 32.6 s coverage, 6 runs 31.3 s mutation
+
+testing/cucumber/features/clauses/with_clause.feature:179  Mixing targeted and blanket filters
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the following feature has been modeled in the repository:
+            without it, line 187 fails: expected collection contained:  [{"name" => "First examples"}, {"name" => "Second examples"}, {"name" => "A feature with lots of scenarios"}, {"name"   [check fails]
+  line  47  not redundant  And the following feature has been modeled in the repository:
+            without it, line 187 fails: expected collection contained:  [{"name" => "First examples"}, {"name" => "Second examples"}, {"name" => "A feature with lots of scenarios"}, {"name"   [check fails]
+  line  60  not redundant  And the following feature has been modeled in the repository:
+            without it, line 187 fails: expected collection contained:  [{"name" => "First examples"}, {"name" => "Second examples"}, {"name" => "A feature with lots of scenarios"}, {"name"   [check fails]
+  line  82  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 180  not redundant  When the following query is executed:
+            without it, line 187 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 82
+  cost: 3 runs 15.4 s baseline, 6 runs 30.9 s alone, 26 runs 146.2 s groups, 2 runs 12.5 s coverage, 10 runs 60.6 s mutation
+
+testing/cucumber/features/clauses/with_clause.feature:194  Using 'without' for negation
+  line  23  not redundant  Given a repository to query
+            without it, line 24 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  24  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  47  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  60  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  82  redundant      And the following feature has been modeled in the repository:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 195  not redundant  When the following query is executed:
+            without it, line 201 fails: expected: [{"name" => "Test 1"}, {"name" => "1"}, {"name" => "2"}, {"name" => "3"}, {"name" => "4"}]  [check fails]
+  removable together: lines 24, 47, 60 and 82
+  together: coverage weak, 13 product lines run only because of the group: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 3 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 18.2 s baseline, 6 runs 47.3 s alone, 12 runs 147.1 s groups, 6 runs 43.2 s coverage, 11 runs 69.0 s mutation
+
+testing/cucumber/features/dsl.feature:50  Automatic string conversion
+  line  27  not redundant  Given a repository to query
+            without it, line 28 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  28  redundant      And the following feature has been modeled in the repository:
+            coverage: weak, 13 product lines run only because of it: lib/cql/map_reduce.rb:92, lib/cql/query.rb:46, 47, 48, 49, 51, 59, 61, 65, 67 and 3 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  54  not redundant  When the following query is executed:
+            without it, line 59 fails: expected: [{"name" => "Test 1"}, {"name" => "Test 2"}]  [check fails]
+  removable together: line 28
+  cost: 3 runs 22.4 s baseline, 3 runs 21.0 s alone, 4 runs 25.4 s groups, 2 runs 13.2 s coverage, 7 runs 47.7 s mutation
+
+testing/cucumber/features/model_querying.feature:7  Querying a model
+  line   8  not redundant  Given the models provided by CukeModeler
+            without it, line 9 crashes: undefined method 'each' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.7 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+testing/cucumber/features/repository.feature:8  Using a file path to create a repository
+  line   9  not redundant  Given a directory "path/to/test_directory"
+            without it, line 10 crashes: no implicit conversion of nil into String (TypeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+testing/cucumber/features/repository.feature:15  Using a model to create a repository
+  line  19  not redundant  Given a directory "path/to/test_directory"
+            without it, line 20 crashes: no implicit conversion of nil into String (TypeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 1 runs 5.1 s alone, 0 runs 0.0 s groups
+
+=== 54 scenarios, 54 analysed, 0 left out
+248 steps checked, 90 redundant alone, 158 not redundant, 93 removable together
+why the needed steps are needed: 101 check fails, 52 step breaks, 5 check crashes
+group search: 25 scenarios with the exact search (every set tried: the largest group), 29 with ddmin + pair check (more Given/When steps)
+1 scenario still passes with every Given and When hidden (a weak check, or no Then step)
+coverage: 90 redundant steps: 81 strong, 9 weak; 28 groups: 20 strong, 8 weak
+mutation: 204 mutants, 101 found by the unchanged scenario; finds lost without a redundant step: 2 of 273, without the group: 7 of 92
+
+cost: 162 runs 1003.3 s baseline, 248 runs 1534.7 s alone, 668 runs 4369.7 s groups, 152 runs 987.7 s coverage, 568 runs 3638.2 s mutation
+total: 1798 runs of Cucumber-Ruby in 11533.7 s

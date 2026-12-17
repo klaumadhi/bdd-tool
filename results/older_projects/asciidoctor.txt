@@ -1,0 +1,492 @@
+Project:   C:\gh\cand_4_Dec_b\asciidoctor
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/open_block.feature:8  Render an open block that contains a paragraph to HTML
+  line   9  not redundant  Given the AsciiDoc source
+            without it, line 16 fails: --- expected  [check fails]
+  line  15  not redundant  When it is converted to html
+            without it, line 16 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 8.8 s alone, 1 runs 4.3 s groups
+
+features/open_block.feature:28  Render an open block that contains a paragraph to DocBook
+  line  29  not redundant  Given the AsciiDoc source
+            without it, line 36 fails: --- expected  [check fails]
+  line  35  not redundant  When it is converted to docbook
+            without it, line 36 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 12.1 s baseline, 2 runs 8.6 s alone, 1 runs 4.3 s groups
+
+features/open_block.feature:42  Render an open block that contains a paragraph to HTML (alt)
+  line  43  not redundant  Given the AsciiDoc source
+            without it, line 50 fails: --- expected  [check fails]
+  line  49  not redundant  When it is converted to html
+            without it, line 50 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 2 runs 8.4 s alone, 1 runs 4.0 s groups
+
+features/open_block.feature:59  Render an open block that contains a paragraph to DocBook (alt)
+  line  60  not redundant  Given the AsciiDoc source
+            without it, line 67 fails: --- expected  [check fails]
+  line  66  not redundant  When it is converted to docbook
+            without it, line 67 crashes: undefined method 'include?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 2 runs 8.9 s alone, 1 runs 3.9 s groups
+
+features/open_block.feature:73  Render an open block that contains a list to HTML
+  line  74  not redundant  Given the AsciiDoc source
+            without it, line 83 fails: --- expected  [check fails]
+  line  82  not redundant  When it is converted to html
+            without it, line 83 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 2 runs 8.4 s alone, 1 runs 4.0 s groups
+
+features/pass_block.feature:8  Render a pass block without performing substitutions by default to HTML
+  line   9  not redundant  Given the AsciiDoc source
+            without it, line 20 fails: --- expected  [check fails]
+  line  19  not redundant  When it is converted to html
+            without it, line 20 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 11.9 s baseline, 2 runs 8.3 s alone, 1 runs 4.1 s groups
+
+features/pass_block.feature:28  Render a pass block without performing substitutions by default to DocBook
+  line  29  not redundant  Given the AsciiDoc source
+            without it, line 40 fails: --- expected  [check fails]
+  line  39  not redundant  When it is converted to docbook
+            without it, line 40 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 11.9 s baseline, 2 runs 8.4 s alone, 1 runs 4.2 s groups
+
+features/pass_block.feature:48  Render a pass block performing explicit substitutions to HTML
+  line  49  not redundant  Given the AsciiDoc source
+            without it, line 61 fails: --- expected  [check fails]
+  line  60  not redundant  When it is converted to html
+            without it, line 61 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 11.8 s baseline, 2 runs 8.3 s alone, 1 runs 4.1 s groups
+
+features/text_formatting.feature:8  Convert text that contains superscript and subscript characters
+  line   9  not redundant  Given the AsciiDoc source
+            without it, line 18 fails: --- expected  [check fails]
+  line  17  not redundant  When it is converted to html
+            without it, line 18 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 2 runs 8.5 s alone, 1 runs 4.2 s groups
+
+features/text_formatting.feature:30  Convert text that has ex-inline literal formatting
+  line  31  not redundant  Given the AsciiDoc source
+            without it, line 36 fails: --- expected  [check fails]
+  line  35  not redundant  When it is converted to html
+            without it, line 36 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 2 runs 8.5 s alone, 1 runs 4.5 s groups
+
+features/text_formatting.feature:44  Convert text that has ex-inline monospaced formatting
+  line  45  not redundant  Given the AsciiDoc source
+            without it, line 52 fails: --- expected  [check fails]
+  line  51  not redundant  When it is converted to html
+            without it, line 52 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.7 s alone, 1 runs 4.4 s groups
+
+features/xref.feature:7  Create a cross reference to a block that has explicit reftext
+  line   8  not redundant  Given the AsciiDoc source
+            without it, line 21 fails: Expected "" to include "See <a href=\"#param-type-t\">that \"&lt;T&gt;\" thing</a> to learn how it works.". (Minitest::Assertion)  [check fails]
+  line  20  not redundant  When it is converted to html
+            without it, line 21 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  line  27  not redundant  When it is converted to docbook
+            without it, line 28 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 3 runs 12.6 s alone, 4 runs 16.7 s groups
+
+features/xref.feature:39  Create a cross reference to a block that has explicit reftext with formatting
+  line  40  not redundant  Given the AsciiDoc source
+            without it, line 52 fails: Expected "" to include "There are cats, then there are the <a href=\"#big-cats\"><strong>big</strong> cats</a>.". (Minitest::Assertion)  [check fails]
+  line  51  not redundant  When it is converted to html
+            without it, line 52 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  line  58  not redundant  When it is converted to docbook
+            without it, line 59 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 3 runs 12.6 s alone, 4 runs 16.2 s groups
+
+features/xref.feature:70  Create a full cross reference to a numbered section
+  line  71  not redundant  Given the AsciiDoc source
+            without it, line 86 fails: Expected "" to include "See <a href=\"#sect-features\">Section 1.1, &#8220;Features&#8221;</a> to find a complete list of features.". (Minitest::Asser  [check fails]
+  line  85  not redundant  When it is converted to html
+            without it, line 86 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 2 runs 8.5 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:93  Create a short cross reference to a numbered section
+  line  94  not redundant  Given the AsciiDoc source
+            without it, line 107 fails: Expected "" to include "See <a href=\"#sect-features\">Section 1</a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 106  not redundant  When it is converted to html
+            without it, line 107 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 2 runs 8.2 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:114  Create a basic cross reference to an unnumbered section
+  line 115  not redundant  Given the AsciiDoc source
+            without it, line 127 fails: Expected "" to include "See <a href=\"#sect-features\">Features</a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 126  not redundant  When it is converted to html
+            without it, line 127 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 2 runs 8.1 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:134  Create a basic cross reference to a numbered section when the section reference signifier is disabled
+  line 135  not redundant  Given the AsciiDoc source
+            without it, line 149 fails: Expected "" to include "See <a href=\"#sect-features\">1, &#8220;Features&#8221;</a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 148  not redundant  When it is converted to html
+            without it, line 149 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 2 runs 8.3 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:156  Create a full cross reference to a numbered chapter
+  line 157  not redundant  Given the AsciiDoc source
+            without it, line 171 fails: Expected "" to include "See <a href=\"#chap-features\">Chapter 1, <em>Features</em></a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 170  not redundant  When it is converted to html
+            without it, line 171 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.3 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:178  Create a short cross reference to a numbered chapter
+  line 179  not redundant  Given the AsciiDoc source
+            without it, line 193 fails: Expected "" to include "See <a href=\"#chap-features\">Chapter 1</a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 192  not redundant  When it is converted to html
+            without it, line 193 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 8.6 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:200  Create a basic cross reference to a numbered chapter
+  line 201  not redundant  Given the AsciiDoc source
+            without it, line 215 fails: Expected "" to include "See <a href=\"#chap-features\"><em>Features</em></a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 214  not redundant  When it is converted to html
+            without it, line 215 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.2 s baseline, 2 runs 8.4 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:222  Create a basic cross reference to an unnumbered chapter
+  line 223  not redundant  Given the AsciiDoc source
+            without it, line 236 fails: Expected "" to include "See <a href=\"#chap-features\"><em>Features</em></a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 235  not redundant  When it is converted to html
+            without it, line 236 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.2 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:243  Create a cross reference to a chapter using a custom chapter reference signifier
+  line 244  not redundant  Given the AsciiDoc source
+            without it, line 259 fails: Expected "" to include "See <a href=\"#chap-features\">Ch 1, <em>Features</em></a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 258  not redundant  When it is converted to html
+            without it, line 259 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.2 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:266  Create a full cross reference to a numbered part
+  line 267  not redundant  Given the AsciiDoc source
+            without it, line 287 fails: Expected "" to include "See <a href=\"#p1\">Part I, &#8220;Language&#8221;</a> for an introduction to the language.". (Minitest::Assertion)  [check fails]
+  line 286  not redundant  When it is converted to html
+            without it, line 287 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.1 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:294  Create a short cross reference to a numbered part
+  line 295  not redundant  Given the AsciiDoc source
+            without it, line 315 fails: Expected "" to include "See <a href=\"#p1\">Part I</a> for an introduction to the language.". (Minitest::Assertion)  [check fails]
+  line 314  not redundant  When it is converted to html
+            without it, line 315 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.7 s baseline, 2 runs 8.3 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:322  Create a basic cross reference to a numbered part
+  line 323  not redundant  Given the AsciiDoc source
+            without it, line 343 fails: Expected "" to include "See <a href=\"#p1\">Language</a> for an introduction to the language.". (Minitest::Assertion)  [check fails]
+  line 342  not redundant  When it is converted to html
+            without it, line 343 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 2 runs 8.4 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:350  Create a basic cross reference to an unnumbered part
+  line 351  not redundant  Given the AsciiDoc source
+            without it, line 370 fails: Expected "" to include "See <a href=\"#p1\">Language</a> for an introduction to the language.". (Minitest::Assertion)  [check fails]
+  line 369  not redundant  When it is converted to html
+            without it, line 370 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 2 runs 8.3 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:378  Create a cross reference to a part using a custom part reference signifier
+  line 379  not redundant  Given the AsciiDoc source
+            without it, line 400 fails: Expected "" to include "See <a href=\"#p1\">P I, &#8220;Language&#8221;</a> for an introduction to the language.". (Minitest::Assertion)  [check fails]
+  line 399  not redundant  When it is converted to html
+            without it, line 400 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 2 runs 8.2 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:407  Create a full cross reference to a numbered appendix
+  line 408  not redundant  Given the AsciiDoc source
+            without it, line 421 fails: Expected "" to include "See <a href=\"#app-features\">Appendix A, <em>Features</em></a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 420  not redundant  When it is converted to html
+            without it, line 421 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.3 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:428  Create a short cross reference to a numbered appendix
+  line 429  not redundant  Given the AsciiDoc source
+            without it, line 442 fails: Expected "" to include "See <a href=\"#app-features\">Appendix A</a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 441  not redundant  When it is converted to html
+            without it, line 442 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 2 runs 8.3 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:449  Create a full cross reference to an appendix even when section numbering is disabled
+  line 450  not redundant  Given the AsciiDoc source
+            without it, line 462 fails: Expected "" to include "See <a href=\"#app-features\">Appendix A, <em>Features</em></a> to find a complete list of features.". (Minitest::Assertion)  [check fails]
+  line 461  not redundant  When it is converted to html
+            without it, line 462 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 8.6 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:469  Create a full cross reference to a numbered formal block
+  line 470  not redundant  Given the AsciiDoc source
+            without it, line 483 fails: Expected "" to include "See <a href=\"#tbl-features\">Table 1, &#8220;Features&#8221;</a> to find a table of features.". (Minitest::Assertion)  [check fails]
+  line 482  not redundant  When it is converted to html
+            without it, line 483 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.9 s baseline, 2 runs 8.4 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:490  Create a short cross reference to a numbered formal block
+  line 491  not redundant  Given the AsciiDoc source
+            without it, line 504 fails: Expected "" to include "See <a href=\"#tbl-features\">Table 1</a> to find a table of features.". (Minitest::Assertion)  [check fails]
+  line 503  not redundant  When it is converted to html
+            without it, line 504 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 2 runs 8.3 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:511  Create a basic cross reference to a numbered formal block when the caption prefix is disabled
+  line 512  not redundant  Given the AsciiDoc source
+            without it, line 526 fails: Expected "" to include "See <a href=\"#tbl-features\">Features</a> to find a table of features.". (Minitest::Assertion)  [check fails]
+  line 525  not redundant  When it is converted to html
+            without it, line 526 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.9 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:533  Create a cross reference to a numbered formal block with a custom caption prefix
+  line 534  not redundant  Given the AsciiDoc source
+            without it, line 548 fails: Expected "" to include "See <a href=\"#tbl-features\">Tbl 1, &#8220;Features&#8221;</a> to find a table of features.". (Minitest::Assertion)  [check fails]
+  line 547  not redundant  When it is converted to html
+            without it, line 548 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 2 runs 8.4 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:555  Create a basic cross reference to a formal paragraph
+  line 556  not redundant  Given the AsciiDoc source
+            without it, line 565 fails: --- expected  [check fails]
+  line 564  not redundant  When it is converted to html
+            without it, line 565 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 2 runs 8.8 s alone, 1 runs 4.3 s groups
+
+features/xref.feature:575  Create a full cross reference to a formal image block
+  line 576  not redundant  Given the AsciiDoc source
+            without it, line 587 fails: --- expected  [check fails]
+  line 586  not redundant  When it is converted to html
+            without it, line 587 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.9 s baseline, 2 runs 8.3 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:598  Create a short cross reference to a formal image block
+  line 599  not redundant  Given the AsciiDoc source
+            without it, line 610 fails: --- expected  [check fails]
+  line 609  not redundant  When it is converted to html
+            without it, line 610 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.4 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:621  Create a full cross reference to a block with an explicit caption
+  line 622  not redundant  Given the AsciiDoc source
+            without it, line 637 fails: --- expected  [check fails]
+  line 636  not redundant  When it is converted to html
+            without it, line 637 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.7 s baseline, 2 runs 8.2 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:653  Create a full cross reference to a block with an empty caption
+  line 654  not redundant  Given the AsciiDoc source
+            without it, line 667 fails: --- expected  [check fails]
+  line 666  not redundant  When it is converted to html
+            without it, line 667 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 2 runs 8.5 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:679  Create a short cross reference to a block with an explicit caption
+  line 680  not redundant  Given the AsciiDoc source
+            without it, line 695 fails: --- expected  [check fails]
+  line 694  not redundant  When it is converted to html
+            without it, line 695 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 2 runs 8.7 s alone, 1 runs 4.0 s groups
+
+features/xref.feature:711  Create a short cross reference to a block with an empty caption
+  line 712  not redundant  Given the AsciiDoc source
+            without it, line 725 fails: --- expected  [check fails]
+  line 724  not redundant  When it is converted to html
+            without it, line 725 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 2 runs 8.4 s alone, 1 runs 4.3 s groups
+
+features/xref.feature:737  Create a basic cross reference to an unnumbered formal block
+  line 738  not redundant  Given the AsciiDoc source
+            without it, line 753 fails: Expected "" to include "See <a href=\"#data\">Data</a> to find the data used in this report.". (Minitest::Assertion)  [check fails]
+  line 752  not redundant  When it is converted to html
+            without it, line 753 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.1 s baseline, 2 runs 8.6 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:760  Use title as cross reference text to refer to a formal admonition block
+  line 761  not redundant  Given the AsciiDoc source
+            without it, line 772 fails: Expected "" to include "Recall in <a href=\"#essential-tip-1\">Essential tip #1</a>, we told you how to speed up this process.". (Minitest::Assertion)  [check fails]
+  line 771  not redundant  When it is converted to html
+            without it, line 772 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 2 runs 8.5 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:779  Create a cross reference from an AsciiDoc cell to a section
+  line 780  not redundant  Given the AsciiDoc source
+            without it, line 791 fails: --- expected  [check fails]
+  line 790  not redundant  When it is converted to html
+            without it, line 791 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.2 s baseline, 2 runs 8.8 s alone, 1 runs 4.3 s groups
+
+features/xref.feature:809  Create a cross reference using the title of the target section
+  line 810  not redundant  Given the AsciiDoc source
+            without it, line 821 fails: --- expected  [check fails]
+  line 820  not redundant  When it is converted to html
+            without it, line 821 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 9.0 s alone, 1 runs 4.1 s groups
+
+features/xref.feature:835  Create a cross reference using the reftext of the target section
+  line 836  not redundant  Given the AsciiDoc source
+            without it, line 848 fails: --- expected  [check fails]
+  line 847  not redundant  When it is converted to html
+            without it, line 848 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  line 859  not redundant  When it is converted to docbook
+            without it, line 860 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 3 runs 13.3 s alone, 4 runs 17.2 s groups
+
+features/xref.feature:872  Create a cross reference using the formatted title of the target section
+  line 873  not redundant  Given the AsciiDoc source
+            without it, line 884 fails: --- expected  [check fails]
+  line 883  not redundant  When it is converted to html
+            without it, line 884 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.2 s baseline, 2 runs 8.9 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:897  Create a cross reference to a section whose title contains a stem expression
+  line 898  not redundant  Given the AsciiDoc source
+            without it, line 912 fails: --- expected  [check fails]
+  line 911  not redundant  When it is converted to html
+            without it, line 912 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 8.9 s alone, 1 runs 4.4 s groups
+
+features/xref.feature:925  Does not process a natural cross reference in compat mode
+  line 926  not redundant  Given the AsciiDoc source
+            without it, line 939 fails: --- expected  [check fails]
+  line 938  not redundant  When it is converted to html
+            without it, line 939 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 2 runs 8.9 s alone, 1 runs 4.6 s groups
+
+features/xref.feature:952  Does not process a natural cross reference if sectids is not set
+  line 953  not redundant  Given the AsciiDoc source
+            without it, line 966 fails: --- expected  [check fails]
+  line 965  not redundant  When it is converted to html
+            without it, line 966 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.9 s baseline, 2 runs 8.9 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:979  Parses text of xref macro as attributes if attribute signature found
+  line 980  not redundant  Given the AsciiDoc source
+            without it, line 991 fails: --- expected  [check fails]
+  line 990  not redundant  When it is converted to html
+            without it, line 991 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 2 runs 9.0 s alone, 1 runs 4.3 s groups
+
+features/xref.feature:1004  Does not parse text of xref macro as attribute if attribute signature not found
+  line 1005  not redundant  Given the AsciiDoc source
+            without it, line 1016 fails: --- expected  [check fails]
+  line 1015  not redundant  When it is converted to html
+            without it, line 1016 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 9.0 s alone, 1 runs 4.3 s groups
+
+features/xref.feature:1029  Uses whole text of xref macro as link text if attribute signature found and text is enclosed in double quotes
+  line 1030  not redundant  Given the AsciiDoc source
+            without it, line 1041 fails: --- expected  [check fails]
+  line 1040  not redundant  When it is converted to html
+            without it, line 1041 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 2 runs 9.1 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:1055  Does not parse text of xref macro as text if enclosed in double quotes but attribute signature not found
+  line 1056  not redundant  Given the AsciiDoc source
+            without it, line 1067 fails: --- expected  [check fails]
+  line 1066  not redundant  When it is converted to html
+            without it, line 1067 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 2 runs 8.9 s alone, 1 runs 4.3 s groups
+
+features/xref.feature:1080  Does not parse text of xref macro as attribute if no attributes found
+  line 1081  not redundant  Given the AsciiDoc source
+            without it, line 1093 fails: --- expected  [check fails]
+  line 1092  not redundant  When it is converted to html
+            without it, line 1093 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 8.7 s alone, 1 runs 4.3 s groups
+
+features/xref.feature:1108  Does not parse formatted text of xref macro as attributes
+  line 1109  not redundant  Given the AsciiDoc source
+            without it, line 1121 fails: --- expected  [check fails]
+  line 1120  not redundant  When it is converted to html
+            without it, line 1121 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.2 s baseline, 2 runs 8.9 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:1137  Can escape double quotes in text of xref macro using backslashes when text is parsed as attributes
+  line 1138  not redundant  Given the AsciiDoc source
+            without it, line 1149 fails: --- expected  [check fails]
+  line 1148  not redundant  When it is converted to html
+            without it, line 1149 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.5 s baseline, 2 runs 8.9 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:1162  Override xrefstyle for a given part of the document
+  line 1163  not redundant  Given the AsciiDoc source
+            without it, line 1179 fails: --- expected  [check fails]
+  line 1178  not redundant  When it is converted to html
+            without it, line 1179 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 8.8 s alone, 1 runs 4.2 s groups
+
+features/xref.feature:1193  Override xrefstyle for a specific reference by assigning the xrefstyle attribute on the xref macro
+  line 1194  not redundant  Given the AsciiDoc source
+            without it, line 1211 fails: --- expected  [check fails]
+  line 1210  not redundant  When it is converted to html
+            without it, line 1211 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 2 runs 8.8 s alone, 1 runs 4.2 s groups
+
+=== 59 scenarios, 59 analysed, 0 left out
+121 steps checked, 0 redundant alone, 121 not redundant, 0 removable together
+why the needed steps are needed: 70 check fails, 51 check crashes
+group search: 59 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 177 runs 755.4 s baseline, 121 runs 517.8 s alone, 68 runs 282.8 s groups
+total: 366 runs of Cucumber-Ruby in 1556.0 s

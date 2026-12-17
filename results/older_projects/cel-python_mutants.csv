@@ -1,0 +1,139 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+cel-python,features/c7n_interface.feature,693,src/celpy/celtypes.py:934,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 705,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,693,src/celpy/celtypes.py:1044,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 705,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,693,src/celpy/celtypes.py:1047,no,return super().__eq__(other),pass,yes,step 705,yes,no
+cel-python,features/c7n_interface.feature,693,src/celpy/evaluation.py:3829,no,"expanded = """".join(expand(match_iter))",pass,yes,step 705,yes,no
+cel-python,features/c7n_interface.feature,693,src/celpy/evaluation.py:988,no,return sub_context,pass,yes,step 705,yes,no
+cel-python,features/c7n_interface.feature,693,src/celpy/evaluation.py:2946,no,data: str,pass,no,step 705,,no
+cel-python,features/c7n_interface.feature,725,src/celpy/adapter.py:150,no,"elif isinstance(document, (tuple, List)):",elif False:,no,step 736,,no
+cel-python,features/c7n_interface.feature,725,src/celpy/__init__.py:338,no,return ast,pass,yes,step 736,yes,no
+cel-python,features/c7n_interface.feature,725,src/celpy/evaluation.py:1446,no,"logger = logging.getLogger(""celpy.Evaluator"")",pass,yes,step 736,yes,no
+cel-python,features/c7n_interface.feature,725,src/celpy/evaluation.py:1237,no,"elif isinstance(functions, Mapping):",elif False:,yes,step 736,yes,no
+cel-python,features/c7n_interface.feature,725,src/celpy/evaluation.py:2693,no,"elif value_token.type == ""INT_LIT"":",elif False:,no,step 736,,no
+cel-python,features/c7n_interface.feature,725,src/celpy/evaluation.py:909,no,context[final].value = refers_to,pass,yes,step 736,yes,no
+cel-python,features/c7n_interface.feature,1066,src/celpy/celtypes.py:1044,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 1082,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,1066,src/celpy/celtypes.py:934,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 1082,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,1066,src/celpy/evaluation.py:843,no,"extended_name_path = re.compile(f""^\\.?{IDENT}(?:\\.{IDENT})*$"")",pass,yes,step 1082,yes,no
+cel-python,features/c7n_interface.feature,1066,src/celpy/celtypes.py:1039,no,"return super().__new__(cls, source)",pass,yes,step 1082,yes,no
+cel-python,features/c7n_interface.feature,1066,src/celpy/evaluation.py:1463,no,self.ast = ast,pass,yes,step 1082,yes,no
+cel-python,features/c7n_interface.feature,1066,src/celpy/celtypes.py:937,no,if not MapType.valid_key_type(key):,if False:,no,step 1082,,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:1044,no,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 1109,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:1044,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 1118,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:1044,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,group 1109 1118,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:934,no,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 1109,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:934,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 1118,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:934,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,group 1109 1118,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:1039,no,"return super().__new__(cls, source)",pass,yes,step 1109,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:1039,no,"return super().__new__(cls, source)",pass,yes,step 1118,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/celtypes.py:1039,no,"return super().__new__(cls, source)",pass,yes,group 1109 1118,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:3823,no,"if text[0:3] == '""""""' or text[0:3] == ""'''"":",if False:,no,step 1109,,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:3823,no,"if text[0:3] == '""""""' or text[0:3] == ""'''"":",if False:,no,step 1118,,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:3823,no,"if text[0:3] == '""""""' or text[0:3] == ""'''"":",if False:,no,group 1109 1118,,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:1096,no,new = NameContainer(parent=self.parent),pass,yes,step 1109,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:1096,no,new = NameContainer(parent=self.parent),pass,yes,step 1118,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:1096,no,new = NameContainer(parent=self.parent),pass,yes,group 1109 1118,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:710,no,"IDENT = r""[_a-zA-Z][_a-zA-Z0-9]*""",pass,yes,step 1109,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:710,no,"IDENT = r""[_a-zA-Z][_a-zA-Z0-9]*""",pass,yes,step 1118,yes,no
+cel-python,features/c7n_interface.feature,1102,src/celpy/evaluation.py:710,no,"IDENT = r""[_a-zA-Z][_a-zA-Z0-9]*""",pass,yes,group 1109 1118,yes,no
+cel-python,features/c7n_interface.feature,1136,src/celpy/celtypes.py:1044,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 1147,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,1136,src/celpy/celtypes.py:934,yes,"return f""{self.__class__.__name__}({super().__repr__()})""",pass,yes,step 1147,no (the line does not run),yes
+cel-python,features/c7n_interface.feature,1136,src/celpy/evaluation.py:1230,no,"self.functions: collections.ChainMap[str, CELFunction]",pass,no,step 1147,,no
+cel-python,features/c7n_interface.feature,1136,src/celpy/evaluation.py:1303,no,"referent = self.identifiers.resolve_name(self.package, name)",pass,yes,step 1147,yes,no
+cel-python,features/c7n_interface.feature,1136,src/celpy/evaluation.py:887,no,ref.container = NameContainer(parent=self.parent),pass,yes,step 1147,yes,no
+cel-python,features/c7n_interface.feature,1136,src/celpy/evaluation.py:1093,no,return best_match,pass,yes,step 1147,yes,no
+cel-python,features/conversions.feature,291,src/celpy/evaluation.py:1504,no,"return cast(Result, self.activation.resolve_variable(name))",pass,yes,step 293,yes,no
+cel-python,features/conversions.feature,291,src/celpy/evaluation.py:3045,no,"logger = logging.getLogger(""celpy.Transpiler"")",pass,no,step 293,,no
+cel-python,features/conversions.feature,291,src/celpy/evaluation.py:2798,no,the_activation: Activation,pass,no,step 293,,no
+cel-python,features/conversions.feature,291,src/celpy/adapter.py:37,no,"JSON = Union[Dict[str, Any], List[Any], bool, float, int, str, None]",pass,yes,step 293,yes,no
+cel-python,features/conversions.feature,291,src/celpy/celparser.py:330,no,"self.stack.append(cast(lark.Token, tree.children[0]).value)",pass,yes,step 293,yes,no
+cel-python,features/conversions.feature,291,src/celpy/evaluation.py:139,no,if self.tree:,if False:,no,step 293,,no
+cel-python,features/fp_math.feature,68,src/celpy/celparser.py:137,no,return CELParser.CEL_PARSER.parse(self.text),pass,yes,step 70,yes,no
+cel-python,features/fp_math.feature,68,src/celpy/evaluation.py:844,no,"logger = logging.getLogger(""celpy.NameContainer"")",pass,no,step 70,,no
+cel-python,features/fp_math.feature,68,src/celpy/celtypes.py:896,no,"BaseMapTypes = Union[Mapping[Any, Any], Sequence[Tuple[Any, Any]], None]",pass,yes,step 70,yes,no
+cel-python,features/fp_math.feature,68,src/celpy/c7nlib.py:340,no,"C7N = cast(""C7NContext"", None)",pass,no,step 70,,no
+cel-python,features/fp_math.feature,68,src/celpy/celparser.py:167,no,self.stack: List[str] = [],pass,yes,step 70,yes,no
+cel-python,features/fp_math.feature,68,src/celpy/evaluation.py:888,no,context = ref.container,pass,no,step 70,,no
+cel-python,features/integer_math.feature,98,src/celpy/celtypes.py:687,no,if 0 <= result_value < 2**64:,if False:,no,step 100,,no
+cel-python,features/integer_math.feature,98,src/celpy/__init__.py:355,no,"self.runnable = runner_class(self, expr, functions)",pass,yes,step 100,yes,no
+cel-python,features/integer_math.feature,98,src/celpy/evaluation.py:3045,no,"logger = logging.getLogger(""celpy.Transpiler"")",pass,no,step 100,,no
+cel-python,features/integer_math.feature,98,src/celpy/adapter.py:37,no,"JSON = Union[Dict[str, Any], List[Any], bool, float, int, str, None]",pass,yes,step 100,yes,no
+cel-python,features/integer_math.feature,98,src/celpy/evaluation.py:1813,no,if len(tree.children) == 1:,if False:,yes,step 100,yes,no
+cel-python,features/integer_math.feature,98,src/celpy/evaluation.py:842,no,ident_pat = re.compile(IDENT),pass,yes,step 100,yes,no
+cel-python,features/integer_math.feature,104,src/celpy/evaluation.py:3732,no,member_dot_arg = expr,pass,no,step 106,,no
+cel-python,features/integer_math.feature,104,src/celpy/evaluation.py:1465,no,self.activation = self.base_activation,pass,yes,step 106,yes,no
+cel-python,features/integer_math.feature,104,src/celpy/evaluation.py:1242,no,self.functions = collections.ChainMap(base_functions),pass,yes,step 106,yes,no
+cel-python,features/integer_math.feature,104,src/celpy/__init__.py:76,no,Expression = lark.Tree,pass,yes,step 106,yes,no
+cel-python,features/integer_math.feature,104,src/celpy/adapter.py:37,no,"JSON = Union[Dict[str, Any], List[Any], bool, float, int, str, None]",pass,yes,step 106,yes,no
+cel-python,features/integer_math.feature,104,src/celpy/evaluation.py:1530,no,self.level -= 1,pass,no,step 106,,no
+cel-python,features/integer_math.feature,280,src/celpy/evaluation.py:1230,no,"self.functions: collections.ChainMap[str, CELFunction]",pass,no,step 282,,no
+cel-python,features/integer_math.feature,280,src/celpy/celparser.py:187,no,if len(tree.children) == 1:,if False:,yes,step 282,yes,no
+cel-python,features/integer_math.feature,280,src/celpy/celtypes.py:782,no,__floordiv__ = __truediv__,pass,no,step 282,,no
+cel-python,features/integer_math.feature,280,src/celpy/evaluation.py:888,no,context = ref.container,pass,no,step 282,,no
+cel-python,features/integer_math.feature,280,src/celpy/evaluation.py:2012,no,values = self.visit_children(tree),pass,yes,step 282,yes,no
+cel-python,features/integer_math.feature,280,src/celpy/evaluation.py:885,no,"ref = context.setdefault(name, Referent())",pass,yes,step 282,yes,no
+cel-python,features/logic.feature,23,src/celpy/evaluation.py:3823,no,"if text[0:3] == '""""""' or text[0:3] == ""'''"":",if False:,no,step 25,,no
+cel-python,features/logic.feature,23,src/celpy/__init__.py:165,no,return value,pass,yes,step 25,yes,no
+cel-python,features/logic.feature,23,src/celpy/evaluation.py:1938,no,if len(tree.children) == 1:,if False:,yes,step 25,yes,no
+cel-python,features/logic.feature,23,src/celpy/celtypes.py:266,no,return type_matching_method,pass,no,step 25,,no
+cel-python,features/logic.feature,23,src/celpy/celtypes.py:1037,no,"elif isinstance(source, (str, StringType)):",elif False:,no,step 25,,no
+cel-python,features/logic.feature,23,src/celpy/evaluation.py:1529,no,result_value = super().visit_children(tree),pass,yes,step 25,yes,no
+cel-python,features/logic.feature,29,src/celpy/evaluation.py:3829,no,"expanded = """".join(expand(match_iter))",pass,yes,step 31,yes,no
+cel-python,features/logic.feature,29,src/celpy/evaluation.py:1696,no,"func = self.activation.resolve_function(""_?_:_"")",pass,yes,step 31,yes,no
+cel-python,features/logic.feature,29,src/celpy/celparser.py:380,no,if tree.children:,if False:,yes,step 31,yes,no
+cel-python,features/logic.feature,29,src/celpy/evaluation.py:2013,no,return values[0],pass,no,step 31,,no
+cel-python,features/logic.feature,29,src/celpy/celtypes.py:296,no,"if not isinstance(e, BoolType):",if False:,yes,step 31,yes,no
+cel-python,features/logic.feature,29,src/celpy/evaluation.py:2554,no,"child = cast(lark.Tree, tree.children[0])",pass,yes,step 31,yes,no
+cel-python,features/logic.feature,58,src/celpy/__init__.py:116,no,"self.logger = logging.getLogger(f""celpy.{self.__class__.__name__}"")",pass,no,step 60,,no
+cel-python,features/logic.feature,58,src/celpy/evaluation.py:1247,no,self.package = package,pass,no,step 60,,no
+cel-python,features/logic.feature,58,src/celpy/celtypes.py:583,no,convert = int64(int),pass,yes,step 60,yes,no
+cel-python,features/logic.feature,58,src/celpy/celtypes.py:567,no,"elif isinstance(source, IntType):",elif False:,no,step 60,,no
+cel-python,features/logic.feature,58,src/celpy/evaluation.py:2682,no,if len(tree.children) != 1:,if False:,no,step 60,,no
+cel-python,features/logic.feature,58,src/celpy/evaluation.py:1813,no,if len(tree.children) == 1:,if False:,yes,step 60,yes,no
+cel-python,features/logic.feature,64,src/celpy/celtypes.py:1039,no,"return super().__new__(cls, source)",pass,no,step 66,,no
+cel-python,features/logic.feature,64,src/celpy/evaluation.py:843,no,"extended_name_path = re.compile(f""^\\.?{IDENT}(?:\\.{IDENT})*$"")",pass,yes,step 66,yes,no
+cel-python,features/logic.feature,64,src/celpy/evaluation.py:1813,no,if len(tree.children) == 1:,if False:,yes,step 66,yes,no
+cel-python,features/logic.feature,64,src/celpy/evaluation.py:1465,no,self.activation = self.base_activation,pass,yes,step 66,yes,no
+cel-python,features/logic.feature,64,src/celpy/celtypes.py:1319,no,MinSeconds = -315576000000,pass,no,step 66,,no
+cel-python,features/logic.feature,64,src/celpy/celtypes.py:1035,no,"if isinstance(source, (bytes, BytesType)):",if False:,no,step 66,,no
+cel-python,features/logic.feature,90,src/celpy/celparser.py:105,no,CEL_PARSER: Optional[Lark] = None,pass,yes,step 92,yes,no
+cel-python,features/logic.feature,90,src/celpy/evaluation.py:1374,no,"if os.environ.get(""CEL_TRACE""):",if False:,no,step 92,,no
+cel-python,features/logic.feature,90,src/xlate/c7n_to_cel.py:74,no,"c7n = ""C7N""",pass,no,step 92,,no
+cel-python,features/logic.feature,90,src/celpy/evaluation.py:2693,no,"elif value_token.type == ""INT_LIT"":",elif False:,no,step 92,,no
+cel-python,features/logic.feature,90,src/celpy/evaluation.py:2703,no,"elif value_token.type in (""MLSTRING_LIT"", ""STRING_LIT""):",elif False:,yes,step 92,yes,no
+cel-python,features/logic.feature,90,src/celpy/evaluation.py:3731,no,conditionaland = expr,pass,no,step 92,,no
+cel-python,features/logic.feature,119,src/celpy/__init__.py:353,no,"self.logger.debug(""Package %r"", self.package)",pass,no,step 121,,no
+cel-python,features/logic.feature,119,src/celpy/celparser.py:105,no,CEL_PARSER: Optional[Lark] = None,pass,yes,step 121,yes,no
+cel-python,features/logic.feature,119,src/celpy/evaluation.py:887,no,ref.container = NameContainer(parent=self.parent),pass,yes,step 121,yes,no
+cel-python,features/logic.feature,119,src/celpy/celtypes.py:899,no,"MapKeyTypes = Union[""IntType"", ""UintType"", ""BoolType"", ""StringType"", str]",pass,no,step 121,,no
+cel-python,features/logic.feature,119,src/celpy/__init__.py:357,no,return self.runnable,pass,yes,step 121,yes,no
+cel-python,features/logic.feature,119,src/celpy/evaluation.py:1766,no,return values[0],pass,yes,step 121,yes,no
+cel-python,features/logic.feature,125,src/celpy/celtypes.py:1039,no,"return super().__new__(cls, source)",pass,no,step 127,,no
+cel-python,features/logic.feature,125,src/celpy/evaluation.py:710,no,"IDENT = r""[_a-zA-Z][_a-zA-Z0-9]*""",pass,yes,step 127,yes,no
+cel-python,features/logic.feature,125,src/celpy/evaluation.py:2693,no,"elif value_token.type == ""INT_LIT"":",elif False:,no,step 127,,no
+cel-python,features/logic.feature,125,src/celpy/__init__.py:311,no,self.cel_parser = CELParser(tree_class=self.runner_class.tree_node_class),pass,yes,step 127,yes,no
+cel-python,features/logic.feature,125,src/celpy/evaluation.py:3813,no,"if text[:1] in (""R"", ""r""):",if False:,no,step 127,,no
+cel-python,features/logic.feature,125,src/celpy/evaluation.py:1765,no,values = self.visit_children(tree),pass,yes,step 127,yes,no
+cel-python,features/logic.feature,151,src/celpy/evaluation.py:147,no,cls = self.__class__.__name__,pass,yes,step 153,yes,no
+cel-python,features/logic.feature,151,src/celpy/c7nlib.py:459,no,"CIDR = Union[None, IPv4Network, ipaddress.IPv4Address]",pass,yes,step 153,yes,no
+cel-python,features/logic.feature,151,src/celpy/evaluation.py:2682,no,if len(tree.children) != 1:,if False:,no,step 153,,no
+cel-python,features/logic.feature,151,src/celpy/evaluation.py:1747,no,return value,pass,yes,step 153,yes,no
+cel-python,features/logic.feature,151,src/celpy/celtypes.py:1037,no,"elif isinstance(source, (str, StringType)):",elif False:,no,step 153,,no
+cel-python,features/logic.feature,151,src/xlate/c7n_to_cel.py:58,no,"JSON = Union[Dict[str, Any], List[Any], float, int, str, bool, None]",pass,no,step 153,,no
+cel-python,features/logic.feature,170,src/celpy/evaluation.py:2023,no,func = self.activation.resolve_function(op_name),pass,yes,step 172,yes,no
+cel-python,features/logic.feature,170,src/celpy/celtypes.py:576,no,"elif isinstance(source, (str, StringType)) and source[:2] in {""0x"", ""0X""}:",elif False:,no,step 172,,no
+cel-python,features/logic.feature,170,src/celpy/evaluation.py:880,no,context = self,pass,yes,step 172,yes,no
+cel-python,features/logic.feature,170,src/celpy/evaluation.py:1468,no,"self.logger.debug(""Evaluator activation: %r"", self.activation)",pass,no,step 172,,no
+cel-python,features/logic.feature,170,src/xlate/c7n_to_cel.py:58,no,"JSON = Union[Dict[str, Any], List[Any], float, int, str, bool, None]",pass,no,step 172,,no
+cel-python,features/logic.feature,170,src/celpy/__init__.py:306,no,"self.logger = logging.getLogger(f""celpy.{self.__class__.__name__}"")",pass,yes,step 172,yes,no
+cel-python,features/plumbing.feature,33,src/celpy/evaluation.py:236,no,"TargetFunc = TypeVar(""TargetFunc"", bound=CELFunction)",pass,yes,step 36,yes,no
+cel-python,features/plumbing.feature,33,src/celpy/evaluation.py:888,no,context = ref.container,pass,no,step 36,,no
+cel-python,features/plumbing.feature,33,src/celpy/celtypes.py:782,no,__floordiv__ = __truediv__,pass,no,step 36,,no
+cel-python,features/plumbing.feature,33,src/celpy/celtypes.py:321,no,"elif isinstance(x, BoolType) and not isinstance(y, BoolType):",elif False:,no,step 36,,no
+cel-python,features/plumbing.feature,33,src/celpy/evaluation.py:710,no,"IDENT = r""[_a-zA-Z][_a-zA-Z0-9]*""",pass,yes,step 36,yes,no
+cel-python,features/plumbing.feature,33,src/celpy/evaluation.py:875,no,"for name, refers_to in names.items():","for name, refers_to in []:",no,step 36,,no
+cel-python,features/plumbing.feature,43,src/celpy/evaluation.py:701,yes,return new,pass,no,step 46,,no
+cel-python,features/plumbing.feature,43,src/celpy/celtypes.py:576,yes,"elif isinstance(source, (str, StringType)) and source[:2] in {""0x"", ""0X""}:",elif False:,no,step 46,,no
+cel-python,features/plumbing.feature,43,src/celpy/celtypes.py:565,yes,if source is None:,if False:,no,step 46,,no
+cel-python,features/plumbing.feature,43,src/celpy/evaluation.py:234,no,"Exception_Filter = Union[Type[BaseException], Sequence[Type[BaseException]]]",pass,yes,step 46,yes,no
+cel-python,features/plumbing.feature,43,src/celpy/evaluation.py:3823,no,"if text[0:3] == '""""""' or text[0:3] == ""'''"":",if False:,no,step 46,,no
+cel-python,features/plumbing.feature,43,src/celpy/__init__.py:136,no,return base_activation,pass,yes,step 46,no,yes

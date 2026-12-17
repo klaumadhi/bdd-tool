@@ -1,0 +1,211 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+cuke_linter,testing/cucumber/features/command_line.feature,6,cuke_linter_project_settings.rb:14,no,"ENV['CUKE_LINTER_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV.fetch('CUKE_LINTER_CUCUMBER_REPORT_NAME')}.html""",nil,yes,step 10,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,6,testing/file_helper.rb:21,no,Dir.mkdir(path),nil,yes,step 10,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,6,.simplecov:19,no,root __dir__,nil,no,step 10,,no
+cuke_linter,testing/cucumber/features/command_line.feature,6,testing/environments/common_env.rb:14,no,MOST_CURRENT_CUKE_MODELER_VERSION = ENV['MOST_CURRENT_CUKE_MODELER_VERSION'].to_i,nil,no,step 10,,no
+cuke_linter,testing/cucumber/features/command_line.feature,6,testing/file_helper.rb:24,no,path,nil,yes,step 10,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,6,.simplecov:8,no,SimpleCov.coverage_dir(ENV.fetch('CUKE_LINTER_SIMPLECOV_OUTPUT_DIRECTORY')),nil,no,step 10,,no
+cuke_linter,testing/cucumber/features/command_line.feature,17,cuke_linter_project_settings.rb:17,no,"ENV['CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE')}""",nil,no,step 18,,no
+cuke_linter,testing/cucumber/features/command_line.feature,17,lib/cuke_linter/linter_registration.rb:28,no,registered_linters.clear,nil,no,step 18,,no
+cuke_linter,testing/cucumber/features/command_line.feature,17,testing/model_factory.rb:7,no,include CukeModeler::Taggable,nil,no,step 18,,no
+cuke_linter,testing/cucumber/features/command_line.feature,17,testing/model_factory.rb:23,no,module_function,nil,no,step 18,,no
+cuke_linter,testing/cucumber/features/command_line.feature,17,cuke_linter_project_settings.rb:9,no,"ENV['CUKE_LINTER_RSPEC_REPORT_HTML_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_RSPEC_REPORT_HTML_FILE')}""",nil,no,step 18,,no
+cuke_linter,testing/cucumber/features/command_line.feature,17,.simplecov:8,no,SimpleCov.coverage_dir(ENV.fetch('CUKE_LINTER_SIMPLECOV_OUTPUT_DIRECTORY')),nil,no,step 18,,no
+cuke_linter,testing/cucumber/features/command_line.feature,48,lib/cuke_linter.rb:43,no,extend CukeLinter::LinterRegistration,nil,yes,step 49,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,48,testing/model_factory.rb:23,no,module_function,nil,no,step 49,,no
+cuke_linter,testing/cucumber/features/command_line.feature,48,testing/file_helper.rb:16,no,options[:name]      ||= 'test_directory',nil,yes,step 49,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,48,cuke_linter_project_settings.rb:16,no,"ENV['CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE'] ||= ""#{ENV.fetch('CUKE_LINTER_CUCUMBER_REPORT_NAME')}.json""",nil,yes,step 49,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,48,.simplecov:12,no,config.lcov_file_name = 'lcov.info',nil,no,step 49,,no
+cuke_linter,testing/cucumber/features/command_line.feature,48,lib/cuke_linter/gherkin.rb:4,no,DEFAULT_GIVEN_KEYWORD = 'Given'.freeze,nil,no,step 49,,no
+cuke_linter,testing/cucumber/features/command_line.feature,102,.simplecov:7,no,SimpleCov.command_name(ENV.fetch('CUKE_LINTER_SIMPLECOV_COMMAND_NAME')),nil,no,step 107,,no
+cuke_linter,testing/cucumber/features/command_line.feature,102,.simplecov:21,no,add_filter '/testing/',nil,no,step 107,,no
+cuke_linter,testing/cucumber/features/command_line.feature,102,cuke_linter_project_settings.rb:17,no,"ENV['CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE')}""",nil,no,step 107,,no
+cuke_linter,testing/cucumber/features/command_line.feature,102,testing/file_helper.rb:30,no,options[:extension] ||= '.txt',nil,no,step 107,,no
+cuke_linter,testing/cucumber/features/command_line.feature,102,testing/file_helper.rb:22,no,created_directories << options[:directory],nil,no,step 107,,no
+cuke_linter,testing/cucumber/features/command_line.feature,102,testing/file_helper.rb:16,no,options[:name]      ||= 'test_directory',nil,yes,step 107,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,128,testing/file_helper.rb:19,no,"path = ""#{options[:directory]}/#{options[:name]}""",nil,yes,step 129,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,128,.simplecov:4,no,if ENV['CUKE_LINTER_TEST_PROCESS'] == 'true',if false,no,step 129,,no
+cuke_linter,testing/cucumber/features/command_line.feature,128,testing/file_helper.rb:22,no,created_directories << options[:directory],nil,no,step 129,,no
+cuke_linter,testing/cucumber/features/command_line.feature,128,lib/cuke_linter/gherkin.rb:8,no,DEFAULT_THEN_KEYWORD = 'Then'.freeze,nil,no,step 129,,no
+cuke_linter,testing/cucumber/features/command_line.feature,128,testing/file_helper.rb:21,no,Dir.mkdir(path),nil,yes,step 129,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,128,testing/file_helper.rb:24,no,path,nil,yes,step 129,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,136,testing/file_helper.rb:35,no,"File.write(file_path, options[:text])",nil,yes,step 142,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,136,testing/environments/common_env.rb:14,no,MOST_CURRENT_CUKE_MODELER_VERSION = ENV['MOST_CURRENT_CUKE_MODELER_VERSION'].to_i,nil,no,step 142,,no
+cuke_linter,testing/cucumber/features/command_line.feature,136,cuke_linter_project_settings.rb:14,no,"ENV['CUKE_LINTER_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV.fetch('CUKE_LINTER_CUCUMBER_REPORT_NAME')}.html""",nil,yes,step 142,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,136,cuke_linter_project_settings.rb:17,no,"ENV['CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE')}""",nil,no,step 142,,no
+cuke_linter,testing/cucumber/features/command_line.feature,136,testing/formatter_factory.rb:6,no,module_function,nil,no,step 142,,no
+cuke_linter,testing/cucumber/features/command_line.feature,136,testing/file_helper.rb:9,no,module_function,nil,no,step 142,,no
+cuke_linter,testing/cucumber/features/command_line.feature,173,testing/file_helper.rb:30,no,options[:extension] ||= '.txt',nil,no,step 177,,no
+cuke_linter,testing/cucumber/features/command_line.feature,173,lib/cuke_linter.rb:42,no,extend CukeLinter::Configuration,nil,yes,step 177,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,173,testing/file_helper.rb:12,no,@created_directories ||= [],nil,yes,step 177,yes,no
+cuke_linter,testing/cucumber/features/command_line.feature,173,testing/file_helper.rb:28,no,options[:text]      ||= '',nil,no,step 177,,no
+cuke_linter,testing/cucumber/features/command_line.feature,173,lib/cuke_linter/linters/linter.rb:12,no,"@message = message || ""#{self.name} problem detected""",nil,no,step 177,,no
+cuke_linter,testing/cucumber/features/command_line.feature,173,.simplecov:21,no,add_filter '/testing/',nil,no,step 177,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,lib/cuke_linter/configuration.rb:38,yes,linter.configure(final_config) if linter.respond_to?(:configure),nil,no,step 9,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,lib/cuke_linter/configuration.rb:38,yes,linter.configure(final_config) if linter.respond_to?(:configure),nil,no,group 9 10 19,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,testing/file_helper.rb:33,no,"file_path = ""#{options[:directory]}/#{options[:name]}#{options[:extension]}""",nil,yes,step 9,yes,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,testing/file_helper.rb:33,yes,"file_path = ""#{options[:directory]}/#{options[:name]}#{options[:extension]}""",nil,yes,group 9 10 19,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,lib/cuke_linter/configuration.rb:30,yes,linter_config = configuration[name] || {},nil,yes,step 9,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,lib/cuke_linter/configuration.rb:30,yes,linter_config = configuration[name] || {},nil,yes,group 9 10 19,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,.simplecov:12,no,config.lcov_file_name = 'lcov.info',nil,no,step 9,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,.simplecov:12,no,config.lcov_file_name = 'lcov.info',nil,no,group 9 10 19,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,cuke_linter_project_settings.rb:13,no,ENV['CUKE_LINTER_CUCUMBER_REPORT_NAME'] ||= 'cucumber_report',nil,yes,step 9,yes,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,cuke_linter_project_settings.rb:13,no,ENV['CUKE_LINTER_CUCUMBER_REPORT_NAME'] ||= 'cucumber_report',nil,yes,group 9 10 19,yes,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,lib/cuke_linter.rb:58,no,file_path_models             = collect_file_path_models(file_paths),nil,yes,step 9,yes,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,8,lib/cuke_linter.rb:58,no,file_path_models             = collect_file_path_models(file_paths),nil,yes,group 9 10 19,yes,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,testing/file_helper.rb:34,no,FileUtils.mkdir_p(File.dirname(file_path)) # Ensuring that the target directory already exists,nil,no,step 28,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,testing/file_helper.rb:34,yes,FileUtils.mkdir_p(File.dirname(file_path)) # Ensuring that the target directory already exists,nil,no,group 28 29 38,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,lib/cuke_linter/configuration.rb:30,yes,linter_config = configuration[name] || {},nil,yes,step 28,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,lib/cuke_linter/configuration.rb:30,yes,linter_config = configuration[name] || {},nil,yes,group 28 29 38,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,lib/cuke_linter/configuration.rb:11,no,unless config || config_file_path,unless true,no,step 28,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,lib/cuke_linter/configuration.rb:11,yes,unless config || config_file_path,unless true,no,group 28 29 38,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,cuke_linter_project_settings.rb:4,no,ENV['CUKE_LINTER_PARALLEL_RUN'] ||= 'false',nil,no,step 28,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,cuke_linter_project_settings.rb:4,no,ENV['CUKE_LINTER_PARALLEL_RUN'] ||= 'false',nil,no,group 28 29 38,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,lib/cuke_linter/linters/linter.rb:11,no,@name    = name || self.class.name.split('::').last,nil,no,step 28,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,lib/cuke_linter/linters/linter.rb:11,no,@name    = name || self.class.name.split('::').last,nil,no,group 28 29 38,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,.simplecov:21,no,add_filter '/testing/',nil,no,step 28,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,23,.simplecov:21,no,add_filter '/testing/',nil,no,group 28 29 38,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,lib/cuke_linter/configuration.rb:26,yes,common_config = configuration['AllLinters'] || {},nil,yes,step 56,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,lib/cuke_linter/configuration.rb:26,yes,common_config = configuration['AllLinters'] || {},nil,yes,group 44 56,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,testing/file_helper.rb:37,no,file_path,nil,yes,step 56,no,yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,testing/file_helper.rb:37,yes,file_path,nil,yes,group 44 56,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,lib/cuke_linter/configuration.rb:33,yes,disabled = final_config.key?('Enabled') && !final_config['Enabled'],nil,yes,step 56,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,lib/cuke_linter/configuration.rb:33,yes,disabled = final_config.key?('Enabled') && !final_config['Enabled'],nil,yes,group 44 56,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,testing/linter_factory.rb:6,no,module_function,nil,no,step 56,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,testing/linter_factory.rb:6,no,module_function,nil,no,group 44 56,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,lib/cuke_linter.rb:108,no,return base_linters if feature_file_model.nil?,nil,no,step 56,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,lib/cuke_linter.rb:108,no,return base_linters if feature_file_model.nil?,nil,no,group 44 56,,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,cuke_linter_project_settings.rb:10,no,"ENV['CUKE_LINTER_RSPEC_REPORT_JSON_FILE'] ||= ""#{ENV.fetch('CUKE_LINTER_RSPEC_REPORT_NAME')}.json""",nil,yes,step 56,yes,no
+cuke_linter,testing/cucumber/features/configuration/configuring_linters.feature,42,cuke_linter_project_settings.rb:10,no,"ENV['CUKE_LINTER_RSPEC_REPORT_JSON_FILE'] ||= ""#{ENV.fetch('CUKE_LINTER_RSPEC_REPORT_NAME')}.json""",nil,yes,group 44 56,yes,no
+cuke_linter,testing/cucumber/features/configuration/locally_scoping_linters.feature,14,lib/cuke_linter/linters/test_with_action_step_as_final_step_linter.rb:15,yes,model_steps = model.steps || [],nil,yes,step 19,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/locally_scoping_linters.feature,14,lib/cuke_linter/linters/step_with_too_many_characters_linter.rb:18,yes,@linted_step_length = model.text.nil? ? 0 : model.text.length,nil,yes,step 19,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/locally_scoping_linters.feature,14,lib/cuke_linter/linters/linter.rb:35,yes,"{ problem: problem_message, location: model.path }",nil,no,step 19,,no
+cuke_linter,testing/cucumber/features/configuration/locally_scoping_linters.feature,14,lib/cuke_linter.rb:137,no,existing_directives = @directives_for_feature_file[feature_file_model],nil,yes,step 19,yes,no
+cuke_linter,testing/cucumber/features/configuration/locally_scoping_linters.feature,14,lib/cuke_linter.rb:114,no,break if directive[:source_line] > model.source_line,nil,yes,step 19,yes,no
+cuke_linter,testing/cucumber/features/configuration/locally_scoping_linters.feature,14,lib/cuke_linter.rb:139,no,return existing_directives if existing_directives,nil,no,step 19,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/configuration.rb:27,no,to_delete     = [],nil,yes,step 8,yes,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/configuration.rb:27,yes,to_delete     = [],nil,yes,group 8 9,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/configuration.rb:33,yes,disabled = final_config.key?('Enabled') && !final_config['Enabled'],nil,yes,step 8,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/configuration.rb:33,yes,disabled = final_config.key?('Enabled') && !final_config['Enabled'],nil,yes,group 8 9,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/configuration.rb:26,no,common_config = configuration['AllLinters'] || {},nil,yes,step 8,no,yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/configuration.rb:26,yes,common_config = configuration['AllLinters'] || {},nil,yes,group 8 9,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/linters/linter.rb:11,no,@name    = name || self.class.name.split('::').last,nil,no,step 8,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/linters/linter.rb:11,no,@name    = name || self.class.name.split('::').last,nil,no,group 8 9,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,testing/environments/common_env.rb:13,no,"PROJECT_ROOT = ""#{__dir__}/../.."".freeze",nil,no,step 8,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,testing/environments/common_env.rb:13,no,"PROJECT_ROOT = ""#{__dir__}/../.."".freeze",nil,no,group 8 9,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/linter_registration.rb:28,no,registered_linters.clear,nil,no,step 8,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,7,lib/cuke_linter/linter_registration.rb:28,no,registered_linters.clear,nil,no,group 8 9,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,testing/file_helper.rb:33,no,"file_path = ""#{options[:directory]}/#{options[:name]}#{options[:extension]}""",nil,yes,step 16,yes,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,testing/file_helper.rb:33,yes,"file_path = ""#{options[:directory]}/#{options[:name]}#{options[:extension]}""",nil,yes,group 16 17 22,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,testing/linter_factory.rb:35,yes,linter,nil,no,step 16,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,testing/linter_factory.rb:35,yes,linter,nil,no,group 16 17 22,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,lib/cuke_linter/configuration.rb:33,yes,disabled = final_config.key?('Enabled') && !final_config['Enabled'],nil,yes,step 16,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,lib/cuke_linter/configuration.rb:33,yes,disabled = final_config.key?('Enabled') && !final_config['Enabled'],nil,yes,group 16 17 22,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,testing/file_helper.rb:24,no,path,nil,yes,step 16,yes,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,testing/file_helper.rb:24,no,path,nil,yes,group 16 17 22,no,yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,lib/cuke_linter/gherkin.rb:8,no,DEFAULT_THEN_KEYWORD = 'Then'.freeze,nil,no,step 16,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,lib/cuke_linter/gherkin.rb:8,no,DEFAULT_THEN_KEYWORD = 'Then'.freeze,nil,no,group 16 17 22,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,testing/model_factory.rb:23,no,module_function,nil,no,step 16,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,15,testing/model_factory.rb:23,no,module_function,nil,no,group 16 17 22,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,lib/cuke_linter/configuration.rb:41,no,to_delete.each { |linter_name| unregister_linter(linter_name) },nil,yes,step 29,yes,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,lib/cuke_linter/configuration.rb:41,no,to_delete.each { |linter_name| unregister_linter(linter_name) },nil,yes,step 35,no,yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,lib/cuke_linter/configuration.rb:41,yes,to_delete.each { |linter_name| unregister_linter(linter_name) },nil,yes,group 29 30 35 36 37,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,lib/cuke_linter/configuration.rb:12,no,"config_file_path = ""#{Dir.pwd}/.cuke_linter""",nil,yes,step 29,yes,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,lib/cuke_linter/configuration.rb:12,no,"config_file_path = ""#{Dir.pwd}/.cuke_linter""",nil,yes,step 35,yes,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,lib/cuke_linter/configuration.rb:12,yes,"config_file_path = ""#{Dir.pwd}/.cuke_linter""",nil,yes,group 29 30 35 36 37,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/file_helper.rb:29,no,options[:name]      ||= 'test_file',nil,no,step 29,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/file_helper.rb:29,no,options[:name]      ||= 'test_file',nil,no,step 35,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/file_helper.rb:29,yes,options[:name]      ||= 'test_file',nil,no,group 29 30 35 36 37,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/model_factory.rb:6,no,include CukeModeler::Sourceable,nil,no,step 29,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/model_factory.rb:6,no,include CukeModeler::Sourceable,nil,no,step 35,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/model_factory.rb:6,no,include CukeModeler::Sourceable,nil,no,group 29 30 35 36 37,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/environments/common_env.rb:13,no,"PROJECT_ROOT = ""#{__dir__}/../.."".freeze",nil,no,step 29,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/environments/common_env.rb:13,no,"PROJECT_ROOT = ""#{__dir__}/../.."".freeze",nil,no,step 35,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/environments/common_env.rb:13,no,"PROJECT_ROOT = ""#{__dir__}/../.."".freeze",nil,no,group 29 30 35 36 37,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/file_helper.rb:9,no,module_function,nil,no,step 29,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/file_helper.rb:9,no,module_function,nil,no,step 35,,no
+cuke_linter,testing/cucumber/features/configuration/using_configurations.feature,28,testing/file_helper.rb:9,no,module_function,nil,no,group 29 30 35 36 37,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,38,lib/cuke_linter/linters/linter.rb:11,no,@name    = name || self.class.name.split('::').last,nil,no,step 39,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,38,testing/model_factory.rb:7,no,include CukeModeler::Taggable,nil,no,step 39,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,38,lib/cuke_linter/linters/linter.rb:13,no,@rule    = rule,nil,no,step 39,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,38,lib/cuke_linter/gherkin.rb:8,no,DEFAULT_THEN_KEYWORD = 'Then'.freeze,nil,no,step 39,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,38,testing/file_helper.rb:24,no,path,nil,yes,step 39,yes,no
+cuke_linter,testing/cucumber/features/default_linters.feature,38,.simplecov:8,no,SimpleCov.coverage_dir(ENV.fetch('CUKE_LINTER_SIMPLECOV_OUTPUT_DIRECTORY')),nil,no,step 39,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,lib/cuke_linter/linter_registration.rb:13,yes,registered_linters[name] = linter,nil,no,step 50,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,lib/cuke_linter/linter_registration.rb:13,yes,registered_linters[name] = linter,nil,no,group 50 51,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,testing/linter_factory.rb:12,no,linter = Object.new,nil,yes,step 50,yes,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,testing/linter_factory.rb:12,yes,linter = Object.new,nil,yes,group 50 51,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/default_linters.feature,49,lib/cuke_linter/linter_registration.rb:18,no,registered_linters.delete(name),nil,yes,step 50,no,yes
+cuke_linter,testing/cucumber/features/default_linters.feature,49,lib/cuke_linter/linter_registration.rb:18,yes,registered_linters.delete(name),nil,yes,group 50 51,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/default_linters.feature,49,cuke_linter_project_settings.rb:17,no,"ENV['CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE')}""",nil,no,step 50,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,cuke_linter_project_settings.rb:17,no,"ENV['CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_CUCUMBER_REPORT_JSON_FILE')}""",nil,no,group 50 51,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,lib/cuke_linter/gherkin.rb:6,no,DEFAULT_WHEN_KEYWORD = 'When'.freeze,nil,no,step 50,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,lib/cuke_linter/gherkin.rb:6,no,DEFAULT_WHEN_KEYWORD = 'When'.freeze,nil,no,group 50 51,,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,cuke_linter_project_settings.rb:10,no,"ENV['CUKE_LINTER_RSPEC_REPORT_JSON_FILE'] ||= ""#{ENV.fetch('CUKE_LINTER_RSPEC_REPORT_NAME')}.json""",nil,yes,step 50,yes,no
+cuke_linter,testing/cucumber/features/default_linters.feature,49,cuke_linter_project_settings.rb:10,no,"ENV['CUKE_LINTER_RSPEC_REPORT_JSON_FILE'] ||= ""#{ENV.fetch('CUKE_LINTER_RSPEC_REPORT_NAME')}.json""",nil,yes,group 50 51,yes,no
+cuke_linter,testing/cucumber/features/linters/background_does_more_than_setup.feature,38,lib/cuke_linter/linters/background_does_more_than_setup_linter.rb:27,yes,@when_keywords || [DEFAULT_WHEN_KEYWORD],nil,yes,step 39,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/background_does_more_than_setup.feature,38,lib/cuke_linter.rb:91,yes,result = linter.lint(model),nil,yes,step 39,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/background_does_more_than_setup.feature,38,lib/cuke_linter.rb:93,yes,if result,if false,no,step 39,,no
+cuke_linter,testing/cucumber/features/linters/background_does_more_than_setup.feature,38,lib/cuke_linter.rb:141,no,directives = gather_directives_in_feature(feature_file_model),nil,yes,step 39,yes,no
+cuke_linter,testing/cucumber/features/linters/background_does_more_than_setup.feature,38,lib/cuke_linter.rb:62,no,"format_data(formatters, linting_data)",nil,no,step 39,,no
+cuke_linter,testing/cucumber/features/linters/background_does_more_than_setup.feature,38,.simplecov:8,no,SimpleCov.coverage_dir(ENV.fetch('CUKE_LINTER_SIMPLECOV_OUTPUT_DIRECTORY')),nil,no,step 39,,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter/linters/element_with_duplicate_tags_linter.rb:41,yes,model.is_a?(CukeModeler::Feature) ||,nil,no,step 31,,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter/linters/element_with_duplicate_tags_linter.rb:41,no,model.is_a?(CukeModeler::Feature) ||,nil,no,step 46,,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter/linters/element_with_duplicate_tags_linter.rb:41,yes,model.is_a?(CukeModeler::Feature) ||,nil,no,group 31 32 46,,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:31,no,options[:directory] ||= create_directory,nil,no,step 31,,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:31,no,options[:directory] ||= create_directory,nil,no,step 46,,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:31,yes,options[:directory] ||= create_directory,nil,no,group 31 32 46,,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:37,no,file_path,nil,yes,step 31,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:37,no,file_path,nil,yes,step 46,no,yes
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:37,yes,file_path,nil,yes,group 31 32 46,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:19,no,"path = ""#{options[:directory]}/#{options[:name]}""",nil,yes,step 31,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:19,no,"path = ""#{options[:directory]}/#{options[:name]}""",nil,yes,step 46,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,testing/file_helper.rb:19,no,"path = ""#{options[:directory]}/#{options[:name]}""",nil,yes,group 31 32 46,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter.rb:64,no,linting_data,nil,yes,step 31,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter.rb:64,no,linting_data,nil,yes,step 46,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter.rb:64,no,linting_data,nil,yes,group 31 32 46,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter.rb:58,no,file_path_models             = collect_file_path_models(file_paths),nil,yes,step 31,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter.rb:58,no,file_path_models             = collect_file_path_models(file_paths),nil,yes,step 46,yes,no
+cuke_linter,testing/cucumber/features/linters/element_with_duplicate_tags.feature,27,lib/cuke_linter.rb:58,no,file_path_models             = collect_file_path_models(file_paths),nil,yes,group 31 32 46,yes,no
+cuke_linter,testing/cucumber/features/linters/feature_file_with_mismatched_name.feature,18,lib/cuke_linter/linters/feature_file_with_mismatched_name_linter.rb:10,yes,"file_name    = File.basename(model.path, '.feature')",nil,yes,step 23,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/feature_file_with_mismatched_name.feature,18,lib/cuke_linter/linters/feature_file_with_mismatched_name_linter.rb:13,yes,normalized_file_name    = file_name.downcase.delete('_ -'),nil,yes,step 23,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/feature_file_with_mismatched_name.feature,18,lib/cuke_linter/linters/linter.rb:22,yes,return nil unless problem_found,nil,yes,step 23,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/feature_file_with_mismatched_name.feature,18,.simplecov:12,no,config.lcov_file_name = 'lcov.info',nil,no,step 23,,no
+cuke_linter,testing/cucumber/features/linters/feature_file_with_mismatched_name.feature,18,testing/formatter_factory.rb:9,no,formatter = Object.new,nil,yes,step 23,yes,no
+cuke_linter,testing/cucumber/features/linters/feature_file_with_mismatched_name.feature,18,testing/file_helper.rb:34,no,FileUtils.mkdir_p(File.dirname(file_path)) # Ensuring that the target directory already exists,nil,no,step 23,,no
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,19,lib/cuke_linter/linters/feature_without_scenarios_linter.rb:11,yes,rule_tests    = model.respond_to?(:rules) && # Earlier versions of CukeModeler did not have Rule models,nil,no,step 20,,no
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,19,lib/cuke_linter/linters/feature_without_scenarios_linter.rb:10,yes,feature_tests = model.tests && model.tests.any?,nil,yes,step 20,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,19,lib/cuke_linter/linters/linter.rb:20,yes,problem_found = respond_to?(:rule) ? rule(model) : @rule.call(model),nil,yes,step 20,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,19,lib/cuke_linter.rb:58,no,file_path_models             = collect_file_path_models(file_paths),nil,yes,step 20,yes,no
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,19,lib/cuke_linter/linters/test_name_with_too_many_characters_linter.rb:7,no,DEFAULT_TEST_NAME_LENGTH_THRESHOLD = 80,nil,no,step 20,,no
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,19,cuke_linter_project_settings.rb:11,no,"ENV['CUKE_LINTER_RSPEC_REPORT_JSON_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_RSPEC_REPORT_JSON_FILE')}""",nil,no,step 20,,no
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,30,lib/cuke_linter.rb:91,yes,result = linter.lint(model),nil,yes,step 31,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,30,lib/cuke_linter/linters/feature_without_scenarios_linter.rb:12,yes,model.rules && model.rules.any? { |rule| rule.tests && rule.tests.any? },nil,yes,step 31,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,30,lib/cuke_linter.rb:93,yes,if result,if false,no,step 31,,no
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,30,lib/cuke_linter.rb:61,no,"linting_data = lint_models(model_sets, linters)",nil,yes,step 31,yes,no
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,30,lib/cuke_linter.rb:59,no,model_sets                   = model_trees + file_path_models,nil,yes,step 31,yes,no
+cuke_linter,testing/cucumber/features/linters/feature_without_scenarios.feature,30,lib/cuke_linter.rb:172,no,formatter = formatter_output_pair[0],nil,yes,step 31,yes,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter/configuration.rb:18,yes,"configure_linters(config, registered_linters)",nil,no,step 47,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter/configuration.rb:18,yes,"configure_linters(config, registered_linters)",nil,no,group 28 47,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter/configuration.rb:27,yes,to_delete     = [],nil,yes,step 47,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter/configuration.rb:27,yes,to_delete     = [],nil,yes,group 28 47,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter/configuration.rb:11,yes,unless config || config_file_path,unless true,no,step 47,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter/configuration.rb:11,yes,unless config || config_file_path,unless true,no,group 28 47,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter/linters/test_with_no_action_step_linter.rb:29,no,@when_keywords || [DEFAULT_WHEN_KEYWORD],nil,yes,step 47,yes,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter/linters/test_with_no_action_step_linter.rb:29,no,@when_keywords || [DEFAULT_WHEN_KEYWORD],nil,yes,group 28 47,yes,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter.rb:95,no,linting_data << result,nil,yes,step 47,yes,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,lib/cuke_linter.rb:95,no,linting_data << result,nil,yes,group 28 47,yes,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,cuke_linter_project_settings.rb:9,no,"ENV['CUKE_LINTER_RSPEC_REPORT_HTML_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_RSPEC_REPORT_HTML_FILE')}""",nil,no,step 47,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_action_step.feature,26,cuke_linter_project_settings.rb:9,no,"ENV['CUKE_LINTER_RSPEC_REPORT_HTML_FILE_PATH'] ||= ""#{ENV.fetch('CUKE_LINTER_REPORT_FOLDER')}/#{ENV.fetch('CUKE_LINTER_RSPEC_REPORT_HTML_FILE')}""",nil,no,group 28 47,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,testing/file_helper.rb:35,no,"File.write(file_path, options[:text])",nil,yes,step 49,no,yes
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,testing/file_helper.rb:35,yes,"File.write(file_path, options[:text])",nil,yes,group 29 49,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,testing/file_helper.rb:37,no,file_path,nil,yes,step 49,no,yes
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,testing/file_helper.rb:37,yes,file_path,nil,yes,group 29 49,no (the line does not run),yes
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,lib/cuke_linter/linters/test_with_no_verification_step_linter.rb:8,yes,@then_keywords = options['Then'],nil,no,step 49,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,lib/cuke_linter/linters/test_with_no_verification_step_linter.rb:8,yes,@then_keywords = options['Then'],nil,no,group 29 49,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,lib/cuke_linter/linters/linter.rb:32,no,problem_message = respond_to?(:message) ? message : @message,nil,yes,step 49,yes,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,lib/cuke_linter/linters/linter.rb:32,no,problem_message = respond_to?(:message) ? message : @message,nil,yes,group 29 49,yes,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,lib/cuke_linter/gherkin.rb:4,no,DEFAULT_GIVEN_KEYWORD = 'Given'.freeze,nil,no,step 49,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,lib/cuke_linter/gherkin.rb:4,no,DEFAULT_GIVEN_KEYWORD = 'Given'.freeze,nil,no,group 29 49,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,lib/cuke_linter.rb:177,no,if location,if false,no,step 49,,no
+cuke_linter,testing/cucumber/features/linters/test_with_no_verification_step.feature,27,lib/cuke_linter.rb:177,no,if location,if false,no,group 29 49,,no

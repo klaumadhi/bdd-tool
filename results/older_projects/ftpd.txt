@@ -1,0 +1,2122 @@
+Project:   C:\gh\cand_4_Dec\ftpd
+Framework: cucumber-ruby (Gemfile.lock has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features/ftp_server
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/ftp_server/abort.feature:10  Unimplemented
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client sends command "ABOR"
+            without it, line 13 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 3 runs 7.1 s alone, 4 runs 9.1 s groups
+
+features/ftp_server/allo.feature:10  With count
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful login
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client successfully sends "ALLO 1024"
+            without it, line 13 fails: expected: "202 Command not needed at this site\n"  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 3 runs 7.0 s alone, 4 runs 9.2 s groups
+
+features/ftp_server/allo.feature:15  With count and record size
+  line   8  not redundant  Given the test server is started
+            without it, line 16 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  16  not redundant  Given a successful login
+            without it, line 17 crashes: Not started (RuntimeError)  [step breaks]
+  line  17  not redundant  When the client successfully sends "ALLO 1024 R 128"
+            without it, line 18 fails: expected: "202 Command not needed at this site\n"  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 3 runs 7.7 s alone, 4 runs 9.5 s groups
+
+features/ftp_server/allo.feature:20  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 21 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  Given a successful connection
+            without it, line 22 crashes: Not started (RuntimeError)  [step breaks]
+  line  22  not redundant  When the client sends "ALLO 1024"
+            without it, line 23 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 3 runs 7.4 s alone, 4 runs 9.7 s groups
+
+features/ftp_server/allo.feature:25  Missing argument
+  line   8  not redundant  Given the test server is started
+            without it, line 26 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  26  not redundant  Given a successful login
+            without it, line 27 crashes: Not started (RuntimeError)  [step breaks]
+  line  27  not redundant  When the client sends "ALLO"
+            without it, line 28 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.9 s baseline, 3 runs 7.5 s alone, 4 runs 10.5 s groups
+
+features/ftp_server/allo.feature:30  Invalid argument
+  line   8  not redundant  Given the test server is started
+            without it, line 31 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  31  not redundant  Given a successful login
+            without it, line 32 crashes: Not started (RuntimeError)  [step breaks]
+  line  32  not redundant  When the client sends "ALLO XYZ"
+            without it, line 33 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.6 s baseline, 3 runs 8.0 s alone, 4 runs 9.7 s groups
+
+features/ftp_server/append.feature:10  ASCII file with *nix line endings
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/append.feature:17  ASCII file with windows line endings
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/append.feature:24  Binary file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/append.feature:31  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/append.feature:39  Destination missing
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/append.feature:45  Subdir
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/append.feature:52  Non-root working directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/append.feature:60  Access denied
+  line   8  not redundant  Given the test server is started
+            without it, line 61 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  61  not redundant  Given a successful login
+            without it, line 63 crashes: Not started (RuntimeError)  [step breaks]
+  line  62  not redundant  And the client has file "foo"
+            without it, line 63 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-24440-td8qo5/foo (Errno::ENOENT)  [step breaks]
+  line  63  not redundant  When the client appends binary "foo" onto "forbidden"
+            without it, line 64 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.2 s baseline, 4 runs 9.9 s alone, 11 runs 29.7 s groups
+
+features/ftp_server/append.feature:66  Missing directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/append.feature:72  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 73 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  73  not redundant  Given a successful connection
+            without it, line 75 crashes: Not started (RuntimeError)  [step breaks]
+  line  74  not redundant  And the client has file "foo"
+            without it, line 75 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-10492-e7ura5/foo (Errno::ENOENT)  [step breaks]
+  line  75  not redundant  When the client appends binary "foo" onto "foo"
+            without it, line 76 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 4 runs 10.1 s alone, 11 runs 26.2 s groups
+
+features/ftp_server/append.feature:78  Missing path
+  line   8  not redundant  Given the test server is started
+            without it, line 79 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  79  not redundant  Given a successful login
+            without it, line 80 crashes: Not started (RuntimeError)  [step breaks]
+  line  80  not redundant  When the client sends "APPE"
+            without it, line 81 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 3 runs 8.0 s alone, 4 runs 11.1 s groups
+
+features/ftp_server/append.feature:83  File system error
+  line   8  not redundant  Given the test server is started
+            without it, line 84 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  84  not redundant  Given a successful login
+            without it, line 86 crashes: Not started (RuntimeError)  [step breaks]
+  line  85  not redundant  And the client has file "foo"
+            without it, line 86 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-9204-ddb9ad/foo (Errno::ENOENT)  [step breaks]
+  line  86  not redundant  When the client appends text "foo" onto "unable"
+            without it, line 87 fails: expected "" to include "550 Unable to do it" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 4 runs 11.1 s alone, 11 runs 25.1 s groups
+
+features/ftp_server/append.feature:89  Append not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 91 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  90  not redundant  Given the test server lacks append
+            without it, line 94 fails: expected "550 Invalid argument @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-31912-vitme2/C:/bar\n" to include "502 Command not implemented"  [check fails]
+  line  91  not redundant  And a successful login
+            without it, line 93 crashes: Not started (RuntimeError)  [step breaks]
+  line  92  not redundant  And the client has file "foo"
+            without it, line 93 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-13732-p3bakw/foo (Errno::ENOENT)  [step breaks]
+  line  93  not redundant  When the client appends text "foo" onto "bar"
+            without it, line 94 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 5 runs 12.0 s alone, 18 runs 43.5 s groups
+
+features/ftp_server/cdup.feature:9  From subdir
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/cdup.feature:16  From root
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/cdup.feature:21  XCUP
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/cdup.feature:28  With argument
+  line   7  not redundant  Given the test server is started
+            without it, line 29 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  29  not redundant  Given a successful login
+            without it, line 30 crashes: Not started (RuntimeError)  [step breaks]
+  line  30  not redundant  When the client sends "CDUP abc"
+            without it, line 31 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 3 runs 6.9 s alone, 4 runs 9.3 s groups
+
+features/ftp_server/cdup.feature:33  Not logged in
+  line   7  not redundant  Given the test server is started
+            without it, line 34 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  34  not redundant  Given a successful connection
+            without it, line 35 crashes: Not started (RuntimeError)  [step breaks]
+  line  35  not redundant  When the client cd's to "subdir"
+            without it, line 36 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 3 runs 7.0 s alone, 4 runs 9.4 s groups
+
+features/ftp_server/command_errors.feature:10  Unknown command
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client sends command "foo"
+            without it, line 13 fails: expected "" to include "500 Syntax error, command unrecognized" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.4 s baseline, 3 runs 7.2 s alone, 4 runs 9.3 s groups
+
+features/ftp_server/concurrent_sessions.feature:10  Stream
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      Given a successful login
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  12  redundant      And the server has file "ascii_unix"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  13  not redundant  And the second client connects and logs in
+            without it, line 14 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: lines 11 and 12
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 7.7 s baseline, 4 runs 9.8 s alone, 9 runs 21.3 s groups, 4 runs 10.6 s coverage, 12 runs 31.0 s mutation
+
+features/ftp_server/delay_after_failed_login.feature:7  Failed login attempts
+  line   8  not redundant  Given the test server has a failed login delay of 0.2 seconds
+            without it, line 14 fails: expected: >= 0.4  [check fails]
+  line   9  not redundant  And the test server is started
+            without it, line 10 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  10  not redundant  Given the client connects
+            without it, line 11 crashes: Not started (RuntimeError)  [step breaks]
+  line  11  not redundant  And the client logs in with bad user
+            without it, line 14 fails: expected: >= 0.4  [check fails]
+  line  12  redundant      And the client logs in with bad user
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  13  redundant      And the client logs in
+            coverage: weak, 17 product lines run only because of it: lib/ftpd/cmd_type.rb:10, 11, 12, 15, 19, 23, lib/ftpd/disk_file_system.rb:18, lib/ftpd/exception_translator.rb:13, 19, lib/ftpd/session.rb:61 and 7 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 12
+  note: line 13 is redundant alone, but not together with the others
+  cost: 3 runs 8.8 s baseline, 6 runs 15.6 s alone, 26 runs 62.7 s groups, 3 runs 8.7 s coverage, 6 runs 18.4 s mutation
+
+features/ftp_server/delay_after_failed_login.feature:16  Failed login attempts
+  line  17  redundant      Given the test server has a failed login delay of 0.0 seconds
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  18  not redundant  And the test server is started
+            without it, line 19 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  19  not redundant  Given the client connects
+            without it, line 20 crashes: Not started (RuntimeError)  [step breaks]
+  line  20  redundant      And the client logs in with bad user
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  21  redundant      And the client logs in with bad user
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  22  redundant      And the client logs in
+            coverage: weak, 17 product lines run only because of it: lib/ftpd/cmd_type.rb:10, 11, 12, 15, 19, 23, lib/ftpd/disk_file_system.rb:18, lib/ftpd/exception_translator.rb:13, 19, lib/ftpd/session.rb:61 and 7 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 17, 18, 19, 20, 21 and 22
+  together: coverage weak, 237 product lines run only because of the group: lib/ftpd/cmd_login.rb:20, 21, 22, 28, 29, 30, 31, 32, 33, 42 and 227 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.7 s baseline, 6 runs 15.1 s alone, 1 runs 2.3 s groups, 6 runs 15.7 s coverage, 11 runs 24.8 s mutation
+
+features/ftp_server/delete.feature:10  Delete a file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/delete.feature:16  Delete a file in a subdirectory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/delete.feature:22  Change current directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/delete.feature:29  Missing path
+  line   8  not redundant  Given the test server is started
+            without it, line 30 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  30  not redundant  Given a successful login
+            without it, line 32 crashes: Not started (RuntimeError)  [step breaks]
+  line  31  redundant      And the server has file "foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  32  not redundant  When the client deletes with no path
+            without it, line 33 fails: expected "" to include "501 Path required" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 31
+  cost: 3 runs 7.5 s baseline, 4 runs 9.6 s alone, 11 runs 25.8 s groups, 2 runs 5.1 s coverage, 8 runs 19.4 s mutation
+
+features/ftp_server/delete.feature:35  not found
+  line   8  not redundant  Given the test server is started
+            without it, line 36 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  36  not redundant  Given a successful login
+            without it, line 37 crashes: Not started (RuntimeError)  [step breaks]
+  line  37  not redundant  When the client deletes "foo"
+            without it, line 38 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 3 runs 6.9 s alone, 4 runs 9.6 s groups
+
+features/ftp_server/delete.feature:40  Access denied
+  line   8  not redundant  Given the test server is started
+            without it, line 41 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  Given a successful login
+            without it, line 42 crashes: Not started (RuntimeError)  [step breaks]
+  line  42  not redundant  When the client deletes "forbidden"
+            without it, line 43 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.3 s baseline, 3 runs 6.5 s alone, 4 runs 10.4 s groups
+
+features/ftp_server/delete.feature:45  File system error
+  line   8  not redundant  Given the test server is started
+            without it, line 46 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  46  not redundant  Given a successful login
+            without it, line 47 crashes: Not started (RuntimeError)  [step breaks]
+  line  47  not redundant  When the client deletes "unable"
+            without it, line 48 fails: expected "" to include "550 Unable to do it" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 3 runs 7.6 s alone, 4 runs 9.6 s groups
+
+features/ftp_server/delete.feature:50  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 51 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  51  not redundant  Given a successful connection
+            without it, line 52 crashes: Not started (RuntimeError)  [step breaks]
+  line  52  not redundant  When the client deletes "foo"
+            without it, line 53 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 3 runs 7.1 s alone, 4 runs 9.1 s groups
+
+features/ftp_server/delete.feature:55  Delete not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 57 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  56  not redundant  Given the test server lacks delete
+            without it, line 60 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  57  not redundant  And a successful login
+            without it, line 59 crashes: Not started (RuntimeError)  [step breaks]
+  line  58  redundant      And the server has file "foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  59  not redundant  When the client deletes "foo"
+            without it, line 60 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 58
+  cost: 3 runs 7.7 s baseline, 5 runs 14.4 s alone, 18 runs 50.6 s groups, 2 runs 5.1 s coverage, 7 runs 17.5 s mutation
+
+features/ftp_server/directory_navigation.feature:10  Down to subdir
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/directory_navigation.feature:16  Up from subdir
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/directory_navigation.feature:23  Up from root
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/directory_navigation.feature:28  XPWD
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/directory_navigation.feature:34  XCWD
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/directory_navigation.feature:40  Change to file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/directory_navigation.feature:46  No such directory
+  line   8  not redundant  Given the test server is started
+            without it, line 47 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  47  not redundant  Given a successful login
+            without it, line 48 crashes: Not started (RuntimeError)  [step breaks]
+  line  48  not redundant  When the client cd's to "subdir"
+            without it, line 49 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.9 s baseline, 3 runs 8.0 s alone, 4 runs 9.2 s groups
+
+features/ftp_server/directory_navigation.feature:51  Access denied
+  line   8  not redundant  Given the test server is started
+            without it, line 52 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  52  not redundant  Given a successful login
+            without it, line 53 crashes: Not started (RuntimeError)  [step breaks]
+  line  53  not redundant  When the client cd's to "forbidden"
+            without it, line 54 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.2 s baseline, 3 runs 8.0 s alone, 4 runs 10.2 s groups
+
+features/ftp_server/directory_navigation.feature:56  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 57 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  57  not redundant  Given a successful connection
+            without it, line 58 crashes: Not started (RuntimeError)  [step breaks]
+  line  58  not redundant  When the client cd's to "subdir"
+            without it, line 59 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 3 runs 9.4 s alone, 4 runs 12.6 s groups
+
+features/ftp_server/disconnect_after_failed_logins.feature:7  Disconnected after maximum failed attempts
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/disconnect_after_failed_logins.feature:17  No maximum configured
+  line  18  redundant      Given the test server has no max failed login attempts
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  19  not redundant  And the test server is started
+            without it, line 20 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  Given the client connects
+            without it, line 21 crashes: Not started (RuntimeError)  [step breaks]
+  line  21  redundant      And the client logs in with bad user
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  22  redundant      And the client logs in with bad user
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  23  redundant      And the client logs in with bad user
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 18, 22 and 23
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: line 21 is redundant alone, but not together with the others
+  cost: 3 runs 9.3 s baseline, 6 runs 18.4 s alone, 14 runs 37.9 s groups, 6 runs 17.8 s coverage, 11 runs 31.7 s mutation
+
+features/ftp_server/eprt.feature:12  Port 1024
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/eprt.feature:16  Port 1023; low ports disallowed
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/eprt.feature:22  Port out of range
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/eprt.feature:27  Port 1023; low ports allowed
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/eprt.feature:32  Not logged in
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/eprt.feature:37  Too few parts
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/eprt.feature:42  Too many parts
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/eprt.feature:47  Unknown network protocol
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/eprt.feature:52  After "EPSV ALL"
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/epsv.feature:12  No argument
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/epsv.feature:16  Explicit IPV4
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/epsv.feature:20  Explicit IPV6
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/epsv.feature:24  After "EPSV ALL"
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/epsv.feature:29  Not logged in
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/epsv.feature:34  Unknown network protocol
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/features.feature:9  TLS Disabled
+  line  10  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  And the client connects
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  redundant      When the client successfully requests features
+            coverage: weak, 42 product lines run only because of it: lib/ftpd/cmd_feat.rb:10, 11, 12, 13, 15, 22, lib/ftpd/command_handlers.rb:29, 30, 41, 42 and 32 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 10, 11 and 12
+  together: coverage weak, 196 product lines run only because of the group: lib/ftpd/cmd_feat.rb:10, 11, 12, 13, 15, 22, lib/ftpd/cmd_login.rb:20, 21, 22, lib/ftpd/command_handler.rb:26 and 186 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 8.4 s baseline, 3 runs 7.8 s alone, 1 runs 2.6 s groups, 3 runs 8.3 s coverage, 8 runs 21.1 s mutation
+
+features/ftp_server/features.feature:15  TLS Enabled
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/features.feature:22  Argument given
+  line  23  not redundant  Given the test server is started
+            without it, line 24 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And the client connects
+            without it, line 25 crashes: Not started (RuntimeError)  [step breaks]
+  line  25  not redundant  When the client sends "FEAT FOO"
+            without it, line 26 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 3 runs 8.2 s alone, 4 runs 10.7 s groups
+
+features/ftp_server/features.feature:28  IPV6 Extensions
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/features.feature:34  RFC 3659 Extensions
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/file_structure.feature:10  File
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/file_structure.feature:17  Record
+  line   8  not redundant  Given the test server is started
+            without it, line 18 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  Given a successful login
+            without it, line 20 crashes: Not started (RuntimeError)  [step breaks]
+  line  19  redundant      And the server has file "ascii_unix"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  20  not redundant  When the client sets file structure "R"
+            without it, line 21 fails: expected "" to include "504 Structure not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 19
+  cost: 3 runs 10.1 s baseline, 4 runs 12.1 s alone, 11 runs 31.2 s groups, 2 runs 6.2 s coverage, 9 runs 145.5 s mutation
+
+features/ftp_server/file_structure.feature:23  Page
+  line   8  not redundant  Given the test server is started
+            without it, line 24 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  Given a successful login
+            without it, line 26 crashes: Not started (RuntimeError)  [step breaks]
+  line  25  redundant      And the server has file "ascii_unix"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  26  not redundant  When the client sets file structure "P"
+            without it, line 27 fails: expected "" to include "504 Structure not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 25
+  cost: 3 runs 15.0 s baseline, 4 runs 14.3 s alone, 11 runs 31.6 s groups, 2 runs 6.3 s coverage, 7 runs 22.7 s mutation
+
+features/ftp_server/file_structure.feature:29  Invalid
+  line   8  not redundant  Given the test server is started
+            without it, line 30 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  30  not redundant  Given a successful login
+            without it, line 32 crashes: Not started (RuntimeError)  [step breaks]
+  line  31  redundant      And the server has file "ascii_unix"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  32  not redundant  When the client sets file structure "*"
+            without it, line 33 fails: expected "" to include "504 Invalid structure code" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 31
+  cost: 3 runs 9.0 s baseline, 4 runs 11.8 s alone, 11 runs 31.0 s groups, 2 runs 6.5 s coverage, 11 runs 281.2 s mutation
+
+features/ftp_server/file_structure.feature:35  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 36 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  36  not redundant  Given a successful connection
+            without it, line 37 crashes: Not started (RuntimeError)  [step breaks]
+  line  37  not redundant  When the client sets file structure "F"
+            without it, line 38 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 13.7 s baseline, 3 runs 11.3 s alone, 4 runs 14.6 s groups
+
+features/ftp_server/file_structure.feature:40  Missing parameter
+  line   8  not redundant  Given the test server is started
+            without it, line 41 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  Given a successful login
+            without it, line 42 crashes: Not started (RuntimeError)  [step breaks]
+  line  42  not redundant  When the client sets file structure with no parameter
+            without it, line 43 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.9 s baseline, 3 runs 9.4 s alone, 4 runs 12.6 s groups
+
+features/ftp_server/get.feature:11  ASCII file with *nix line endings
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get.feature:18  ASCII file with windows line endings
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get.feature:25  Binary file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get.feature:31  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get.feature:38  File in subdirectory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get.feature:43  Non-root working directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get.feature:50  Access denied
+  line   9  not redundant  Given the test server is started
+            without it, line 51 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  51  not redundant  Given a successful login
+            without it, line 52 crashes: Not started (RuntimeError)  [step breaks]
+  line  52  not redundant  When the client gets text "forbidden"
+            without it, line 53 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.8 s baseline, 3 runs 9.1 s alone, 4 runs 11.7 s groups
+
+features/ftp_server/get.feature:55  Missing file
+  line   9  not redundant  Given the test server is started
+            without it, line 56 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  56  not redundant  Given a successful login
+            without it, line 57 crashes: Not started (RuntimeError)  [step breaks]
+  line  57  not redundant  When the client gets text "foo"
+            without it, line 58 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.8 s baseline, 3 runs 10.0 s alone, 4 runs 12.2 s groups
+
+features/ftp_server/get.feature:60  Not logged in
+  line   9  not redundant  Given the test server is started
+            without it, line 61 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  61  not redundant  Given a successful connection
+            without it, line 62 crashes: Not started (RuntimeError)  [step breaks]
+  line  62  not redundant  When the client gets text "foo"
+            without it, line 63 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.1 s baseline, 3 runs 8.5 s alone, 4 runs 10.6 s groups
+
+features/ftp_server/get.feature:65  Missing path
+  line   9  not redundant  Given the test server is started
+            without it, line 66 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  66  not redundant  Given a successful login
+            without it, line 67 crashes: Not started (RuntimeError)  [step breaks]
+  line  67  not redundant  When the client gets with no path
+            without it, line 68 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.7 s baseline, 3 runs 7.8 s alone, 4 runs 11.8 s groups
+
+features/ftp_server/get.feature:70  File system error
+  line   9  not redundant  Given the test server is started
+            without it, line 71 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  71  not redundant  Given a successful login
+            without it, line 72 crashes: Not started (RuntimeError)  [step breaks]
+  line  72  not redundant  When the client gets text "unable"
+            without it, line 73 fails: expected "" to include "550 Unable to do it" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 3 runs 9.6 s alone, 4 runs 10.4 s groups
+
+features/ftp_server/get.feature:75  Read not enabled
+  line   9  not redundant  Given the test server is started
+            without it, line 77 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  76  not redundant  Given the test server lacks read
+            without it, line 80 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  77  not redundant  And a successful login
+            without it, line 79 crashes: Not started (RuntimeError)  [step breaks]
+  line  78  redundant      And the server has file "foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  79  not redundant  When the client gets text "foo"
+            without it, line 80 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 78
+  cost: 3 runs 8.3 s baseline, 5 runs 14.3 s alone, 18 runs 54.1 s groups, 2 runs 6.6 s coverage, 11 runs 148.2 s mutation
+
+features/ftp_server/get_ipv6.feature:10  Active
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get_ipv6.feature:19  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get_ipv6.feature:28  Active, TLS
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get_ipv6.feature:38  Passive, TLS
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get_tls.feature:11  Active
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/get_tls.feature:18  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/help.feature:11  No argument
+  line   8  not redundant  Given the test server is started
+            without it, line 9 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  And a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client successfully asks for help
+            without it, line 13 crashes: undefined method 'scan' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 3 runs 7.9 s alone, 4 runs 10.1 s groups
+
+features/ftp_server/help.feature:15  Known command
+  line   8  not redundant  Given the test server is started
+            without it, line 9 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  And a successful connection
+            without it, line 16 crashes: Not started (RuntimeError)  [step breaks]
+  line  16  not redundant  When the client successfully asks for help for "NOOP"
+            without it, line 17 fails: expected nil to match /Command NOOP is recognized/ (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 3 runs 7.4 s alone, 4 runs 10.3 s groups
+
+features/ftp_server/help.feature:19  Unknown command
+  line   8  not redundant  Given the test server is started
+            without it, line 9 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  And a successful connection
+            without it, line 20 crashes: Not started (RuntimeError)  [step breaks]
+  line  20  not redundant  When the client successfully asks for help for "FOO"
+            without it, line 21 fails: expected nil to match /Command FOO is not recognized/ (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 3 runs 7.8 s alone, 4 runs 10.4 s groups
+
+features/ftp_server/implicit_tls.feature:11  Active
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/implicit_tls.feature:18  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/invertability.feature:10  Binary file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:10  Implicit
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:19  Root
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:28  Parent of root
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:37  Subdir
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:44  After CWD
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:52  Glob
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:61  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:71  -a
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list.feature:80  Missing directory
+  line   8  not redundant  Given the test server is started
+            without it, line 81 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  81  not redundant  Given a successful login
+            without it, line 82 crashes: Not started (RuntimeError)  [step breaks]
+  line  82  not redundant  When the client successfully lists the directory "missing/file"
+            without it, line 83 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 3 runs 7.4 s alone, 4 runs 9.7 s groups
+
+features/ftp_server/list.feature:85  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 86 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  86  not redundant  Given a successful connection
+            without it, line 87 crashes: Not started (RuntimeError)  [step breaks]
+  line  87  not redundant  When the client lists the directory
+            without it, line 88 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 3 runs 7.4 s alone, 4 runs 9.7 s groups
+
+features/ftp_server/list.feature:90  List not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 92 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  91  not redundant  Given the test server lacks list
+            without it, line 94 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  92  not redundant  And a successful login
+            without it, line 93 crashes: Not started (RuntimeError)  [step breaks]
+  line  93  not redundant  When the client lists the directory
+            without it, line 94 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 4 runs 9.7 s alone, 11 runs 25.3 s groups
+
+features/ftp_server/list_tls.feature:11  Active
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/list_tls.feature:21  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/logging.feature:7  Logging enabled
+  line   8  not redundant  Given the test server has logging enabled
+            without it, line 11 fails: expected: value != ""  [check fails]
+  line   9  not redundant  And the test server is started
+            without it, line 10 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  10  not redundant  And a successful login
+            without it, line 11 fails: expected: value != ""  [check fails]
+  removable together: none
+  cost: 3 runs 7.5 s baseline, 3 runs 7.0 s alone, 4 runs 9.6 s groups
+
+features/ftp_server/login_auth_level_account.feature:11  Normal connection
+  line   8  redundant      Given the test server has auth level "AUTH_ACCOUNT"
+            coverage: weak, 5 product lines run only because of it: lib/ftpd/cmd_login.rb:45, 46, 55, 56, 57
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 12 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  Given a successful login
+            without it, line 14 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: line 8
+  cost: 3 runs 8.1 s baseline, 3 runs 7.3 s alone, 4 runs 9.8 s groups, 2 runs 6.0 s coverage, 8 runs 138.6 s mutation
+
+features/ftp_server/login_auth_level_account.feature:16  Bad user
+  line   8  redundant      Given the test server has auth level "AUTH_ACCOUNT"
+            coverage: weak, 5 product lines run only because of it: lib/ftpd/cmd_login.rb:45, 46, 55, 56, 57
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 17 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  Given the client connects
+            without it, line 18 crashes: Not started (RuntimeError)  [step breaks]
+  line  18  not redundant  When the client logs in with bad user
+            without it, line 19 fails: expected "" to include "530 Login incorrect" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 10.0 s baseline, 4 runs 12.2 s alone, 11 runs 29.0 s groups, 2 runs 6.0 s coverage, 7 runs 78.8 s mutation
+
+features/ftp_server/login_auth_level_account.feature:22  Bad password
+  line   8  redundant      Given the test server has auth level "AUTH_ACCOUNT"
+            coverage: weak, 5 product lines run only because of it: lib/ftpd/cmd_login.rb:45, 46, 55, 56, 57
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 23 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  23  not redundant  Given a successful connection
+            without it, line 24 crashes: Not started (RuntimeError)  [step breaks]
+  line  24  not redundant  When the client logs in with bad password
+            without it, line 25 fails: expected "" to include "530 Login incorrect" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 9.5 s baseline, 4 runs 14.2 s alone, 11 runs 39.3 s groups, 2 runs 7.2 s coverage, 8 runs 30.6 s mutation
+
+features/ftp_server/login_auth_level_account.feature:28  Bad account
+  line   8  not redundant  Given the test server has auth level "AUTH_ACCOUNT"
+            without it, line 31 fails: expected "" to include "530 Login incorrect" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line   9  not redundant  And the test server is started
+            without it, line 29 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  29  not redundant  Given a successful connection
+            without it, line 30 crashes: Not started (RuntimeError)  [step breaks]
+  line  30  not redundant  When the client logs in with bad account
+            without it, line 31 fails: expected "" to include "530 Login incorrect" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.7 s baseline, 4 runs 15.9 s alone, 11 runs 40.8 s groups
+
+features/ftp_server/login_auth_level_account.feature:34  ACCT without parameter
+  line   8  not redundant  Given the test server has auth level "AUTH_ACCOUNT"
+            without it, line 39 fails: expected "503 Bad sequence of commands\n" to include "501 Syntax error"  [check fails]
+  line   9  not redundant  And the test server is started
+            without it, line 35 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  35  not redundant  Given a successful connection
+            without it, line 36 crashes: Not started (RuntimeError)  [step breaks]
+  line  36  not redundant  And the client sends a user
+            without it, line 39 fails: expected "503 Bad sequence of commands\n" to include "501 Syntax error"  [check fails]
+  line  37  not redundant  And the client sends a password
+            without it, line 39 fails: expected "503 Bad sequence of commands\n" to include "501 Syntax error"  [check fails]
+  line  38  not redundant  When the client sends "ACCT"
+            without it, line 39 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 6 runs 19.3 s alone, 26 runs 87.9 s groups
+
+features/ftp_server/login_auth_level_account.feature:41  PASS not followed by ACCT
+  line   8  not redundant  Given the test server has auth level "AUTH_ACCOUNT"
+            without it, line 46 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line   9  not redundant  And the test server is started
+            without it, line 42 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  42  not redundant  Given a successful connection
+            without it, line 43 crashes: Not started (RuntimeError)  [step breaks]
+  line  43  not redundant  And the client sends a user
+            without it, line 46 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  44  redundant      And the client sends a password
+            coverage: weak, 5 product lines run only because of it: lib/ftpd/cmd_login.rb:42, 43, 44, 45, 46
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  45  not redundant  When the client sends "NOOP"
+            without it, line 46 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 8 and 44
+  together: coverage weak, 5 product lines run only because of the group: lib/ftpd/cmd_login.rb:42, 43, 44, 45, 46
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 10.7 s baseline, 6 runs 22.4 s alone, 23 runs 80.7 s groups, 3 runs 11.7 s coverage, 10 runs 39.2 s mutation
+
+features/ftp_server/login_auth_level_account.feature:48  ACCT out of sequence
+  line   8  redundant      Given the test server has auth level "AUTH_ACCOUNT"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 49 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  49  not redundant  Given a successful connection
+            without it, line 50 crashes: Not started (RuntimeError)  [step breaks]
+  line  50  not redundant  When the client sends "ACCT"
+            without it, line 51 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 10.5 s baseline, 4 runs 11.9 s alone, 11 runs 34.7 s groups, 2 runs 7.1 s coverage, 6 runs 20.2 s mutation
+
+features/ftp_server/login_auth_level_password.feature:11  Normal connection
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 12 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  Given a successful login
+            without it, line 14 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: line 8
+  cost: 3 runs 10.8 s baseline, 3 runs 10.2 s alone, 4 runs 11.8 s groups, 2 runs 7.1 s coverage, 9 runs 31.5 s mutation
+
+features/ftp_server/login_auth_level_password.feature:16  Bad user
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 17 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  Given the client connects
+            without it, line 18 crashes: Not started (RuntimeError)  [step breaks]
+  line  18  not redundant  When the client logs in with bad user
+            without it, line 19 fails: expected "" to include "530 Login incorrect" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 9.8 s baseline, 4 runs 12.8 s alone, 11 runs 34.5 s groups, 2 runs 6.7 s coverage, 9 runs 32.9 s mutation
+
+features/ftp_server/login_auth_level_password.feature:22  Bad password
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 23 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  23  not redundant  Given a successful connection
+            without it, line 24 crashes: Not started (RuntimeError)  [step breaks]
+  line  24  not redundant  When the client logs in with bad password
+            without it, line 25 fails: expected "" to include "530 Login incorrect" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 10.1 s baseline, 4 runs 12.1 s alone, 11 runs 35.3 s groups, 2 runs 7.7 s coverage, 7 runs 138.5 s mutation
+
+features/ftp_server/login_auth_level_password.feature:28  Already logged in
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 29 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  29  not redundant  Given a successful login
+            without it, line 30 crashes: Not started (RuntimeError)  [step breaks]
+  line  30  not redundant  When the client logs in
+            without it, line 31 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 10.7 s baseline, 4 runs 13.8 s alone, 11 runs 43.1 s groups, 2 runs 16.5 s coverage, 8 runs 38.4 s mutation
+
+features/ftp_server/login_auth_level_password.feature:34  PASS when already logged in
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 35 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  35  not redundant  Given a successful login
+            without it, line 36 crashes: Not started (RuntimeError)  [step breaks]
+  line  36  not redundant  When the client sends a password
+            without it, line 37 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 12.7 s baseline, 4 runs 17.9 s alone, 11 runs 55.9 s groups, 2 runs 18.5 s coverage, 9 runs 42.2 s mutation
+
+features/ftp_server/login_auth_level_password.feature:39  PASS after failed login
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 40 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  40  not redundant  Given a failed login
+            without it, line 41 crashes: Not started (RuntimeError)  [step breaks]
+  line  41  not redundant  When the client sends a password
+            without it, line 42 fails: expected "530 Login incorrect\n" to include "503 Bad sequence of commands"  [check fails]
+  removable together: line 8
+  cost: 3 runs 13.7 s baseline, 4 runs 25.9 s alone, 11 runs 69.9 s groups, 2 runs 14.3 s coverage, 8 runs 31.5 s mutation
+
+features/ftp_server/login_auth_level_password.feature:44  PASS without USER
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 45 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  45  not redundant  Given a successful connection
+            without it, line 46 crashes: Not started (RuntimeError)  [step breaks]
+  line  46  not redundant  And the client sends a password
+            without it, line 47 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 15.1 s baseline, 4 runs 21.0 s alone, 11 runs 64.9 s groups, 2 runs 10.4 s coverage, 8 runs 45.9 s mutation
+
+features/ftp_server/login_auth_level_password.feature:49  PASS without parameter
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 50 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  50  not redundant  Given a successful connection
+            without it, line 51 crashes: Not started (RuntimeError)  [step breaks]
+  line  51  not redundant  And the client sends a user
+            without it, line 53 fails: expected "503 Bad sequence of commands\n" to include "501 Syntax error"  [check fails]
+  line  52  not redundant  When the client sends a password with no parameter
+            without it, line 53 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 20.4 s baseline, 5 runs 23.0 s alone, 17 runs 91.4 s groups, 2 runs 9.6 s coverage, 9 runs 40.8 s mutation
+
+features/ftp_server/login_auth_level_password.feature:55  USER not followed by PASS
+  line   8  redundant      Given the test server has auth level "AUTH_PASSWORD"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 56 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  56  not redundant  Given a successful connection
+            without it, line 57 crashes: Not started (RuntimeError)  [step breaks]
+  line  57  not redundant  And the client sends a user
+            without it, line 59 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  58  not redundant  When the client sends "NOOP"
+            without it, line 59 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 12.6 s baseline, 5 runs 18.7 s alone, 17 runs 90.3 s groups, 2 runs 13.9 s coverage, 7 runs 36.8 s mutation
+
+features/ftp_server/login_auth_level_user.feature:11  Normal connection
+  line   8  redundant      Given the test server has auth level "AUTH_USER"
+            coverage: weak, 1 product line runs only because of it: lib/ftpd/cmd_login.rb:35
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 12 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  Given a successful login
+            without it, line 14 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: line 8
+  cost: 3 runs 16.4 s baseline, 3 runs 18.7 s alone, 4 runs 28.9 s groups, 2 runs 10.4 s coverage, 7 runs 105.4 s mutation
+
+features/ftp_server/login_auth_level_user.feature:16  Bad user
+  line   8  redundant      Given the test server has auth level "AUTH_USER"
+            coverage: weak, 1 product line runs only because of it: lib/ftpd/cmd_login.rb:35
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 17 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  Given the client connects
+            without it, line 18 crashes: Not started (RuntimeError)  [step breaks]
+  line  18  not redundant  When the client logs in with bad user
+            without it, line 19 fails: expected "" to include "530 Login incorrect" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 22.6 s baseline, 4 runs 18.9 s alone, 11 runs 78.9 s groups, 2 runs 12.9 s coverage, 8 runs 106.3 s mutation
+
+features/ftp_server/login_auth_level_user.feature:22  Already logged in
+  line   8  redundant      Given the test server has auth level "AUTH_USER"
+            coverage: weak, 1 product line runs only because of it: lib/ftpd/cmd_login.rb:35
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 23 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  23  not redundant  Given a successful login
+            without it, line 24 crashes: Not started (RuntimeError)  [step breaks]
+  line  24  not redundant  When the client logs in
+            without it, line 25 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 12.8 s baseline, 4 runs 19.4 s alone, 11 runs 50.2 s groups, 2 runs 11.9 s coverage, 8 runs 205.1 s mutation
+
+features/ftp_server/login_auth_level_user.feature:28  USER without parameter
+  line   8  redundant      Given the test server has auth level "AUTH_USER"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  And the test server is started
+            without it, line 29 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  29  not redundant  Given a successful connection
+            without it, line 30 crashes: Not started (RuntimeError)  [step breaks]
+  line  30  not redundant  And the client sends a user with no parameter
+            without it, line 31 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 12.5 s baseline, 4 runs 16.2 s alone, 11 runs 45.2 s groups, 2 runs 7.8 s coverage, 7 runs 26.5 s mutation
+
+features/ftp_server/max_connections.feature:7  Total connections
+  line   8  not redundant  Given the test server has max_connections set to 2
+            without it, line 13 fails: expected "" to include "421 Too many connections" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line   9  not redundant  And the test server is started
+            without it, line 10 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  10  not redundant  And the 1st client connects
+            without it, line 13 fails: expected "" to include "421 Too many connections" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  11  not redundant  And the 2nd client connects
+            without it, line 13 fails: expected "" to include "421 Too many connections" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  12  not redundant  When the 3rd client tries to connect
+            without it, line 13 fails: expected "" to include "421 Too many connections" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.6 s baseline, 5 runs 17.9 s alone, 18 runs 60.5 s groups
+
+features/ftp_server/max_connections.feature:15  Connections per user
+  line  16  not redundant  And the test server has max_connections_per_ip set to 1
+            without it, line 21 fails: expected "" to include "421 Too many connections" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  17  not redundant  And the test server is started
+            without it, line 18 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  18  redundant      And the 1st client connects from 127.0.0.1
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  19  not redundant  And the 2nd client connects from 127.0.0.2
+            without it, line 21 fails: expected "" to include "421 Too many connections" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  20  not redundant  When the 3rd client tries to connect from 127.0.0.2
+            without it, line 21 fails: expected "" to include "421 Too many connections" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 18
+  cost: 3 runs 12.1 s baseline, 5 runs 18.2 s alone, 17 runs 63.2 s groups, 2 runs 7.6 s coverage, 9 runs 31.1 s mutation
+
+features/ftp_server/max_connections.feature:23  TLS
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/max_connections.feature:32  Connections per user, TLS
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ()
+
+features/ftp_server/mdtm.feature:10  File in current directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mdtm.feature:17  File in subdirectory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mdtm.feature:22  Non-root working directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mdtm.feature:28  Access denied
+  line   8  not redundant  Given the test server is started
+            without it, line 29 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  29  not redundant  Given a successful login
+            without it, line 30 crashes: Not started (RuntimeError)  [step breaks]
+  line  30  not redundant  When the client gets mtime of "forbidden"
+            without it, line 31 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 3 runs 10.8 s alone, 4 runs 13.1 s groups
+
+features/ftp_server/mdtm.feature:33  Missing file
+  line   8  not redundant  Given the test server is started
+            without it, line 34 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  34  not redundant  Given a successful login
+            without it, line 35 crashes: Not started (RuntimeError)  [step breaks]
+  line  35  not redundant  When the client gets mtime of "foo"
+            without it, line 36 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.2 s baseline, 3 runs 9.9 s alone, 4 runs 13.9 s groups
+
+features/ftp_server/mdtm.feature:38  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 39 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  39  not redundant  Given a successful connection
+            without it, line 40 crashes: Not started (RuntimeError)  [step breaks]
+  line  40  not redundant  When the client gets mtime of "foo"
+            without it, line 41 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.6 s baseline, 3 runs 10.4 s alone, 4 runs 13.1 s groups
+
+features/ftp_server/mdtm.feature:43  Missing path
+  line   8  not redundant  Given the test server is started
+            without it, line 44 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  44  not redundant  Given a successful login
+            without it, line 45 crashes: Not started (RuntimeError)  [step breaks]
+  line  45  not redundant  When the client gets mtime with no path
+            without it, line 46 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 3 runs 12.3 s alone, 4 runs 14.3 s groups
+
+features/ftp_server/mdtm.feature:48  List not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 50 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  49  not redundant  Given the test server lacks list
+            without it, line 53 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  50  not redundant  And a successful login
+            without it, line 52 crashes: Not started (RuntimeError)  [step breaks]
+  line  51  redundant      And the server has file "foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  52  not redundant  When the client gets mtime of "foo"
+            without it, line 53 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 51
+  cost: 3 runs 13.5 s baseline, 5 runs 26.5 s alone, 18 runs 56.9 s groups, 2 runs 9.0 s coverage, 7 runs 26.5 s mutation
+
+features/ftp_server/mkdir.feature:10  Make directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mkdir.feature:15  Directory of a directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mkdir.feature:21  After cwd
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mkdir.feature:28  XMKD
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mkdir.feature:33  Missing directory
+  line   8  not redundant  Given the test server is started
+            without it, line 34 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  34  not redundant  Given a successful login
+            without it, line 35 crashes: Not started (RuntimeError)  [step breaks]
+  line  35  not redundant  When the client makes directory "foo/bar"
+            without it, line 36 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.8 s baseline, 3 runs 12.3 s alone, 4 runs 15.7 s groups
+
+features/ftp_server/mkdir.feature:38  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 39 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  39  not redundant  Given a successful connection
+            without it, line 40 crashes: Not started (RuntimeError)  [step breaks]
+  line  40  not redundant  When the client makes directory "foo"
+            without it, line 41 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 3 runs 10.3 s alone, 4 runs 11.8 s groups
+
+features/ftp_server/mkdir.feature:43  Already exists
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mkdir.feature:49  Directory of a file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mkdir.feature:55  Mkdir not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 57 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  56  not redundant  Given the test server lacks mkdir
+            without it, line 59 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  57  not redundant  And a successful login
+            without it, line 58 crashes: Not started (RuntimeError)  [step breaks]
+  line  58  not redundant  When the client makes directory "foo"
+            without it, line 59 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 16.4 s baseline, 4 runs 16.8 s alone, 11 runs 45.9 s groups
+
+features/ftp_server/mkdir.feature:61  Missing path
+  line   8  not redundant  Given the test server is started
+            without it, line 62 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  62  not redundant  Given a successful login
+            without it, line 63 crashes: Not started (RuntimeError)  [step breaks]
+  line  63  not redundant  When the client sends "MKD"
+            without it, line 64 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 3 runs 12.2 s alone, 4 runs 16.6 s groups
+
+features/ftp_server/mkdir.feature:66  Access denied
+  line   8  not redundant  Given the test server is started
+            without it, line 67 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  67  not redundant  Given a successful login
+            without it, line 68 crashes: Not started (RuntimeError)  [step breaks]
+  line  68  not redundant  When the client makes directory "forbidden"
+            without it, line 69 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 3 runs 12.3 s alone, 4 runs 16.5 s groups
+
+features/ftp_server/mode.feature:10  Stream
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/mode.feature:17  Block
+  line   8  not redundant  Given the test server is started
+            without it, line 18 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  Given a successful login
+            without it, line 20 crashes: Not started (RuntimeError)  [step breaks]
+  line  19  redundant      And the server has file "ascii_unix"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  20  not redundant  When the client sets mode "B"
+            without it, line 21 fails: expected "" to include "504 Mode not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 19
+  cost: 3 runs 14.8 s baseline, 4 runs 18.4 s alone, 11 runs 48.3 s groups, 2 runs 9.9 s coverage, 10 runs 42.2 s mutation
+
+features/ftp_server/mode.feature:23  Compressed
+  line   8  not redundant  Given the test server is started
+            without it, line 24 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  Given a successful login
+            without it, line 26 crashes: Not started (RuntimeError)  [step breaks]
+  line  25  redundant      And the server has file "ascii_unix"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  26  not redundant  When the client sets mode "C"
+            without it, line 27 fails: expected "" to include "504 Mode not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 25
+  cost: 3 runs 12.4 s baseline, 4 runs 15.0 s alone, 11 runs 37.6 s groups, 2 runs 6.9 s coverage, 9 runs 35.2 s mutation
+
+features/ftp_server/mode.feature:29  Invalid
+  line   8  not redundant  Given the test server is started
+            without it, line 30 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  30  not redundant  Given a successful login
+            without it, line 32 crashes: Not started (RuntimeError)  [step breaks]
+  line  31  redundant      And the server has file "ascii_unix"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  32  not redundant  When the client sets mode "*"
+            without it, line 33 fails: expected "" to include "504 Invalid mode code" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 31
+  cost: 3 runs 10.8 s baseline, 4 runs 14.3 s alone, 11 runs 47.2 s groups, 2 runs 9.5 s coverage, 9 runs 52.7 s mutation
+
+features/ftp_server/mode.feature:35  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 36 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  36  not redundant  Given a successful connection
+            without it, line 37 crashes: Not started (RuntimeError)  [step breaks]
+  line  37  not redundant  When the client sets mode "S"
+            without it, line 38 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 3 runs 11.1 s alone, 4 runs 14.6 s groups
+
+features/ftp_server/mode.feature:40  Missing parameter
+  line   8  not redundant  Given the test server is started
+            without it, line 41 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  Given a successful login
+            without it, line 42 crashes: Not started (RuntimeError)  [step breaks]
+  line  42  not redundant  When the client sets mode with no parameter
+            without it, line 43 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.9 s baseline, 3 runs 11.1 s alone, 4 runs 13.8 s groups
+
+features/ftp_server/name_list.feature:10  Implicit
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/name_list.feature:19  Root
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/name_list.feature:28  Parent of root
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/name_list.feature:37  Subdir
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/name_list.feature:44  '-a'
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/name_list.feature:53  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/name_list.feature:63  Missing directory
+  line   8  not redundant  Given the test server is started
+            without it, line 64 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  64  not redundant  Given a successful login
+            without it, line 65 crashes: Not started (RuntimeError)  [step breaks]
+  line  65  not redundant  When the client successfully name-lists the directory "missing/file"
+            without it, line 66 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 3 runs 10.5 s alone, 4 runs 13.1 s groups
+
+features/ftp_server/name_list.feature:68  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 69 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  69  not redundant  Given a successful connection
+            without it, line 70 crashes: Not started (RuntimeError)  [step breaks]
+  line  70  not redundant  When the client name-lists the directory
+            without it, line 71 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.1 s baseline, 3 runs 10.1 s alone, 4 runs 12.9 s groups
+
+features/ftp_server/name_list.feature:73  List not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 75 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  74  not redundant  Given the test server lacks list
+            without it, line 77 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  75  not redundant  And a successful login
+            without it, line 76 crashes: Not started (RuntimeError)  [step breaks]
+  line  76  not redundant  When the client name-lists the directory
+            without it, line 77 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.2 s baseline, 4 runs 14.8 s alone, 11 runs 38.2 s groups
+
+features/ftp_server/name_list_tls.feature:12  Active
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/name_list_tls.feature:22  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/noop.feature:10  NOP
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.3 s baseline, 2 runs 10.4 s alone, 1 runs 5.3 s groups
+
+features/ftp_server/noop.feature:14  With a parameter
+  line   8  not redundant  Given the test server is started
+            without it, line 15 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  15  not redundant  Given a successful connection
+            without it, line 16 crashes: Not started (RuntimeError)  [step breaks]
+  line  16  not redundant  When the client does nothing with a parameter
+            without it, line 17 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 3 runs 13.5 s alone, 4 runs 17.7 s groups
+
+features/ftp_server/options.feature:11  No argument
+  line   8  not redundant  Given the test server is started
+            without it, line 9 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  And the client connects
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client sends "OPTS"
+            without it, line 13 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 16.3 s baseline, 3 runs 13.2 s alone, 4 runs 16.9 s groups
+
+features/ftp_server/options.feature:15  Unknown option command
+  line   8  not redundant  Given the test server is started
+            without it, line 9 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  And the client connects
+            without it, line 16 crashes: Not started (RuntimeError)  [step breaks]
+  line  16  not redundant  When the client sets option "ABC"
+            without it, line 17 fails: expected "" to include "501 Unsupported option" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.1 s baseline, 3 runs 10.7 s alone, 4 runs 13.5 s groups
+
+features/ftp_server/pasv.feature:7  No argument
+  line   8  not redundant  Given the test server is started
+            without it, line 9 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  Given a successful login
+            without it, line 10 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 11.1 s baseline, 2 runs 6.7 s alone, 1 runs 3.2 s groups
+
+features/ftp_server/pasv.feature:12  After "EPSV ALL"
+  line  13  not redundant  Given the test server is started
+            without it, line 14 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  14  not redundant  Given a successful login
+            without it, line 15 crashes: Not started (RuntimeError)  [step breaks]
+  line  15  not redundant  Given the client successfully sends "EPSV ALL"
+            without it, line 17 fails: expected "" to include "501 Not allowed after EPSV ALL" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  16  not redundant  When the client sends "PASV"
+            without it, line 17 fails: expected "" to include "501 Not allowed after EPSV ALL" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.6 s baseline, 4 runs 13.6 s alone, 11 runs 38.0 s groups
+
+features/ftp_server/pasv.feature:19  Not logged in
+  line  20  not redundant  Given the test server is started
+            without it, line 21 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  Given a successful connection
+            without it, line 22 crashes: Not started (RuntimeError)  [step breaks]
+  line  22  not redundant  When the client sends "EPSV"
+            without it, line 23 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.0 s baseline, 3 runs 10.0 s alone, 4 runs 12.9 s groups
+
+features/ftp_server/pasv.feature:25  Configured with NAT IP
+  line  26  not redundant  Given the test server has a NAT IP of 10.1.2.3
+            without it, line 30 fails: expected: #<Encoding:UTF-8> "10.1.2.3"  [check fails]
+  line  27  not redundant  Given the test server is started
+            without it, line 28 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  28  not redundant  And a successful login
+            without it, line 29 crashes: Not started (RuntimeError)  [step breaks]
+  line  29  not redundant  When the client successfully sends "PASV"
+            without it, line 30 crashes: undefined method 'scan' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.2 s baseline, 4 runs 13.4 s alone, 11 runs 35.6 s groups
+
+features/ftp_server/port.feature:10  Port 1024
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful login
+            without it, line 12 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.3 s baseline, 2 runs 7.2 s alone, 1 runs 3.0 s groups
+
+features/ftp_server/port.feature:14  Port 1023; low ports disallowed
+  line   8  not redundant  Given the test server is started
+            without it, line 16 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  15  redundant      Given the test server disallows low data ports
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  16  not redundant  And a successful login
+            without it, line 17 crashes: Not started (RuntimeError)  [step breaks]
+  line  17  not redundant  When the client sends "PORT 1,2,3,4,3,255"
+            without it, line 18 fails: expected "" to include "504 Command not implemented for that parameter" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 15
+  cost: 3 runs 10.3 s baseline, 4 runs 13.1 s alone, 11 runs 37.0 s groups, 2 runs 7.2 s coverage, 8 runs 140.0 s mutation
+
+features/ftp_server/port.feature:20  Port 1023; low ports allowed
+  line   8  not redundant  Given the test server is started
+            without it, line 22 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  Given the test server allows low data ports
+            without it, line 23 crashes: 504 Command not implemented for that parameter  [check crashes]
+  line  22  not redundant  And a successful login
+            without it, line 23 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 3 runs 9.6 s alone, 4 runs 13.9 s groups
+
+features/ftp_server/port.feature:25  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 26 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  26  not redundant  Given a successful connection
+            without it, line 27 crashes: Not started (RuntimeError)  [step breaks]
+  line  27  not redundant  When the client sends PORT "1,2,3,4,5,6"
+            without it, line 28 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 3 runs 10.1 s alone, 4 runs 13.2 s groups
+
+features/ftp_server/port.feature:30  Incorrect number of bytes
+  line   8  not redundant  Given the test server is started
+            without it, line 31 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  31  not redundant  Given a successful login
+            without it, line 32 crashes: Not started (RuntimeError)  [step breaks]
+  line  32  not redundant  When the client sends PORT "1,2,3,4,5"
+            without it, line 33 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.1 s baseline, 3 runs 10.1 s alone, 4 runs 14.9 s groups
+
+features/ftp_server/port.feature:35  Ill formatted byte
+  line   8  not redundant  Given the test server is started
+            without it, line 36 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  36  not redundant  Given a successful login
+            without it, line 37 crashes: Not started (RuntimeError)  [step breaks]
+  line  37  not redundant  When the client sends PORT "1,2,3,4,5,0006"
+            without it, line 38 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.0 s baseline, 3 runs 11.7 s alone, 4 runs 20.8 s groups
+
+features/ftp_server/port.feature:40  Byte out of range
+  line   8  not redundant  Given the test server is started
+            without it, line 41 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  Given a successful login
+            without it, line 42 crashes: Not started (RuntimeError)  [step breaks]
+  line  42  not redundant  When the client sends PORT "1,2,3,4,5,256"
+            without it, line 43 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 3 runs 13.3 s alone, 4 runs 15.4 s groups
+
+features/ftp_server/port.feature:45  After "EPSV ALL"
+  line   8  not redundant  Given the test server is started
+            without it, line 46 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  46  not redundant  Given a successful login
+            without it, line 47 crashes: Not started (RuntimeError)  [step breaks]
+  line  47  not redundant  Given the client successfully sends "EPSV ALL"
+            without it, line 49 fails: expected "" to include "501 Not allowed after EPSV ALL" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  48  not redundant  When the client sends "PORT 1,2,3,4,4,0"
+            without it, line 49 fails: expected "" to include "501 Not allowed after EPSV ALL" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.7 s baseline, 4 runs 15.5 s alone, 11 runs 49.4 s groups
+
+features/ftp_server/put.feature:10  ASCII file with *nix line endings
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put.feature:17  ASCII file with windows line endings
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put.feature:24  Binary file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put.feature:30  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put.feature:37  Non-root working directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put.feature:45  Access denied
+  line   8  not redundant  Given the test server is started
+            without it, line 46 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  46  not redundant  Given a successful login
+            without it, line 48 crashes: Not started (RuntimeError)  [step breaks]
+  line  47  not redundant  And the client has file "forbidden"
+            without it, line 48 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-21396-w8v91k/forbidden (Errno::ENOENT)  [step breaks]
+  line  48  not redundant  When the client puts text "forbidden"
+            without it, line 49 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 22.1 s baseline, 4 runs 17.5 s alone, 11 runs 61.9 s groups
+
+features/ftp_server/put.feature:51  Missing directory
+  line   8  not redundant  Given the test server is started
+            without it, line 52 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  52  not redundant  Given a successful login
+            without it, line 54 crashes: Not started (RuntimeError)  [step breaks]
+  line  53  not redundant  And the client has file "bar"
+            without it, line 54 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-19944-t31kin/bar (Errno::ENOENT)  [step breaks]
+  line  54  not redundant  When the client puts text "foo/bar"
+            without it, line 55 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.1 s baseline, 4 runs 15.6 s alone, 11 runs 36.1 s groups
+
+features/ftp_server/put.feature:57  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 58 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  58  not redundant  Given a successful connection
+            without it, line 60 crashes: Not started (RuntimeError)  [step breaks]
+  line  59  not redundant  And the client has file "foo"
+            without it, line 60 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-9080-3m5mkb/foo (Errno::ENOENT)  [step breaks]
+  line  60  not redundant  When the client puts text "foo"
+            without it, line 61 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.6 s baseline, 4 runs 18.4 s alone, 11 runs 43.3 s groups
+
+features/ftp_server/put.feature:63  Missing path
+  line   8  not redundant  Given the test server is started
+            without it, line 64 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  64  not redundant  Given a successful login
+            without it, line 65 crashes: Not started (RuntimeError)  [step breaks]
+  line  65  not redundant  When the client puts with no path
+            without it, line 66 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 3 runs 8.6 s alone, 4 runs 10.9 s groups
+
+features/ftp_server/put.feature:68  File system error
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put.feature:74  Write not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 76 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  75  not redundant  Given the test server lacks write
+            without it, line 79 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  76  not redundant  And a successful login
+            without it, line 78 crashes: Not started (RuntimeError)  [step breaks]
+  line  77  not redundant  And the client has file "foo"
+            without it, line 78 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-32960-y7pqsz/foo (Errno::ENOENT)  [step breaks]
+  line  78  not redundant  When the client puts text "foo"
+            without it, line 79 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.1 s baseline, 5 runs 14.5 s alone, 18 runs 53.0 s groups
+
+features/ftp_server/put_tls.feature:11  Active
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put_tls.feature:18  Passive
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put_unique.feature:10  File does not exist
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put_unique.feature:16  Suggest name
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put_unique.feature:23  Suggested name exists
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put_unique.feature:32  Non-root working directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/put_unique.feature:40  Missing directory
+  line   8  not redundant  Given the test server is started
+            without it, line 41 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  Given a successful login
+            without it, line 43 crashes: Not started (RuntimeError)  [step breaks]
+  line  42  not redundant  And the client has file "bar"
+            without it, line 43 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-31184-60qp/bar (Errno::ENOENT)  [step breaks]
+  line  43  not redundant  When the client stores unique "bar" to "foo/bar"
+            without it, line 44 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 4 runs 12.0 s alone, 11 runs 37.7 s groups
+
+features/ftp_server/put_unique.feature:46  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 47 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  47  not redundant  Given a successful connection
+            without it, line 48 crashes: Not started (RuntimeError)  [step breaks]
+  line  48  not redundant  When the client sends "STOU"
+            without it, line 49 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.1 s baseline, 3 runs 18.1 s alone, 4 runs 20.2 s groups
+
+features/ftp_server/put_unique.feature:51  Write not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 53 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  52  not redundant  Given the test server lacks write
+            without it, line 56 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  53  not redundant  And a successful login
+            without it, line 55 crashes: Not started (RuntimeError)  [step breaks]
+  line  54  not redundant  And the client has file "foo"
+            without it, line 55 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/ftpd/d20261216-25924-ylhy9n/foo (Errno::ENOENT)  [step breaks]
+  line  55  not redundant  When the client stores unique "foo"
+            without it, line 56 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 5 runs 15.2 s alone, 18 runs 67.2 s groups
+
+features/ftp_server/quit.feature:10  Logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful login
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client successfully quits
+            without it, line 13 fails: expected: falsey value  [check fails]
+  removable together: none
+  cost: 3 runs 8.6 s baseline, 3 runs 8.2 s alone, 4 runs 11.2 s groups
+
+features/ftp_server/quit.feature:15  With a parameter
+  line   8  not redundant  Given the test server is started
+            without it, line 16 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  16  not redundant  Given a successful connection
+            without it, line 17 crashes: Not started (RuntimeError)  [step breaks]
+  line  17  not redundant  When the client quits with a parameter
+            without it, line 18 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.9 s baseline, 3 runs 8.0 s alone, 4 runs 10.6 s groups
+
+features/ftp_server/quit.feature:20  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 21 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  Given a successful connection
+            without it, line 22 crashes: Not started (RuntimeError)  [step breaks]
+  line  22  not redundant  When the client quits
+            without it, line 23 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 3 runs 8.4 s alone, 4 runs 11.9 s groups
+
+features/ftp_server/reinitialize.feature:10  Unimplemented
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client sends command "REIN"
+            without it, line 13 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.2 s baseline, 3 runs 8.2 s alone, 4 runs 10.8 s groups
+
+features/ftp_server/rename.feature:10  Rename
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rename.feature:17  Move
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rename.feature:25  Non-root working directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rename.feature:33  Access denied (source)
+  line   8  not redundant  Given the test server is started
+            without it, line 34 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  34  not redundant  Given a successful login
+            without it, line 35 crashes: Not started (RuntimeError)  [step breaks]
+  line  35  not redundant  When the client renames "forbidden" to "foo"
+            without it, line 36 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.6 s baseline, 3 runs 8.8 s alone, 4 runs 10.9 s groups
+
+features/ftp_server/rename.feature:38  Access denied (destination)
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rename.feature:44  Source missing
+  line   8  not redundant  Given the test server is started
+            without it, line 45 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  45  not redundant  Given a successful login
+            without it, line 46 crashes: Not started (RuntimeError)  [step breaks]
+  line  46  not redundant  When the client renames "foo" to "bar"
+            without it, line 47 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.6 s baseline, 3 runs 10.3 s alone, 4 runs 13.4 s groups
+
+features/ftp_server/rename.feature:49  Destination exists
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rename.feature:56  Not logged in (RNFR)
+  line   8  not redundant  Given the test server is started
+            without it, line 57 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  57  not redundant  Given a successful connection
+            without it, line 58 crashes: Not started (RuntimeError)  [step breaks]
+  line  58  not redundant  When the client sends "RNFR foo"
+            without it, line 59 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 3 runs 8.4 s alone, 4 runs 12.2 s groups
+
+features/ftp_server/rename.feature:61  Not logged in (RNTO)
+  line   8  not redundant  Given the test server is started
+            without it, line 62 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  62  not redundant  Given a successful connection
+            without it, line 63 crashes: Not started (RuntimeError)  [step breaks]
+  line  63  not redundant  When the client sends "RNTO foo"
+            without it, line 66 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.1 s baseline, 3 runs 10.1 s alone, 4 runs 12.4 s groups
+
+features/ftp_server/rename.feature:68  Missing path (RNFR)
+  line   8  not redundant  Given the test server is started
+            without it, line 69 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  69  not redundant  Given a successful login
+            without it, line 70 crashes: Not started (RuntimeError)  [step breaks]
+  line  70  not redundant  When the client sends "RNFR"
+            without it, line 71 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 9.4 s alone, 4 runs 11.2 s groups
+
+features/ftp_server/rename.feature:73  Missing path (RNTO)
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rename.feature:80  Rename not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 82 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  81  not redundant  Given the test server lacks rename
+            without it, line 85 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  82  not redundant  And a successful login
+            without it, line 84 crashes: Not started (RuntimeError)  [step breaks]
+  line  83  redundant      And the server has file "foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  84  not redundant  When the client renames "foo" to "bar"
+            without it, line 85 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 83
+  cost: 3 runs 15.6 s baseline, 5 runs 25.7 s alone, 18 runs 66.7 s groups, 2 runs 8.2 s coverage, 10 runs 31.4 s mutation
+
+features/ftp_server/rename.feature:87  RNTO without RNFR
+  line   8  not redundant  Given the test server is started
+            without it, line 88 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  88  not redundant  Given a successful login
+            without it, line 89 crashes: Not started (RuntimeError)  [step breaks]
+  line  89  not redundant  When the client sends "RNTO bar"
+            without it, line 90 fails: expected "" to include "503 Bad sequence of commands" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 3 runs 7.9 s alone, 4 runs 10.7 s groups
+
+features/ftp_server/rename.feature:92  RNFR not followed by RNTO
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rmdir.feature:10  Make directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rmdir.feature:16  Directory of a directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rmdir.feature:23  After cwd
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rmdir.feature:30  XRMD
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rmdir.feature:36  Missing directory
+  line   8  not redundant  Given the test server is started
+            without it, line 37 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  37  not redundant  Given a successful login
+            without it, line 38 crashes: Not started (RuntimeError)  [step breaks]
+  line  38  not redundant  When the client removes directory "foo/bar"
+            without it, line 39 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 3 runs 8.4 s alone, 4 runs 10.5 s groups
+
+features/ftp_server/rmdir.feature:41  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 42 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  42  not redundant  Given a successful connection
+            without it, line 43 crashes: Not started (RuntimeError)  [step breaks]
+  line  43  not redundant  When the client removes directory "foo"
+            without it, line 44 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 7.7 s baseline, 3 runs 7.8 s alone, 4 runs 10.4 s groups
+
+features/ftp_server/rmdir.feature:46  Does not exist
+  line   8  not redundant  Given the test server is started
+            without it, line 47 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  47  not redundant  Given a successful login
+            without it, line 48 crashes: Not started (RuntimeError)  [step breaks]
+  line  48  not redundant  When the client removes directory "foo"
+            without it, line 49 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 3 runs 8.0 s alone, 4 runs 10.5 s groups
+
+features/ftp_server/rmdir.feature:51  Remove a file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/rmdir.feature:57  Rmdir not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 59 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  58  not redundant  Given the test server lacks rmdir
+            without it, line 61 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  59  not redundant  And a successful login
+            without it, line 60 crashes: Not started (RuntimeError)  [step breaks]
+  line  60  not redundant  When the client removes directory "foo"
+            without it, line 61 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.1 s baseline, 4 runs 11.1 s alone, 11 runs 33.7 s groups
+
+features/ftp_server/rmdir.feature:63  Missing path
+  line   8  not redundant  Given the test server is started
+            without it, line 64 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  64  not redundant  Given a successful login
+            without it, line 65 crashes: Not started (RuntimeError)  [step breaks]
+  line  65  not redundant  When the client sends "RMD"
+            without it, line 66 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.9 s baseline, 3 runs 11.6 s alone, 4 runs 12.0 s groups
+
+features/ftp_server/rmdir.feature:68  Access denied
+  line   8  not redundant  Given the test server is started
+            without it, line 69 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  69  not redundant  Given a successful login
+            without it, line 70 crashes: Not started (RuntimeError)  [step breaks]
+  line  70  not redundant  When the client removes directory "forbidden"
+            without it, line 71 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 10.9 s baseline, 3 runs 9.9 s alone, 4 runs 20.3 s groups
+
+features/ftp_server/site.feature:10  Unimplemented
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client sends command "SITE"
+            without it, line 13 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.9 s baseline, 3 runs 8.7 s alone, 4 runs 10.4 s groups
+
+features/ftp_server/size.feature:10  ASCII file with *nix line endings
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/size.feature:16  ASCII file with windows line endings
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/size.feature:22  Binary file
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/size.feature:28  File in subdirectory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/size.feature:33  Non-root working directory
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/size.feature:39  Access denied
+  line   8  not redundant  Given the test server is started
+            without it, line 40 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  40  not redundant  Given a successful login
+            without it, line 41 crashes: Not started (RuntimeError)  [step breaks]
+  line  41  not redundant  When the client gets size of text "forbidden"
+            without it, line 42 fails: expected "" to include "550 Access denied" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.7 s baseline, 3 runs 8.1 s alone, 4 runs 10.5 s groups
+
+features/ftp_server/size.feature:44  Missing file
+  line   8  not redundant  Given the test server is started
+            without it, line 45 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  45  not redundant  Given a successful login
+            without it, line 46 crashes: Not started (RuntimeError)  [step breaks]
+  line  46  not redundant  When the client gets size of text "foo"
+            without it, line 47 fails: expected "" to include "550 No such file or directory" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 3 runs 7.8 s alone, 4 runs 10.3 s groups
+
+features/ftp_server/size.feature:49  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 50 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  50  not redundant  Given a successful connection
+            without it, line 51 crashes: Not started (RuntimeError)  [step breaks]
+  line  51  not redundant  When the client gets size of text "foo"
+            without it, line 52 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.1 s baseline, 3 runs 8.7 s alone, 4 runs 12.0 s groups
+
+features/ftp_server/size.feature:54  Missing path
+  line   8  not redundant  Given the test server is started
+            without it, line 55 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  55  not redundant  Given a successful login
+            without it, line 56 crashes: Not started (RuntimeError)  [step breaks]
+  line  56  not redundant  When the client gets size with no path
+            without it, line 57 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 3 runs 7.9 s alone, 4 runs 10.4 s groups
+
+features/ftp_server/size.feature:59  File system error
+  line   8  not redundant  Given the test server is started
+            without it, line 60 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  60  not redundant  Given a successful login
+            without it, line 61 crashes: Not started (RuntimeError)  [step breaks]
+  line  61  not redundant  When the client gets size of text "unable"
+            without it, line 62 fails: expected "" to include "550 Unable to do it" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.7 s baseline, 3 runs 7.5 s alone, 4 runs 13.1 s groups
+
+features/ftp_server/size.feature:64  Read not enabled
+  line   8  not redundant  Given the test server is started
+            without it, line 66 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  65  not redundant  Given the test server lacks read
+            without it, line 69 fails: expected "550 No such file or directory\n" to include "502 Command not implemented"  [check fails]
+  line  66  not redundant  And a successful login
+            without it, line 68 crashes: Not started (RuntimeError)  [step breaks]
+  line  67  redundant      And the server has file "foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  68  not redundant  When the client gets size of text "foo"
+            without it, line 69 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 67
+  cost: 3 runs 9.7 s baseline, 5 runs 16.3 s alone, 18 runs 55.7 s groups, 2 runs 6.3 s coverage, 10 runs 143.9 s mutation
+
+features/ftp_server/status.feature:10  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client requests status
+            without it, line 13 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 3 runs 7.9 s alone, 4 runs 10.5 s groups
+
+features/ftp_server/status.feature:15  Server status
+  line   8  not redundant  Given the test server is started
+            without it, line 16 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  16  not redundant  Given a successful login
+            without it, line 17 crashes: Not started (RuntimeError)  [step breaks]
+  line  17  not redundant  When the client successfully requests status
+            without it, line 18 fails: expected nil to include "wconrad/ftpd", but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.7 s baseline, 3 runs 8.1 s alone, 4 runs 10.5 s groups
+
+features/ftp_server/structure_mount.feature:10  Unimplemented
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client sends command "SMNT"
+            without it, line 13 fails: expected "" to include "502 Command not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.2 s baseline, 3 runs 8.0 s alone, 4 runs 10.5 s groups
+
+features/ftp_server/syntax_errors.feature:10  Empty command
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client sends an empty command
+            without it, line 13 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 3 runs 7.9 s alone, 4 runs 10.4 s groups
+
+features/ftp_server/syntax_errors.feature:15  Command contains non-word characters
+  line   8  not redundant  Given the test server is started
+            without it, line 16 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  16  not redundant  Given a successful connection
+            without it, line 17 crashes: Not started (RuntimeError)  [step breaks]
+  line  17  not redundant  When the client sends a non-word command
+            without it, line 18 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.0 s baseline, 3 runs 8.5 s alone, 4 runs 10.2 s groups
+
+features/ftp_server/syst.feature:10  Success
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful connection
+            without it, line 12 crashes: Not started (RuntimeError)  [step breaks]
+  line  12  not redundant  When the client successfully queries system ID
+            without it, line 13 fails: expected: "UNIX Type: L8\n"  [check fails]
+  removable together: none
+  cost: 3 runs 7.8 s baseline, 3 runs 8.9 s alone, 4 runs 10.8 s groups
+
+features/ftp_server/syst.feature:15  With argument
+  line   8  not redundant  Given the test server is started
+            without it, line 16 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  16  not redundant  Given a successful login
+            without it, line 17 crashes: Not started (RuntimeError)  [step breaks]
+  line  17  not redundant  When the client sends "SYST 1"
+            without it, line 18 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.2 s baseline, 3 runs 8.0 s alone, 4 runs 10.3 s groups
+
+features/ftp_server/timeout.feature:7  Session idle too long
+  left out: does not pass when run alone ('failed',)
+
+features/ftp_server/timeout.feature:14  Session not idle too long
+  line  15  redundant      Given the test server has session timeout set to 0.5 seconds
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  16  not redundant  And the test server is started
+            without it, line 17 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  And a successful login
+            without it, line 19 crashes: Not started (RuntimeError)  [check crashes]
+  line  18  redundant      When the client is idle for 0 seconds
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 15 and 18
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 10.0 s baseline, 4 runs 13.0 s alone, 8 runs 29.2 s groups, 4 runs 13.8 s coverage, 15 runs 51.7 s mutation
+
+features/ftp_server/timeout.feature:21  Timeout disabled
+  line  22  redundant      Given the test server has session timeout disabled
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  23  not redundant  And the test server is started
+            without it, line 24 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And a successful login
+            without it, line 26 crashes: Not started (RuntimeError)  [check crashes]
+  line  25  redundant      When the client is idle for 0.6 seconds
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 22 and 25
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 11.9 s baseline, 4 runs 16.8 s alone, 8 runs 35.9 s groups, 4 runs 16.9 s coverage, 15 runs 100.4 s mutation
+
+features/ftp_server/type.feature:10  ASCII/default
+  line   8  not redundant  Given the test server is started
+            without it, line 11 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  Given a successful login
+            without it, line 12 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 28.4 s baseline, 2 runs 14.6 s alone, 1 runs 8.3 s groups
+
+features/ftp_server/type.feature:14  ASCII/Non-print
+  line   8  not redundant  Given the test server is started
+            without it, line 15 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  15  not redundant  Given a successful login
+            without it, line 16 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.4 s baseline, 2 runs 7.2 s alone, 1 runs 2.7 s groups
+
+features/ftp_server/type.feature:18  ASCII/Telnet
+  line   8  not redundant  Given the test server is started
+            without it, line 19 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  19  not redundant  Given a successful login
+            without it, line 20 crashes: Not started (RuntimeError)  [step breaks]
+  line  20  redundant      When the client successfully sets type "A T"
+            coverage: weak, 1 product line runs only because of it: lib/ftpd/cmd_type.rb:17
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  removable together: line 20
+  cost: 3 runs 8.8 s baseline, 3 runs 8.6 s alone, 4 runs 11.2 s groups, 2 runs 6.1 s coverage, 10 runs 151.8 s mutation
+
+features/ftp_server/type.feature:22  Type IMAGE
+  line   8  not redundant  Given the test server is started
+            without it, line 23 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  23  not redundant  Given a successful login
+            without it, line 24 crashes: Not started (RuntimeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.9 s baseline, 2 runs 6.7 s alone, 1 runs 3.4 s groups
+
+features/ftp_server/type.feature:26  Type EBCDIC
+  line   8  not redundant  Given the test server is started
+            without it, line 27 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  27  not redundant  Given a successful login
+            without it, line 28 crashes: Not started (RuntimeError)  [step breaks]
+  line  28  not redundant  When the client sets type "E"
+            without it, line 29 fails: expected "" to include "504 Type not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 9.8 s alone, 4 runs 13.5 s groups
+
+features/ftp_server/type.feature:31  Type Local
+  line   8  not redundant  Given the test server is started
+            without it, line 32 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  32  not redundant  Given a successful login
+            without it, line 33 crashes: Not started (RuntimeError)  [step breaks]
+  line  33  not redundant  When the client sets type "L 7"
+            without it, line 34 fails: expected "" to include "504 Type not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 11.5 s baseline, 3 runs 11.4 s alone, 4 runs 12.9 s groups
+
+features/ftp_server/type.feature:36  Invalid Type
+  line   8  not redundant  Given the test server is started
+            without it, line 37 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  37  not redundant  Given a successful login
+            without it, line 38 crashes: Not started (RuntimeError)  [step breaks]
+  line  38  not redundant  When the client sets type "*"
+            without it, line 39 fails: expected "" to include "504 Invalid type code" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.2 s baseline, 3 runs 9.3 s alone, 4 runs 12.0 s groups
+
+features/ftp_server/type.feature:41  Format Carriage Control
+  line   8  not redundant  Given the test server is started
+            without it, line 42 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  42  not redundant  Given a successful login
+            without it, line 43 crashes: Not started (RuntimeError)  [step breaks]
+  line  43  not redundant  When the client sets type "A C"
+            without it, line 44 fails: expected "" to include "504 Type not implemented" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 9.7 s alone, 4 runs 12.7 s groups
+
+features/ftp_server/type.feature:46  Invalid Format
+  line   8  not redundant  Given the test server is started
+            without it, line 47 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  47  not redundant  Given a successful login
+            without it, line 48 crashes: Not started (RuntimeError)  [step breaks]
+  line  48  not redundant  When the client sets type "A *"
+            without it, line 49 fails: expected "" to include "504 Invalid type code" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 8.8 s baseline, 3 runs 9.0 s alone, 4 runs 11.7 s groups
+
+features/ftp_server/type.feature:51  Not logged in
+  line   8  not redundant  Given the test server is started
+            without it, line 52 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  52  not redundant  Given a successful connection
+            without it, line 53 crashes: Not started (RuntimeError)  [step breaks]
+  line  53  not redundant  When the client sets type "S"
+            without it, line 54 fails: expected "" to include "530 Not logged in" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.1 s baseline, 3 runs 8.7 s alone, 4 runs 12.0 s groups
+
+features/ftp_server/type.feature:56  Missing parameter
+  line   8  not redundant  Given the test server is started
+            without it, line 57 crashes: undefined method 'addr' for nil (NoMethodError)  [step breaks]
+  line  57  not redundant  Given a successful login
+            without it, line 58 crashes: Not started (RuntimeError)  [step breaks]
+  line  58  not redundant  When the client sets type with no parameter
+            without it, line 59 fails: expected "" to include "501 Syntax error" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 8.7 s alone, 4 runs 11.3 s groups
+
+=== 270 scenarios, 155 analysed, 115 left out
+536 steps checked, 50 redundant alone, 486 not redundant, 53 removable together
+why the needed steps are needed: 304 step breaks, 166 check fails, 16 check crashes
+group search: 138 scenarios with the exact search (every set tried: the largest group), 17 with ddmin + pair check (more Given/When steps)
+2 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 50 redundant steps: 39 strong, 11 weak; 7 groups: 4 strong, 3 weak
+mutation: 240 mutants, 101 found by the unchanged scenario; finds lost without a redundant step: 13 of 115, without the group: 2 of 15
+
+cost: 810 runs 2717.6 s baseline, 536 runs 1776.9 s alone, 1092 runs 3705.0 s groups, 97 runs 383.6 s coverage, 356 runs 2757.6 s mutation
+total: 2891 runs of Cucumber-Ruby in 11340.7 s

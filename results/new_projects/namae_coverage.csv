@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+namae,features/lists.feature,13,step 20,strong,107,0,
+namae,features/lists.feature,13,step 21,strong,107,0,
+namae,features/lists.feature,13,group 20 21,strong,107,0,
+namae,features/lists.feature,28,step 35,strong,107,0,
+namae,features/lists.feature,58,step 59,strong,107,0,
+namae,features/lists.feature,82,step 83,strong,107,0,
+namae,features/lists.feature,99,step 101,strong,111,0,
+namae,features/lists.feature,113,step 114,weak,111,4,lib/namae/name.rb:187 lib/namae/name.rb:188 lib/namae/name.rb:189 lib/namae/name.rb:190
+namae,features/lists.feature,113,step 115,strong,111,0,
+namae,features/lists.feature,113,group 114 115,weak,111,4,lib/namae/name.rb:187 lib/namae/name.rb:188 lib/namae/name.rb:189 lib/namae/name.rb:190
+namae,features/lists.feature,153,step 154,strong,107,0,
+namae,features/lists.feature,175,step 176,strong,107,0,

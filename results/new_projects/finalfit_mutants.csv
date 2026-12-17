@@ -1,0 +1,461 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+finalfit,src/feature/AccountManagement.feature,4,src/main/java/fit/AccountManagement.java:77,no,if (fitnessGoals == null || fitnessGoals.isEmpty()) {,if (false) {,no,step 6,,no
+finalfit,src/feature/AccountManagement.feature,4,src/main/java/fit/AccountManagement.java:118,no,if (details.length < 7) {,if (false) {,no,step 6,,no
+finalfit,src/feature/AccountManagement.feature,4,src/main/java/fit/AccountManagement.java:71,no,if (username == null || username.isEmpty()) {,if (false) {,no,step 6,,no
+finalfit,src/feature/AccountManagement.feature,4,src/main/java/fit/AccountManagement.java:349,no,accounts.add(line);,;,yes,step 6,yes,no
+finalfit,src/feature/AccountManagement.feature,4,src/main/java/fit/AccountManagement.java:15,no,private static final Logger LOGGER = Logger.getLogger(AccountManagement.class.getName());,private static final Logger LOGGER = null;,no,step 6,,no
+finalfit,src/feature/AccountManagement.feature,4,src/main/java/fit/AccountManagement.java:49,no,if (validationError != null) {,if (false) {,no,step 6,,no
+finalfit,src/feature/AccountManagement.feature,10,src/main/java/fit/AccountManagement.java:15,no,private static final Logger LOGGER = Logger.getLogger(AccountManagement.class.getName());,private static final Logger LOGGER = null;,no,step 12,,no
+finalfit,src/feature/AccountManagement.feature,10,src/main/java/fit/AccountManagement.java:159,no,if (accountDetails[0].equals(username)) {,if (false) {,yes,step 12,yes,no
+finalfit,src/feature/AccountManagement.feature,10,src/main/java/fit/AccountManagement.java:345,no,List<String> accounts = new ArrayList<>();,List<String> accounts = null;,yes,step 12,yes,no
+finalfit,src/feature/AccountManagement.feature,10,src/main/java/fit/AccountManagement.java:365,no,writer.newLine();,;,no,step 12,,no
+finalfit,src/feature/AccountManagement.feature,10,src/main/java/fit/AccountManagement.java:349,no,accounts.add(line);,;,yes,step 12,yes,no
+finalfit,src/feature/AccountManagement.feature,10,src/main/java/fit/AccountManagement.java:160,no,accountDetails[6] = dietaryPreference; // Update dietary preference,;,no,step 12,,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:384,yes,"if (username.equals(""Wafaa"")) {",if (false) {,yes,step 17,no (the line does not run),yes
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:384,no,"if (username.equals(""Wafaa"")) {",if (false) {,yes,step 18,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:384,yes,"if (username.equals(""Wafaa"")) {",if (false) {,yes,group 17 18,no (the line does not run),yes
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:385,yes,"return ""Wafaa,Admin,Wafaa_admin@gmail.com,Admin@2024,None,None,None"";",;,yes,step 17,no (the line does not run),yes
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:385,no,"return ""Wafaa,Admin,Wafaa_admin@gmail.com,Admin@2024,None,None,None"";",;,yes,step 18,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:385,yes,"return ""Wafaa,Admin,Wafaa_admin@gmail.com,Admin@2024,None,None,None"";",;,yes,group 17 18,no (the line does not run),yes
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:364,no,writer.write(account);,;,no,step 17,,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:364,no,writer.write(account);,;,no,step 18,,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:364,no,writer.write(account);,;,no,group 17 18,,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:15,no,private static final Logger LOGGER = Logger.getLogger(AccountManagement.class.getName());,private static final Logger LOGGER = null;,yes,step 17,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:15,no,private static final Logger LOGGER = Logger.getLogger(AccountManagement.class.getName());,private static final Logger LOGGER = null;,yes,step 18,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:15,no,private static final Logger LOGGER = Logger.getLogger(AccountManagement.class.getName());,private static final Logger LOGGER = null;,yes,group 17 18,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:349,no,accounts.add(line);,;,yes,step 17,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:349,no,accounts.add(line);,;,yes,step 18,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:349,no,accounts.add(line);,;,yes,group 17 18,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:365,no,writer.newLine();,;,yes,step 17,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:365,no,writer.newLine();,;,yes,step 18,yes,no
+finalfit,src/feature/AccountManagement.feature,16,src/main/java/fit/AccountManagement.java:365,no,writer.newLine();,;,yes,group 17 18,yes,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:16,no,"return ""Message sent to "" + client;",return null;,no,step 5,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:16,no,"return ""Message sent to "" + client;",return null;,no,step 6,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:16,yes,"return ""Message sent to "" + client;",return null;,no,step 7,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:16,yes,"return ""Message sent to "" + client;",return null;,no,group 5 6 7,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:15,no,writer.newLine();,;,no,step 5,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:15,no,writer.newLine();,;,no,step 6,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:15,yes,writer.newLine();,;,no,step 7,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:15,yes,writer.newLine();,;,no,group 5 6 7,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:14,no,"writer.write(""Client:"" + client + "",Message:From "" + instructor + "": "" + message);",;,no,step 5,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:14,no,"writer.write(""Client:"" + client + "",Message:From "" + instructor + "": "" + message);",;,no,step 6,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:14,yes,"writer.write(""Client:"" + client + "",Message:From "" + instructor + "": "" + message);",;,no,step 7,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:14,yes,"writer.write(""Client:"" + client + "",Message:From "" + instructor + "": "" + message);",;,no,group 5 6 7,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:28,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,yes,step 5,yes,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:28,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,yes,step 6,yes,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:28,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,yes,step 7,yes,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:28,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,yes,group 5 6 7,yes,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 5,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 6,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 7,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,group 5 6 7,,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 5,yes,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 6,yes,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 7,yes,no
+finalfit,src/feature/clientInteraction.feature,4,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,group 5 6 7,yes,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:29,no,"messages.add(line.split("",Message:"")[1]);",;,no,step 11,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:29,no,"messages.add(line.split("",Message:"")[1]);",;,no,step 12,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:29,no,"messages.add(line.split("",Message:"")[1]);",;,no,group 11 12,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 11,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 12,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,no,group 11 12,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:24,no,List<String> messages = new ArrayList<>();,List<String> messages = null;,yes,step 11,yes,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:24,no,List<String> messages = new ArrayList<>();,List<String> messages = null;,yes,step 12,yes,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:24,no,List<String> messages = new ArrayList<>();,List<String> messages = null;,yes,group 11 12,yes,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:28,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,no,step 11,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:28,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,no,step 12,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:28,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,no,group 11 12,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:35,no,return messages;,return null;,yes,step 11,yes,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:35,no,return messages;,return null;,yes,step 12,yes,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:35,no,return messages;,return null;,yes,group 11 12,yes,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 11,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 12,,no
+finalfit,src/feature/clientInteraction.feature,10,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,group 11 12,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:43,no,"return ""Feedback sent to "" + client;",return null;,no,step 17,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:43,no,"return ""Feedback sent to "" + client;",return null;,no,step 18,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:43,yes,"return ""Feedback sent to "" + client;",return null;,no,step 19,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:43,yes,"return ""Feedback sent to "" + client;",return null;,no,group 17 18 19,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:41,no,"writer.write(""Client:"" + client + "",Feedback:"" + feedback);",;,no,step 17,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:41,no,"writer.write(""Client:"" + client + "",Feedback:"" + feedback);",;,no,step 18,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:41,yes,"writer.write(""Client:"" + client + "",Feedback:"" + feedback);",;,no,step 19,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:41,yes,"writer.write(""Client:"" + client + "",Feedback:"" + feedback);",;,no,group 17 18 19,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:42,no,writer.newLine();,;,no,step 17,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:42,no,writer.newLine();,;,no,step 18,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:42,yes,writer.newLine();,;,no,step 19,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:42,yes,writer.newLine();,;,no,group 17 18 19,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:54,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,yes,step 17,yes,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:54,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,yes,step 18,yes,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:54,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,yes,step 19,yes,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:54,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,yes,group 17 18 19,yes,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:55,no,"return line.split("",Feedback:"")[1];",;,yes,step 17,yes,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:55,no,"return line.split("",Feedback:"")[1];",;,yes,step 18,yes,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:55,no,"return line.split("",Feedback:"")[1];",;,yes,step 19,yes,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:55,no,"return line.split("",Feedback:"")[1];",;,yes,group 17 18 19,yes,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 17,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 18,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 19,,no
+finalfit,src/feature/clientInteraction.feature,16,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,group 17 18 19,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 23,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 24,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,group 23 24,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:69,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 23,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:69,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 24,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:69,no,while ((line = reader.readLine()) != null) {,if (false) {,no,group 23 24,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:70,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,no,step 23,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:70,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,no,step 24,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:70,no,"if (line.startsWith(""Client:"" + client)) {",if (false) {,no,group 23 24,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:71,no,"return line.split("",Progress:"")[1];",;,no,step 23,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:71,no,"return line.split("",Progress:"")[1];",;,no,step 24,,no
+finalfit,src/feature/clientInteraction.feature,22,src/main/java/fit/ClientInteraction.java:71,no,"return line.split("",Progress:"")[1];",;,no,group 23 24,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:14,no,"writer.write(""Client:"" + client + "",Message:From "" + instructor + "": "" + message);",;,no,step 29,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:14,no,"writer.write(""Client:"" + client + "",Message:From "" + instructor + "": "" + message);",;,no,step 30,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:14,yes,"writer.write(""Client:"" + client + "",Message:From "" + instructor + "": "" + message);",;,no,step 31,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:14,yes,"writer.write(""Client:"" + client + "",Message:From "" + instructor + "": "" + message);",;,no,group 29 30 31,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:15,no,writer.newLine();,;,no,step 29,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:15,no,writer.newLine();,;,no,step 30,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:15,yes,writer.newLine();,;,no,step 31,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:15,yes,writer.newLine();,;,no,group 29 30 31,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:16,no,"return ""Message sent to "" + client;",return null;,no,step 29,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:16,no,"return ""Message sent to "" + client;",return null;,no,step 30,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:16,yes,"return ""Message sent to "" + client;",return null;,no,step 31,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:16,yes,"return ""Message sent to "" + client;",return null;,no,group 29 30 31,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 29,yes,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 30,yes,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 31,yes,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:27,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,group 29 30 31,yes,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 29,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 30,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,step 31,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:9,no,private static final Logger LOGGER = Logger.getLogger(ClientInteraction.class.getName());,private static final Logger LOGGER = null;,no,group 29 30 31,,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:35,no,return messages;,return null;,yes,step 29,yes,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:35,no,return messages;,return null;,yes,step 30,yes,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:35,no,return messages;,return null;,yes,step 31,yes,no
+finalfit,src/feature/clientInteraction.feature,28,src/main/java/fit/ClientInteraction.java:35,no,return messages;,return null;,yes,group 29 30 31,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:18,no,List<String> existingNotifications = new ArrayList<>();,List<String> existingNotifications = null;,yes,step 5,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:18,yes,List<String> existingNotifications = new ArrayList<>();,List<String> existingNotifications = null;,yes,step 6,no (the line does not run),yes
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:18,yes,List<String> existingNotifications = new ArrayList<>();,List<String> existingNotifications = null;,yes,group 5 6,no (the line does not run),yes
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:22,no,existingNotifications.add(line.trim());,;,no,step 5,,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:22,yes,existingNotifications.add(line.trim());,;,no,step 6,,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:22,yes,existingNotifications.add(line.trim());,;,no,group 5 6,,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:26,no,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,step 5,,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:26,yes,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,step 6,,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:26,yes,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,group 5 6,,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:46,no,"String message = line.split("",Message:"")[1].trim();",String message = null;,yes,step 5,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:46,no,"String message = line.split("",Message:"")[1].trim();",String message = null;,yes,step 6,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:46,no,"String message = line.split("",Message:"")[1].trim();",String message = null;,yes,group 5 6,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,step 5,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,step 6,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,group 5 6,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,step 5,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,step 6,yes,no
+finalfit,src/feature/Notifications.feature,4,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,group 5 6,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:28,no,"return ""Notification already exists."";",;,no,step 10,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:28,yes,"return ""Notification already exists."";",;,no,step 11,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:28,yes,"return ""Notification already exists."";",;,no,group 10 11,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:26,no,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,step 10,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:26,yes,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,step 11,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:26,yes,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,group 10 11,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:22,no,existingNotifications.add(line.trim());,;,no,step 10,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:22,yes,existingNotifications.add(line.trim());,;,no,step 11,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:22,yes,existingNotifications.add(line.trim());,;,no,group 10 11,,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:46,no,"String message = line.split("",Message:"")[1].trim();",String message = null;,yes,step 10,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:46,no,"String message = line.split("",Message:"")[1].trim();",String message = null;,yes,step 11,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:46,no,"String message = line.split("",Message:"")[1].trim();",String message = null;,yes,group 10 11,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,step 10,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,step 11,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,group 10 11,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,step 10,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,step 11,yes,no
+finalfit,src/feature/Notifications.feature,9,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,group 10 11,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:27,no,if (existingNotifications.contains(notification)) {,if (false) {,no,step 15,,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:27,yes,if (existingNotifications.contains(notification)) {,if (false) {,no,step 16,,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:27,yes,if (existingNotifications.contains(notification)) {,if (false) {,no,group 15 16,,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:22,no,existingNotifications.add(line.trim());,;,no,step 15,,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:22,yes,existingNotifications.add(line.trim());,;,no,step 16,,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:22,yes,existingNotifications.add(line.trim());,;,no,group 15 16,,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:18,no,List<String> existingNotifications = new ArrayList<>();,List<String> existingNotifications = null;,yes,step 15,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:18,yes,List<String> existingNotifications = new ArrayList<>();,List<String> existingNotifications = null;,yes,step 16,no (the line does not run),yes
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:18,yes,List<String> existingNotifications = new ArrayList<>();,List<String> existingNotifications = null;,yes,group 15 16,no (the line does not run),yes
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:41,no,Set<String> notifications = new LinkedHashSet<>();,Set<String> notifications = null;,yes,step 15,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:41,no,Set<String> notifications = new LinkedHashSet<>();,Set<String> notifications = null;,yes,step 16,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:41,no,Set<String> notifications = new LinkedHashSet<>();,Set<String> notifications = null;,yes,group 15 16,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,step 15,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,step 16,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:47,no,notifications.add(message); // استخدام Set لإزالة التكرار,;,yes,group 15 16,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,step 15,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,step 16,yes,no
+finalfit,src/feature/Notifications.feature,14,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,group 15 16,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:22,no,existingNotifications.add(line.trim());,;,no,step 20,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:22,yes,existingNotifications.add(line.trim());,;,no,step 21,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:22,yes,existingNotifications.add(line.trim());,;,no,group 20 21,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:26,no,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,step 20,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:26,yes,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,step 21,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:26,yes,"String notification = ""Recipient:"" + recipient + "",Message:"" + message.trim();",String notification = null;,no,group 20 21,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:28,no,"return ""Notification already exists."";",;,no,step 20,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:28,yes,"return ""Notification already exists."";",;,no,step 21,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:28,yes,"return ""Notification already exists."";",;,no,group 20 21,,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:11,no,"static String notificationsFile = ""src/main/resources/notifications.txt"";",static String notificationsFile;,yes,step 20,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:11,no,"static String notificationsFile = ""src/main/resources/notifications.txt"";",static String notificationsFile;,yes,step 21,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:11,no,"static String notificationsFile = ""src/main/resources/notifications.txt"";",static String notificationsFile;,yes,group 20 21,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:44,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 20,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:44,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,step 21,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:44,no,while ((line = reader.readLine()) != null) {,if (false) {,yes,group 20 21,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,step 20,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,step 21,yes,no
+finalfit,src/feature/Notifications.feature,19,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,group 20 21,yes,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:27,no,if (existingNotifications.contains(notification)) {,if (false) {,no,step 25,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:27,yes,if (existingNotifications.contains(notification)) {,if (false) {,no,step 26,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:27,yes,if (existingNotifications.contains(notification)) {,if (false) {,no,group 25 26,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:21,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 25,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:21,yes,while ((line = reader.readLine()) != null) {,if (false) {,no,step 26,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:21,yes,while ((line = reader.readLine()) != null) {,if (false) {,no,group 25 26,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:28,no,"return ""Notification already exists."";",;,no,step 25,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:28,yes,"return ""Notification already exists."";",;,no,step 26,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:28,yes,"return ""Notification already exists."";",;,no,group 25 26,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,step 25,yes,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,step 26,yes,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:53,no,return new ArrayList<>(notifications); // تحويل Set إلى List,return null;,yes,group 25 26,yes,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:8,no,private static final Logger LOGGER = Logger.getLogger(NotificationsAndUpdates.class.getName());,private static final Logger LOGGER = null;,no,step 25,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:8,no,private static final Logger LOGGER = Logger.getLogger(NotificationsAndUpdates.class.getName());,private static final Logger LOGGER = null;,no,step 26,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:8,no,private static final Logger LOGGER = Logger.getLogger(NotificationsAndUpdates.class.getName());,private static final Logger LOGGER = null;,no,group 25 26,,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,step 25,yes,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,step 26,yes,no
+finalfit,src/feature/Notifications.feature,24,src/main/java/fit/NotificationsAndUpdates.java:45,no,"if (line.startsWith(""Recipient:"" + recipient)) {",if (false) {,yes,group 25 26,yes,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:17,no,"writer.write(title + "","" + duration + "","" + goals + "","" + price);",;,no,step 5,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:17,no,"writer.write(title + "","" + duration + "","" + goals + "","" + price);",;,no,step 6,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:17,no,"writer.write(title + "","" + duration + "","" + goals + "","" + price);",;,no,step 7,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:17,no,"writer.write(title + "","" + duration + "","" + goals + "","" + price);",;,no,step 8,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:17,no,"writer.write(title + "","" + duration + "","" + goals + "","" + price);",;,no,step 9,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:17,no,"writer.write(title + "","" + duration + "","" + goals + "","" + price);",;,no,step 10,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:17,no,"writer.write(title + "","" + duration + "","" + goals + "","" + price);",;,no,group 5 6 7 8 9 10,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:18,no,writer.newLine();,;,no,step 5,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:18,no,writer.newLine();,;,no,step 6,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:18,no,writer.newLine();,;,no,step 7,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:18,no,writer.newLine();,;,no,step 8,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:18,no,writer.newLine();,;,no,step 9,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:18,no,writer.newLine();,;,no,step 10,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:18,no,writer.newLine();,;,no,group 5 6 7 8 9 10,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:13,no,if (title == null || title.isEmpty()) {,if (false) {,no,step 5,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:13,no,if (title == null || title.isEmpty()) {,if (false) {,no,step 6,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:13,no,if (title == null || title.isEmpty()) {,if (false) {,no,step 7,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:13,no,if (title == null || title.isEmpty()) {,if (false) {,no,step 8,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:13,no,if (title == null || title.isEmpty()) {,if (false) {,no,step 9,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:13,no,if (title == null || title.isEmpty()) {,if (false) {,no,step 10,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:13,no,if (title == null || title.isEmpty()) {,if (false) {,no,group 5 6 7 8 9 10,,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:19,no,"return ""Program created successfully"";",return null;,yes,step 5,yes,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:19,no,"return ""Program created successfully"";",return null;,yes,step 6,yes,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:19,no,"return ""Program created successfully"";",return null;,yes,step 7,yes,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:19,no,"return ""Program created successfully"";",return null;,yes,step 8,yes,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:19,no,"return ""Program created successfully"";",return null;,yes,step 9,yes,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:19,no,"return ""Program created successfully"";",return null;,yes,step 10,yes,no
+finalfit,src/feature/ProgramManagement.feature,4,src/main/java/fit/ProgramManagement.java:19,no,"return ""Program created successfully"";",return null;,yes,group 5 6 7 8 9 10,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:46,no,if (!found) {,if (false) {,no,step 15,,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:46,no,if (!found) {,if (false) {,no,step 16,,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:46,no,if (!found) {,if (false) {,no,step 17,,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:46,no,if (!found) {,if (false) {,no,step 18,,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:46,no,if (!found) {,if (false) {,no,step 19,,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:46,no,if (!found) {,if (false) {,no,step 20,,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:46,no,if (!found) {,if (false) {,no,group 15 16 17 19 20,,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:27,no,File file = new File(PROGRAMS_FILE);,File file = null;,yes,step 15,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:27,no,File file = new File(PROGRAMS_FILE);,File file = null;,yes,step 16,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:27,no,File file = new File(PROGRAMS_FILE);,File file = null;,yes,step 17,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:27,no,File file = new File(PROGRAMS_FILE);,File file = null;,yes,step 18,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:27,no,File file = new File(PROGRAMS_FILE);,File file = null;,yes,step 19,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:27,no,File file = new File(PROGRAMS_FILE);,File file = null;,yes,step 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:27,no,File file = new File(PROGRAMS_FILE);,File file = null;,yes,group 15 16 17 19 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:52,no,writer.write(program);,;,yes,step 15,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:52,no,writer.write(program);,;,yes,step 16,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:52,no,writer.write(program);,;,yes,step 17,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:52,no,writer.write(program);,;,yes,step 18,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:52,no,writer.write(program);,;,yes,step 19,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:52,no,writer.write(program);,;,yes,step 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:52,no,writer.write(program);,;,yes,group 15 16 17 19 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:55,no,"return ""Program updated successfully"";",return null;,yes,step 15,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:55,no,"return ""Program updated successfully"";",return null;,yes,step 16,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:55,no,"return ""Program updated successfully"";",return null;,yes,step 17,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:55,no,"return ""Program updated successfully"";",return null;,yes,step 18,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:55,no,"return ""Program updated successfully"";",return null;,yes,step 19,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:55,no,"return ""Program updated successfully"";",return null;,yes,step 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:55,no,"return ""Program updated successfully"";",return null;,yes,group 15 16 17 19 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:28,no,List<String> updatedPrograms = new ArrayList<>();,List<String> updatedPrograms = null;,yes,step 15,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:28,no,List<String> updatedPrograms = new ArrayList<>();,List<String> updatedPrograms = null;,yes,step 16,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:28,no,List<String> updatedPrograms = new ArrayList<>();,List<String> updatedPrograms = null;,yes,step 17,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:28,no,List<String> updatedPrograms = new ArrayList<>();,List<String> updatedPrograms = null;,yes,step 18,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:28,no,List<String> updatedPrograms = new ArrayList<>();,List<String> updatedPrograms = null;,yes,step 19,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:28,no,List<String> updatedPrograms = new ArrayList<>();,List<String> updatedPrograms = null;,yes,step 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:28,no,List<String> updatedPrograms = new ArrayList<>();,List<String> updatedPrograms = null;,yes,group 15 16 17 19 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:36,no,found = true;,;,yes,step 15,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:36,no,found = true;,;,yes,step 16,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:36,no,found = true;,;,yes,step 17,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:36,no,found = true;,;,yes,step 18,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:36,no,found = true;,;,yes,step 19,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:36,no,found = true;,;,yes,step 20,yes,no
+finalfit,src/feature/ProgramManagement.feature,14,src/main/java/fit/ProgramManagement.java:36,no,found = true;,;,yes,group 15 16 17 19 20,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:37,no,workRole = parts[4];,;,no,step 4,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:37,no,workRole = parts[4];,;,no,step 6,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:37,no,workRole = parts[4];,;,no,group 4 6,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,step 4,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,step 6,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,group 4 6,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:31,no,if (parts.length >= 4 && parts[0].equals(userName)) {,if (false) {,yes,step 4,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:31,no,if (parts.length >= 4 && parts[0].equals(userName)) {,if (false) {,yes,step 6,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:31,no,if (parts.length >= 4 && parts[0].equals(userName)) {,if (false) {,yes,group 4 6,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,step 4,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,step 6,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,group 4 6,,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:33,no,if (parts[3].equals(pass)) {,if (false) {,yes,step 4,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:33,no,if (parts[3].equals(pass)) {,if (false) {,yes,step 6,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:33,no,if (parts[3].equals(pass)) {,if (false) {,yes,group 4 6,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:35,no,setCheckValid(1);,;,yes,step 4,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:35,no,setCheckValid(1);,;,yes,step 6,yes,no
+finalfit,src/feature/sign.feature,3,src/main/java/fit/SiginSource.java:35,no,setCheckValid(1);,;,yes,group 4 6,yes,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:30,no,"String[] parts = line.split("","");",String[] parts = null;,yes,step 11,yes,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:30,yes,"String[] parts = line.split("","");",String[] parts = null;,yes,step 12,no (the line does not run),yes
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:30,no,"String[] parts = line.split("","");",String[] parts = null;,yes,step 13,yes,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:30,yes,"String[] parts = line.split("","");",String[] parts = null;,yes,group 11 12 13,no (the line does not run),yes
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:37,no,workRole = parts[4];,;,no,step 11,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:37,yes,workRole = parts[4];,;,no,step 12,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:37,no,workRole = parts[4];,;,no,step 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:37,yes,workRole = parts[4];,;,no,group 11 12 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:31,no,if (parts.length >= 4 && parts[0].equals(userName)) {,if (false) {,no,step 11,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:31,yes,if (parts.length >= 4 && parts[0].equals(userName)) {,if (false) {,no,step 12,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:31,no,if (parts.length >= 4 && parts[0].equals(userName)) {,if (false) {,no,step 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:31,yes,if (parts.length >= 4 && parts[0].equals(userName)) {,if (false) {,no,group 11 12 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:11,no,private boolean found = false;,private boolean found;,no,step 11,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:11,no,private boolean found = false;,private boolean found;,no,step 12,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:11,no,private boolean found = false;,private boolean found;,no,step 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:11,no,private boolean found = false;,private boolean found;,no,group 11 12 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,step 11,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,step 12,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,step 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,group 11 12 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,step 11,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,step 12,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,step 13,,no
+finalfit,src/feature/sign.feature,10,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,group 11 12 13,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:11,no,private boolean found = false;,private boolean found;,no,step 17,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:11,no,private boolean found = false;,private boolean found;,no,step 18,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:11,no,private boolean found = false;,private boolean found;,no,step 19,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:11,no,private boolean found = false;,private boolean found;,no,group 17 18 19,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,step 17,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,step 18,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,step 19,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:12,no,private boolean passFound = false;,private boolean passFound;,no,group 17 18 19,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,step 17,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,step 18,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,step 19,,no
+finalfit,src/feature/sign.feature,16,src/main/java/fit/SiginSource.java:14,no,private int checkValid = 0;,private int checkValid;,no,group 17 18 19,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,yes,step 15,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,yes,step 18,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,yes,step 19,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,yes,step 20,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,yes,group 15 18 19 20,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 15,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 18,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 19,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 20,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,group 15 18 19 20,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:48,no,"return username.matches(""[A-Za-z0-9]{1,15}"");",return false;,yes,step 15,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:48,no,"return username.matches(""[A-Za-z0-9]{1,15}"");",return false;,yes,step 18,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:48,no,"return username.matches(""[A-Za-z0-9]{1,15}"");",return false;,yes,step 19,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:48,no,"return username.matches(""[A-Za-z0-9]{1,15}"");",return false;,yes,step 20,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:48,no,"return username.matches(""[A-Za-z0-9]{1,15}"");",return false;,yes,group 15 18 19 20,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:23,no,"return ""Email must end with @gmail.com"";",;,yes,step 15,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:23,no,"return ""Email must end with @gmail.com"";",;,yes,step 18,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:23,no,"return ""Email must end with @gmail.com"";",;,yes,step 19,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:23,no,"return ""Email must end with @gmail.com"";",;,yes,step 20,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:23,no,"return ""Email must end with @gmail.com"";",;,yes,group 15 18 19 20,yes,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,step 15,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,step 18,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,step 19,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,step 20,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,group 15 18 19 20,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:52,no,"return email.endsWith(""@gmail.com"") && email.length() > 10;",return false;,no,step 15,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:52,no,"return email.endsWith(""@gmail.com"") && email.length() > 10;",return false;,no,step 18,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:52,no,"return email.endsWith(""@gmail.com"") && email.length() > 10;",return false;,no,step 19,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:52,no,"return email.endsWith(""@gmail.com"") && email.length() > 10;",return false;,no,step 20,,no
+finalfit,src/feature/Signup.feature,14,src/main/java/fit/SignupSource.java:52,no,"return email.endsWith(""@gmail.com"") && email.length() > 10;",return false;,no,group 15 18 19 20,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:25,no,if (isEmailUsed(email)) {,if (false) {,no,step 25,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:25,no,if (isEmailUsed(email)) {,if (false) {,no,step 28,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:25,no,if (isEmailUsed(email)) {,if (false) {,no,step 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:25,no,if (isEmailUsed(email)) {,if (false) {,no,group 25 28 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:56,no,return password.length() >= 6 && password.chars().anyMatch(Character::isLetter);,return false;,no,step 25,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:56,no,return password.length() >= 6 && password.chars().anyMatch(Character::isLetter);,return false;,no,step 28,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:56,no,return password.length() >= 6 && password.chars().anyMatch(Character::isLetter);,return false;,no,step 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:56,no,return password.length() >= 6 && password.chars().anyMatch(Character::isLetter);,return false;,no,group 25 28 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 25,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 28,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,group 25 28 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,step 25,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,step 28,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,step 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,group 25 28 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:67,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 25,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:67,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 28,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:67,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:67,no,while ((line = reader.readLine()) != null) {,if (false) {,no,group 25 28 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:69,no,if (details.length > 2 && details[2].trim().equalsIgnoreCase(email.trim())) {,if (false) {,no,step 25,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:69,no,if (details.length > 2 && details[2].trim().equalsIgnoreCase(email.trim())) {,if (false) {,no,step 28,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:69,no,if (details.length > 2 && details[2].trim().equalsIgnoreCase(email.trim())) {,if (false) {,no,step 30,,no
+finalfit,src/feature/Signup.feature,24,src/main/java/fit/SignupSource.java:69,no,if (details.length > 2 && details[2].trim().equalsIgnoreCase(email.trim())) {,if (false) {,no,group 25 28 30,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 35,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 38,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,step 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:15,no,private final List<User> users = new ArrayList<>();,private final List<User> users = null;,no,group 35 38 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:67,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 35,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:67,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 38,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:67,no,while ((line = reader.readLine()) != null) {,if (false) {,no,step 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:67,no,while ((line = reader.readLine()) != null) {,if (false) {,no,group 35 38 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:76,no,return false;  // البريد الإلكتروني غير موجود,return false;,no,step 35,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:76,no,return false;  // البريد الإلكتروني غير موجود,return false;,no,step 38,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:76,no,return false;  // البريد الإلكتروني غير موجود,return false;,no,step 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:76,no,return false;  // البريد الإلكتروني غير موجود,return false;,no,group 35 38 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:68,no,"String[] details = line.split("","");",String[] details = null;,yes,step 35,yes,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:68,no,"String[] details = line.split("","");",String[] details = null;,yes,step 38,yes,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:68,no,"String[] details = line.split("","");",String[] details = null;,yes,step 40,yes,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:68,no,"String[] details = line.split("","");",String[] details = null;,yes,group 35 38 40,yes,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,no,step 35,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,no,step 38,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,no,step 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:22,no,if (!validateEmail(email)) {,if (false) {,no,group 35 38 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:69,no,if (details.length > 2 && details[2].trim().equalsIgnoreCase(email.trim())) {,if (false) {,no,step 35,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:69,no,if (details.length > 2 && details[2].trim().equalsIgnoreCase(email.trim())) {,if (false) {,no,step 38,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:69,no,if (details.length > 2 && details[2].trim().equalsIgnoreCase(email.trim())) {,if (false) {,no,step 40,,no
+finalfit,src/feature/Signup.feature,34,src/main/java/fit/SignupSource.java:69,no,if (details.length > 2 && details[2].trim().equalsIgnoreCase(email.trim())) {,if (false) {,no,group 35 38 40,,no
+finalfit,src/feature/Signup.feature,44,src/main/java/fit/SignupSource.java:52,no,"return email.endsWith(""@gmail.com"") && email.length() > 10;",return false;,yes,step 45,yes,no
+finalfit,src/feature/Signup.feature,44,src/main/java/fit/SignupSource.java:16,no,private static final Logger LOGGER = Logger.getLogger(SignupSource.class.getName());,private static final Logger LOGGER = null;,no,step 45,,no
+finalfit,src/feature/Signup.feature,44,src/main/java/fit/SignupSource.java:68,no,"String[] details = line.split("","");",String[] details = null;,yes,step 45,yes,no
+finalfit,src/feature/Signup.feature,44,src/main/java/fit/SignupSource.java:48,no,"return username.matches(""[A-Za-z0-9]{1,15}"");",return false;,yes,step 45,yes,no
+finalfit,src/feature/Signup.feature,44,src/main/java/fit/SignupSource.java:34,no,if (!validateRole(role)) {,if (false) {,yes,step 45,yes,no
+finalfit,src/feature/Signup.feature,44,src/main/java/fit/SignupSource.java:28,no,if (!validatePassword(password)) {,if (false) {,yes,step 45,yes,no
+finalfit,src/feature/SubscriptionManagement.feature,6,src/main/java/fit/UserManagementSource.java:75,yes,this.username = username;,;,no,step 7,,no
+finalfit,src/feature/SubscriptionManagement.feature,6,src/main/java/fit/UserManagementSource.java:19,yes,"User newUser = new User(username, city, email.toLowerCase(), password, role);",User newUser = null;,no,step 7,,no
+finalfit,src/feature/SubscriptionManagement.feature,6,src/main/java/fit/UserManagementSource.java:79,yes,this.role = role;,;,no,step 7,,no
+finalfit,src/feature/SubscriptionManagement.feature,6,src/main/java/fit/SubscriptionManagementSource.java:55,no,return true;,return false;,yes,step 7,yes,no
+finalfit,src/feature/SubscriptionManagement.feature,6,src/main/java/fit/SubscriptionManagementSource.java:27,no,if (user.length >= 5) {,if (false) {,no,step 7,,no
+finalfit,src/feature/SubscriptionManagement.feature,6,src/main/java/fit/SubscriptionManagementSource.java:118,no,writer.newLine();,;,no,step 7,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:77,yes,this.email = email;,;,no,step 12,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:77,no,this.email = email;,;,no,step 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:77,yes,this.email = email;,;,no,group 12 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:20,yes,"users.put(email.toLowerCase(), newUser);",;,no,step 12,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:20,no,"users.put(email.toLowerCase(), newUser);",;,no,step 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:20,yes,"users.put(email.toLowerCase(), newUser);",;,no,group 12 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:75,yes,this.username = username;,;,no,step 12,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:75,no,this.username = username;,;,no,step 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/UserManagementSource.java:75,yes,this.username = username;,;,no,group 12 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:118,no,writer.newLine();,;,no,step 12,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:118,no,writer.newLine();,;,no,step 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:118,no,writer.newLine();,;,no,group 12 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:27,no,if (user.length >= 5) {,if (false) {,no,step 12,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:27,no,if (user.length >= 5) {,if (false) {,no,step 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:27,no,if (user.length >= 5) {,if (false) {,no,group 12 14,,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:52,no,"plans.add(new SubscriptionPlan(name, price));",;,yes,step 12,yes,no
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:52,no,"plans.add(new SubscriptionPlan(name, price));",;,yes,step 14,no,yes
+finalfit,src/feature/SubscriptionManagement.feature,11,src/main/java/fit/SubscriptionManagementSource.java:52,no,"plans.add(new SubscriptionPlan(name, price));",;,yes,group 12 14,no,yes
+finalfit,src/feature/SubscriptionManagement.feature,17,src/main/java/fit/UserManagementSource.java:75,yes,this.username = username;,;,no,step 18,,no
+finalfit,src/feature/SubscriptionManagement.feature,17,src/main/java/fit/UserManagementSource.java:21,yes,"return USER_LABEL + username + "" added successfully."";",return null;,no,step 18,,no
+finalfit,src/feature/SubscriptionManagement.feature,17,src/main/java/fit/UserManagementSource.java:16,yes,if (users.containsKey(email.toLowerCase())) {,if (false) {,no,step 18,,no
+finalfit,src/feature/SubscriptionManagement.feature,17,src/main/java/fit/SubscriptionManagementSource.java:10,no,private List<SubscriptionPlan> plans = new ArrayList<>();,private List<SubscriptionPlan> plans;,no,step 18,,no
+finalfit,src/feature/SubscriptionManagement.feature,17,src/main/java/fit/SubscriptionManagementSource.java:27,no,if (user.length >= 5) {,if (false) {,yes,step 18,yes,no
+finalfit,src/feature/SubscriptionManagement.feature,17,src/main/java/fit/SubscriptionManagementSource.java:17,no,loadUsers();,;,no,step 18,,no

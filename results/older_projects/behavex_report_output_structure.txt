@@ -1,0 +1,26 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/report_output_structure.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/report_output_structure.feature:7  All report files are generated after a mixed-status test run
+  line   8  not redundant  When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 9.8 s baseline, 1 runs 1.3 s alone, 0 runs 0.0 s groups
+
+tests/features/report_output_structure.feature:13  All report files are generated after a passing-only test run
+  line  14  not redundant  When I run the behavex command targeting the "background_features/background_tests.feature" feature
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.6 s baseline, 1 runs 1.4 s alone, 0 runs 0.0 s groups
+
+=== 2 scenarios, 2 analysed, 0 left out
+2 steps checked, 0 redundant alone, 2 not redundant, 0 removable together
+why the needed steps are needed: 2 check crashes
+group search: 2 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 6 runs 18.4 s baseline, 2 runs 2.7 s alone, 0 runs 0.0 s groups
+total: 8 runs of Behave in 21.0 s

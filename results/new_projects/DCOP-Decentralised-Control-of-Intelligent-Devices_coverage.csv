@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/c1_constraint.feature,8,step 10,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/c2_constraint.feature,8,step 10,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/c3_constraint.feature,8,step 10,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/c4_constraint.feature,8,step 10,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/c5_constraint.feature,3,step 4,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/c5_constraint.feature,3,step 5,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/event_management.feature,4,step 5,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/event_management.feature,10,step 11,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/join.feature,3,step 5,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/join.feature,13,step 15,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/mqtt.feature,18,step 20,not measurable,0,0,
+DCOP-Decentralised-Control-of-Intelligent-Devices,app/features/priority.feature,8,step 10,not measurable,0,0,

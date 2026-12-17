@@ -1,0 +1,34 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/output_folder.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/output_folder.feature:3  BehaveX refuses an output folder that holds the project or its features, "<output_folder>"
+  line   4  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   5  not redundant  When I run the behavex command in a new project with the output folder "<output_folder>"
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 4
+  cost: 3 runs 9.6 s baseline, 2 runs 4.4 s alone, 1 runs 1.3 s groups, 2 runs 11.4 s coverage, 7 runs 18.9 s mutation
+
+tests/features/output_folder.feature:15  BehaveX accepts a dedicated output folder inside the project
+  line  16  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  17  not redundant  When I run the behavex command in a new project with the output folder "reports"
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 16
+  cost: 3 runs 9.0 s baseline, 2 runs 3.9 s alone, 1 runs 1.3 s groups, 2 runs 11.1 s coverage, 8 runs 17.7 s mutation
+
+=== 2 scenarios, 2 analysed, 0 left out
+4 steps checked, 2 redundant alone, 2 not redundant, 2 removable together
+why the needed steps are needed: 2 check crashes
+group search: 2 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 2 redundant steps: 2 strong; 0 groups: -
+mutation: 12 mutants, 3 found by the unchanged scenario; finds lost without a redundant step: 0 of 3, without the group: 0 of 0
+
+cost: 6 runs 18.7 s baseline, 4 runs 8.3 s alone, 2 runs 2.6 s groups, 4 runs 22.6 s coverage, 15 runs 36.6 s mutation
+total: 31 runs of Behave in 88.8 s

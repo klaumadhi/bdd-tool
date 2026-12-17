@@ -1,0 +1,338 @@
+Project:   C:\gh\jvm\02160_roborally
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/featureFiles
+Maven compiled the copy once in 31.6 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/featureFiles/Initialization.feature:4  Player inputs a name
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed')
+
+src/test/resources/featureFiles/Initialization.feature:16  Player can create a room
+  line  17  redundant      Given a player opened the application
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  18  not redundant  When the player creates a room with number 142
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "model.game.Room.getRoomNumber()" because "this.room" is null  [check crashes]
+  removable together: line 17
+  cost: 3 runs 20.5 s baseline, 2 runs 12.7 s alone, 1 runs 5.5 s groups, 2 runs 18.0 s coverage, 6 runs 46.2 s mutation
+
+src/test/resources/featureFiles/Initialization.feature:21  Player chooses a robot character
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed')
+
+src/test/resources/featureFiles/Initialization.feature:34  As a player I want to create a room
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+src/test/resources/featureFiles/Initialization.feature:45  As a player I want to join a room
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+src/test/resources/featureFiles/Initialization.feature:56  As a room owner, I should generate initial positions for each participant's robot and put them to server.
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/featureFiles/Initialization.feature:66  As a participant of a room, I should know the initial position of my robot from server.
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/featureFiles/Initialization.feature:78  As a player I want to exit a room
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/featureFiles/Initialization.feature:89  Default room status
+  left out: does not pass when run alone ('failed', 'failed')
+
+src/test/resources/featureFiles/Initialization.feature:98  Room status can be updated
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+src/test/resources/featureFiles/Interaction.feature:4  A player draws cards
+  line   5  not redundant  Given a player had "<num_of_cards_in_prog_deck>" cards in his programming deck
+            without it, line 7 fails: java.lang.AssertionError: expected:<1> but was:<23>  [check fails]
+  line   6  not redundant  When the player draws nine cards from his programming deck
+            without it, line 7 fails: java.lang.AssertionError: expected:<23> but was:<32>  [check fails]
+  removable together: none
+  cost: 3 runs 20.4 s baseline, 2 runs 13.0 s alone, 1 runs 5.8 s groups
+
+src/test/resources/featureFiles/Interaction.feature:17  An player place programming cards in each of registers
+  line  18  not redundant  Given a player had nine cards in his hands
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "java.util.ArrayList.get(int)" because "this.namesOfCardsInRegisters" is null  [step breaks]
+  line  19  not redundant  And the player has finished "<num_of_finished_registers>" registers.
+            without it, line 21 crashes: java.lang.NullPointerException: Cannot invoke "java.util.ArrayList.size()" because "namesOfRemainingCards" is null  [check crashes]
+  line  20  redundant      When the time runs out but the player did not finish programming but only "<num_of_finished_registers>" registers
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: line 20
+  cost: 3 runs 21.8 s baseline, 3 runs 25.2 s alone, 4 runs 40.4 s groups, 2 runs 21.2 s coverage, 9 runs 91.4 s mutation
+
+src/test/resources/featureFiles/Interaction.feature:30  As game driver I want to see if two players are the same
+  line  31  not redundant  Given a player with name "<player_name_1>"
+            without it, line 34 fails: java.lang.AssertionError: expected:<true> but was:<false>  [check fails]
+  line  32  not redundant  And another player with name "<player_name_2>"
+            without it, line 34 crashes: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because "p.name" is null  [check crashes]
+  line  33  redundant      When i check if the two players are the same
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 33
+  cost: 3 runs 21.4 s baseline, 3 runs 23.8 s alone, 4 runs 28.3 s groups, 2 runs 19.1 s coverage, 8 runs 66.8 s mutation
+
+src/test/resources/featureFiles/Interaction.feature:40  As a game driver I want to get the user using the client app
+  line  41  not redundant  Given a player with name "<player_name>"
+            without it, line 42 crashes: java.lang.NullPointerException: Cannot invoke "java.util.ArrayList.iterator()" because "this.participants" is null  [step breaks]
+  line  42  redundant      When i get the user using the client app
+            coverage: weak, 3 product lines run only because of it: src/main/java/model/Game.java:57, 58, 59
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 42
+  cost: 3 runs 23.1 s baseline, 2 runs 15.2 s alone, 1 runs 6.9 s groups, 2 runs 20.4 s coverage, 6 runs 79.8 s mutation
+
+src/test/resources/featureFiles/MapElement.feature:4  The antenna determines the priority
+  line   5  not redundant  Given an antenna and three robots "<robot-name1>", "<robot-name2>" and "<robot-name3>" chosen by "<player1>", "<player2>" and "<player3>" respectively
+            without it, line 6 crashes: java.lang.NullPointerException: Cannot invoke "model.game.Player.getRobot()" because "this.p1" is null  [step breaks]
+  line   6  not redundant  When robotI, robotII and robotIII are placed in ("<row1>","<col1>"), ("<row2>","<col2>"),("<row3>","<col3>") respectively
+            without it, line 7 crashes: org.junit.ComparisonFailure: expected:<[Raul]> but was:<[Durdija]>  [check crashes]
+  removable together: none
+  cost: 3 runs 24.3 s baseline, 2 runs 15.8 s alone, 1 runs 7.0 s groups
+
+src/test/resources/featureFiles/MapElement.feature:14  A robot gets an initial position
+  line  15  not redundant  Given a player chose a robot "<robot_name>"
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setPosition(int, int)" because "this.robot" is null  [step breaks]
+  line  16  redundant      When the robot gets an initial position randomly
+            coverage: weak, 2 product lines run only because of it: src/main/java/model/game/board/map/element/Robot.java:43, 44
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 16
+  cost: 3 runs 28.7 s baseline, 2 runs 18.1 s alone, 1 runs 8.8 s groups, 2 runs 22.7 s coverage, 8 runs 105.2 s mutation
+
+src/test/resources/featureFiles/MapElement.feature:26  As a robot, I want to change my direction according to the input angle value
+  line  27  not redundant  Given a robot was facing "<previous_orientation>"
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.getOrientation()" because "robot" is null  [step breaks]
+  line  28  not redundant  When perform the programming card "<programming_card>" on the robot
+            without it, line 29 fails: java.lang.AssertionError: expected:<W> but was:<N>  [check fails]
+  removable together: none
+  cost: 3 runs 44.7 s baseline, 2 runs 30.2 s alone, 1 runs 13.1 s groups
+
+src/test/resources/featureFiles/MapElement.feature:45  As a robot I want to get 1 life when i execute power up card
+  line  46  not redundant  Given a robot "<robot_name>"
+            without it, line 47 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setLives(int)" because "this.robot" is null  [step breaks]
+  line  47  not redundant  And robot has "<life_before>" lives
+            without it, line 49 fails: java.lang.AssertionError: expected:<4> but was:<5>  [check fails]
+  line  48  not redundant  When robot execute power up card
+            without it, line 49 fails: java.lang.AssertionError: expected:<4> but was:<3>  [check fails]
+  removable together: none
+  cost: 3 runs 26.7 s baseline, 3 runs 24.3 s alone, 4 runs 33.8 s groups
+
+src/test/resources/featureFiles/MapElement.feature:56  A robot moves according to the programming card
+  line  57  not redundant  Given there is a game with map "<map_name>"
+            without it, line 58 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line  58  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 59 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line  59  not redundant  And robot has "<orientation>" orientation
+            without it, line 62 fails: java.lang.AssertionError: expected:<row:0,col:1> but was:<row:1,col:2>  [check fails]
+  line  60  not redundant  And a card with movement "<movement>"
+            without it, line 61 crashes: java.lang.NullPointerException: Cannot invoke "model.game.card.Card.actsOn(model.game.board.map.element.Robot)" because "this.card" is null  [step breaks]
+  line  61  not redundant  When the card is played
+            without it, line 62 fails: java.lang.AssertionError: expected:<row:0,col:1> but was:<row:1,col:1>  [check fails]
+  removable together: none
+  cost: 3 runs 28.0 s baseline, 5 runs 39.3 s alone, 18 runs 172.5 s groups
+
+src/test/resources/featureFiles/MapElement.feature:72  Damage affects robot lives
+  line  73  not redundant  Given a robot "<robot_name>"
+            without it, line 74 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setLives(int)" because "this.robot" is null  [step breaks]
+  line  74  not redundant  And robot has "<lives>" lives
+            without it, line 76 fails: java.lang.AssertionError: expected:<1> but was:<3>  [check fails]
+  line  75  not redundant  When the robot lives are reduced "<damage_lives>" points of damage by the game
+            without it, line 76 fails: java.lang.AssertionError: expected:<1> but was:<3>  [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 3 runs 23.2 s alone, 4 runs 29.1 s groups
+
+src/test/resources/featureFiles/MapElement.feature:84  The game status is checked every time a checkpoint token is taken by a player on map
+  line  85  not redundant  Given "<playerA>" and "<playerB>" are in a game with the map "<mapName>"
+            without it, line 86 crashes: java.lang.NullPointerException: Cannot invoke "java.util.ArrayList.iterator()" because the return value of "model.game.board.map.GameMap.getCheckPoint  [step breaks]
+  line  86  not redundant  And playerA's robot has taken checkpoint tokens from all previous checkpoints numerically except <point_number>
+            without it, line 87 fails: java.lang.AssertionError  [step breaks]
+  line  87  not redundant  When playerA's turn ends and his robot stops on the checkpoint <point_number>
+            without it, line 88 fails: java.lang.AssertionError: expected:<2> but was:<1>  [check fails]
+  removable together: none
+  cost: 3 runs 22.6 s baseline, 3 runs 19.7 s alone, 4 runs 32.1 s groups
+
+src/test/resources/featureFiles/MapElement.feature:99  Robot lands on a static gear
+  line 100  not redundant  Given there is a game with map "<map_name>"
+            without it, line 101 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 101  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 102 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 102  not redundant  And robot has "<orientation>" orientation
+            without it, line 105 fails: java.lang.AssertionError: expected:<2> but was:<4>  [check fails]
+  line 103  not redundant  And robot has "<lives>" lives
+            without it, line 105 fails: java.lang.AssertionError: expected:<2> but was:<3>  [check fails]
+  line 104  not redundant  When robot lands on an oil stain
+            without it, line 105 fails: java.lang.AssertionError: expected:<3> but was:<5>  [check fails]
+  removable together: none
+  cost: 3 runs 27.5 s baseline, 5 runs 43.2 s alone, 18 runs 158.4 s groups
+
+src/test/resources/featureFiles/MapElement.feature:113  Robot lands on a rotating gear
+  line 114  not redundant  Given there is a game with map "<map_name>"
+            without it, line 115 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 115  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 116 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 116  not redundant  And robot has "<orientation>" orientation
+            without it, line 117 fails: java.lang.AssertionError  [step breaks]
+  line 117  redundant      When robot lands on a rotating gear with direction "<direction>"
+            coverage: weak, 44 product lines run only because of it: src/main/java/content/OrientationEnum.java:13, 17, 19, 23, src/main/java/model/Game.java:169, 170, 173, 174, src/main/java/model/game/board/map/Position.java:20, 21 and 34 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 116 and 117
+  together: coverage weak, 44 product lines run only because of the group: src/main/java/content/OrientationEnum.java:13, 17, 19, 23, src/main/java/model/Game.java:169, 170, 173, 174, src/main/java/model/game/board/map/Position.java:20, 21 and 34 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 26.3 s baseline, 4 runs 37.0 s alone, 11 runs 97.3 s groups, 3 runs 37.5 s coverage, 8 runs 108.3 s mutation
+
+src/test/resources/featureFiles/MapElement.feature:126  Robot lands on a pit
+  line 127  not redundant  Given there is a game with map "<map_name>"
+            without it, line 128 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 128  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 129 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 129  not redundant  And robot has "<orientation>" orientation
+            without it, line 131 fails: java.lang.AssertionError  [check fails]
+  line 130  not redundant  When robot lands on a pit
+            without it, line 131 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 24.9 s baseline, 4 runs 31.0 s alone, 11 runs 94.4 s groups
+
+src/test/resources/featureFiles/MapElement.feature:139  Robot lands on a laser tile
+  line 140  not redundant  Given there is a game with map "<map_name>"
+            without it, line 141 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 141  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 142 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 142  not redundant  And robot has "<orientation>" orientation
+            without it, line 145 fails: java.lang.AssertionError: expected:<1> but was:<2>  [check fails]
+  line 143  not redundant  And robot has "<lives>" lives
+            without it, line 145 fails: java.lang.AssertionError: expected:<1> but was:<4>  [check fails]
+  line 144  not redundant  When robot lands on a laser tile
+            without it, line 145 fails: java.lang.AssertionError: expected:<1> but was:<2>  [check fails]
+  removable together: none
+  cost: 3 runs 26.5 s baseline, 5 runs 47.7 s alone, 18 runs 147.9 s groups
+
+src/test/resources/featureFiles/MapElement.feature:153  Robot lands on a conveyor belt
+  line 154  not redundant  Given there is a game with map "<map_name>"
+            without it, line 155 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 155  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 156 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 156  not redundant  And robot has "<orientation>" orientation
+            without it, line 158 fails: java.lang.AssertionError  [check fails]
+  line 157  not redundant  When robot lands on a conveyor belt and move forward <steps> steps
+            without it, line 158 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 4 runs 42.9 s alone, 11 runs 92.7 s groups
+
+src/test/resources/featureFiles/MapElement.feature:167  Robots cannot go through a wall when wall is at next position
+  line 168  not redundant  Given there is a game with map "<map_name>"
+            without it, line 169 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 169  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 170 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 170  not redundant  And robot has "<orientation>" orientation
+            without it, line 172 fails: java.lang.AssertionError: expected:<row:1,col:2> but was:<row:1,col:1>  [check fails]
+  line 171  redundant      When robot tries to move forward and there is a wall
+            coverage: weak, 32 product lines run only because of it: src/main/java/content/OrientationEnum.java:17, 19, 21, 23, 25, 31, 35, src/main/java/model/game/board/map/element/Robot.java:47, 51, src/main/java/model/game/board/map/element/Wall.java:45 and 22 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 170 and 171
+  together: coverage weak, 32 product lines run only because of the group: src/main/java/content/OrientationEnum.java:17, 19, 21, 23, 25, 31, 35, src/main/java/model/game/board/map/element/Robot.java:47, 51, src/main/java/model/game/board/map/element/Wall.java:45 and 22 more
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 27.3 s baseline, 4 runs 38.5 s alone, 11 runs 100.6 s groups, 3 runs 35.7 s coverage, 10 runs 127.4 s mutation
+
+src/test/resources/featureFiles/MapElement.feature:179  Robots cannot go through a wall when wall is at current position
+  line 180  not redundant  Given there is a game with map "<map_name>"
+            without it, line 181 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 181  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 182 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 182  not redundant  And robot has "<orientation>" orientation
+            without it, line 184 fails: java.lang.AssertionError: expected:<row:2,col:2> but was:<row:2,col:1>  [check fails]
+  line 183  redundant      When robot tries to move forward and there is a wall
+            coverage: weak, 19 product lines run only because of it: src/main/java/model/game/board/map/element/Robot.java:47, 51, src/main/java/model/game/board/map/element/Wall.java:45, src/main/java/model/game/card/CardMove1.java:11, 12, 15, 16, 17, src/main/java/model/game/card/behaviour/Movement.java:15, 17 and 9 more
+            mutants: without it the scenario misses 2 of the 5 it finds (6 made)
+  removable together: lines 182 and 183
+  together: coverage weak, 19 product lines run only because of the group: src/main/java/model/game/board/map/element/Robot.java:47, 51, src/main/java/model/game/board/map/element/Wall.java:45, src/main/java/model/game/card/CardMove1.java:11, 12, 15, 16, 17, src/main/java/model/game/card/behaviour/Movement.java:15, 17 and 9 more
+  together: mutants: without the group the scenario misses 2 of the 5 it finds
+  cost: 3 runs 22.2 s baseline, 4 runs 29.2 s alone, 11 runs 91.6 s groups, 3 runs 37.1 s coverage, 12 runs 116.2 s mutation
+
+src/test/resources/featureFiles/MapElement.feature:192  Robots cannot go back through a wall
+  line 193  not redundant  Given there is a game with map "<map_name>"
+            without it, line 194 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 194  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 195 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 195  not redundant  And robot has "<orientation>" orientation
+            without it, line 197 fails: java.lang.AssertionError: expected:<row:4,col:5> but was:<row:4,col:6>  [check fails]
+  line 196  redundant      When robot tries to move backward and there is a wall
+            coverage: weak, 37 product lines run only because of it: src/main/java/content/OrientationEnum.java:17, 19, 21, 23, 25, 31, 35, 39, src/main/java/model/game/board/map/element/Robot.java:47, 51 and 27 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 195 and 196
+  together: coverage weak, 37 product lines run only because of the group: src/main/java/content/OrientationEnum.java:17, 19, 21, 23, 25, 31, 35, 39, src/main/java/model/game/board/map/element/Robot.java:47, 51 and 27 more
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 19.6 s baseline, 4 runs 28.0 s alone, 11 runs 78.0 s groups, 3 runs 30.4 s coverage, 10 runs 98.8 s mutation
+
+src/test/resources/featureFiles/MapElement.feature:204  Robots cannot go over the board
+  line 205  not redundant  Given there is a game with map "<map_name>"
+            without it, line 206 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 206  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 207 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 207  redundant      And robot has "<orientation>" orientation
+            coverage: weak, 6 product lines run only because of it: src/main/java/model/game/card/behaviour/Movement.java:17, 18, 20, 21, 26, 27
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 208  redundant      When robot tries to move forward and there is void
+            coverage: weak, 35 product lines run only because of it: src/main/java/model/game/board/map/GameMap.java:76, 77, src/main/java/model/game/board/map/element/Robot.java:47, 51, 100, 101, 105, 106, 107, 113 and 25 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  removable together: lines 207 and 208
+  together: coverage weak, 35 product lines run only because of the group: src/main/java/model/game/board/map/GameMap.java:76, 77, src/main/java/model/game/board/map/element/Robot.java:47, 51, 100, 101, 105, 106, 107, 113 and 25 more
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 30.1 s baseline, 4 runs 38.1 s alone, 11 runs 99.8 s groups, 4 runs 48.3 s coverage, 12 runs 160.6 s mutation
+
+src/test/resources/featureFiles/MapElement.feature:218  Robot gets 1 live when it lands on a charger tile
+  line 219  not redundant  Given there is a game with map "<map_name>"
+            without it, line 220 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 220  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 221 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 221  not redundant  And robot has "<orientation>" orientation
+            without it, line 224 fails: java.lang.AssertionError: expected:<4> but was:<3>  [check fails]
+  line 222  not redundant  And robot has "<lives>" lives
+            without it, line 224 fails: java.lang.AssertionError: expected:<3> but was:<5>  [check fails]
+  line 223  not redundant  When robot lands on a charger tile
+            without it, line 224 fails: java.lang.AssertionError: expected:<3> but was:<2>  [check fails]
+  removable together: none
+  cost: 3 runs 26.2 s baseline, 5 runs 36.1 s alone, 18 runs 141.9 s groups
+
+src/test/resources/featureFiles/MapElement.feature:232  Robot pushes another robot
+  line 233  not redundant  Given there is a game with map "<map_name>"
+            without it, line 234 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 234  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 235 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 235  redundant      And robot has "<orientation>" orientation
+            coverage: weak, 6 product lines run only because of it: src/main/java/content/OrientationEnum.java:21, 25, src/main/java/model/game/card/behaviour/Movement.java:17, 18, 26, 27
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line 236  not redundant  When there is a robot in the position first robot moves on
+            without it, line 237 fails: java.lang.AssertionError: expected:<row:4,col:0> but was:<null>  [check fails]
+  removable together: line 235
+  cost: 3 runs 25.5 s baseline, 4 runs 36.1 s alone, 11 runs 95.1 s groups, 2 runs 27.8 s coverage, 6 runs 79.2 s mutation
+
+src/test/resources/featureFiles/MapElement.feature:246  Robot pushes another robot when move back is executed
+  line 247  not redundant  Given there is a game with map "<map_name>"
+            without it, line 248 crashes: java.lang.NullPointerException: Cannot load from object array because "this.content" is null  [step breaks]
+  line 248  not redundant  And a robot "<robot_name>" with position "<row>" "<col>"
+            without it, line 249 crashes: java.lang.NullPointerException: Cannot invoke "model.game.board.map.element.Robot.setOrientation(content.OrientationEnum)" because "this.robot" is nul  [step breaks]
+  line 249  not redundant  And robot has "<orientation>" orientation
+            without it, line 251 fails: java.lang.AssertionError: expected:<row:2,col:7> but was:<row:4,col:-1>  [check fails]
+  line 250  not redundant  When first robot moves back and there is a robot in the position
+            without it, line 251 fails: java.lang.AssertionError: expected:<row:4,col:0> but was:<null>  [check fails]
+  removable together: none
+  cost: 3 runs 26.1 s baseline, 4 runs 30.4 s alone, 11 runs 100.7 s groups
+
+src/test/resources/featureFiles/MapElement.feature:261  Robot shoots a laser at another robot
+  line 262  not redundant  Given there is a game with map "<map_name>"
+            without it, line 264 crashes: java.lang.NullPointerException: Cannot load from object array because "mapContent" is null  [step breaks]
+  line 263  not redundant  And a robot1 "<robot_name>" with position <row> <col> and orientation "<orientation>" and robot2 "<robot_name2>" with position <row2> <col2> orientation "<orientation2>" and robot3 "<robot_name3>" with position <row3> <col3> orientation "<orientation3>"
+            without it, line 264 crashes: java.lang.NullPointerException: Cannot invoke "java.util.ArrayList.iterator()" because the return value of "model.Game.getParticipants()" is null  [step breaks]
+  line 264  not redundant  When shooting phase starts
+            without it, line 265 fails: java.lang.AssertionError: expected:<4> but was:<5>  [check fails]
+  removable together: none
+  cost: 3 runs 22.8 s baseline, 3 runs 24.5 s alone, 4 runs 34.0 s groups
+
+=== 34 scenarios, 25 analysed, 9 left out
+86 steps checked, 12 redundant alone, 74 not redundant, 16 removable together
+why the needed steps are needed: 39 step breaks, 31 check fails, 4 check crashes
+group search: 21 scenarios with the exact search (every set tried: the largest group), 4 with ddmin + pair check (more Given/When steps)
+coverage: 12 redundant steps: 3 strong, 9 weak; 5 groups: 5 weak
+mutation: 66 mutants, 28 found by the unchanged scenario; finds lost without a redundant step: 12 of 32, without the group: 8 of 17
+
+cost: 102 runs 866.8 s baseline, 86 runs 723.2 s alone, 201 runs 1715.8 s groups, 28 runs 318.3 s coverage, 95 runs 1079.8 s mutation
+total: 512 runs of Cucumber-JVM in 4703.8 s

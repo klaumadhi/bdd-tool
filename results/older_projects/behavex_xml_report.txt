@@ -1,0 +1,62 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/xml_report.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/xml_report.feature:7  JUnit XML report files are generated
+  line   8  not redundant  When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 10.3 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+tests/features/xml_report.feature:11  Scenarios appear with correct status in the JUnit XML report
+  line  12  not redundant  When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 19.4 s baseline, 1 runs 1.3 s alone, 0 runs 0.0 s groups
+
+tests/features/xml_report.feature:20  Failed scenarios include a failure element with error message content
+  line  21  not redundant  When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 9.7 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+tests/features/xml_report.feature:24  Scenario Outline instances appear as individual entries in the JUnit XML report
+  line  25  not redundant  When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 1 runs 1.3 s alone, 0 runs 0.0 s groups
+
+tests/features/xml_report.feature:29  JSON report scenario count matches the total number of executed scenarios
+  line  30  not redundant  When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 10.2 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+tests/features/xml_report.feature:33  HTML and JUnit XML reports contain the same total number of scenarios
+  line  34  not redundant  When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature
+            without it, line 35 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 10.5 s baseline, 1 runs 1.4 s alone, 0 runs 0.0 s groups
+
+tests/features/xml_report.feature:37  JUnit XML report stays well-formed when report text contains the CDATA terminator
+  line  38  not redundant  When I run the behavex command targeting the "xml_report_features/cdata_terminator_tests.feature" feature with "<processes>" parallel processes
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 18.6 s baseline, 1 runs 1.3 s alone, 0 runs 0.0 s groups
+
+tests/features/xml_report.feature:47  Features sharing a file name in different folders keep their own JUnit XML report in parallel
+  line  48  not redundant  When I run the behavex command targeting the "xml_report_features/same_file_name" feature with "3" parallel processes
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 21.1 s baseline, 1 runs 2.1 s alone, 0 runs 0.0 s groups
+
+=== 8 scenarios, 8 analysed, 0 left out
+8 steps checked, 0 redundant alone, 8 not redundant, 0 removable together
+why the needed steps are needed: 8 check crashes
+group search: 8 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 24 runs 108.3 s baseline, 8 runs 10.9 s alone, 0 runs 0.0 s groups
+total: 32 runs of Behave in 119.2 s

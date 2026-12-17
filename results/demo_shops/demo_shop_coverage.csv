@@ -1,0 +1,37 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+demo_shop,features/cache.feature,3,step 4,weak,27,1,shop/page_cache.py:6
+demo_shop,features/cache.feature,3,step 5,weak,27,1,shop/page_cache.py:10
+demo_shop,features/cache.feature,3,group 4 5,weak,27,2,shop/page_cache.py:6 shop/page_cache.py:10
+demo_shop,features/cart.feature,3,step 5,weak,34,1,shop/accounts.py:3
+demo_shop,features/coupon_codes.feature,3,step 8,weak,45,4,shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9
+demo_shop,features/coupons.feature,8,step 5,weak,45,4,shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9
+demo_shop,features/coupons.feature,8,step 11,strong,45,0,
+demo_shop,features/coupons.feature,8,group 5 11,weak,45,4,shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9
+demo_shop,features/coupons.feature,16,step 5,weak,38,4,shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9
+demo_shop,features/coupons.feature,16,step 6,weak,38,1,shop/accounts.py:3
+demo_shop,features/coupons.feature,16,group 5 6,weak,38,5,shop/accounts.py:3 shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9
+demo_shop,features/coupons.feature,20,step 5,weak,45,4,shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9
+demo_shop,features/coupons.feature,20,step 22,strong,45,0,
+demo_shop,features/coupons.feature,20,step 23,strong,45,0,
+demo_shop,features/coupons.feature,20,group 5 22,weak,45,4,shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9
+demo_shop,features/delivery.feature,8,step 6,weak,35,1,shop/accounts.py:6
+demo_shop,features/delivery.feature,8,step 9,strong,35,0,
+demo_shop,features/delivery.feature,8,group 5 6 9,weak,35,2,shop/accounts.py:3 shop/accounts.py:6
+demo_shop,features/delivery.feature,16,step 17,weak,37,2,shop/accounts.py:9 shop/accounts.py:11
+demo_shop,features/delivery.feature,16,step 19,strong,37,0,
+demo_shop,features/delivery.feature,16,group 5 6 17 19,weak,37,4,shop/accounts.py:3 shop/accounts.py:6 shop/accounts.py:9 shop/accounts.py:11
+demo_shop,features/delivery.feature,23,step 6,weak,36,1,shop/accounts.py:6
+demo_shop,features/delivery.feature,23,group 5 6 26 27,weak,36,3,shop/accounts.py:3 shop/accounts.py:6 shop/cart.py:13
+demo_shop,features/more_kinds.feature,3,step 7,strong,41,0,
+demo_shop,features/more_kinds.feature,3,step 8,strong,41,0,
+demo_shop,features/more_kinds.feature,13,step 14,strong,33,0,
+demo_shop,features/more_kinds.feature,20,step 22,strong,41,0,
+demo_shop,features/shop_info.feature,3,step 8,strong,33,0,
+demo_shop,features/shop_info.feature,15,step 17,strong,33,0,
+demo_shop,features/shop_info.feature,24,step 25,weak,29,4,shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9
+demo_shop,features/weak_checks.feature,3,step 6,weak,34,2,shop/cart.py:16 shop/cart.py:17
+demo_shop,features/weak_checks.feature,9,step 13,weak,40,4,shop/accounts.py:9 shop/accounts.py:11 shop/cart.py:18 shop/cart.py:19
+demo_shop,features/weak_checks.feature,9,group 12 13,weak,40,5,shop/accounts.py:6 shop/accounts.py:9 shop/accounts.py:11 shop/cart.py:18 shop/cart.py:19
+demo_shop,features/weak_checks.feature,18,step 21,strong,37,0,
+demo_shop,features/weak_checks.feature,18,step 23,weak,37,1,shop/cart.py:23
+demo_shop,features/weak_checks.feature,18,group 20 21 23,weak,37,5,shop/cart.py:23 shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9

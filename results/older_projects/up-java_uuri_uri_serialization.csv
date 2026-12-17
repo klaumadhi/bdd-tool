@@ -1,0 +1,8 @@
+﻿project,feature,scenario_line,scenario,line,keyword,text,verdict,in_group,kind,reason,search,all_hidden_passes,coverage,lost_lines,mutants_found,mutants_lost,code,theme,note
+up-java,up-spec/basics/uuri_uri_serialization.feature,16,,26,Given,a UUri having authority <authority_name>,not redundant,no,check crashes,line 31 crashes: org.junit.ComparisonFailure: expected:<up:/[/my_vin/]10000001/2/1A> but was:<up:/[]10000001/2/1A>,ddmin+pairs,no,,,,,,,
+up-java,up-spec/basics/uuri_uri_serialization.feature,16,,27,And,having entity identifier <entity_id>,not redundant,no,check crashes,line 31 crashes: org.junit.ComparisonFailure: expected:<up:/[1]/1/A1FB> but was:<up:/[0]/1/A1FB>,ddmin+pairs,no,,,,,,,
+up-java,up-spec/basics/uuri_uri_serialization.feature,16,,28,And,having major version <version>,not redundant,no,check crashes,line 31 crashes: org.junit.ComparisonFailure: expected:<up:/1/[1]/A1FB> but was:<up:/1/[0]/A1FB>,ddmin+pairs,no,,,,,,,
+up-java,up-spec/basics/uuri_uri_serialization.feature,16,,29,And,having resource identifier <resource_id>,not redundant,no,check crashes,line 31 crashes: org.junit.ComparisonFailure: expected:<up:/1/1/[A1FB]> but was:<up:/1/1/[0]>,ddmin+pairs,no,,,,,,,
+up-java,up-spec/basics/uuri_uri_serialization.feature,16,,30,When,serializing the UUri to a URI,not redundant,no,check fails,line 31 fails: java.lang.AssertionError: expected:<up:/1/1/A1FB> but was:<null>,ddmin+pairs,no,,,,,,,
+up-java,up-spec/basics/uuri_uri_serialization.feature,48,,58,Given,a URI string <uri_string>,redundant,yes,same,,exact,no,weak,55,4,4,,,
+up-java,up-spec/basics/uuri_uri_serialization.feature,48,,59,When,deserializing the URI to a UUri,not redundant,no,check fails,line 60 fails: java.lang.AssertionError,exact,no,,,,,,,

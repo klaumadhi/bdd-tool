@@ -1,0 +1,7 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/skipped_scenarios.feature,4,behavex/utils.py:707,no,pattern = '^AUTORETRY(_(\\d+))*$',pass,no,step 5,,no
+behavex,tests/features/skipped_scenarios.feature,4,behavex/global_vars.py:33,no,self._progress_bar_instance = None,pass,no,step 5,,no
+behavex,tests/features/skipped_scenarios.feature,4,behavex/global_vars.py:175,no,if not tags_env:,if False:,no,step 5,,no
+behavex,tests/features/skipped_scenarios.feature,4,behavex/conf_mgr.py:22,no,CONFIG = None,pass,yes,step 5,yes,no
+behavex,tests/features/skipped_scenarios.feature,4,behavex/conf_mgr.py:82,no,CONFIG_PATH = os.environ.get('CONFIG'),pass,no,step 5,,no
+behavex,tests/features/skipped_scenarios.feature,4,behavex/utils.py:709,no,for tag in tags:,for tag in []:,no,step 5,,no

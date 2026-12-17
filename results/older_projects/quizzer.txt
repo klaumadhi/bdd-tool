@@ -1,0 +1,234 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\quizzer
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_app_quizzer\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/Authenticate/AuthenticateUser.feature:7  Simple Student Login Success
+  line   8  not redundant  Given a student "test_student" exists with password "testme"
+            without it, line 11 fails: Expected: 'student'  [check fails]
+  line   9  not redundant  When "test_student" logs in with password "testme"
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'authenticated_user'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.2 s baseline, 2 runs 3.0 s alone, 1 runs 1.3 s groups
+
+features/Authenticate/AuthenticateUser.feature:13  Simple Student Login Failure
+  line  14  not redundant  Given a student "test_student" exists with password "testme"
+            without it, line 16 fails: Expected: <None>  [check fails]
+  line  15  not redundant  When "test_student" logs in with password "wrong"
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'authenticated_user'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.0 s baseline, 2 runs 2.9 s alone, 1 runs 1.4 s groups
+
+features/Authenticate/AuthenticateUser.feature:18  Unknown person logs in and is assigned guest role
+  line  19  redundant      Given user "fred" does not exist
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  20  not redundant  When "fred" logs in with password "wrong"
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'authenticated_user'  [check crashes]
+  removable together: line 19
+  cost: 3 runs 4.1 s baseline, 2 runs 2.6 s alone, 1 runs 1.3 s groups, 2 runs 6.5 s coverage, 8 runs 11.6 s mutation
+
+features/Authenticate/AuthenticateUser.feature:24  Simple Author Login Success
+  line  25  not redundant  Given an author "test_author" exists with password "testme"
+            without it, line 28 fails: Expected: 'author'  [check fails]
+  line  26  not redundant  When "test_author" logs in with password "testme"
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'authenticated_user'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.9 s baseline, 2 runs 2.5 s alone, 1 runs 1.4 s groups
+
+features/Authenticate/AuthenticateUser.feature:30  Simple Author Login Failure
+  line  31  not redundant  Given an author "test_author" exists with password "testme"
+            without it, line 33 fails: Expected: <None>  [check fails]
+  line  32  not redundant  When "test_author" logs in with password "wrongpass"
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'authenticated_user'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.8 s baseline, 2 runs 2.8 s alone, 1 runs 1.2 s groups
+
+features/Authenticate/AuthenticateUser.feature:41  Unauthenticated user visits student-restricted page
+  line  42  not redundant  Given the page "/student-only" is restricted to student
+            without it, line 43 fails: raise AttributeError(msg)  [step breaks]
+  line  43  not redundant  When guest user visits "/student-only"
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'visit_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.9 s baseline, 2 runs 2.5 s alone, 1 runs 1.3 s groups
+
+features/Authenticate/AuthenticateUser.feature:49  Authenticated user visits restricted pages
+  line  50  not redundant  Given the page "<page>" is restricted to <allowed role>
+            without it, line 53 crashes: AttributeError: 'Context' object has no attribute 'routes'  [step breaks]
+  line  51  not redundant  And an <user role> "<userid>" exists with password "<password>"
+            without it, line 54 fails: Expected: 'student-only'  [check fails]
+  line  52  not redundant  And "<userid>" logs in with password "<password>"
+            without it, line 54 fails: Expected: 'student-only'  [check fails]
+  line  53  not redundant  When "<userid>" visits "<page>"
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'visit_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.1 s baseline, 4 runs 5.7 s alone, 11 runs 14.7 s groups
+
+features/Authenticate/AuthenticateUser.feature:65  Authenticated user session times out
+  line  66  not redundant  Given the page "/author-only" is restricted to author
+            without it, line 69 crashes: AttributeError: 'Context' object has no attribute 'routes'  [step breaks]
+  line  67  not redundant  And an author "test_author" has logged in with password "testme"
+            without it, line 68 crashes: AttributeError: 'Context' object has no attribute 'authenticated_user'  [step breaks]
+  line  68  not redundant  And the session has expired
+            without it, line 70 fails: Expected: a string containing '/login'  [check fails]
+  line  69  not redundant  When "test_author" visits "/author-only"
+            without it, line 70 crashes: AttributeError: 'Context' object has no attribute 'visit_result'  [check crashes]
+  removable together: lines 67 and 68
+  together: coverage weak, 37 product lines run only because of the group: security/authn.py:19, 20, 25, 26, 27, 28, 32, 33, 34, 35 and 27 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 4.0 s baseline, 4 runs 5.2 s alone, 9 runs 11.7 s groups, 2 runs 6.2 s coverage, 7 runs 10.9 s mutation
+
+features/Author/AddNewQuiz.feature:13  Create an empty quiz
+  line  10  not redundant  Given quizzology is running
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line  14  not redundant  When the author adds a quiz with name "Test Quiz" and title "Test Title"
+            without it, line 15 fails: Cannot access newly-created 'Test Quiz'  [check fails]
+  removable together: none
+  cost: 3 runs 3.6 s baseline, 2 runs 2.5 s alone, 1 runs 1.2 s groups
+
+features/Author/AddNewQuiz.feature:19  Import a JSON quiz with unique name
+  line  10  redundant      Given quizzology is running
+            coverage: weak, 9 product lines run only because of it: apps/author/author_controller.py:11, apps/study/session_store_tinydb.py:17, apps/study/studycontroller.py:13, quizzes/quiz_store_file.py:26, shared/quizzology.py:30, 31, 32, 37, 38
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 10
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 3.8 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups, 2 runs 6.8 s coverage, 6 runs 8.4 s mutation
+
+features/Author/AddNewQuiz.feature:20  Import a JSON quiz with duplicate name
+  line  10  redundant      Given quizzology is running
+            coverage: weak, 9 product lines run only because of it: apps/author/author_controller.py:11, apps/study/session_store_tinydb.py:17, apps/study/studycontroller.py:13, quizzes/quiz_store_file.py:26, shared/quizzology.py:30, 31, 32, 37, 38
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 10
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 3.8 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups, 2 runs 6.4 s coverage, 6 runs 8.2 s mutation
+
+features/Author/AddNewQuiz.feature:21  Duplicate a quiz
+  line  10  redundant      Given quizzology is running
+            coverage: weak, 9 product lines run only because of it: apps/author/author_controller.py:11, apps/study/session_store_tinydb.py:17, apps/study/studycontroller.py:13, quizzes/quiz_store_file.py:26, shared/quizzology.py:30, 31, 32, 37, 38
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 10
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 3.9 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups, 2 runs 6.1 s coverage, 6 runs 8.3 s mutation
+
+features/Author/EditQuiz.feature:10  Add a simple question to an empty quiz
+  line   7  not redundant  Given quizzology is running
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line   8  not redundant  And there is a quiz with name "quiz2edit"
+            without it, line 11 crashes: AttributeError: 'Context' object has no attribute 'quiz'  [step breaks]
+  line  11  not redundant  When a question is added
+            without it, line 16 fails: Expected: <0>  [check fails]
+  removable together: none
+  cost: 3 runs 4.0 s baseline, 3 runs 3.7 s alone, 4 runs 5.1 s groups
+
+features/Author/EditQuiz.feature:18  Add a complete question to a quiz
+  line   7  not redundant  Given quizzology is running
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line   8  not redundant  And there is a quiz with name "quiz2edit"
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'quiz'  [step breaks]
+  line  19  not redundant  When a question is added
+            without it, line 24 crashes: AttributeError: 'NoneType' object has no attribute 'decoys'  [step breaks]
+  line  24  not redundant  And has decoys
+            without it, line 34 fails: Expected: <2>  [check fails]
+  line  28  not redundant  And has resources
+            without it, line 34 fails: Expected: <3>  [check fails]
+  removable together: none
+  cost: 3 runs 3.8 s baseline, 5 runs 6.7 s alone, 18 runs 23.4 s groups
+
+features/PyCharmWorkaround.feature:5  # Enter scenario name here
+  removable together: none
+  cost: 3 runs 3.7 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/Research/StudentResearchesQuestion.feature:15  Student researches topic
+  line  11  not redundant  Given quizzology is running
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line  18  redundant      Given we have a quiz called "cats" with questions
+            coverage: weak, 20 product lines run only because of it: apps/author/author_controller.py:14, quizzes/question.py:7, quizzes/quiz_store_file.py:32, 33, 35, 36, 39, 40, 50, 51 and 10 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: lines 11 and 18
+  together: coverage weak, 29 product lines run only because of the group: apps/author/author_controller.py:11, 14, apps/study/session_store_tinydb.py:17, apps/study/studycontroller.py:13, quizzes/question.py:7, quizzes/quiz_store_file.py:26, 32, 33, 35, 36 and 19 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 3.8 s baseline, 2 runs 2.4 s alone, 1 runs 1.3 s groups, 3 runs 9.1 s coverage, 7 runs 10.1 s mutation
+
+features/Study/StudentAnswerQuestion.feature:18  Student answers first question correctly in two question quiz
+  line   8  not redundant  Given quizzology is running
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line   9  not redundant  And we have a quiz called "cats" with questions
+            without it, line 14 crashes: AttributeError: 'NoneType' object has no attribute 'first_question_number'  [step breaks]
+  line  14  not redundant  And the student selects the quiz called "cats"
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'current_question'  [step breaks]
+  line  15  redundant      And the first "cats" question is displayed
+            coverage: weak, 1 product line runs only because of it: quizzes/quiz.py:39
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  19  not redundant  When the student answers "4"
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'recent_answer'  [check crashes]
+  removable together: line 15
+  cost: 3 runs 4.0 s baseline, 5 runs 6.7 s alone, 18 runs 26.5 s groups, 2 runs 7.2 s coverage, 11 runs 16.6 s mutation
+
+features/Study/StudentAnswerQuestion.feature:26  Student answers first question incorrectly
+  line   8  not redundant  Given quizzology is running
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line   9  not redundant  And we have a quiz called "cats" with questions
+            without it, line 14 crashes: AttributeError: 'NoneType' object has no attribute 'first_question_number'  [step breaks]
+  line  14  not redundant  And the student selects the quiz called "cats"
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'current_question'  [step breaks]
+  line  15  redundant      And the first "cats" question is displayed
+            coverage: weak, 1 product line runs only because of it: quizzes/quiz.py:39
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  27  not redundant  When the student answers "3"
+            without it, line 28 crashes: AttributeError: 'Context' object has no attribute 'recent_answer'  [check crashes]
+  removable together: line 15
+  cost: 3 runs 4.2 s baseline, 5 runs 6.7 s alone, 18 runs 25.0 s groups, 2 runs 8.1 s coverage, 11 runs 17.4 s mutation
+
+features/Study/StudentAnswerQuestion.feature:32  We complete a quiz perfectly
+  line   8  not redundant  Given quizzology is running
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line   9  not redundant  And we have a quiz called "cats" with questions
+            without it, line 14 crashes: AttributeError: 'NoneType' object has no attribute 'first_question_number'  [step breaks]
+  line  14  not redundant  And the student selects the quiz called "cats"
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'current_question'  [step breaks]
+  line  15  redundant      And the first "cats" question is displayed
+            coverage: weak, 1 product line runs only because of it: quizzes/quiz.py:39
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  33  not redundant  When the student provides these answers
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'recent_answer'  [check crashes]
+  removable together: line 15
+  cost: 3 runs 4.3 s baseline, 5 runs 8.0 s alone, 18 runs 27.7 s groups, 2 runs 7.7 s coverage, 10 runs 15.8 s mutation
+
+features/Study/StudentAnswerQuestion.feature:42  We complete a quiz with a wrong answer
+  line   8  not redundant  Given quizzology is running
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line   9  not redundant  And we have a quiz called "cats" with questions
+            without it, line 14 crashes: AttributeError: 'NoneType' object has no attribute 'first_question_number'  [step breaks]
+  line  14  not redundant  And the student selects the quiz called "cats"
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'current_question'  [step breaks]
+  line  15  redundant      And the first "cats" question is displayed
+            coverage: weak, 1 product line runs only because of it: quizzes/quiz.py:39
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  43  not redundant  When the student provides these answers
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'recent_answer'  [check crashes]
+  removable together: line 15
+  cost: 3 runs 4.3 s baseline, 5 runs 8.7 s alone, 18 runs 27.1 s groups, 2 runs 9.5 s coverage, 11 runs 19.1 s mutation
+
+features/Study/StudentInitiatesQuiz.feature:9  Student successfully initiates Cats Quiz
+  line   6  not redundant  Given quizzology is running
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'author_controller'  [step breaks]
+  line  10  not redundant  Given we have a quiz called "cats" with questions
+            without it, line 14 crashes: AttributeError: 'NoneType' object has no attribute 'first_question_number'  [step breaks]
+  line  14  not redundant  When the student selects the quiz called "cats"
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'current_question'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 3 runs 4.4 s alone, 4 runs 5.4 s groups
+
+=== 21 scenarios, 21 analysed, 0 left out
+58 steps checked, 9 redundant alone, 49 not redundant, 12 removable together
+why the needed steps are needed: 25 step breaks, 13 check crashes, 11 check fails
+group search: 15 scenarios with the exact search (every set tried: the largest group), 5 with ddmin + pair check (more Given/When steps)
+4 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 9 redundant steps: 1 strong, 8 weak; 2 groups: 2 weak
+mutation: 60 mutants, 27 found by the unchanged scenario; finds lost without a redundant step: 3 of 24, without the group: 3 of 4
+
+cost: 63 runs 83.8 s baseline, 58 runs 80.3 s alone, 126 runs 176.8 s groups, 21 runs 73.6 s coverage, 83 runs 126.5 s mutation
+total: 351 runs of Behave in 541.1 s

@@ -1,0 +1,4 @@
+﻿project,feature,scenario_line,scenario,line,keyword,text,verdict,in_group,kind,reason,search,all_hidden_passes,coverage,lost_lines,mutants_found,mutants_lost,code,theme,note
+behavex,tests/features/dependency_validation.feature,4,Validate image attachment dependencies when required,5,Given,I have installed behavex,redundant,yes,same,,exact,yes,strong,0,1,0,,,
+behavex,tests/features/dependency_validation.feature,4,Validate image attachment dependencies when required,6,And,image attachment functionality is required,redundant,yes,same,,exact,yes,strong,0,1,0,,,
+behavex,tests/features/dependency_validation.feature,4,Validate image attachment dependencies when required,7,And,I take a screenshot using test image 1,redundant,yes,same,,exact,yes,strong,0,1,0,,,

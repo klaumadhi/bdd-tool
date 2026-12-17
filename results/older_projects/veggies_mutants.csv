@@ -1,0 +1,115 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/extensions/cli/cli.js:12,no,exitCode;,;,no,step 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/extensions/cli/cli.js:12,no,exitCode;,;,no,group 9 10 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/utils/time.js:1,no,const formatterCache = new Map();,;,no,step 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/utils/time.js:1,no,const formatterCache = new Map();,;,no,group 9 10 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/extensions/cli/cli.js:34,no,"this.cwd = path.join(process.cwd(), cwd);",;,yes,step 11,yes,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/extensions/cli/cli.js:34,no,"this.cwd = path.join(process.cwd(), cwd);",;,yes,group 9 10 11,yes,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/extensions/cli/cli.js:30,no,if (cwd.indexOf('/') === 0) {,if (false) {,no,step 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/extensions/cli/cli.js:30,no,if (cwd.indexOf('/') === 0) {,if (false) {,no,group 9 10 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/extensions/state/index.js:34,no,definitions.install();,;,no,step 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/extensions/state/index.js:34,no,definitions.install();,;,no,group 9 10 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/core/assertions.js:14,no,"const relativeDateValueRegex = /^(\+?\d|-?\d),([A-Za-z]+),([A-Za-z-]{2,5}),(.+)$/;",;,no,step 11,,no
+veggies,tests/functional/features/cli/cli.feature,4,lib/esm/core/assertions.js:14,no,"const relativeDateValueRegex = /^(\+?\d|-?\d),([A-Za-z]+),([A-Za-z-]{2,5}),(.+)$/;",;,no,group 9 10 11,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:121,no,if (killer !== undefined && killed !== true) {,if (false) {,no,step 17,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:121,no,if (killer !== undefined && killed !== true) {,if (false) {,no,step 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:121,yes,if (killer !== undefined && killed !== true) {,if (false) {,no,group 14 15 16 17 18 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:118,no,"cmd.stdout.on('data', cmdStdout.push.bind(cmdStdout));",;,yes,step 17,yes,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:118,no,"cmd.stdout.on('data', cmdStdout.push.bind(cmdStdout));",;,yes,step 19,yes,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:118,yes,"cmd.stdout.on('data', cmdStdout.push.bind(cmdStdout));",;,yes,group 14 15 16 17 18 19,no (the line does not run),yes
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:109,no,let killed = false;,;,no,step 17,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:109,no,let killed = false;,;,no,step 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/cli/cli.js:109,yes,let killed = false;,;,no,group 14 15 16 17 18 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/http_api/client.js:40,no,followRedirect;,;,no,step 17,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/http_api/client.js:40,no,followRedirect;,;,no,step 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/http_api/client.js:40,no,followRedirect;,;,no,group 14 15 16 17 18 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/snapshot/extension.js:13,no,scenarioLine = -1;,;,no,step 17,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/snapshot/extension.js:13,no,scenarioLine = -1;,;,no,step 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/snapshot/extension.js:13,no,scenarioLine = -1;,;,no,group 14 15 16 17 18 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/http_api/extend_world.js:4,no,"if (!Registry.hasExtension(world, 'state')) {",if (false) {,no,step 17,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/http_api/extend_world.js:4,no,"if (!Registry.hasExtension(world, 'state')) {",if (false) {,no,step 19,,no
+veggies,tests/functional/features/cli/cli.feature,13,lib/esm/extensions/http_api/extend_world.js:4,no,"if (!Registry.hasExtension(world, 'state')) {",if (false) {,no,group 14 15 16 17 18 19,,no
+veggies,tests/functional/features/file_system/file_system.feature,32,lib/esm/extensions/cli/cli.js:30,yes,if (cwd.indexOf('/') === 0) {,if (false) {,no,step 33,,no
+veggies,tests/functional/features/file_system/file_system.feature,32,lib/esm/extensions/cli/cli.js:34,yes,"this.cwd = path.join(process.cwd(), cwd);",;,no,step 33,,no
+veggies,tests/functional/features/file_system/file_system.feature,32,lib/esm/extensions/cli/cli.js:23,no,this.stdout = '';,;,no,step 33,,no
+veggies,tests/functional/features/file_system/file_system.feature,32,lib/esm/extensions/http_api/client.js:271,no,return new HttpApiClient(...args);,;,no,step 33,,no
+veggies,tests/functional/features/file_system/file_system.feature,32,lib/esm/extensions/fixtures/extend_world.js:4,no,world.fixtures = Loader(options);,;,yes,step 33,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,32,lib/esm/extensions/http_api/client.js:52,no,this.responseCookies = {};,;,no,step 33,,no
+veggies,tests/functional/features/file_system/file_system.feature,40,lib/esm/extensions/cli/cli.js:34,yes,"this.cwd = path.join(process.cwd(), cwd);",;,no,step 41,,no
+veggies,tests/functional/features/file_system/file_system.feature,40,lib/esm/extensions/cli/cli.js:30,yes,if (cwd.indexOf('/') === 0) {,if (false) {,no,step 41,,no
+veggies,tests/functional/features/file_system/file_system.feature,40,lib/esm/extensions/cli/cli.js:23,no,this.stdout = '';,;,no,step 41,,no
+veggies,tests/functional/features/file_system/file_system.feature,40,lib/esm/extensions/http_api/client.js:49,no,this.cookieJar = undefined;,;,no,step 41,,no
+veggies,tests/functional/features/file_system/file_system.feature,40,lib/esm/extensions/snapshot/extension.js:90,no,return new Snapshot(...args);,;,yes,step 41,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,40,lib/esm/extensions/fixtures/fixtures_loader.js:29,no,this.featureUri = featureUri;,;,no,step 41,,no
+veggies,tests/functional/features/file_system/file_system.feature,44,lib/esm/extensions/cli/cli.js:34,yes,"this.cwd = path.join(process.cwd(), cwd);",;,no,step 45,,no
+veggies,tests/functional/features/file_system/file_system.feature,44,lib/esm/extensions/cli/cli.js:30,yes,if (cwd.indexOf('/') === 0) {,if (false) {,no,step 45,,no
+veggies,tests/functional/features/file_system/file_system.feature,44,lib/esm/extensions/cli/cli.js:16,no,stderr;,;,no,step 45,,no
+veggies,tests/functional/features/file_system/file_system.feature,44,lib/esm/core/assertions.js:12,no,const typeRegex = new RegExp(`^(${negationRegex})?(type|#=)$`);,;,yes,step 45,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,44,lib/esm/extensions/http_api/client.js:10,no,const validateStatus = (status) => status >= 200 && status <= 302;,;,yes,step 45,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,44,lib/esm/extensions/http_api/client.js:42,no,responseCookies;,;,no,step 45,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/cli/cli.js:30,yes,if (cwd.indexOf('/') === 0) {,if (false) {,no,step 52,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/cli/cli.js:30,no,if (cwd.indexOf('/') === 0) {,if (false) {,no,step 53,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/cli/cli.js:30,yes,if (cwd.indexOf('/') === 0) {,if (false) {,no,group 52 53,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/file_system/file_system.js:31,no,"fs.mkdirSync(path.join(cwd, directory), { recursive: true });",;,no,step 52,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/file_system/file_system.js:31,yes,"fs.mkdirSync(path.join(cwd, directory), { recursive: true });",;,no,step 53,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/file_system/file_system.js:31,yes,"fs.mkdirSync(path.join(cwd, directory), { recursive: true });",;,no,group 52 53,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/cli/cli.js:34,yes,"this.cwd = path.join(process.cwd(), cwd);",;,no,step 52,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/cli/cli.js:34,no,"this.cwd = path.join(process.cwd(), cwd);",;,no,step 53,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/cli/cli.js:34,yes,"this.cwd = path.join(process.cwd(), cwd);",;,no,group 52 53,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/fixtures/fixtures_loader.js:9,no,featureUri;,;,no,step 52,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/fixtures/fixtures_loader.js:9,no,featureUri;,;,no,step 53,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/extensions/fixtures/fixtures_loader.js:9,no,featureUri;,;,no,group 52 53,,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/core/cast.js:2,no,const toUndefined = () => undefined;,;,yes,step 52,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/core/cast.js:2,no,const toUndefined = () => undefined;,;,yes,step 53,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/core/cast.js:2,no,const toUndefined = () => undefined;,;,yes,group 52 53,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/core/assertions.js:10,no,const presentRegex = new RegExp(`^(${negationRegex})?(defined|present|\\?)$`);,;,yes,step 52,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/core/assertions.js:10,no,const presentRegex = new RegExp(`^(${negationRegex})?(defined|present|\\?)$`);,;,yes,step 53,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,51,lib/esm/core/assertions.js:10,no,const presentRegex = new RegExp(`^(${negationRegex})?(defined|present|\\?)$`);,;,yes,group 52 53,yes,no
+veggies,tests/functional/features/file_system/file_system.feature,56,lib/esm/extensions/cli/cli.js:30,yes,if (cwd.indexOf('/') === 0) {,if (false) {,no,step 57,,no
+veggies,tests/functional/features/file_system/file_system.feature,56,lib/esm/extensions/cli/cli.js:34,yes,"this.cwd = path.join(process.cwd(), cwd);",;,no,step 57,,no
+veggies,tests/functional/features/file_system/file_system.feature,56,lib/esm/extensions/state/state.js:5,no,this.state = {};,;,no,step 57,,no
+veggies,tests/functional/features/file_system/file_system.feature,56,lib/esm/extensions/state/state.js:3,no,state;,;,no,step 57,,no
+veggies,tests/functional/features/file_system/file_system.feature,56,lib/esm/extensions/http_api/client.js:34,no,body;,;,no,step 57,,no
+veggies,tests/functional/features/file_system/file_system.feature,56,lib/esm/extensions/snapshot/extension.js:13,no,scenarioLine = -1;,;,no,step 57,,no
+veggies,tests/functional/features/http_api/cookies.feature,13,lib/esm/extensions/http_api/client.js:143,yes,this.cookieJar = undefined;,;,no,step 15,,no
+veggies,tests/functional/features/http_api/cookies.feature,13,lib/esm/extensions/http_api/client.js:242,no,const client = getClient(this.cookieJar);,;,yes,step 15,yes,no
+veggies,tests/functional/features/http_api/cookies.feature,13,lib/esm/extensions/file_system/extend_world.js:7,no,world.fileSystem = FileSystem();,;,no,step 15,,no
+veggies,tests/functional/features/http_api/cookies.feature,13,lib/esm/extensions/snapshot/extend_world.js:6,no,world.snapshot = snapshot(options);,;,yes,step 15,yes,no
+veggies,tests/functional/features/http_api/cookies.feature,13,lib/esm/utils/index.js:70,no,const defaultPattern = /(?:\${([\s\S]+?)}|{{<([\s\S]+?)>}}|<([\s\S]+?)>)/g;,;,no,step 15,,no
+veggies,tests/functional/features/http_api/cookies.feature,13,lib/esm/extensions/snapshot/statistics.js:16,no,if (total) {,if (false) {,no,step 15,,no
+veggies,tests/functional/features/http_api/http_api.feature,21,lib/esm/core/cast.js:70,yes,if (matchResult) {,if (false) {,no,step 23,,no
+veggies,tests/functional/features/http_api/http_api.feature,21,lib/esm/utils/index.js:42,yes,let current = obj;,;,yes,step 23,no (the line does not run),yes
+veggies,tests/functional/features/http_api/http_api.feature,21,lib/esm/extensions/http_api/client.js:212,yes,if (!verbsAcceptingBody.includes(method)) {,if (false) {,no,step 23,,no
+veggies,tests/functional/features/http_api/http_api.feature,21,lib/esm/extensions/http_api/client.js:45,no,this.bodyType = BODY_TYPE_JSON;,;,no,step 23,,no
+veggies,tests/functional/features/http_api/http_api.feature,21,lib/esm/extensions/cli/cli.js:21,no,this.killDelay = 0;,;,no,step 23,,no
+veggies,tests/functional/features/http_api/http_api.feature,21,lib/esm/extensions/file_system/extend_world.js:4,no,"if (!Registry.hasExtension(world, 'cli')) {",if (false) {,no,step 23,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:11,yes,"return setValue(this.state, key, value);",;,no,step 5,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:11,no,"return setValue(this.state, key, value);",;,no,step 6,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:11,no,"return setValue(this.state, key, value);",;,no,step 7,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:11,no,"return setValue(this.state, key, value);",;,no,step 8,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:11,yes,"return setValue(this.state, key, value);",;,no,group 5 6 7 8,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:30,no,return this.state;,;,no,step 5,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:30,no,return this.state;,;,no,step 6,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:30,no,return this.state;,;,no,step 7,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:30,no,return this.state;,;,no,step 8,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:30,yes,return this.state;,;,no,group 5 6 7 8,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:23,no,this.state = {};,;,no,step 5,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:23,no,this.state = {};,;,no,step 6,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:23,yes,this.state = {};,;,no,step 7,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:23,no,this.state = {};,;,no,step 8,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/extensions/state/state.js:23,yes,this.state = {};,;,no,group 5 6 7 8,,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/cast.js:12,no,"const toArray = (value) => value ? value.replace(/\s/g, '').split(',').map(getCastedValue) : [];",;,yes,step 5,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/cast.js:12,no,"const toArray = (value) => value ? value.replace(/\s/g, '').split(',').map(getCastedValue) : [];",;,yes,step 6,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/cast.js:12,no,"const toArray = (value) => value ? value.replace(/\s/g, '').split(',').map(getCastedValue) : [];",;,yes,step 7,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/cast.js:12,no,"const toArray = (value) => value ? value.replace(/\s/g, '').split(',').map(getCastedValue) : [];",;,yes,step 8,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/cast.js:12,no,"const toArray = (value) => value ? value.replace(/\s/g, '').split(',').map(getCastedValue) : [];",;,yes,group 5 6 7 8,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:9,no,const endWithRegex = new RegExp(`^(${negationRegex})?(ends? with|\\$=)$`);,;,yes,step 5,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:9,no,const endWithRegex = new RegExp(`^(${negationRegex})?(ends? with|\\$=)$`);,;,yes,step 6,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:9,no,const endWithRegex = new RegExp(`^(${negationRegex})?(ends? with|\\$=)$`);,;,yes,step 7,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:9,no,const endWithRegex = new RegExp(`^(${negationRegex})?(ends? with|\\$=)$`);,;,yes,step 8,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:9,no,const endWithRegex = new RegExp(`^(${negationRegex})?(ends? with|\\$=)$`);,;,yes,group 5 6 7 8,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:11,no,const equalRegex = new RegExp(`^(${negationRegex})?(equals?|=)$`);,;,yes,step 5,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:11,no,const equalRegex = new RegExp(`^(${negationRegex})?(equals?|=)$`);,;,yes,step 6,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:11,no,const equalRegex = new RegExp(`^(${negationRegex})?(equals?|=)$`);,;,yes,step 7,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:11,no,const equalRegex = new RegExp(`^(${negationRegex})?(equals?|=)$`);,;,yes,step 8,yes,no
+veggies,tests/functional/features/state/state.feature,4,lib/esm/core/assertions.js:11,no,const equalRegex = new RegExp(`^(${negationRegex})?(equals?|=)$`);,;,yes,group 5 6 7 8,yes,no

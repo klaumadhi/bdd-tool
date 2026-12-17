@@ -1,0 +1,223 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/contract.rb:4,no,include Node,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/contract.rb:4,no,include Node,nil,yes,step 24,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/contract.rb:4,no,include Node,nil,yes,step 31,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/contract.rb:4,no,include Node,nil,yes,group 5 24 31 34,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/type/proxy_type.rb:5,no,unless target_name.is_a?(String),unless true,no,step 5,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/type/proxy_type.rb:5,no,unless target_name.is_a?(String),unless true,no,step 24,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/type/proxy_type.rb:5,no,unless target_name.is_a?(String),unless true,no,step 31,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/type/proxy_type.rb:5,no,unless target_name.is_a?(String),unless true,no,group 5 24 31 34,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/named_constraint.rb:7,no,capture_str :constraint_name,nil,no,step 5,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/named_constraint.rb:7,no,capture_str :constraint_name,nil,no,step 24,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/named_constraint.rb:7,no,capture_str :constraint_name,nil,no,step 31,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/named_constraint.rb:7,no,capture_str :constraint_name,nil,no,group 5 24 31 34,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/system.rb:44,no,alias :[] :get_type,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/system.rb:44,no,alias :[] :get_type,nil,yes,step 24,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/system.rb:44,no,alias :[] :get_type,nil,yes,step 31,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/system.rb:44,no,alias :[] :get_type,nil,yes,group 5 24 31 34,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/sub_type.rb:6,no,"capture :rel_type, :constraint_def",nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/sub_type.rb:6,no,"capture :rel_type, :constraint_def",nil,yes,step 24,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/sub_type.rb:6,no,"capture :rel_type, :constraint_def",nil,yes,step 31,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/type/sub_type.rb:6,no,"capture :rel_type, :constraint_def",nil,yes,group 5 24 31 34,yes,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/expr/unary_minus_op.rb:7,no,capture :term,nil,no,step 5,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/expr/unary_minus_op.rb:7,no,capture :term,nil,no,step 24,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/expr/unary_minus_op.rb:7,no,capture :term,nil,no,step 31,,no
+finitio-rb,features/finitio/language/imports.feature,3,lib/finitio/syntax/expr/unary_minus_op.rb:7,no,capture :term,nil,no,group 5 24 31 34,,no
+finitio-rb,features/finitio/language/namespacing.feature,3,lib/finitio/syntax/type/sub_type.rb:11,yes,"factory.subtype(s, c.compile(factory))",nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/namespacing.feature,3,lib/finitio/type/tuple_type.rb:38,yes,if heading.multi?,if false,no,step 5,,no
+finitio-rb,features/finitio/language/namespacing.feature,3,lib/finitio/type/sub_type.rb:36,yes,constraints.all?{|v| v.is_a?(Constraint) },nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/namespacing.feature,3,lib/finitio/syntax.rb:16,no,"Citrus.load File.expand_path('../syntax/finitio.citrus', __FILE__)",nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/namespacing.feature,3,lib/finitio/type/ad_type.rb:148,no,"AdType.new(ruby_type, contracts.map{|t| t.resolve_proxies(system)}, name, metadata)",nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/namespacing.feature,3,lib/finitio/syntax.rb:28,no,"cpl = Compilation.coerce(cpl, source)",nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/scoping.feature,3,lib/finitio/type/heading_based_type.rb:37,yes,"self.class.new(heading.resolve_proxies(system), name, metadata)",nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/scoping.feature,3,lib/finitio/syntax/type/attribute.rb:10,yes,multiplicity == ':?',nil,no,step 5,,no
+finitio-rb,features/finitio/language/scoping.feature,3,lib/finitio/type/sub_type.rb:101,yes,"SubType.new(super_type.resolve_proxies(system), constraints, name, metadata)",nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/scoping.feature,3,lib/finitio/syntax/node.rb:7,no,mod.const_get(const),nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/scoping.feature,3,lib/finitio/type/set_type.rb:26,no,include CollectionType,nil,no,step 5,,no
+finitio-rb,features/finitio/language/scoping.feature,3,lib/finitio/system.rb:56,no,"@types.fetch(name, &bl)",nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,3,lib/finitio/syntax/type/attribute.rb:14,yes,multiplicity == ':',nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,3,lib/finitio/syntax/type/attribute.rb:18,yes,n = attribute_name.to_sym,nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,3,lib/finitio/syntax/type/attribute.rb:20,yes,r = required?,nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,3,lib/finitio/syntax/type/inline_pair.rb:4,no,include Node,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,3,lib/finitio/syntax/system.rb:6,no,"capture :imports, :definitions, :main_type",nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,3,lib/finitio/syntax/type/heading.rb:6,no,capture :allow_extra,nil,yes,step 5,no,yes
+finitio-rb,features/finitio/language/spacing/commas.feature,17,lib/finitio/syntax/type/heading.rb:9,yes,!allow_extra.nil?,nil,yes,step 19,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,17,lib/finitio/type/heading_based_type.rb:5,yes,unless heading.is_a?(Heading),unless true,no,step 19,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,17,lib/finitio/syntax/type/attribute.rb:18,yes,n = attribute_name.to_sym,nil,yes,step 19,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,17,lib/finitio/syntax/type/contract.rb:12,no,"dresser, undresser  = compile_pair(factory, clazz)",nil,yes,step 19,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,17,lib/finitio/type/multi_tuple_type.rb:22,no,include HashBasedType,nil,no,step 19,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,17,lib/finitio/syntax/expr/identifier.rb:5,no,include Expr,nil,no,step 19,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,31,lib/finitio/type/tuple_type.rb:37,yes,super,nil,yes,step 33,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,31,lib/finitio/syntax/type/tuple_type.rb:9,yes,"factory.send(kind, heading.compile(factory))",nil,yes,step 33,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,31,lib/finitio/type/heading_based_type.rb:37,yes,"self.class.new(heading.resolve_proxies(system), name, metadata)",nil,yes,step 33,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,31,lib/finitio/syntax/literal/integer.rb:5,no,include Literal,nil,no,step 33,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,31,lib/finitio.rb:25,no,MEMOIZED_SYSTEMS = {},nil,no,step 33,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,31,lib/finitio/syntax/type/high_order_type_instantiation.rb:6,no,capture :high,nil,no,step 33,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,42,lib/finitio/type/tuple_type.rb:38,yes,if heading.multi?,if false,no,step 44,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,42,lib/finitio/type/tuple_type.rb:37,yes,super,nil,yes,step 44,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,42,lib/finitio/type/heading_based_type.rb:9,yes,"super(name, metadata)",nil,no,step 44,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,42,lib/finitio/type/union_type.rb:38,no,@candidates = candidates.freeze,nil,yes,step 44,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,42,lib/finitio/syntax/definitions.rb:8,no,node.compile(system),nil,yes,step 44,no,yes
+finitio-rb,features/finitio/language/spacing/commas.feature,42,lib/finitio/syntax/node.rb:43,no,x = captures[name].first,nil,yes,step 44,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,55,lib/finitio/syntax/type/constraints.rb:7,yes,cs = captures[:constraint].map{|c| c.compile(var_name) },nil,yes,step 57,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,55,lib/finitio/syntax/type/constraints.rb:8,yes,"unique_names!(cs, 'constraint')",nil,no,step 57,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,55,lib/finitio/type/sub_type.rb:101,yes,"SubType.new(super_type.resolve_proxies(system), constraints, name, metadata)",nil,yes,step 57,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,55,lib/finitio/syntax/type/type_def.rb:8,no,capture :vars,nil,yes,step 57,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,55,lib/finitio/syntax.rb:13,no,"Citrus.load File.expand_path('../syntax/lexer.citrus', __FILE__)",nil,no,step 57,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,55,lib/finitio/syntax/type/contract.rb:7,no,capture_str :contract_name,nil,yes,step 57,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,66,lib/finitio/type/sub_type.rb:31,yes,unless super_type.is_a?(Type),unless true,no,step 68,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,66,lib/finitio/type/sub_type.rb:101,yes,"SubType.new(super_type.resolve_proxies(system), constraints, name, metadata)",nil,yes,step 68,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,66,lib/finitio/syntax/type/named_constraint.rb:11,yes,n = constraint_name.to_sym,nil,yes,step 68,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,66,lib/finitio/type.rb:20,no,@name.nil?,nil,no,step 68,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,66,lib/finitio/syntax/expr/arith_op.rb:5,no,include Expr,nil,yes,step 68,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,66,lib/finitio/type/heading_based_type.rb:30,no,alias :eql? :==,nil,no,step 68,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,79,lib/finitio/type/heading_based_type.rb:5,yes,unless heading.is_a?(Heading),unless true,no,step 81,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,79,lib/finitio/syntax/type/heading.rb:21,yes,options = allow_extra ? allow_extra.compile(factory) : {},nil,yes,step 81,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,79,lib/finitio/type/multi_tuple_type.rb:25,yes,"""{#{heading.to_name}}""",nil,no,step 81,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,79,lib/finitio/syntax/type/ad_type.rb:12,no,"contracts = unique_names!(contracts, ""contract"")",nil,no,step 81,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,79,lib/finitio/syntax/type/expression.rb:4,no,include Node,nil,no,step 81,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,79,lib/finitio/syntax/type/builtin_type.rb:4,no,include Node,nil,yes,step 81,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,89,lib/finitio/type/heading_based_type.rb:9,yes,"super(name, metadata)",nil,no,step 91,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,89,lib/finitio/syntax/type/contract.rb:27,yes,"[ Finitio::IDENTITY, Finitio::IDENTITY ]",nil,yes,step 91,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/commas.feature,89,lib/finitio/type/heading_based_type.rb:5,yes,unless heading.is_a?(Heading),unless true,no,step 91,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,89,lib/finitio/type/multi_relation_type.rb:27,no,include RelBasedType,nil,no,step 91,,no
+finitio-rb,features/finitio/language/spacing/commas.feature,89,lib/finitio/syntax/type/external_pair.rb:4,no,include Node,nil,yes,step 91,yes,no
+finitio-rb,features/finitio/language/spacing/commas.feature,89,lib/finitio/syntax/type/union_type.rb:4,no,include Node,nil,no,step 91,,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,3,lib/finitio/system.rb:88,yes,"Syntax.compile(source, self.dup)",nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/spacing.feature,3,lib/finitio/syntax/type/main_type.rb:9,yes,"system.add_type(type.compile(system), 'Main', metadata)",nil,no,step 5,,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,3,lib/finitio/type.rb:20,no,@name.nil?,nil,no,step 5,,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,3,lib/finitio/syntax/type/named_constraint.rb:4,no,include Node,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,3,lib/finitio/type/multi_relation_type.rb:27,no,include RelBasedType,nil,no,step 5,,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,3,lib/finitio/syntax/expr/parenthesized.rb:5,no,include Expr,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,11,lib/finitio/system.rb:88,yes,"Syntax.compile(source, self.dup)",nil,yes,step 13,no (the line does not run),yes
+finitio-rb,features/finitio/language/spacing/spacing.feature,11,lib/finitio/syntax/type/main_type.rb:9,yes,"system.add_type(type.compile(system), 'Main', metadata)",nil,no,step 13,,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,11,lib/finitio/type/builtin_type.rb:25,no,"super(name, metadata)",nil,no,step 13,,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,11,lib/finitio/type/ad_type.rb:145,no,alias :eql? :==,nil,no,step 13,,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,11,lib/finitio/syntax/literal/boolean.rb:8,no,"FALSE = ""false"".freeze",nil,no,step 13,,no
+finitio-rb,features/finitio/language/spacing/spacing.feature,11,lib/finitio/type/ad_type.rb:60,no,"super(name, metadata)",nil,no,step 13,,no
+finitio-rb,features/finitio/language/types/type_aliases.feature,3,lib/finitio/type/alias_type.rb:13,yes,@target = target,nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/types/type_aliases.feature,3,lib/finitio/syntax/type/unnamed_constraint.rb:10,yes,n = nil,nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/language/types/type_aliases.feature,3,lib/finitio/type/alias_type.rb:8,yes,if name.nil?,if false,no,step 5,,no
+finitio-rb,features/finitio/language/types/type_aliases.feature,3,lib/finitio/support.rb:14,no,module_function :compare_attrs,nil,no,step 5,,no
+finitio-rb,features/finitio/language/types/type_aliases.feature,3,lib/finitio.rb:15,no,IDENTITY = ->(object){ object },nil,no,step 5,,no
+finitio-rb,features/finitio/language/types/type_aliases.feature,3,lib/finitio/syntax/type/union_type.rb:7,no,cds = captures[:sub_type].map{|x| x.compile(factory) },nil,yes,step 5,yes,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/type/any_type.rb:38,yes,value,nil,no,step 8,,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/type/any_type.rb:38,yes,value,nil,no,group 4 8,,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/syntax/type/builtin_type.rb:6,no,capture :builtin_type_name,nil,yes,step 8,yes,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/syntax/type/builtin_type.rb:6,no,capture :builtin_type_name,nil,yes,group 4 8,yes,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/syntax/type/attribute.rb:6,no,"capture :type, :multiplicity",nil,no,step 8,,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/syntax/type/attribute.rb:6,no,"capture :type, :multiplicity",nil,no,group 4 8,,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/syntax/expr/parenthesized.rb:7,no,capture :expr,nil,no,step 8,,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/syntax/expr/parenthesized.rb:7,no,capture :expr,nil,no,group 4 8,,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/syntax/type/relation_type.rb:4,no,include Node,nil,yes,step 8,yes,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/syntax/type/relation_type.rb:4,no,include Node,nil,yes,group 4 8,yes,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/type/builtin_type.rb:50,no,alias :eql? :==,nil,no,step 8,,no
+finitio-rb,features/finitio/test-system/any.feature,6,lib/finitio/type/builtin_type.rb:50,no,alias :eql? :==,nil,no,group 4 8,,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/type/builtin_type.rb:44,yes,value,nil,no,step 8,,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/type/builtin_type.rb:44,yes,value,nil,no,group 4 8,,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/type/builtin_type.rb:43,yes,"handler.failed!(self, value) unless ruby_type===value",nil,no,step 8,,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/type/builtin_type.rb:43,yes,"handler.failed!(self, value) unless ruby_type===value",nil,no,group 4 8,,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/type/union_type.rb:37,no,"super(name, metadata)",nil,no,step 8,,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/type/union_type.rb:37,no,"super(name, metadata)",nil,no,group 4 8,,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/syntax/type/main_type.rb:4,no,include Node,nil,yes,step 8,yes,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/syntax/type/main_type.rb:4,no,include Node,nil,yes,group 4 8,yes,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/syntax/type/contract.rb:17,no,if pair,if false,yes,step 8,yes,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/syntax/type/contract.rb:17,no,if pair,if false,yes,group 4 8,yes,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/type/ad_type.rb:52,no,unless ruby_type.nil? or ruby_type.is_a?(Module),unless true,no,step 8,,no
+finitio-rb,features/finitio/test-system/nil.feature,6,lib/finitio/type/ad_type.rb:52,no,unless ruby_type.nil? or ruby_type.is_a?(Module),unless true,no,group 4 8,,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/type/ad_type.rb:116,yes,contract.dresser.call(dressed),nil,no,step 18,,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/type/ad_type.rb:116,yes,contract.dresser.call(dressed),nil,no,group 5 18,,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/syntax/type/attribute.rb:14,no,multiplicity == ':',nil,yes,step 18,yes,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/syntax/type/attribute.rb:14,yes,multiplicity == ':',nil,yes,group 5 18,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/type/ad_type.rb:124,yes,return dressed,nil,yes,step 18,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/type/ad_type.rb:124,yes,return dressed,nil,yes,group 5 18,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio.rb:72,no,extend self,nil,yes,step 18,yes,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio.rb:72,no,extend self,nil,yes,group 5 18,yes,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/syntax/expr/parenthesized.rb:5,no,include Expr,nil,yes,step 18,yes,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/syntax/expr/parenthesized.rb:5,no,include Expr,nil,yes,group 5 18,yes,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/syntax/type/sub_type.rb:6,no,"capture :rel_type, :constraint_def",nil,yes,step 18,yes,no
+finitio-rb,features/finitio/use-cases/documents/tuple-document.feature,16,lib/finitio/syntax/type/sub_type.rb:6,no,"capture :rel_type, :constraint_def",nil,yes,group 5 18,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,10,lib/finitio/system.rb:88,yes,"Syntax.compile(source, self.dup)",nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,10,lib/finitio/syntax/type/heading_extra.rb:6,no,capture :extra_type,nil,no,step 5,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,10,lib/finitio/syntax/type/inline_pair.rb:4,no,include Node,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,10,lib/finitio/syntax/node.rb:44,no,x && x.to_s,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,10,lib/finitio/system.rb:9,no,@imports = imports,nil,no,step 5,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,10,lib/finitio/syntax/node.rb:35,no,captures[name].first,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,16,lib/finitio/system.rb:88,yes,"Syntax.compile(source, self.dup)",nil,yes,step 5,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,16,lib/finitio/type/collection_type.rb:17,no,alias :eql? :==,nil,no,step 5,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,16,lib/finitio/syntax/expr/logic_not.rb:5,no,include Expr,nil,yes,step 5,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,16,lib/finitio/syntax/type/ad_type.rb:13,no,"factory.adt(clazz, contracts)",nil,yes,step 5,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,16,lib/finitio/syntax/node.rb:27,no,by.extend(ClassHelpers),nil,yes,step 5,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,16,lib/finitio/syntax/type/sub_type.rb:10,no,if c = constraint_def,if false,no,step 5,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/type/union_type.rb:54,yes,error = nil,nil,no,step 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/type/union_type.rb:54,yes,error = nil,nil,no,group 5 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/type/builtin_type.rb:43,yes,"handler.failed!(self, value) unless ruby_type===value",nil,no,step 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/type/builtin_type.rb:43,yes,"handler.failed!(self, value) unless ruby_type===value",nil,no,group 5 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/type/union_type.rb:59,yes,"c.dress(value, handler)",nil,no,step 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/type/union_type.rb:59,yes,"c.dress(value, handler)",nil,no,group 5 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/syntax.rb:16,no,"Citrus.load File.expand_path('../syntax/finitio.citrus', __FILE__)",nil,yes,step 25,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/syntax.rb:16,no,"Citrus.load File.expand_path('../syntax/finitio.citrus', __FILE__)",nil,yes,group 5 25,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/syntax/type/sub_type.rb:10,no,if c = constraint_def,if false,no,step 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/syntax/type/sub_type.rb:10,no,if c = constraint_def,if false,no,group 5 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/type/ad_type.rb:60,no,"super(name, metadata)",nil,no,step 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-nil.feature,23,lib/finitio/type/ad_type.rb:60,no,"super(name, metadata)",nil,no,group 5 25,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/syntax/type/attribute.rb:20,no,r = required?,nil,yes,step 12,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/syntax/type/attribute.rb:20,yes,r = required?,nil,yes,group 5 12,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/type/heading_based_type.rb:9,no,"super(name, metadata)",nil,no,step 12,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/type/heading_based_type.rb:9,yes,"super(name, metadata)",nil,no,group 5 12,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/type/hash_based_type.rb:36,yes,"extra = extra_attrs(value, true)",nil,yes,step 12,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/type/hash_based_type.rb:36,yes,"extra = extra_attrs(value, true)",nil,yes,group 5 12,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/syntax/import.rb:4,no,include Node,nil,yes,step 12,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/syntax/import.rb:4,no,include Node,nil,yes,group 5 12,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/type.rb:9,no,unless name.nil? or name.is_a?(String),unless true,no,step 12,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/type.rb:9,no,unless name.nil? or name.is_a?(String),unless true,no,group 5 12,,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/syntax/type/tuple_type.rb:6,no,capture :heading,nil,yes,step 12,yes,no
+finitio-rb,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,lib/finitio/syntax/type/tuple_type.rb:6,no,capture :heading,nil,yes,group 5 12,no,yes
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/type/sub_type.rb:40,no,"super(name, metadata)",nil,no,step 14,,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/type/sub_type.rb:40,yes,"super(name, metadata)",nil,no,group 5 14,,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/system.rb:82,yes,"raise Error, ""No main type."" unless main",nil,no,step 14,,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/system.rb:82,yes,"raise Error, ""No main type."" unless main",nil,no,group 5 14,,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/type/tuple_type.rb:37,no,super,nil,yes,step 14,yes,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/type/tuple_type.rb:37,yes,super,nil,yes,group 5 14,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/type/builtin_type.rb:25,no,"super(name, metadata)",nil,no,step 14,,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/type/builtin_type.rb:25,no,"super(name, metadata)",nil,no,group 5 14,,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/syntax/type/unnamed_constraint.rb:4,no,include Node,nil,yes,step 14,yes,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/syntax/type/unnamed_constraint.rb:4,no,include Node,nil,yes,group 5 14,yes,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/syntax/node.rb:12,no,m = captures[:metadata].first,nil,yes,step 14,yes,no
+finitio-rb,features/finitio/use-cases/types/forward-references.feature,12,lib/finitio/syntax/node.rb:12,no,m = captures[:metadata].first,nil,yes,group 5 14,yes,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/type/alias_type.rb:13,no,@target = target,nil,yes,step 35,yes,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/type/alias_type.rb:13,yes,@target = target,nil,yes,group 5 35,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/syntax/type/heading.rb:13,no,captures[:attribute].any?{|a| a.optional? } or allow_extra?,nil,no,step 35,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/syntax/type/heading.rb:13,yes,captures[:attribute].any?{|a| a.optional? } or allow_extra?,nil,no,group 5 35,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/system.rb:88,no,"Syntax.compile(source, self.dup)",nil,yes,step 35,no,yes
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/system.rb:88,yes,"Syntax.compile(source, self.dup)",nil,yes,group 5 35,no (the line does not run),yes
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/syntax/type/tuple_type.rb:4,no,include Node,nil,yes,step 35,yes,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/syntax/type/tuple_type.rb:4,no,include Node,nil,yes,group 5 35,yes,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/type/builtin_type.rb:26,no,@ruby_type = ruby_type,nil,yes,step 35,no,yes
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio/type/builtin_type.rb:26,no,@ruby_type = ruby_type,nil,yes,group 5 35,no,yes
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio.rb:47,no,Syntax.compile(source),nil,yes,step 35,yes,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,33,lib/finitio.rb:47,no,Syntax.compile(source),nil,yes,group 5 35,no,yes
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/attribute.rb:10,no,multiplicity == ':?',nil,no,step 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/attribute.rb:10,yes,multiplicity == ':?',nil,no,group 5 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/high_order_type_instantiation.rb:13,no,"raise ""#{high} is not a high order type"" unless target.is_a?(HighOrderType)",nil,no,step 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/high_order_type_instantiation.rb:13,yes,"raise ""#{high} is not a high order type"" unless target.is_a?(HighOrderType)",nil,no,group 5 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/heading.rb:9,no,!allow_extra.nil?,nil,no,step 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/heading.rb:9,yes,!allow_extra.nil?,nil,no,group 5 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/type/union_type.rb:89,no,alias :eql? :==,nil,no,step 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/type/union_type.rb:89,no,alias :eql? :==,nil,no,group 5 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/relation_type.rb:6,no,capture :heading,nil,no,step 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/relation_type.rb:6,no,capture :heading,nil,no,group 5 54,,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/builtin_type.rb:9,no,clazz = resolve_ruby_const(builtin_type_name.to_s),nil,yes,step 54,yes,no
+finitio-rb,features/finitio/use-cases/types/high-order-types.feature,52,lib/finitio/syntax/type/builtin_type.rb:9,no,clazz = resolve_ruby_const(builtin_type_name.to_s),nil,yes,group 5 54,yes,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/type/tuple_type.rb:38,no,if heading.multi?,if false,no,step 16,,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/type/tuple_type.rb:38,yes,if heading.multi?,if false,no,group 5 16,,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/type/hash_based_type.rb:55,yes,next unless present,nil,no,step 16,,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/type/hash_based_type.rb:55,yes,next unless present,nil,no,group 5 16,,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/system.rb:83,yes,"main.dress(*args, &bl)",nil,no,step 16,,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/system.rb:83,yes,"main.dress(*args, &bl)",nil,no,group 5 16,,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/syntax/type/builtin_type.rb:4,no,include Node,nil,yes,step 16,yes,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/syntax/type/builtin_type.rb:4,no,include Node,nil,yes,group 5 16,yes,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/syntax/type/struct_type.rb:4,no,include Node,nil,no,step 16,,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio/syntax/type/struct_type.rb:4,no,include Node,nil,no,group 5 16,,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio.rb:47,no,Syntax.compile(source),nil,yes,step 16,yes,no
+finitio-rb,features/finitio/use-cases/types/recursive-type.feature,14,lib/finitio.rb:47,no,Syntax.compile(source),nil,yes,group 5 16,no,yes

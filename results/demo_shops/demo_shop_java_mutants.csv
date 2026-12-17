@@ -1,0 +1,206 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:12,yes,warm = true;,;,no,step 4,,no
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:12,no,warm = true;,;,no,step 5,,no
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:12,yes,warm = true;,;,no,group 4 5,,no
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:16,no,return warm;,return false;,no,step 4,,no
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:16,yes,return warm;,return false;,no,step 5,,no
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:16,yes,return warm;,return false;,no,group 4 5,,no
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:6,no,private static boolean warm = false;,private static boolean warm;,no,step 4,,no
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:6,no,private static boolean warm = false;,private static boolean warm;,no,step 5,,no
+demo_shop_java,src/test/resources/features/cache.feature,3,src/main/java/shop/PageCache.java:6,yes,private static boolean warm = false;,private static boolean warm;,no,group 4 5,,no
+demo_shop_java,src/test/resources/features/cart.feature,3,src/main/java/shop/Accounts.java:7,yes,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",no,step 5,,no
+demo_shop_java,src/test/resources/features/cart.feature,3,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/cart.feature,3,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/cart.feature,3,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/cart.feature,3,src/main/java/shop/Catalog.java:14,no,if (!prices.containsKey(item)) {,if (false) {,no,step 5,,no
+demo_shop_java,src/test/resources/features/cart.feature,3,src/main/java/shop/Cart.java:14,no,this.owner = owner;,this.owner = null;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupon_codes.feature,3,src/main/java/shop/Store.java:4,yes,public boolean isOpen = false;,public boolean isOpen;,no,step 8,,no
+demo_shop_java,src/test/resources/features/coupon_codes.feature,3,src/main/java/shop/Store.java:10,yes,openedCount += 1;,;,no,step 8,,no
+demo_shop_java,src/test/resources/features/coupon_codes.feature,3,src/main/java/shop/Store.java:9,yes,isOpen = true;,;,no,step 8,,no
+demo_shop_java,src/test/resources/features/coupon_codes.feature,3,src/main/java/shop/Cart.java:14,no,this.owner = owner;,this.owner = null;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/coupon_codes.feature,3,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/coupon_codes.feature,3,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:4,yes,public boolean isOpen = false;,public boolean isOpen;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:4,no,public boolean isOpen = false;,public boolean isOpen;,no,step 11,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:4,yes,public boolean isOpen = false;,public boolean isOpen;,no,group 5 11,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:10,yes,openedCount += 1;,;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:10,no,openedCount += 1;,;,no,step 11,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:10,yes,openedCount += 1;,;,no,group 5 11,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:5,no,public int openedCount = 0;,public int openedCount;,no,step 11,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,group 5 11,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 11,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,group 5 11,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Cart.java:38,no,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Cart.java:38,no,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,no,step 11,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Cart.java:38,no,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,no,group 5 11,,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 11,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,8,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,group 5 11,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:9,yes,isOpen = true;,;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:9,no,isOpen = true;,;,no,step 6,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:9,yes,isOpen = true;,;,no,group 5 6,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:10,yes,openedCount += 1;,;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:10,no,openedCount += 1;,;,no,step 6,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:10,yes,openedCount += 1;,;,no,group 5 6,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:5,no,public int openedCount = 0;,public int openedCount;,no,step 6,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,group 5 6,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:10,no,public double discount = 0.0;,public double discount;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:10,no,public double discount = 0.0;,public double discount;,no,step 6,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:10,no,public double discount = 0.0;,public double discount;,no,group 5 6,,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,group 5 6,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,16,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,group 5 6,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:4,yes,public boolean isOpen = false;,public boolean isOpen;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:4,no,public boolean isOpen = false;,public boolean isOpen;,no,step 22,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:4,no,public boolean isOpen = false;,public boolean isOpen;,no,step 23,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:4,yes,public boolean isOpen = false;,public boolean isOpen;,no,group 5 22,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:5,no,public int openedCount = 0;,public int openedCount;,no,step 22,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:5,no,public int openedCount = 0;,public int openedCount;,no,step 23,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,group 5 22,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:9,yes,isOpen = true;,;,no,step 5,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:9,no,isOpen = true;,;,no,step 22,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:9,no,isOpen = true;,;,no,step 23,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Store.java:9,yes,isOpen = true;,;,no,group 5 22,,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,group 5 22,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,group 5 22,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 5,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/coupons.feature,20,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,group 5 22,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 6,no,yes
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 9,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Accounts.java:7,yes,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,group 5 6 9,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Accounts.java:10,yes,"loggedIn.put(name, false);",;,no,step 6,,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,no,step 9,,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Accounts.java:10,yes,"loggedIn.put(name, false);",;,no,group 5 6 9,,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:23,no,return Math.round(x * 100) / 100.0;,return 0;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:23,no,return Math.round(x * 100) / 100.0;,return 0;,yes,step 9,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:23,no,return Math.round(x * 100) / 100.0;,return 0;,yes,group 5 6 9,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:14,no,this.owner = owner;,this.owner = null;,no,step 6,,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:14,no,this.owner = owner;,this.owner = null;,no,step 9,,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:14,no,this.owner = owner;,this.owner = null;,no,group 5 6 9,,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 9,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,group 5 6 9,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 9,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,8,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,group 5 6 9,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 17,no,yes
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 19,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:10,yes,"loggedIn.put(name, false);",;,yes,group 5 6 17 19,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:17,yes,"loggedIn.put(name, true);",;,no,step 17,,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:17,no,"loggedIn.put(name, true);",;,no,step 19,,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:17,yes,"loggedIn.put(name, true);",;,no,group 5 6 17 19,,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 17,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 19,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Accounts.java:7,yes,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,group 5 6 17 19,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Catalog.java:14,no,if (!prices.containsKey(item)) {,if (false) {,no,step 17,,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Catalog.java:14,no,if (!prices.containsKey(item)) {,if (false) {,no,step 19,,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Catalog.java:14,no,if (!prices.containsKey(item)) {,if (false) {,no,group 5 6 17 19,,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,step 17,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,step 19,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,group 5 6 17 19,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 17,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 19,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,16,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,group 5 6 17 19,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Accounts.java:10,yes,"loggedIn.put(name, false);",;,no,step 6,,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Accounts.java:10,yes,"loggedIn.put(name, false);",;,no,group 5 6 26 27,,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 6,no,yes
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Accounts.java:7,yes,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,group 5 6 26 27,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Cart.java:32,no,if (!items.remove(Double.valueOf(catalog.price(item)))) {,if (false) {,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Cart.java:32,yes,if (!items.remove(Double.valueOf(catalog.price(item)))) {,if (false) {,yes,group 5 6 26 27,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,group 5 6 26 27,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Cart.java:27,no,items.add(catalog.price(item));,;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Cart.java:27,no,items.add(catalog.price(item));,;,yes,group 5 6 26 27,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Cart.java:23,no,return Math.round(x * 100) / 100.0;,return 0;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/delivery.feature,23,src/main/java/shop/Cart.java:23,no,return Math.round(x * 100) / 100.0;,return 0;,yes,group 5 6 26 27,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Cart.java:41,no,"if (!code.equals(""SAVE10"")) {",if (false) {,no,step 7,,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Cart.java:41,no,"if (!code.equals(""SAVE10"")) {",if (false) {,no,step 8,,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Accounts.java:21,no,"return loggedIn.getOrDefault(name, false);",return false;,yes,step 7,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Accounts.java:21,no,"return loggedIn.getOrDefault(name, false);",return false;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Cart.java:27,no,items.add(catalog.price(item));,;,yes,step 7,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Cart.java:27,no,items.add(catalog.price(item));,;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 7,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Cart.java:10,no,public double discount = 0.0;,public double discount;,no,step 7,,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Cart.java:10,no,public double discount = 0.0;,public double discount;,no,step 8,,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Catalog.java:14,no,if (!prices.containsKey(item)) {,if (false) {,no,step 7,,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,src/main/java/shop/Catalog.java:14,no,if (!prices.containsKey(item)) {,if (false) {,no,step 8,,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,13,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 14,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,13,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,step 14,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,13,src/main/java/shop/Cart.java:27,no,items.add(catalog.price(item));,;,yes,step 14,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,13,src/main/java/shop/Cart.java:14,no,this.owner = owner;,this.owner = null;,no,step 14,,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,13,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 14,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,13,src/main/java/shop/Catalog.java:14,no,if (!prices.containsKey(item)) {,if (false) {,no,step 14,,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,20,src/main/java/shop/Cart.java:52,no,return round2(sum * (1 - discount));,return 0;,yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,20,src/main/java/shop/Accounts.java:17,no,"loggedIn.put(name, true);",;,yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,20,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,20,src/main/java/shop/Cart.java:23,no,return Math.round(x * 100) / 100.0;,return 0;,yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,20,src/main/java/shop/Cart.java:27,no,items.add(catalog.price(item));,;,yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/more_kinds.feature,20,src/main/java/shop/Cart.java:50,no,sum += price;,;,yes,step 22,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,3,src/main/java/shop/Cart.java:23,no,return Math.round(x * 100) / 100.0;,return 0;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,3,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,3,src/main/java/shop/Cart.java:10,no,public double discount = 0.0;,public double discount;,no,step 8,,no
+demo_shop_java,src/test/resources/features/shop_info.feature,3,src/main/java/shop/Cart.java:27,no,items.add(catalog.price(item));,;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,3,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,3,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,step 8,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,15,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 17,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,15,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,step 17,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,15,src/main/java/shop/Cart.java:10,no,public double discount = 0.0;,public double discount;,no,step 17,,no
+demo_shop_java,src/test/resources/features/shop_info.feature,15,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 17,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,15,src/main/java/shop/Cart.java:27,no,items.add(catalog.price(item));,;,yes,step 17,yes,no
+demo_shop_java,src/test/resources/features/shop_info.feature,15,src/main/java/shop/Catalog.java:14,no,if (!prices.containsKey(item)) {,if (false) {,no,step 17,,no
+demo_shop_java,src/test/resources/features/shop_info.feature,24,src/main/java/shop/Store.java:10,yes,openedCount += 1;,;,no,step 25,,no
+demo_shop_java,src/test/resources/features/shop_info.feature,24,src/main/java/shop/Store.java:4,yes,public boolean isOpen = false;,public boolean isOpen;,no,step 25,,no
+demo_shop_java,src/test/resources/features/shop_info.feature,24,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,step 25,,no
+demo_shop_java,src/test/resources/features/shop_info.feature,24,src/main/java/shop/Store.java:9,yes,isOpen = true;,;,no,step 25,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Cart.java:39,yes,"throw new Errors.PermissionError(""coupons need a logged in customer"");",;,yes,step 6,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Cart.java:38,yes,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,yes,step 6,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Errors.java:33,yes,super(message);,;,no,step 6,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Cart.java:14,no,this.owner = owner;,this.owner = null;,no,step 6,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 13,no,yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:10,yes,"loggedIn.put(name, false);",;,yes,group 12 13,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Errors.java:26,yes,super(message);,;,no,step 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Errors.java:26,yes,super(message);,;,no,group 12 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:17,yes,"loggedIn.put(name, true);",;,no,step 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:17,yes,"loggedIn.put(name, true);",;,no,group 12 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 13,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,group 12 13,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 13,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,group 12 13,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Cart.java:38,no,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,no,step 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Cart.java:38,no,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,no,group 12 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:9,no,isOpen = true;,;,yes,step 21,no,yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:9,no,isOpen = true;,;,yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:9,yes,isOpen = true;,;,yes,group 20 21 23,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:5,no,public int openedCount = 0;,public int openedCount;,no,step 21,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:5,no,public int openedCount = 0;,public int openedCount;,no,step 23,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,group 20 21 23,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:10,no,openedCount += 1;,;,no,step 21,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:10,no,openedCount += 1;,;,no,step 23,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:10,yes,openedCount += 1;,;,no,group 20 21 23,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,step 21,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,step 23,no,yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,group 20 21 23,no,yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 21,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,group 20 21 23,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 21,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,group 20 21 23,yes,no

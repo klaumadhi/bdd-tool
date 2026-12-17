@@ -1,0 +1,279 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects\demo_shop_ruby
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Note:      --coverage is only for Behave and Cucumber-JVM, --mutation only for Cucumber-JVM: this run is without them
+
+features/cache.feature:3  First visit
+  line   4  redundant      Given the cache is warmed up
+  line   5  redundant      When a visitor opens the start page
+  removable together: lines 4 and 5
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 20.5 s baseline, 2 runs 10.5 s alone, 1 runs 5.9 s groups
+
+features/cache.feature:8  Second visit is served from the cache
+  left out: does not pass when run alone ('failed',)
+
+features/cart.feature:3  Totals for different items
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 6 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  redundant      And the customer database is loaded
+  line   6  not redundant  When a guest puts "<item>" in the cart
+            without it, line 7 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [check crashes]
+  removable together: line 5
+  cost: 3 runs 20.2 s baseline, 3 runs 16.3 s alone, 4 runs 24.3 s groups
+
+features/coupon_codes.feature:3  Prices with and without a coupon
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 9 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: 'Context' object has no attribute 'accounts' (Shop::AttributeError)  [step breaks]
+  line   6  not redundant  And a registered customer "Ann"
+            without it, line 7 crashes: unknown customer Ann (KeyError)  [step breaks]
+  line   7  not redundant  And Ann is logged in
+            without it, line 10 crashes: coupons need a logged in customer (Shop::PermissionError)  [step breaks]
+  line   8  redundant      And the shop is open
+  line   9  not redundant  When Ann adds "<item>" to the cart
+            without it, line 10 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [step breaks]
+  line  10  not redundant  And Ann uses the coupon "<code>"
+            without it, line 11 fails: the total is 10.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 8
+  cost: 3 runs 17.5 s baseline, 7 runs 48.6 s alone, 36 runs 234.1 s groups
+
+features/coupons.feature:8  Customer pays with a coupon
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 11 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  redundant      And the shop is open
+  line   6  not redundant  And the customer database is loaded
+            without it, line 9 crashes: 'Context' object has no attribute 'accounts' (Shop::AttributeError)  [step breaks]
+  line   9  not redundant  Given a registered customer "Ann"
+            without it, line 10 crashes: unknown customer Ann (KeyError)  [step breaks]
+  line  10  not redundant  And Ann is logged in
+            without it, line 13 crashes: coupons need a logged in customer (Shop::PermissionError)  [step breaks]
+  line  11  redundant      And Ann has an empty cart
+  line  12  not redundant  When Ann adds "pen" to the cart
+            without it, line 14 fails: the total is 0.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  13  not redundant  And Ann applies the coupon "SAVE10"
+            without it, line 14 fails: the total is 10.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 5 and 11
+  cost: 3 runs 20.0 s baseline, 8 runs 50.6 s alone, 44 runs 283.4 s groups
+
+features/coupons.feature:16  Guest sees the full price
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 17 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  redundant      And the shop is open
+  line   6  redundant      And the customer database is loaded
+  line  17  not redundant  When a guest puts "book" in the cart
+            without it, line 18 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [check crashes]
+  removable together: lines 5 and 6
+  cost: 3 runs 19.5 s baseline, 4 runs 28.5 s alone, 9 runs 61.6 s groups
+
+features/coupons.feature:20  Customer logs in twice by copy and paste
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 24 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  redundant      And the shop is open
+  line   6  not redundant  And the customer database is loaded
+            without it, line 21 crashes: 'Context' object has no attribute 'accounts' (Shop::AttributeError)  [step breaks]
+  line  21  not redundant  Given a registered customer "Bob"
+            without it, line 22 crashes: unknown customer Bob (KeyError)  [step breaks]
+  line  22  redundant      And Bob is logged in
+  line  23  redundant      And Bob is logged in
+  line  24  not redundant  When Bob adds "book" to the cart
+            without it, line 25 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [step breaks]
+  line  25  not redundant  And Bob applies the coupon "SAVE10"
+            without it, line 26 fails: the total is 20.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 5 and 22
+  note: line 23 is redundant alone, but not together with the others
+  cost: 3 runs 18.5 s baseline, 8 runs 43.5 s alone, 43 runs 225.0 s groups
+
+features/delivery.feature:8  A delivery fee that is set twice
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 11 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: 'Context' object has no attribute 'accounts' (Shop::AttributeError)  [step breaks]
+  line   6  redundant      And a registered customer "Ann"
+  line   9  redundant      Given the delivery fee is 4.00
+  line  10  not redundant  And the delivery fee is 2.50
+            without it, line 12 fails: the order total is 14.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  11  not redundant  When Ann adds "pen" to the cart
+            without it, line 12 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [check crashes]
+  removable together: lines 5, 6 and 9
+  cost: 3 runs 17.9 s baseline, 6 runs 31.2 s alone, 13 runs 73.7 s groups
+
+features/delivery.feature:16  Looking at a product changes nothing
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 19 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: 'Context' object has no attribute 'accounts' (Shop::AttributeError)  [step breaks]
+  line   6  not redundant  And a registered customer "Ann"
+            without it, line 17 crashes: unknown customer Ann (KeyError)  [step breaks]
+  line  17  redundant      Given Ann is logged in
+  line  18  not redundant  And the delivery fee is 0.00
+            without it, line 21 crashes: 'Context' object has no attribute 'delivery_fee' (Shop::AttributeError)  [check crashes]
+  line  19  redundant      When Ann looks at the product page of "book"
+  line  20  not redundant  And Ann adds "pen" to the cart
+            without it, line 21 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [check crashes]
+  removable together: lines 5, 6, 17 and 19
+  cost: 3 runs 19.2 s baseline, 7 runs 39.8 s alone, 27 runs 145.4 s groups
+
+features/delivery.feature:23  A book that is added and removed again
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 25 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: 'Context' object has no attribute 'accounts' (Shop::AttributeError)  [step breaks]
+  line   6  redundant      And a registered customer "Ann"
+  line  24  not redundant  Given the delivery fee is 0.00
+            without it, line 28 crashes: 'Context' object has no attribute 'delivery_fee' (Shop::AttributeError)  [check crashes]
+  line  25  not redundant  When Ann adds "pen" to the cart
+            without it, line 28 fails: the order total is 0.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  26  not redundant  And Ann adds "book" to the cart
+            without it, line 27 crashes: the item is not in the cart (Shop::ValueError)  [step breaks]
+  line  27  not redundant  And Ann removes "book" from the cart
+            without it, line 28 fails: the order total is 30.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 5, 6, 26 and 27
+  cost: 3 runs 16.7 s baseline, 7 runs 37.7 s alone, 14 runs 73.8 s groups
+
+features/more_kinds.feature:3  Customer logs in twice in other words
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 9 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: 'Context' object has no attribute 'accounts' (Shop::AttributeError)  [step breaks]
+  line   6  not redundant  And a registered customer "Bob"
+            without it, line 7 crashes: unknown customer Bob (KeyError)  [step breaks]
+  line   7  redundant      And Bob is logged in
+  line   8  redundant      And Bob signs in
+  line   9  not redundant  When Bob adds "book" to the cart
+            without it, line 10 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [step breaks]
+  line  10  not redundant  And Bob applies the coupon "SAVE10"
+            without it, line 11 fails: the total is 20.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 7
+  note: line 8 is redundant alone, but not together with the others
+  cost: 3 runs 14.7 s baseline, 7 runs 37.8 s alone, 36 runs 198.1 s groups
+
+features/more_kinds.feature:13  A step that does nothing
+  line  14  redundant      Given the shop has a logo
+  line  15  not redundant  And the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 16 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line  16  not redundant  When a guest puts "pen" in the cart
+            without it, line 17 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [check crashes]
+  removable together: line 14
+  cost: 3 runs 14.4 s baseline, 3 runs 14.0 s alone, 4 runs 18.6 s groups
+
+features/more_kinds.feature:20  A hook that loads the customer database
+  line  21  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 25 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line  22  redundant      And the customer database is loaded
+  line  23  not redundant  And a registered customer "Ann"
+            without it, line 24 crashes: unknown customer Ann (KeyError)  [step breaks]
+  line  24  not redundant  And Ann is logged in
+            without it, line 26 crashes: coupons need a logged in customer (Shop::PermissionError)  [step breaks]
+  line  25  not redundant  When Ann adds "pen" to the cart
+            without it, line 26 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [step breaks]
+  line  26  not redundant  And Ann applies the coupon "SAVE10"
+            without it, line 27 fails: the total is 10.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 22
+  cost: 3 runs 16.1 s baseline, 6 runs 29.2 s alone, 26 runs 127.4 s groups
+
+features/more_kinds.feature:29  Two books that are added and removed again
+  line  30  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 32 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line  31  not redundant  And the delivery fee is 0.00
+            without it, line 36 crashes: 'Context' object has no attribute 'delivery_fee' (Shop::AttributeError)  [check crashes]
+  line  32  not redundant  When Ann adds "book" to the cart
+            without it, line 35 crashes: the item is not in the cart (Shop::ValueError)  [step breaks]
+  line  33  not redundant  And Ann adds "pen" to the cart
+            without it, line 36 fails: the order total is 0.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  34  not redundant  And Ann adds "book" to the cart
+            without it, line 35 crashes: the item is not in the cart (Shop::ValueError)  [step breaks]
+  line  35  not redundant  And Ann removes 2 "book" from the cart
+            without it, line 36 fails: the order total is 50.00 (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 13.9 s baseline, 6 runs 29.0 s alone, 26 runs 130.8 s groups
+
+features/more_kinds.feature:38  An order that is confirmed a moment later
+  line  39  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 40 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line  40  not redundant  When Ann adds "pen" to the cart
+            without it, line 41 crashes: an order needs a cart with items (Shop::ValueError)  [step breaks]
+  line  41  not redundant  And Ann places the order
+            without it, line 43 crashes: 'Context' object has no attribute 'order' (Shop::AttributeError)  [check crashes]
+  line  42  not redundant  And Ann waits 1 second
+            without it, line 43 fails: the order is not confirmed yet (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 21.2 s baseline, 4 runs 24.4 s alone, 11 runs 60.1 s groups
+
+features/shop_info.feature:3  The price list comes from a table
+  line   4  not redundant  Given the shop sells these items:
+            without it, line 12 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   8  redundant      And the opening hours are:
+  line  12  not redundant  When a guest puts "pencil" in the cart
+            without it, line 13 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [check crashes]
+  removable together: line 8
+  cost: 3 runs 16.4 s baseline, 3 runs 16.2 s alone, 4 runs 19.7 s groups
+
+features/shop_info.feature:15  A welcome text that nobody reads
+  line  16  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 21 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line  17  redundant      And the welcome text is:
+  line  21  not redundant  When a guest puts "pen" in the cart
+            without it, line 22 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [check crashes]
+  removable together: line 17
+  cost: 3 runs 14.8 s baseline, 3 runs 14.1 s alone, 4 runs 21.5 s groups
+
+features/shop_info.feature:24  A review is written
+  line  25  redundant      Given the shop is open
+  line  26  not redundant  When a guest writes a review:
+            without it, line 30 fails: the shop has no review (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 25
+  cost: 3 runs 16.5 s baseline, 2 runs 9.5 s alone, 1 runs 4.6 s groups
+
+features/shop_info.feature:32  The shop opens in the morning
+  line  33  not redundant  Given the shop is open
+            without it, line 34 crashes: 'Context' object has no attribute 'store' (Shop::AttributeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.1 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups
+
+features/weak_checks.feature:3  A guest's coupon gives no discount
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 5 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line   5  not redundant  When a guest puts "pen" in the cart
+            without it, line 6 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [step breaks]
+  line   6  redundant      And the guest tries the coupon "SAVE10"
+  removable together: line 6
+  cost: 3 runs 14.5 s baseline, 3 runs 15.7 s alone, 4 runs 21.3 s groups
+
+features/weak_checks.feature:9  An unknown coupon is refused
+  line  10  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 14 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line  11  not redundant  And the customer database is loaded
+            without it, line 12 crashes: 'Context' object has no attribute 'accounts' (Shop::AttributeError)  [step breaks]
+  line  12  not redundant  And a registered customer "Ann"
+            without it, line 13 crashes: unknown customer Ann (KeyError)  [step breaks]
+  line  13  redundant      And Ann is logged in
+  line  14  not redundant  When Ann adds "pen" to the cart
+            without it, line 15 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [step breaks]
+  line  15  not redundant  And Ann tries the coupon "WINTER"
+            without it, line 16 fails: the coupon was not refused (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 12 and 13
+  cost: 3 runs 15.3 s baseline, 6 runs 29.2 s alone, 24 runs 114.0 s groups
+
+features/weak_checks.feature:18  Checks written as Given and When steps
+  line  19  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 22 crashes: 'Context' object has no attribute 'catalog' (Shop::AttributeError)  [step breaks]
+  line  20  not redundant  And the shop is open
+            without it, line 21 crashes: 'Context' object has no attribute 'store' (Shop::AttributeError)  [step breaks]
+  line  21  redundant      And the shop is open for business
+  line  22  not redundant  When a guest puts "pen" in the cart
+            without it, line 23 crashes: 'Context' object has no attribute 'cart' (Shop::AttributeError)  [step breaks]
+  line  23  redundant      And the cart total is 10.00
+  removable together: lines 20, 21 and 23
+  cost: 3 runs 12.6 s baseline, 5 runs 23.9 s alone, 13 runs 63.5 s groups
+
+=== 22 scenarios, 21 analysed, 1 left out
+101 steps checked, 27 redundant alone, 74 not redundant, 33 removable together
+why the needed steps are needed: 48 step breaks, 14 check fails, 12 check crashes
+group search: 10 scenarios with the exact search (every set tried: the largest group), 11 with ddmin + pair check (more Given/When steps)
+1 scenario still passes with every Given and When hidden (a weak check, or no Then step)
+
+cost: 66 runs 373.2 s baseline, 101 runs 553.8 s alone, 344 runs 1906.9 s groups
+total: 511 runs of Cucumber-Ruby in 2833.8 s

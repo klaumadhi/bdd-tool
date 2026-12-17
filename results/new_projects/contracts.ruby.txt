@@ -1,0 +1,924 @@
+Project:   C:\gh\cand_11_Dec\contracts.ruby
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/advanced/pattern_matching.feature:58  Positional Args Method 1
+  line  18  redundant      Given a file named "method_overloading_with_positional_args_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  38  redundant      Given a file named "method_overloading_with_keyword_args_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  59  redundant      Given a file named "positional_args_method_1.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  64  not redundant  When I run `ruby positional_args_method_1.rb`
+            without it, line 65 fails: expected "" to include "1" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 18, 38 and 59
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 5 it finds
+  cost: 3 runs 30.4 s baseline, 4 runs 34.3 s alone, 2 runs 12.6 s groups, 5 runs 43.3 s coverage, 26 runs 161.0 s mutation
+
+features/advanced/pattern_matching.feature:70  Positional Args Method 2
+  line  18  not redundant  Given a file named "method_overloading_with_positional_args_usage.rb" with:
+            without it, line 77 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....in 'block (2 levels) in Kernel#replac  [check fails]
+  line  38  redundant      Given a file named "method_overloading_with_keyword_args_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  71  not redundant  Given a file named "positional_args_method_2.rb" with:
+            without it, line 77 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- positional_args_method_2.rb (LoadError)\n" to include "24"  [check fails]
+  line  76  not redundant  When I run `ruby positional_args_method_2.rb`
+            without it, line 77 fails: expected "" to include "24" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 38
+  cost: 3 runs 24.6 s baseline, 4 runs 28.8 s alone, 11 runs 70.7 s groups, 2 runs 16.4 s coverage, 10 runs 65.0 s mutation
+
+features/advanced/pattern_matching.feature:82  Keyword Args Method 1
+  line  18  redundant      Given a file named "method_overloading_with_positional_args_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  38  not redundant  Given a file named "method_overloading_with_keyword_args_usage.rb" with:
+            without it, line 89 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....82:in 'block (2 levels) in Kernel#rep  [check fails]
+  line  83  not redundant  Given a file named "keyword_args_method_1.rb" with:
+            without it, line 89 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- keyword_args_method_1.rb (LoadError)\n" to include "age: 5 size: large"  [check fails]
+  line  88  not redundant  When I run `ruby keyword_args_method_1.rb`
+            without it, line 89 fails: expected "" to include "age: 5 size: large" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 18
+  cost: 3 runs 25.5 s baseline, 4 runs 31.6 s alone, 11 runs 76.1 s groups, 2 runs 17.1 s coverage, 11 runs 67.9 s mutation
+
+features/advanced/pattern_matching.feature:94  Keyword Args Method 2
+  line  18  redundant      Given a file named "method_overloading_with_positional_args_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  38  not redundant  Given a file named "method_overloading_with_keyword_args_usage.rb" with:
+            without it, line 101 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....82:in 'block (2 levels) in Kernel#rep  [check fails]
+  line  95  not redundant  Given a file named "keyword_args_method_2.rb" with:
+            without it, line 101 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- keyword_args_method_2.rb (LoadError)\n" to include "sound: woof"  [check fails]
+  line 100  not redundant  When I run `ruby keyword_args_method_2.rb`
+            without it, line 101 fails: expected "" to include "sound: woof" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 18
+  cost: 3 runs 25.1 s baseline, 4 runs 31.8 s alone, 11 runs 69.1 s groups, 2 runs 17.8 s coverage, 9 runs 63.1 s mutation
+
+features/advanced/pattern_matching.feature:106  Incorrect Positional Args Method
+  line  18  redundant      Given a file named "method_overloading_with_positional_args_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  38  redundant      Given a file named "method_overloading_with_keyword_args_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 107  not redundant  Given a file named "incorrect_positional_args_method.rb" with:
+            without it, line 130 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- incorrect_positional_args_method.rb (LoadError)\n" to include "stack leve  [check fails]
+  line 129  not redundant  When I run `ruby incorrect_positional_args_method.rb`
+            without it, line 130 fails: expected "" to include "stack level too deep (SystemStackError)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 18 and 38
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 26.7 s baseline, 4 runs 30.6 s alone, 6 runs 39.8 s groups, 4 runs 33.5 s coverage, 12 runs 79.2 s mutation
+
+features/basics/functype.feature:37  functype on instance method
+  line  10  not redundant  Given a file named "example.rb" with:
+            without it, line 44 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....in 'block (2 levels) in Kernel#replac  [check fails]
+  line  38  not redundant  Given a file named "instance_method_functype.rb" with:
+            without it, line 44 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- instance_method_functype.rb (LoadError)\n" to include "add :: Num, Num =>  [check fails]
+  line  43  not redundant  When I run `ruby instance_method_functype.rb`
+            without it, line 44 fails: expected "" to include "add :: Num, Num => Num" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.6 s baseline, 3 runs 21.3 s alone, 4 runs 24.8 s groups
+
+features/basics/functype.feature:49  functype on class method
+  line  10  not redundant  Given a file named "example.rb" with:
+            without it, line 56 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....82:in 'block (2 levels) in Kernel#rep  [check fails]
+  line  50  not redundant  Given a file named "class_method_functype.rb" with:
+            without it, line 56 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- class_method_functype.rb (LoadError)\n" to include "greeting :: String =>  [check fails]
+  line  55  not redundant  When I run `ruby class_method_functype.rb`
+            without it, line 56 fails: expected "" to include "greeting :: String => String" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 23.9 s baseline, 3 runs 21.3 s alone, 4 runs 25.6 s groups
+
+features/basics/functype.feature:61  functype on singleton method
+  line  10  not redundant  Given a file named "example.rb" with:
+            without it, line 68 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  62  not redundant  Given a file named "singleton_method_functype.rb" with:
+            without it, line 68 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- singleton_method_functype.rb (LoadError)\n" to include "increment :: Num   [check fails]
+  line  67  not redundant  When I run `ruby singleton_method_functype.rb`
+            without it, line 68 fails: expected "" to include "increment :: Num => Num" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 3 runs 22.4 s alone, 4 runs 24.6 s groups
+
+features/basics/pretty-print_@before_ruby_3_3.feature:4  Big array argument being passed to big array method parameter
+  line   5  not redundant  Given a file named "example.rb" with:
+            without it, line 42 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- example.rb (LoadError)\n" to include ": Contract violation for argument 1  [check fails]
+  line  41  not redundant  When I run `ruby example.rb`
+            without it, line 42 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: [(String or Symbol...Value guarded in: Examp  [check fails]
+  removable together: none
+  cost: 3 runs 25.2 s baseline, 2 runs 12.9 s alone, 1 runs 6.4 s groups
+
+features/basics/pretty-print_@before_ruby_3_3.feature:66  Big array value being returned from method expecting different big array type
+  line  67  not redundant  Given a file named "example.rb" with:
+            without it, line 104 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- example.rb (LoadError)\n" to include ": Contract violation for return val  [check fails]
+  line 103  not redundant  When I run `ruby example.rb`
+            without it, line 104 fails: expected "" to include ": Contract violation for return value: (ReturnContractError)\n        Expected: [(String or Symbol),...    Value guarded in: E  [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 2 runs 13.3 s alone, 1 runs 6.2 s groups
+
+features/basics/pretty-print_@before_ruby_3_3.feature:128  Big hash argument being passed to big hash method parameter
+  left out: does not pass when run alone ('failed',)
+
+features/basics/pretty-print_@before_ruby_3_3.feature:186  Big hash value being returned from method expecting different big hash type
+  left out: does not pass when run alone ('failed',)
+
+features/basics/pretty-print_after_ruby_3_4.feature:4  Big array argument being passed to big array method parameter
+  line   5  not redundant  Given a file named "example.rb" with:
+            without it, line 42 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- example.rb (LoadError)\n" to include ": Contract violation for argument 1  [check fails]
+  line  41  not redundant  When I run `ruby example.rb`
+            without it, line 42 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: [(String or Symbol...Value guarded in: Examp  [check fails]
+  removable together: none
+  cost: 3 runs 27.3 s baseline, 2 runs 12.2 s alone, 1 runs 5.8 s groups
+
+features/basics/pretty-print_after_ruby_3_4.feature:66  Big array value being returned from method expecting different big array type
+  line  67  not redundant  Given a file named "example.rb" with:
+            without it, line 104 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- example.rb (LoadError)\n" to include ": Contract violation for return val  [check fails]
+  line 103  not redundant  When I run `ruby example.rb`
+            without it, line 104 fails: expected "" to include ": Contract violation for return value: (ReturnContractError)\n        Expected: [(String or Symbol),...    Value guarded in: E  [check fails]
+  removable together: none
+  cost: 3 runs 26.3 s baseline, 2 runs 12.7 s alone, 1 runs 6.0 s groups
+
+features/basics/pretty-print_after_ruby_3_4.feature:128  Big hash argument being passed to big hash method parameter
+  line 129  not redundant  Given a file named "example.rb" with:
+            without it, line 164 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- example.rb (LoadError)\n" to include ": Contract violation for argument 1  [check fails]
+  line 163  not redundant  When I run `ruby example.rb`
+            without it, line 164 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: {a: (String or Sym... Value guarded in: Exam  [check fails]
+  removable together: none
+  cost: 3 runs 25.0 s baseline, 2 runs 12.3 s alone, 1 runs 6.1 s groups
+
+features/basics/pretty-print_after_ruby_3_4.feature:186  Big hash value being returned from method expecting different big hash type
+  line 187  not redundant  Given a file named "example.rb" with:
+            without it, line 222 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- example.rb (LoadError)\n" to include ": Contract violation for return val  [check fails]
+  line 221  not redundant  When I run `ruby example.rb`
+            without it, line 222 fails: expected "" to include ": Contract violation for return value: (ReturnContractError)\n        Expected: {a: (String or Symbo...     Value guarded in:   [check fails]
+  removable together: none
+  cost: 3 runs 26.2 s baseline, 2 runs 13.2 s alone, 1 runs 6.2 s groups
+
+features/basics/simple_example.feature:54  Instance method
+  line  55  redundant      Given a file named "instance_method.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  71  not redundant  When I run `ruby instance_method.rb`
+            without it, line 72 fails: expected "" to include "4" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 55
+  cost: 3 runs 25.9 s baseline, 2 runs 12.3 s alone, 1 runs 5.8 s groups, 2 runs 16.3 s coverage, 9 runs 60.9 s mutation
+
+features/basics/simple_example.feature:77  Instance method contract violation
+  line  78  not redundant  Given a file named "instance_method_violation.rb" with:
+            without it, line 95 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- instance_method_violation.rb (LoadError)\n" to include ": Contract violat  [check fails]
+  line  94  not redundant  When I run `ruby instance_method_violation.rb`
+            without it, line 95 fails: expected "" to include ": Contract violation for argument 2 of 2: (ParamContractError)\n        Expected: Num,\n        Actu...n: Example::add\n        [check fails]
+  removable together: none
+  cost: 3 runs 25.4 s baseline, 2 runs 13.1 s alone, 1 runs 5.8 s groups
+
+features/basics/simple_example.feature:105  Class method
+  line 106  redundant      Given a file named "class_method.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 122  not redundant  When I run `ruby class_method.rb`
+            without it, line 123 fails: expected "" to include "4" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 106
+  cost: 3 runs 24.0 s baseline, 2 runs 12.6 s alone, 1 runs 6.1 s groups, 2 runs 14.6 s coverage, 9 runs 60.7 s mutation
+
+features/basics/simple_example.feature:128  Class method contract violation
+  line 129  not redundant  Given a file named "class_method_violation.rb" with:
+            without it, line 146 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- class_method_violation.rb (LoadError)\n" to include ": Contract violation  [check fails]
+  line 145  not redundant  When I run `ruby class_method_violation.rb`
+            without it, line 146 fails: expected "" to include ": Contract violation for argument 1 of 2: (ParamContractError)\n        Expected: Num,\n        Actu...d in: Example::add\n     [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 2 runs 12.2 s alone, 1 runs 6.7 s groups
+
+features/basics/simple_example.feature:156  Singleton method
+  line 157  redundant      Given a file named "singleton_method.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 175  not redundant  When I run `ruby singleton_method.rb`
+            without it, line 176 fails: expected "" to include "4" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 157
+  cost: 3 runs 24.8 s baseline, 2 runs 12.5 s alone, 1 runs 7.3 s groups, 2 runs 15.3 s coverage, 10 runs 63.2 s mutation
+
+features/basics/simple_example.feature:181  Singleton method return value contract violation
+  line 182  not redundant  Given a file named "singleton_method_violation.rb" with:
+            without it, line 202 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- singleton_method_violation.rb (LoadError)\n" to include ": Contract viola  [check fails]
+  line 201  not redundant  When I run `ruby singleton_method_violation.rb`
+            without it, line 202 fails: expected "" to include ": Contract violation for return value: (ReturnContractError)\n        Expected: Num,\n        Actual...: Example::add\n         [check fails]
+  removable together: none
+  cost: 3 runs 24.9 s baseline, 2 runs 12.3 s alone, 1 runs 6.1 s groups
+
+features/builtin_contracts/and.feature:29  Accepts negative float
+  line  14  not redundant  Given a file named "and_usage.rb" with:
+            without it, line 36 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....2:in 'block (2 levels) in Kernel#repl  [check fails]
+  line  30  not redundant  Given a file named "accepts_negative_float.rb" with:
+            without it, line 36 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_negative_float.rb (LoadError)\n" to include "-3"  [check fails]
+  line  35  not redundant  When I run `ruby accepts_negative_float.rb`
+            without it, line 36 fails: expected "" to include "-3" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 3 runs 23.1 s alone, 4 runs 25.1 s groups
+
+features/builtin_contracts/and.feature:41  Rejects positive float
+  line  14  not redundant  Given a file named "and_usage.rb" with:
+            without it, line 48 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....2:in 'block (2 levels) in Kernel#repl  [check fails]
+  line  42  not redundant  Given a file named "rejects_positive_float.rb" with:
+            without it, line 48 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_positive_float.rb (LoadError)\n" to include ": Contract violation  [check fails]
+  line  47  not redundant  When I run `ruby rejects_positive_float.rb`
+            without it, line 48 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float and Neg),\n...  Actual: 7.5\n          [check fails]
+  removable together: none
+  cost: 3 runs 24.6 s baseline, 3 runs 22.4 s alone, 4 runs 26.4 s groups
+
+features/builtin_contracts/and.feature:57  Rejects negative integer
+  line  14  not redundant  Given a file named "and_usage.rb" with:
+            without it, line 64 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....in 'block (2 levels) in Kernel#replac  [check fails]
+  line  58  not redundant  Given a file named "rejects_negative_integer.rb" with:
+            without it, line 64 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_integer.rb (LoadError)\n" to include ": Contract violati  [check fails]
+  line  63  not redundant  When I run `ruby rejects_negative_integer.rb`
+            without it, line 64 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float and Neg),\n...   Actual: -5\n          [check fails]
+  removable together: none
+  cost: 3 runs 23.7 s baseline, 3 runs 21.1 s alone, 4 runs 25.0 s groups
+
+features/builtin_contracts/and.feature:73  Rejects positive integer
+  line  14  not redundant  Given a file named "and_usage.rb" with:
+            without it, line 80 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....in 'block (2 levels) in Kernel#replac  [check fails]
+  line  74  not redundant  Given a file named "rejects_positive_integer.rb" with:
+            without it, line 80 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_positive_integer.rb (LoadError)\n" to include ": Contract violati  [check fails]
+  line  79  not redundant  When I run `ruby rejects_positive_integer.rb`
+            without it, line 80 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float and Neg),\n...    Actual: 5\n          [check fails]
+  removable together: none
+  cost: 3 runs 24.8 s baseline, 3 runs 23.4 s alone, 4 runs 25.8 s groups
+
+features/builtin_contracts/and.feature:89  Rejects others
+  line  14  not redundant  Given a file named "and_usage.rb" with:
+            without it, line 96 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line  90  not redundant  Given a file named "rejects_others.rb" with:
+            without it, line 96 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_others.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line  95  not redundant  When I run `ruby rejects_others.rb`
+            without it, line 96 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float and Neg),\n... Actual: :foo\n          [check fails]
+  removable together: none
+  cost: 3 runs 24.8 s baseline, 3 runs 21.7 s alone, 4 runs 24.1 s groups
+
+features/builtin_contracts/any.feature:9  Accepts any argument
+  line  10  not redundant  Given a file named "any_usage.rb" with:
+            without it, line 32 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- any_usage.rb (LoadError)\n" to include "25\n37.59\n\"foo\"\n:foo\nnil\nOb  [check fails]
+  line  31  not redundant  When I run `ruby any_usage.rb`
+            without it, line 32 fails: expected "" to include "25\n37.59\n\"foo\"\n:foo\nnil\nObject"  [check fails]
+  removable together: none
+  cost: 3 runs 23.5 s baseline, 2 runs 12.5 s alone, 1 runs 6.1 s groups
+
+features/builtin_contracts/args.feature:30  Accepts no arguments
+  line  15  not redundant  Given a file named "args_usage.rb" with:
+            without it, line 37 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....:82:in 'block (2 levels) in Kernel#re  [check fails]
+  line  31  not redundant  Given a file named "accepts_no_arguments.rb" with:
+            without it, line 37 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_no_arguments.rb (LoadError)\n" to include "[]"  [check fails]
+  line  36  not redundant  When I run `ruby accepts_no_arguments.rb`
+            without it, line 37 fails: expected "" to include "[]" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.8 s baseline, 3 runs 22.1 s alone, 4 runs 24.0 s groups
+
+features/builtin_contracts/args.feature:42  Accepts one valid argument
+  line  15  not redundant  Given a file named "args_usage.rb" with:
+            without it, line 49 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....:82:in 'block (2 levels) in Kernel#re  [check fails]
+  line  43  not redundant  Given a file named "accepts_one_argument.rb" with:
+            without it, line 49 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_one_argument.rb (LoadError)\n" to include "[42]"  [check fails]
+  line  48  not redundant  When I run `ruby accepts_one_argument.rb`
+            without it, line 49 fails: expected "" to include "[42]" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.3 s baseline, 3 runs 21.3 s alone, 4 runs 24.3 s groups
+
+features/builtin_contracts/args.feature:54  Accepts many valid arguments
+  line  15  not redundant  Given a file named "args_usage.rb" with:
+            without it, line 61 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....2:in 'block (2 levels) in Kernel#repl  [check fails]
+  line  55  not redundant  Given a file named "accepts_many_arguments.rb" with:
+            without it, line 61 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_many_arguments.rb (LoadError)\n" to include "[42, 45, 17, 24]"  [check fails]
+  line  60  not redundant  When I run `ruby accepts_many_arguments.rb`
+            without it, line 61 fails: expected "" to include "[42, 45, 17, 24]" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.2 s baseline, 3 runs 21.8 s alone, 4 runs 24.5 s groups
+
+features/builtin_contracts/args.feature:66  Rejects invalid argument
+  line  15  not redundant  Given a file named "args_usage.rb" with:
+            without it, line 73 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....in 'block (2 levels) in Kernel#replac  [check fails]
+  line  67  not redundant  Given a file named "rejects_invalid_argument.rb" with:
+            without it, line 73 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_invalid_argument.rb (LoadError)\n" to include ": Contract violati  [check fails]
+  line  72  not redundant  When I run `ruby rejects_invalid_argument.rb`
+            without it, line 73 fails: expected "" to include ": Contract violation for argument 1 of 4: (ParamContractError)\n        Expected: (Args[Contracts::B... Actual: \"foo\"\n       [check fails]
+  removable together: none
+  cost: 3 runs 24.7 s baseline, 3 runs 21.8 s alone, 4 runs 24.1 s groups
+
+features/builtin_contracts/bool.feature:26  Accepts `true`
+  line  10  redundant      Given a file named "bool_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  27  redundant      Given a file named "true.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  32  not redundant  When I run `ruby true.rb`
+            without it, line 33 fails: expected "" to include "true" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 10 and 27
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 24.2 s baseline, 3 runs 22.4 s alone, 2 runs 12.4 s groups, 4 runs 31.0 s coverage, 15 runs 92.5 s mutation
+
+features/builtin_contracts/bool.feature:38  Accepts `false`
+  line  10  redundant      Given a file named "bool_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  39  redundant      Given a file named "false.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  44  not redundant  When I run `ruby false.rb`
+            without it, line 45 fails: expected "" to include "false" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 10 and 39
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 23.8 s baseline, 3 runs 21.4 s alone, 2 runs 12.3 s groups, 4 runs 31.2 s coverage, 15 runs 95.0 s mutation
+
+features/builtin_contracts/bool.feature:50  Rejects everything else
+  line  10  not redundant  Given a file named "bool_usage.rb" with:
+            without it, line 57 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....0/bundled_gems.rb:82:in 'block (2 lev  [check fails]
+  line  51  not redundant  Given a file named "nil.rb" with:
+            without it, line 57 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- nil.rb (LoadError)\n" to include ": Contract violation for return value:   [check fails]
+  line  56  not redundant  When I run `ruby nil.rb`
+            without it, line 57 fails: expected "" to include ": Contract violation for return value: (ReturnContractError)\n        Expected: Bool,\n        Actual: nil\n        Value guar  [check fails]
+  removable together: none
+  cost: 3 runs 25.2 s baseline, 3 runs 22.3 s alone, 4 runs 24.7 s groups
+
+features/builtin_contracts/int.feature:25  Accepts positive integers
+  line  10  not redundant  Given a file named "int_usage.rb" with:
+            without it, line 32 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  26  not redundant  Given a file named "accepts_positive_integers.rb" with:
+            without it, line 32 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_positive_integers.rb (LoadError)\n" to include "6"  [check fails]
+  line  31  not redundant  When I run `ruby accepts_positive_integers.rb`
+            without it, line 32 fails: expected "" to include "6" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 23.7 s baseline, 3 runs 21.7 s alone, 4 runs 24.0 s groups
+
+features/builtin_contracts/int.feature:37  Accepts zero
+  line  10  redundant      Given a file named "int_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  38  not redundant  Given a file named "accepts_zero.rb" with:
+            without it, line 44 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_zero.rb (LoadError)\n" to include "0"  [check fails]
+  line  43  not redundant  When I run `ruby accepts_zero.rb`
+            without it, line 44 fails: expected "" to include "0" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 10
+  cost: 3 runs 24.2 s baseline, 3 runs 21.7 s alone, 4 runs 24.8 s groups, 2 runs 17.2 s coverage, 10 runs 64.8 s mutation
+
+features/builtin_contracts/int.feature:49  Accepts negative integers
+  line  10  not redundant  Given a file named "int_usage.rb" with:
+            without it, line 56 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  50  not redundant  Given a file named "accepts_negative_integers.rb" with:
+            without it, line 56 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_negative_integers.rb (LoadError)\n" to include "-2"  [check fails]
+  line  55  not redundant  When I run `ruby accepts_negative_integers.rb`
+            without it, line 56 fails: expected "" to include "-2" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.0 s baseline, 3 runs 21.9 s alone, 4 runs 24.7 s groups
+
+features/builtin_contracts/int.feature:61  Rejects floats
+  line  10  not redundant  Given a file named "int_usage.rb" with:
+            without it, line 68 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line  62  not redundant  Given a file named "rejects_floats.rb" with:
+            without it, line 68 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_floats.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line  67  not redundant  When I run `ruby rejects_floats.rb`
+            without it, line 68 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Int,\n        Actual: 3.43\n        Value gu  [check fails]
+  removable together: none
+  cost: 3 runs 24.8 s baseline, 3 runs 24.0 s alone, 4 runs 26.4 s groups
+
+features/builtin_contracts/int.feature:78  Rejects other values
+  line  10  not redundant  Given a file named "int_usage.rb" with:
+            without it, line 85 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line  79  not redundant  Given a file named "rejects_others.rb" with:
+            without it, line 85 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_others.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line  84  not redundant  When I run `ruby rejects_others.rb`
+            without it, line 85 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Int,\n        Actual: \"foo\"\n        Value  [check fails]
+  removable together: none
+  cost: 3 runs 24.8 s baseline, 3 runs 21.1 s alone, 4 runs 24.7 s groups
+
+features/builtin_contracts/keyword_args_with_optional_positional_args.feature:26  Accepts arguments when only require arguments filled and valid
+  line  10  not redundant  Given a file named "keyword_args_with_optional_positional_args_usage.rb" with:
+            without it, line 33 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....lock (2 levels) in Kernel#replace_req  [check fails]
+  line  27  not redundant  Given a file named "accepts_all_filled_valid_args.rb" with:
+            without it, line 33 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_all_filled_valid_args.rb (LoadError)\n" to include "[\"a\", \"b\"  [check fails]
+  line  32  not redundant  When I run `ruby accepts_all_filled_valid_args.rb`
+            without it, line 33 fails: expected "" to include "[\"a\", \"b\"]\noutput"  [check fails]
+  removable together: none
+  cost: 3 runs 23.6 s baseline, 3 runs 21.4 s alone, 4 runs 24.3 s groups
+
+features/builtin_contracts/keyword_args_with_optional_positional_args.feature:39  Accepts arguments when all filled and valid
+  line  10  not redundant  Given a file named "keyword_args_with_optional_positional_args_usage.rb" with:
+            without it, line 46 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....lock (2 levels) in Kernel#replace_req  [check fails]
+  line  40  not redundant  Given a file named "accepts_all_filled_valid_args.rb" with:
+            without it, line 46 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_all_filled_valid_args.rb (LoadError)\n" to include "[\"c\", \"d\"  [check fails]
+  line  45  not redundant  When I run `ruby accepts_all_filled_valid_args.rb`
+            without it, line 46 fails: expected "" to include "[\"c\", \"d\"]\noutput"  [check fails]
+  removable together: none
+  cost: 3 runs 24.6 s baseline, 3 runs 22.6 s alone, 4 runs 25.6 s groups
+
+features/builtin_contracts/keyword_args_with_optional_positional_args.feature:52  Accepts arguments when only require arguments & optional keyword arguments filled and valid
+  line  10  not redundant  Given a file named "keyword_args_with_optional_positional_args_usage.rb" with:
+            without it, line 59 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....lock (2 levels) in Kernel#replace_req  [check fails]
+  line  53  not redundant  Given a file named "accepts_all_filled_valid_args.rb" with:
+            without it, line 59 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_all_filled_valid_args.rb (LoadError)\n" to include "[\"a\", \"d\"  [check fails]
+  line  58  not redundant  When I run `ruby accepts_all_filled_valid_args.rb`
+            without it, line 59 fails: expected "" to include "[\"a\", \"d\"]\noutput"  [check fails]
+  removable together: none
+  cost: 3 runs 24.1 s baseline, 3 runs 21.7 s alone, 4 runs 24.4 s groups
+
+features/builtin_contracts/keyword_args_with_optional_positional_args.feature:65  Accepts arguments when only require arguments & optional positional arguments filled and valid
+  line  10  not redundant  Given a file named "keyword_args_with_optional_positional_args_usage.rb" with:
+            without it, line 72 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....lock (2 levels) in Kernel#replace_req  [check fails]
+  line  66  not redundant  Given a file named "accepts_all_filled_valid_args.rb" with:
+            without it, line 72 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_all_filled_valid_args.rb (LoadError)\n" to include "[\"c\", \"b\"  [check fails]
+  line  71  not redundant  When I run `ruby accepts_all_filled_valid_args.rb`
+            without it, line 72 fails: expected "" to include "[\"c\", \"b\"]\noutput"  [check fails]
+  removable together: none
+  cost: 3 runs 25.0 s baseline, 3 runs 21.4 s alone, 4 runs 24.8 s groups
+
+features/builtin_contracts/nat.feature:25  Accepts positive integers
+  line  10  not redundant  Given a file named "nat_usage.rb" with:
+            without it, line 32 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  26  not redundant  Given a file named "accepts_positive_integers.rb" with:
+            without it, line 32 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_positive_integers.rb (LoadError)\n" to include "6"  [check fails]
+  line  31  not redundant  When I run `ruby accepts_positive_integers.rb`
+            without it, line 32 fails: expected "" to include "6" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 25.1 s baseline, 3 runs 21.1 s alone, 4 runs 25.3 s groups
+
+features/builtin_contracts/nat.feature:37  Accepts zero
+  line  10  redundant      Given a file named "nat_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  38  not redundant  Given a file named "accepts_zero.rb" with:
+            without it, line 44 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_zero.rb (LoadError)\n" to include "0"  [check fails]
+  line  43  not redundant  When I run `ruby accepts_zero.rb`
+            without it, line 44 fails: expected "" to include "0" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 10
+  cost: 3 runs 25.3 s baseline, 3 runs 21.0 s alone, 4 runs 25.4 s groups, 2 runs 17.8 s coverage, 9 runs 58.4 s mutation
+
+features/builtin_contracts/nat.feature:49  Rejects negative integers
+  line  10  not redundant  Given a file named "nat_usage.rb" with:
+            without it, line 56 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  50  not redundant  Given a file named "rejects_negative_integers.rb" with:
+            without it, line 56 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_integers.rb (LoadError)\n" to include ": Contract violat  [check fails]
+  line  55  not redundant  When I run `ruby rejects_negative_integers.rb`
+            without it, line 56 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Nat,\n        Actual: -1\n        Value guar  [check fails]
+  removable together: none
+  cost: 3 runs 25.9 s baseline, 3 runs 21.0 s alone, 4 runs 26.5 s groups
+
+features/builtin_contracts/nat.feature:66  Rejects negative integers as a return value
+  line  10  not redundant  Given a file named "nat_usage.rb" with:
+            without it, line 73 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  67  not redundant  Given a file named "rejects_negative_integers.rb" with:
+            without it, line 73 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_integers.rb (LoadError)\n" to include ": Contract violat  [check fails]
+  line  72  not redundant  When I run `ruby rejects_negative_integers.rb`
+            without it, line 73 fails: expected "" to include ": Contract violation for return value: (ReturnContractError)\n        Expected: Nat,\n        Actual: -1\n        Value guarde  [check fails]
+  removable together: none
+  cost: 3 runs 24.3 s baseline, 3 runs 21.3 s alone, 4 runs 24.7 s groups
+
+features/builtin_contracts/nat.feature:83  Rejects floats
+  line  10  not redundant  Given a file named "nat_usage.rb" with:
+            without it, line 90 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line  84  not redundant  Given a file named "rejects_floats.rb" with:
+            without it, line 90 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_floats.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line  89  not redundant  When I run `ruby rejects_floats.rb`
+            without it, line 90 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Nat,\n        Actual: 3.43\n        Value gu  [check fails]
+  removable together: none
+  cost: 3 runs 26.2 s baseline, 3 runs 21.7 s alone, 4 runs 24.3 s groups
+
+features/builtin_contracts/nat.feature:100  Rejects other values
+  line  10  not redundant  Given a file named "nat_usage.rb" with:
+            without it, line 107 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line 101  not redundant  Given a file named "rejects_others.rb" with:
+            without it, line 107 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_others.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line 106  not redundant  When I run `ruby rejects_others.rb`
+            without it, line 107 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Nat,\n        Actual: \"foo\"\n        Value  [check fails]
+  removable together: none
+  cost: 3 runs 25.3 s baseline, 3 runs 22.6 s alone, 4 runs 24.9 s groups
+
+features/builtin_contracts/nat_pos.feature:25  Accepts positive integers
+  line  10  not redundant  Given a file named "nat_pos_usage.rb" with:
+            without it, line 32 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  26  not redundant  Given a file named "accepts_positive_integers.rb" with:
+            without it, line 32 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_positive_integers.rb (LoadError)\n" to include "6"  [check fails]
+  line  31  not redundant  When I run `ruby accepts_positive_integers.rb`
+            without it, line 32 fails: expected "" to include "6" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.5 s baseline, 3 runs 22.3 s alone, 4 runs 24.7 s groups
+
+features/builtin_contracts/nat_pos.feature:37  Rejects zero
+  line  10  not redundant  Given a file named "nat_pos_usage.rb" with:
+            without it, line 44 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ...._gems.rb:82:in 'block (2 levels) in K  [check fails]
+  line  38  not redundant  Given a file named "rejects_zero.rb" with:
+            without it, line 44 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_zero.rb (LoadError)\n" to include ": Contract violation for argum  [check fails]
+  line  43  not redundant  When I run `ruby rejects_zero.rb`
+            without it, line 44 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: NatPos,\n        A...Actual: 0\n        Valu  [check fails]
+  removable together: none
+  cost: 3 runs 26.2 s baseline, 3 runs 22.3 s alone, 4 runs 24.9 s groups
+
+features/builtin_contracts/nat_pos.feature:53  Rejects negative integers
+  line  10  not redundant  Given a file named "nat_pos_usage.rb" with:
+            without it, line 60 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  54  not redundant  Given a file named "rejects_negative_integers.rb" with:
+            without it, line 60 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_integers.rb (LoadError)\n" to include ": Contract violat  [check fails]
+  line  59  not redundant  When I run `ruby rejects_negative_integers.rb`
+            without it, line 60 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: NatPos,\n        A...ctual: -1\n        Valu  [check fails]
+  removable together: none
+  cost: 3 runs 26.2 s baseline, 3 runs 21.7 s alone, 4 runs 27.5 s groups
+
+features/builtin_contracts/nat_pos.feature:70  Rejects negative integers as a return value
+  line  10  not redundant  Given a file named "nat_pos_usage.rb" with:
+            without it, line 77 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  71  not redundant  Given a file named "rejects_negative_integers.rb" with:
+            without it, line 77 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_integers.rb (LoadError)\n" to include ": Contract violat  [check fails]
+  line  76  not redundant  When I run `ruby rejects_negative_integers.rb`
+            without it, line 77 fails: expected "" to include ": Contract violation for return value: (ReturnContractError)\n        Expected: NatPos,\n        Actual: 0\n        Value guar  [check fails]
+  removable together: none
+  cost: 3 runs 24.9 s baseline, 3 runs 21.5 s alone, 4 runs 26.9 s groups
+
+features/builtin_contracts/nat_pos.feature:87  Rejects floats
+  line  10  not redundant  Given a file named "nat_pos_usage.rb" with:
+            without it, line 94 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line  88  not redundant  Given a file named "rejects_floats.rb" with:
+            without it, line 94 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_floats.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line  93  not redundant  When I run `ruby rejects_floats.rb`
+            without it, line 94 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: NatPos,\n        A...ual: 3.43\n        Valu  [check fails]
+  removable together: none
+  cost: 3 runs 25.6 s baseline, 3 runs 25.2 s alone, 4 runs 25.6 s groups
+
+features/builtin_contracts/nat_pos.feature:104  Rejects other values
+  line  10  not redundant  Given a file named "nat_pos_usage.rb" with:
+            without it, line 111 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line 105  not redundant  Given a file named "rejects_others.rb" with:
+            without it, line 111 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_others.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line 110  not redundant  When I run `ruby rejects_others.rb`
+            without it, line 111 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: NatPos,\n        A...: \"foo\"\n        Valu  [check fails]
+  removable together: none
+  cost: 3 runs 24.8 s baseline, 3 runs 21.2 s alone, 4 runs 25.1 s groups
+
+features/builtin_contracts/neg.feature:25  Accepts negative integers
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 32 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  26  not redundant  Given a file named "accepts_negative_integers.rb" with:
+            without it, line 32 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_negative_integers.rb (LoadError)\n" to include "-100"  [check fails]
+  line  31  not redundant  When I run `ruby accepts_negative_integers.rb`
+            without it, line 32 fails: expected "" to include "-100" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 23.9 s baseline, 3 runs 21.8 s alone, 4 runs 25.1 s groups
+
+features/builtin_contracts/neg.feature:37  Accepts negative floats
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 44 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....:in 'block (2 levels) in Kernel#repla  [check fails]
+  line  38  not redundant  Given a file named "accepts_negative_floats.rb" with:
+            without it, line 44 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_negative_floats.rb (LoadError)\n" to include "-75.98"  [check fails]
+  line  43  not redundant  When I run `ruby accepts_negative_floats.rb`
+            without it, line 44 fails: expected "" to include "-75.98" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 24.3 s baseline, 3 runs 22.5 s alone, 4 runs 24.8 s groups
+
+features/builtin_contracts/neg.feature:49  Rejects positive integers
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 56 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  50  not redundant  Given a file named "rejects_positive_integers.rb" with:
+            without it, line 56 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_positive_integers.rb (LoadError)\n" to include ": Contract violat  [check fails]
+  line  55  not redundant  When I run `ruby rejects_positive_integers.rb`
+            without it, line 56 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Neg,\n        Actual: 50\n        Value guar  [check fails]
+  removable together: none
+  cost: 3 runs 27.2 s baseline, 3 runs 21.1 s alone, 4 runs 24.7 s groups
+
+features/builtin_contracts/neg.feature:66  Rejects positive floats
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 73 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....:in 'block (2 levels) in Kernel#repla  [check fails]
+  line  67  not redundant  Given a file named "rejects_positive_floats.rb" with:
+            without it, line 73 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_positive_floats.rb (LoadError)\n" to include ": Contract violatio  [check fails]
+  line  72  not redundant  When I run `ruby rejects_positive_floats.rb`
+            without it, line 73 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Neg,\n        Actual: 42.5\n        Value gu  [check fails]
+  removable together: none
+  cost: 3 runs 24.8 s baseline, 3 runs 21.5 s alone, 4 runs 27.1 s groups
+
+features/builtin_contracts/neg.feature:83  Rejects zero
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 90 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ...._gems.rb:82:in 'block (2 levels) in K  [check fails]
+  line  84  not redundant  Given a file named "rejects_zero.rb" with:
+            without it, line 90 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_zero.rb (LoadError)\n" to include ": Contract violation for argum  [check fails]
+  line  89  not redundant  When I run `ruby rejects_zero.rb`
+            without it, line 90 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Neg,\n        Actual: 0\n        Value guard  [check fails]
+  removable together: none
+  cost: 3 runs 26.5 s baseline, 3 runs 23.4 s alone, 4 runs 27.5 s groups
+
+features/builtin_contracts/neg.feature:100  Rejects other values
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 107 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line 101  not redundant  Given a file named "rejects_others.rb" with:
+            without it, line 107 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_others.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line 106  not redundant  When I run `ruby rejects_others.rb`
+            without it, line 107 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Neg,\n        Actual: \"foo\"\n        Value  [check fails]
+  removable together: none
+  cost: 3 runs 26.9 s baseline, 3 runs 21.3 s alone, 4 runs 25.4 s groups
+
+features/builtin_contracts/none.feature:56  Accepts nothing
+  line  24  not redundant  Given a file named "helper.rb" with:
+            without it, line 63 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ndled_gems.rb:82:in 'block (2 levels)  [check fails]
+  line  35  not redundant  Given a file named "none_usage.rb" with:
+            without it, line 63 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ndled_gems.rb:82:in 'block (2 levels)  [check fails]
+  line  57  not redundant  Given a file named "nothing.rb" with:
+            without it, line 63 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- nothing.rb (LoadError)\n" to include "a_symbol"  [check fails]
+  line  62  not redundant  When I run `ruby nothing.rb`
+            without it, line 63 fails: expected "" to include "a_symbol" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 27.3 s baseline, 4 runs 33.5 s alone, 11 runs 78.2 s groups
+
+features/builtin_contracts/none.feature:68  Rejects any argument
+  line  24  not redundant  Given a file named "helper.rb" with:
+            without it, line 83 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....dled_gems.rb:82:in 'block (2 levels)   [check fails]
+  line  35  not redundant  Given a file named "none_usage.rb" with:
+            without it, line 83 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....dled_gems.rb:82:in 'block (2 levels)   [check fails]
+  line  69  not redundant  Given a file named "anything.rb" with:
+            without it, line 83 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- anything.rb (LoadError)\n" to include "ParamContractError: Contract viola  [check fails]
+  line  81  not redundant  When I run `ruby anything.rb`
+            without it, line 83 fails: expected "" to include "ParamContractError: Contract violation for argument 1 of 1:\n        Expected: None,\n        Actual: nil\n        Value guard  [check fails]
+  removable together: none
+  cost: 3 runs 25.3 s baseline, 4 runs 34.6 s alone, 11 runs 75.1 s groups
+
+features/builtin_contracts/num.feature:25  Accepts integers
+  line  10  redundant      Given a file named "num_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  26  not redundant  Given a file named "accepts_integers.rb" with:
+            without it, line 32 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_integers.rb (LoadError)\n" to include "8"  [check fails]
+  line  31  not redundant  When I run `ruby accepts_integers.rb`
+            without it, line 32 fails: expected "" to include "8" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 10
+  cost: 3 runs 23.5 s baseline, 3 runs 20.3 s alone, 4 runs 25.4 s groups, 2 runs 23.1 s coverage, 9 runs 72.7 s mutation
+
+features/builtin_contracts/num.feature:37  Accepts floats
+  line  10  not redundant  Given a file named "num_usage.rb" with:
+            without it, line 44 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line  38  not redundant  Given a file named "accepts_floats.rb" with:
+            without it, line 44 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_floats.rb (LoadError)\n" to include "8.5"  [check fails]
+  line  43  not redundant  When I run `ruby accepts_floats.rb`
+            without it, line 44 fails: expected "" to include "8.5" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 26.6 s baseline, 3 runs 26.7 s alone, 4 runs 28.0 s groups
+
+features/builtin_contracts/num.feature:49  Rejects other values
+  line  10  not redundant  Given a file named "num_usage.rb" with:
+            without it, line 56 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line  50  not redundant  Given a file named "rejects_others.rb" with:
+            without it, line 56 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_others.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line  55  not redundant  When I run `ruby rejects_others.rb`
+            without it, line 56 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: Num,\n        Actual: \"foo\"\n        Value  [check fails]
+  removable together: none
+  cost: 3 runs 29.9 s baseline, 3 runs 24.7 s alone, 4 runs 27.4 s groups
+
+features/builtin_contracts/or.feature:29  Accepts float
+  line  14  redundant      Given a file named "or_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  30  redundant      Given a file named "accepts_float.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  35  not redundant  When I run `ruby accepts_float.rb`
+            without it, line 36 fails: expected "" to include "3" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 14 and 30
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 29.8 s baseline, 3 runs 24.2 s alone, 2 runs 13.4 s groups, 4 runs 34.5 s coverage, 15 runs 113.6 s mutation
+
+features/builtin_contracts/or.feature:41  Accepts natural
+  line  14  not redundant  Given a file named "or_usage.rb" with:
+            without it, line 48 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ms.rb:82:in 'block (2 levels) in Kern  [check fails]
+  line  42  not redundant  Given a file named "accepts_natural.rb" with:
+            without it, line 48 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_natural.rb (LoadError)\n" to include "7"  [check fails]
+  line  47  not redundant  When I run `ruby accepts_natural.rb`
+            without it, line 48 fails: expected "" to include "7" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 29.2 s baseline, 3 runs 29.0 s alone, 4 runs 28.1 s groups
+
+features/builtin_contracts/or.feature:53  Rejects negative integer
+  line  14  not redundant  Given a file named "or_usage.rb" with:
+            without it, line 60 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....in 'block (2 levels) in Kernel#replac  [check fails]
+  line  54  not redundant  Given a file named "rejects_negative_integer.rb" with:
+            without it, line 60 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_integer.rb (LoadError)\n" to include ": Contract violati  [check fails]
+  line  59  not redundant  When I run `ruby rejects_negative_integer.rb`
+            without it, line 60 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float or Nat),\n ...     Actual: -3\n        [check fails]
+  removable together: none
+  cost: 3 runs 31.2 s baseline, 3 runs 27.1 s alone, 4 runs 28.7 s groups
+
+features/builtin_contracts/or.feature:69  Rejects other values
+  line  14  not redundant  Given a file named "or_usage.rb" with:
+            without it, line 76 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....gems.rb:82:in 'block (2 levels) in Ke  [check fails]
+  line  70  not redundant  Given a file named "rejects_other.rb" with:
+            without it, line 76 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_other.rb (LoadError)\n" to include ": Contract violation for argu  [check fails]
+  line  75  not redundant  When I run `ruby rejects_other.rb`
+            without it, line 76 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float or Nat),\n ...    Actual: nil\n        [check fails]
+  removable together: none
+  cost: 3 runs 30.8 s baseline, 3 runs 26.1 s alone, 4 runs 28.7 s groups
+
+features/builtin_contracts/pos.feature:26  Accepts positive integers
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 33 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  27  not redundant  Given a file named "accepts_positive_integers.rb" with:
+            without it, line 33 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_positive_integers.rb (LoadError)\n" to include "81"  [check fails]
+  line  32  not redundant  When I run `ruby accepts_positive_integers.rb`
+            without it, line 33 fails: expected "" to include "81" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 31.9 s baseline, 3 runs 26.2 s alone, 4 runs 28.5 s groups
+
+features/builtin_contracts/pos.feature:38  Accepts positive floats
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 45 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....:in 'block (2 levels) in Kernel#repla  [check fails]
+  line  39  not redundant  Given a file named "accepts_positive_floats.rb" with:
+            without it, line 45 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_positive_floats.rb (LoadError)\n" to include "693.4395"  [check fails]
+  line  44  not redundant  When I run `ruby accepts_positive_floats.rb`
+            without it, line 45 fails: expected "" to include "693.4395" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 30.2 s baseline, 3 runs 25.9 s alone, 4 runs 28.6 s groups
+
+features/builtin_contracts/pos.feature:50  Rejects negative integers
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 57 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....n 'block (2 levels) in Kernel#replace  [check fails]
+  line  51  not redundant  Given a file named "rejects_negative_integers.rb" with:
+            without it, line 57 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_integers.rb (LoadError)\n" to include ": Contract violat  [check fails]
+  line  56  not redundant  When I run `ruby rejects_negative_integers.rb`
+            without it, line 57 fails: expected "" to include ": Contract violation for argument 2 of 2: (ParamContractError)\n        Expected: Pos,\n        Actual: -4\n        Value guar  [check fails]
+  removable together: none
+  cost: 3 runs 30.3 s baseline, 3 runs 25.2 s alone, 4 runs 28.9 s groups
+
+features/builtin_contracts/pos.feature:67  Rejects negative floats
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 74 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....:in 'block (2 levels) in Kernel#repla  [check fails]
+  line  68  not redundant  Given a file named "rejects_negative_floats.rb" with:
+            without it, line 74 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_floats.rb (LoadError)\n" to include ": Contract violatio  [check fails]
+  line  73  not redundant  When I run `ruby rejects_negative_floats.rb`
+            without it, line 74 fails: expected "" to include ": Contract violation for argument 2 of 2: (ParamContractError)\n        Expected: Pos,\n        Actual: -4.4\n        Value gu  [check fails]
+  removable together: none
+  cost: 3 runs 28.2 s baseline, 3 runs 24.6 s alone, 4 runs 29.7 s groups
+
+features/builtin_contracts/pos.feature:84  Rejects zero
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 91 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ...._gems.rb:82:in 'block (2 levels) in K  [check fails]
+  line  85  not redundant  Given a file named "rejects_zero.rb" with:
+            without it, line 91 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_zero.rb (LoadError)\n" to include ": Contract violation for argum  [check fails]
+  line  90  not redundant  When I run `ruby rejects_zero.rb`
+            without it, line 91 fails: expected "" to include ": Contract violation for argument 2 of 2: (ParamContractError)\n        Expected: Pos,\n        Actual: 0\n        Value guard  [check fails]
+  removable together: none
+  cost: 3 runs 29.4 s baseline, 3 runs 24.8 s alone, 4 runs 29.0 s groups
+
+features/builtin_contracts/pos.feature:101  Rejects other values
+  line  10  not redundant  Given a file named "pos_usage.rb" with:
+            without it, line 108 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ems.rb:82:in 'block (2 levels) in Ker  [check fails]
+  line 102  not redundant  Given a file named "rejects_others.rb" with:
+            without it, line 108 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_others.rb (LoadError)\n" to include ": Contract violation for arg  [check fails]
+  line 107  not redundant  When I run `ruby rejects_others.rb`
+            without it, line 108 fails: expected "" to include ": Contract violation for argument 1 of 2: (ParamContractError)\n        Expected: Pos,\n        Actual: \"foo\"\n        Value  [check fails]
+  removable together: none
+  cost: 3 runs 29.4 s baseline, 3 runs 25.8 s alone, 4 runs 29.8 s groups
+
+features/builtin_contracts/respond_to.feature:48  Accepts correct object
+  line  14  not redundant  Given a file named "signup_validator.rb" with:
+            without it, line 57 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ndled_gems.rb:82:in 'block (2 levels)  [check fails]
+  line  31  not redundant  Given a file named "signup.rb" with:
+            without it, line 57 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ndled_gems.rb:82:in 'block (2 levels)  [check fails]
+  line  36  not redundant  Given a file named "signin.rb" with:
+            without it, line 57 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ndled_gems.rb:82:in 'block (2 levels)  [check fails]
+  line  41  not redundant  Given a file named "helper.rb" with:
+            without it, line 57 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....ndled_gems.rb:82:in 'block (2 levels)  [check fails]
+  line  49  not redundant  Given a file named "correct.rb" with:
+            without it, line 57 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- correct.rb (LoadError)\n" to include "true\nfalse"  [check fails]
+  line  56  not redundant  When I run `ruby correct.rb`
+            without it, line 57 fails: expected "" to include "true\nfalse"  [check fails]
+  removable together: none
+  cost: 3 runs 32.3 s baseline, 6 runs 60.0 s alone, 26 runs 214.3 s groups
+
+features/builtin_contracts/respond_to.feature:63  Rejects incorrect object
+  line  14  not redundant  Given a file named "signup_validator.rb" with:
+            without it, line 71 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....led_gems.rb:82:in 'block (2 levels) i  [check fails]
+  line  31  not redundant  Given a file named "signup.rb" with:
+            without it, line 71 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....led_gems.rb:82:in 'block (2 levels) i  [check fails]
+  line  36  not redundant  Given a file named "signin.rb" with:
+            without it, line 71 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....led_gems.rb:82:in 'block (2 levels) i  [check fails]
+  line  41  not redundant  Given a file named "helper.rb" with:
+            without it, line 71 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....led_gems.rb:82:in 'block (2 levels) i  [check fails]
+  line  64  not redundant  Given a file named "incorrect.rb" with:
+            without it, line 71 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- incorrect.rb (LoadError)\n" to include ": Contract violation for argument  [check fails]
+  line  70  not redundant  When I run `ruby incorrect.rb`
+            without it, line 71 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (a value that resp...ome\">\n        Value g  [check fails]
+  removable together: none
+  cost: 3 runs 31.1 s baseline, 6 runs 64.5 s alone, 26 runs 229.0 s groups
+
+features/builtin_contracts/send.feature:38  All methods return `true`
+  line  16  not redundant  Given a file named "item.rb" with:
+            without it, line 59 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ..../bundled_gems.rb:82:in 'block (2 leve  [check fails]
+  line  22  not redundant  Given a file named "send_usage.rb" with:
+            without it, line 59 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ..../bundled_gems.rb:82:in 'block (2 leve  [check fails]
+  line  39  not redundant  Given a file named "box.rb" with:
+            without it, line 59 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- box.rb (LoadError)\n" to include "[#<struct Item name=\"default\", cost=0  [check fails]
+  line  58  not redundant  When I run `ruby box.rb`
+            without it, line 59 fails: expected "" to include "[#<struct Item name=\"default\", cost=0>, #<struct Item name=\"cat\", cost=599.99>]" (RSpec::Expectations::ExpectationNotMetEr  [check fails]
+  removable together: none
+  cost: 3 runs 43.4 s baseline, 4 runs 61.1 s alone, 11 runs 152.9 s groups
+
+features/builtin_contracts/send.feature:64  When second method returns `false`
+  line  16  not redundant  Given a file named "item.rb" with:
+            without it, line 81 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ..../bundled_gems.rb:82:in 'block (2 leve  [check fails]
+  line  22  not redundant  Given a file named "send_usage.rb" with:
+            without it, line 81 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ..../bundled_gems.rb:82:in 'block (2 leve  [check fails]
+  line  65  not redundant  Given a file named "cat.rb" with:
+            without it, line 81 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- cat.rb (LoadError)\n" to include ": Contract violation for argument 1 of   [check fails]
+  line  80  not redundant  When I run `ruby cat.rb`
+            without it, line 81 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (a value that returns true for all of [:vali  [check fails]
+  removable together: none
+  cost: 3 runs 51.9 s baseline, 4 runs 61.9 s alone, 11 runs 156.8 s groups
+
+features/builtin_contracts/send.feature:91  When first method returns `false`
+  line  16  not redundant  Given a file named "item.rb" with:
+            without it, line 112 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....dled_gems.rb:82:in 'block (2 levels)   [check fails]
+  line  22  not redundant  Given a file named "send_usage.rb" with:
+            without it, line 112 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....dled_gems.rb:82:in 'block (2 levels)   [check fails]
+  line  92  not redundant  Given a file named "invalid.rb" with:
+            without it, line 112 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- invalid.rb (LoadError)\n" to include ": Contract violation for argument 1  [check fails]
+  line 111  not redundant  When I run `ruby invalid.rb`
+            without it, line 112 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (a value that returns true for all of [:vali  [check fails]
+  removable together: none
+  cost: 3 runs 47.0 s baseline, 4 runs 62.3 s alone, 11 runs 149.2 s groups
+
+features/builtin_contracts/send.feature:122  When all methods return `false`
+  line  16  not redundant  Given a file named "item.rb" with:
+            without it, line 139 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....dled_gems.rb:82:in 'block (2 levels)   [check fails]
+  line  22  not redundant  Given a file named "send_usage.rb" with:
+            without it, line 139 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....dled_gems.rb:82:in 'block (2 levels)   [check fails]
+  line 123  not redundant  Given a file named "nothing.rb" with:
+            without it, line 139 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- nothing.rb (LoadError)\n" to include ": Contract violation for argument 1  [check fails]
+  line 138  not redundant  When I run `ruby nothing.rb`
+            without it, line 139 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (a value that returns true for all of [:vali  [check fails]
+  removable together: none
+  cost: 3 runs 49.7 s baseline, 4 runs 63.2 s alone, 11 runs 152.4 s groups
+
+features/builtin_contracts/xor.feature:29  Accepts float
+  line  14  redundant      Given a file named "xor_usage.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  30  redundant      Given a file named "accepts_float.rb" with:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  35  not redundant  When I run `ruby accepts_float.rb`
+            without it, line 36 fails: expected "" to include "3" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 14 and 30
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 50.4 s baseline, 3 runs 43.2 s alone, 2 runs 28.0 s groups, 4 runs 70.2 s coverage, 12 runs 160.3 s mutation
+
+features/builtin_contracts/xor.feature:41  Accepts negative integer
+  line  14  not redundant  Given a file named "xor_usage.rb" with:
+            without it, line 48 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....in 'block (2 levels) in Kernel#replac  [check fails]
+  line  42  not redundant  Given a file named "accepts_negative_integer.rb" with:
+            without it, line 48 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- accepts_negative_integer.rb (LoadError)\n" to include "-7"  [check fails]
+  line  47  not redundant  When I run `ruby accepts_negative_integer.rb`
+            without it, line 48 fails: expected "" to include "-7" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 49.6 s baseline, 3 runs 48.5 s alone, 4 runs 50.9 s groups
+
+features/builtin_contracts/xor.feature:53  Rejects negative float
+  line  14  not redundant  Given a file named "xor_usage.rb" with:
+            without it, line 60 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....2:in 'block (2 levels) in Kernel#repl  [check fails]
+  line  54  not redundant  Given a file named "rejects_negative_float.rb" with:
+            without it, line 60 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_negative_float.rb (LoadError)\n" to include ": Contract violation  [check fails]
+  line  59  not redundant  When I run `ruby rejects_negative_float.rb`
+            without it, line 60 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float xor Neg),\n...tual: -3.5\n        Val  [check fails]
+  removable together: none
+  cost: 3 runs 48.3 s baseline, 3 runs 47.1 s alone, 4 runs 51.4 s groups
+
+features/builtin_contracts/xor.feature:69  Rejects positive integer
+  line  14  not redundant  Given a file named "xor_usage.rb" with:
+            without it, line 76 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....in 'block (2 levels) in Kernel#replac  [check fails]
+  line  70  not redundant  Given a file named "rejects_positive_integer.rb" with:
+            without it, line 76 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_positive_integer.rb (LoadError)\n" to include ": Contract violati  [check fails]
+  line  75  not redundant  When I run `ruby rejects_positive_integer.rb`
+            without it, line 76 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float xor Neg),\n... Actual: 9\n        Val  [check fails]
+  removable together: none
+  cost: 3 runs 47.8 s baseline, 3 runs 47.2 s alone, 4 runs 56.3 s groups
+
+features/builtin_contracts/xor.feature:85  Rejects other values
+  line  14  not redundant  Given a file named "xor_usage.rb" with:
+            without it, line 92 fails: expected "C:/gh/tools/ruby34/lib/ruby/3.4.0/bundled_gems.rb:82:in 'Kernel.require': cannot load such file -- ....gems.rb:82:in 'block (2 levels) in Ke  [check fails]
+  line  86  not redundant  Given a file named "rejects_other.rb" with:
+            without it, line 92 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- rejects_other.rb (LoadError)\n" to include ": Contract violation for argu  [check fails]
+  line  91  not redundant  When I run `ruby rejects_other.rb`
+            without it, line 92 fails: expected "" to include ": Contract violation for argument 1 of 1: (ParamContractError)\n        Expected: (Float xor Neg),\n...tual: :foo\n        Val  [check fails]
+  removable together: none
+  cost: 3 runs 45.1 s baseline, 3 runs 43.2 s alone, 4 runs 51.4 s groups
+
+=== 88 scenarios, 86 analysed, 2 left out
+262 steps checked, 22 redundant alone, 240 not redundant, 22 removable together
+why the needed steps are needed: 240 check fails
+group search: 84 scenarios with the exact search (every set tried: the largest group), 2 with ddmin + pair check (more Given/When steps)
+coverage: 22 redundant steps: 22 strong; 6 groups: 6 strong
+mutation: 90 mutants, 50 found by the unchanged scenario; finds lost without a redundant step: 0 of 73, without the group: 0 of 18
+
+cost: 264 runs 2486.6 s baseline, 262 runs 2243.8 s alone, 404 runs 3180.7 s groups, 43 runs 399.4 s coverage, 181 runs 1278.3 s mutation
+total: 1154 runs of Cucumber-Ruby in 9588.8 s

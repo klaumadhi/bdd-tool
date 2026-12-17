@@ -1,0 +1,31 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/execution_ordering.feature,4,behavex/conf_mgr.py:135,no,"cli_value = getattr(self.args, arg, None) if self.args else None",pass,yes,step 5,yes,no
+behavex,tests/features/execution_ordering.feature,4,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,step 5,yes,no
+behavex,tests/features/execution_ordering.feature,4,behavex/utils.py:710,no,"result = re.search(pattern, tag, re.IGNORECASE)",pass,no,step 5,,no
+behavex,tests/features/execution_ordering.feature,4,behavex/conf_mgr.py:95,no,self.environ = {},pass,no,step 5,,no
+behavex,tests/features/execution_ordering.feature,4,behavex/utils.py:707,no,pattern = '^AUTORETRY(_(\\d+))*$',pass,no,step 5,,no
+behavex,tests/features/execution_ordering.feature,4,behavex/utils.py:711,no,if result:,if False:,no,step 5,,no
+behavex,tests/features/execution_ordering.feature,20,behavex/utils.py:542,no,scenario_tags = list(scenario_tags),pass,no,step 21,,no
+behavex,tests/features/execution_ordering.feature,20,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 21,yes,no
+behavex,tests/features/execution_ordering.feature,20,behavex/outputs/report_utils.py:283,no,if not get_env('behave_tags'):,if False:,no,step 21,,no
+behavex,tests/features/execution_ordering.feature,20,behavex/conf_mgr.py:86,no,"CONFIG.validate(validator, copy=True)",pass,no,step 21,,no
+behavex,tests/features/execution_ordering.feature,20,behavex/global_vars.py:174,no,tags_env = get_env('tags'),pass,no,step 21,,no
+behavex,tests/features/execution_ordering.feature,20,behavex/global_vars.py:146,no,version_str = behave.__version__,pass,yes,step 21,yes,no
+behavex,tests/features/execution_ordering.feature,36,behavex/global_vars.py:38,no,self._behave_version = None,pass,yes,step 37,yes,no
+behavex,tests/features/execution_ordering.feature,36,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,step 37,,no
+behavex,tests/features/execution_ordering.feature,36,behavex/global_vars.py:209,no,global_vars = GlobalVars(),pass,yes,step 37,yes,no
+behavex,tests/features/execution_ordering.feature,36,behavex/runner.py:1329,no,_bhx_worker_hooks_runner = None,pass,no,step 37,,no
+behavex,tests/features/execution_ordering.feature,36,behavex/conf_mgr.py:156,no,"return ConfigRun().get_param(key_chain, arg)",pass,no,step 37,,no
+behavex,tests/features/execution_ordering.feature,36,behavex/utils.py:558,no,all_scenarios = list(feature.scenarios),pass,no,step 37,,no
+behavex,tests/features/execution_ordering.feature,52,behavex/utils.py:606,no,"return object.__getattribute__(self, key)",pass,yes,step 53,yes,no
+behavex,tests/features/execution_ordering.feature,52,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,no,step 53,,no
+behavex,tests/features/execution_ordering.feature,52,behavex/global_vars.py:149,no,minor = int(version_parts[1]) if len(version_parts) > 1 else 0,pass,no,step 53,,no
+behavex,tests/features/execution_ordering.feature,52,behavex/global_vars.py:34,no,self._execution_start_time = time.time(),pass,no,step 53,,no
+behavex,tests/features/execution_ordering.feature,52,behavex/utils.py:707,no,pattern = '^AUTORETRY(_(\\d+))*$',pass,no,step 53,,no
+behavex,tests/features/execution_ordering.feature,52,behavex/outputs/report_utils.py:54,no,"FAILED_STATUSES = {'failed', 'error'}",pass,yes,step 53,yes,no
+behavex,tests/features/execution_ordering.feature,64,behavex/runner.py:1697,no,if __name__ == '__main__':,if False:,no,step 65,,no
+behavex,tests/features/execution_ordering.feature,64,behavex/utils.py:558,no,all_scenarios = list(feature.scenarios),pass,no,step 65,,no
+behavex,tests/features/execution_ordering.feature,64,behavex/conf_mgr.py:142,no,if not cli_is_unset:,if False:,no,step 65,,no
+behavex,tests/features/execution_ordering.feature,64,behavex/utils.py:548,no,return result,pass,yes,step 65,yes,no
+behavex,tests/features/execution_ordering.feature,64,behavex/utils.py:541,no,"if isinstance(scenario_tags, set):",if False:,no,step 65,,no
+behavex,tests/features/execution_ordering.feature,64,behavex/global_vars.py:120,no,return self._behave_version,pass,yes,step 65,yes,no

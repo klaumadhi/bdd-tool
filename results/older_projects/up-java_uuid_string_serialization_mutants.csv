@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+up-java,up-spec/basics/uuid_string_serialization.feature,32,src/main/java/org/eclipse/uprotocol/uuid/serializer/UuidSerializer.java:38,yes,Objects.requireNonNull(stringUuid);,;,no,step 41,,no
+up-java,up-spec/basics/uuid_string_serialization.feature,32,src/main/java/org/eclipse/uprotocol/uuid/serializer/UuidSerializer.java:45,yes,if (UuidUtils.isUProtocol(uuid)) {,if (false) {,no,step 41,,no
+up-java,up-spec/basics/uuid_string_serialization.feature,32,src/main/java/org/eclipse/uprotocol/uuid/serializer/UuidSerializer.java:40,yes,java.util.UUID uuidJava = java.util.UUID.fromString(stringUuid);,java.util.UUID uuidJava = null;,no,step 41,,no
+up-java,up-spec/basics/uuid_string_serialization.feature,32,src/main/java/org/eclipse/uprotocol/uuid/factory/UuidUtils.java:37,yes,return (byte) ((uuid.getMsb() >> 12) & 0x0f);,return 0;,no,step 41,,no

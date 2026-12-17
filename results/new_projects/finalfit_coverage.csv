@@ -1,0 +1,90 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+finalfit,src/feature/AccountManagement.feature,4,step 6,strong,38,0,
+finalfit,src/feature/AccountManagement.feature,10,step 12,strong,25,0,
+finalfit,src/feature/AccountManagement.feature,16,step 17,weak,30,3,src/main/java/fit/AccountManagement.java:381 src/main/java/fit/AccountManagement.java:384 src/main/java/fit/AccountManagement.java:385
+finalfit,src/feature/AccountManagement.feature,16,step 18,strong,30,0,
+finalfit,src/feature/AccountManagement.feature,16,group 17 18,weak,30,3,src/main/java/fit/AccountManagement.java:381 src/main/java/fit/AccountManagement.java:384 src/main/java/fit/AccountManagement.java:385
+finalfit,src/feature/AccountManagement.feature,23,step 25,not measurable,0,0,
+finalfit,src/feature/clientInteraction.feature,4,step 5,strong,12,0,
+finalfit,src/feature/clientInteraction.feature,4,step 6,strong,12,0,
+finalfit,src/feature/clientInteraction.feature,4,step 7,weak,12,4,src/main/java/fit/ClientInteraction.java:13 src/main/java/fit/ClientInteraction.java:14 src/main/java/fit/ClientInteraction.java:15 src/main/java/fit/ClientInteraction.java:16
+finalfit,src/feature/clientInteraction.feature,4,group 5 6 7,weak,12,4,src/main/java/fit/ClientInteraction.java:13 src/main/java/fit/ClientInteraction.java:14 src/main/java/fit/ClientInteraction.java:15 src/main/java/fit/ClientInteraction.java:16
+finalfit,src/feature/clientInteraction.feature,10,step 11,strong,8,0,
+finalfit,src/feature/clientInteraction.feature,10,step 12,strong,8,0,
+finalfit,src/feature/clientInteraction.feature,10,group 11 12,strong,8,0,
+finalfit,src/feature/clientInteraction.feature,16,step 17,strong,10,0,
+finalfit,src/feature/clientInteraction.feature,16,step 18,strong,10,0,
+finalfit,src/feature/clientInteraction.feature,16,step 19,weak,10,4,src/main/java/fit/ClientInteraction.java:40 src/main/java/fit/ClientInteraction.java:41 src/main/java/fit/ClientInteraction.java:42 src/main/java/fit/ClientInteraction.java:43
+finalfit,src/feature/clientInteraction.feature,16,group 17 18 19,weak,10,4,src/main/java/fit/ClientInteraction.java:40 src/main/java/fit/ClientInteraction.java:41 src/main/java/fit/ClientInteraction.java:42 src/main/java/fit/ClientInteraction.java:43
+finalfit,src/feature/clientInteraction.feature,22,step 23,strong,6,0,
+finalfit,src/feature/clientInteraction.feature,22,step 24,strong,6,0,
+finalfit,src/feature/clientInteraction.feature,22,group 23 24,strong,6,0,
+finalfit,src/feature/clientInteraction.feature,28,step 29,strong,12,0,
+finalfit,src/feature/clientInteraction.feature,28,step 30,strong,12,0,
+finalfit,src/feature/clientInteraction.feature,28,step 31,weak,12,4,src/main/java/fit/ClientInteraction.java:13 src/main/java/fit/ClientInteraction.java:14 src/main/java/fit/ClientInteraction.java:15 src/main/java/fit/ClientInteraction.java:16
+finalfit,src/feature/clientInteraction.feature,28,group 29 30 31,weak,12,4,src/main/java/fit/ClientInteraction.java:13 src/main/java/fit/ClientInteraction.java:14 src/main/java/fit/ClientInteraction.java:15 src/main/java/fit/ClientInteraction.java:16
+finalfit,src/feature/Notifications.feature,4,step 5,strong,18,0,
+finalfit,src/feature/Notifications.feature,4,step 6,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,4,group 5 6,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,9,step 10,strong,18,0,
+finalfit,src/feature/Notifications.feature,9,step 11,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,9,group 10 11,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,14,step 15,strong,18,0,
+finalfit,src/feature/Notifications.feature,14,step 16,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,14,group 15 16,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,19,step 20,strong,18,0,
+finalfit,src/feature/Notifications.feature,19,step 21,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,19,group 20 21,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,24,step 25,strong,18,0,
+finalfit,src/feature/Notifications.feature,24,step 26,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/Notifications.feature,24,group 25 26,weak,18,7,src/main/java/fit/NotificationsAndUpdates.java:18 src/main/java/fit/NotificationsAndUpdates.java:19 src/main/java/fit/NotificationsAndUpdates.java:21 src/main/java/fit/NotificationsAndUpdates.java:22 src/main/java/fit/NotificationsAndUpdates.java:26 src/main/java/fit/NotificationsAndUpdates.java:27 src/main/java/fit/NotificationsAndUpdates.java:28
+finalfit,src/feature/ProgramManagement.feature,4,step 5,strong,5,0,
+finalfit,src/feature/ProgramManagement.feature,4,step 6,strong,5,0,
+finalfit,src/feature/ProgramManagement.feature,4,step 7,strong,5,0,
+finalfit,src/feature/ProgramManagement.feature,4,step 8,strong,5,0,
+finalfit,src/feature/ProgramManagement.feature,4,step 9,strong,5,0,
+finalfit,src/feature/ProgramManagement.feature,4,step 10,strong,5,0,
+finalfit,src/feature/ProgramManagement.feature,4,group 5 6 7 8 9 10,strong,5,0,
+finalfit,src/feature/ProgramManagement.feature,14,step 15,strong,19,0,
+finalfit,src/feature/ProgramManagement.feature,14,step 16,strong,19,0,
+finalfit,src/feature/ProgramManagement.feature,14,step 17,strong,19,0,
+finalfit,src/feature/ProgramManagement.feature,14,step 18,strong,19,0,
+finalfit,src/feature/ProgramManagement.feature,14,step 19,strong,19,0,
+finalfit,src/feature/ProgramManagement.feature,14,step 20,strong,19,0,
+finalfit,src/feature/ProgramManagement.feature,14,group 15 16 17 19 20,strong,19,0,
+finalfit,src/feature/ProgramManagement.feature,31,step 32,not measurable,0,0,
+finalfit,src/feature/ProgramManagement.feature,31,step 33,not measurable,0,0,
+finalfit,src/feature/ProgramManagement.feature,31,step 34,not measurable,0,0,
+finalfit,src/feature/ProgramManagement.feature,31,step 35,not measurable,0,0,
+finalfit,src/feature/ProgramManagement.feature,31,group 32 33 34 35,not measurable,0,0,
+finalfit,src/feature/ProgramManagement.feature,38,step 39,not measurable,0,0,
+finalfit,src/feature/sign.feature,3,step 4,strong,22,0,
+finalfit,src/feature/sign.feature,3,step 6,strong,22,0,
+finalfit,src/feature/sign.feature,3,group 4 6,strong,22,0,
+finalfit,src/feature/sign.feature,10,step 11,strong,20,0,
+finalfit,src/feature/sign.feature,10,step 12,weak,20,15,src/main/java/fit/SiginSource.java:21 src/main/java/fit/SiginSource.java:22 src/main/java/fit/SiginSource.java:25 src/main/java/fit/SiginSource.java:27 src/main/java/fit/SiginSource.java:29 src/main/java/fit/SiginSource.java:30 src/main/java/fit/SiginSource.java:31 src/main/java/fit/SiginSource.java:32 src/main/java/fit/SiginSource.java:33 src/main/java/fit/SiginSource.java:37 src/main/java/fit/SiginSource.java:38 src/main/java/fit/SiginSource.java:40 src/main/java/fit/SiginSource.java:44 src/main/java/fit/SiginSource.java:45 src/main/java/fit/SiginSource.java:52
+finalfit,src/feature/sign.feature,10,step 13,strong,20,0,
+finalfit,src/feature/sign.feature,10,group 11 12 13,weak,20,15,src/main/java/fit/SiginSource.java:21 src/main/java/fit/SiginSource.java:22 src/main/java/fit/SiginSource.java:25 src/main/java/fit/SiginSource.java:27 src/main/java/fit/SiginSource.java:29 src/main/java/fit/SiginSource.java:30 src/main/java/fit/SiginSource.java:31 src/main/java/fit/SiginSource.java:32 src/main/java/fit/SiginSource.java:33 src/main/java/fit/SiginSource.java:37 src/main/java/fit/SiginSource.java:38 src/main/java/fit/SiginSource.java:40 src/main/java/fit/SiginSource.java:44 src/main/java/fit/SiginSource.java:45 src/main/java/fit/SiginSource.java:52
+finalfit,src/feature/sign.feature,16,step 17,strong,5,0,
+finalfit,src/feature/sign.feature,16,step 18,strong,5,0,
+finalfit,src/feature/sign.feature,16,step 19,strong,5,0,
+finalfit,src/feature/sign.feature,16,group 17 18 19,strong,5,0,
+finalfit,src/feature/Signup.feature,14,step 15,strong,8,0,
+finalfit,src/feature/Signup.feature,14,step 18,strong,8,0,
+finalfit,src/feature/Signup.feature,14,step 19,strong,8,0,
+finalfit,src/feature/Signup.feature,14,step 20,strong,8,0,
+finalfit,src/feature/Signup.feature,14,group 15 18 19 20,strong,8,0,
+finalfit,src/feature/Signup.feature,24,step 25,strong,18,0,
+finalfit,src/feature/Signup.feature,24,step 28,strong,18,0,
+finalfit,src/feature/Signup.feature,24,step 30,strong,18,0,
+finalfit,src/feature/Signup.feature,24,group 25 28 30,strong,18,0,
+finalfit,src/feature/Signup.feature,34,step 35,strong,19,0,
+finalfit,src/feature/Signup.feature,34,step 38,strong,19,0,
+finalfit,src/feature/Signup.feature,34,step 40,strong,19,0,
+finalfit,src/feature/Signup.feature,34,group 35 38 40,strong,19,0,
+finalfit,src/feature/Signup.feature,44,step 45,strong,22,0,
+finalfit,src/feature/SubscriptionManagement.feature,6,step 7,weak,55,15,src/main/java/fit/UserManagementSource.java:8 src/main/java/fit/UserManagementSource.java:11 src/main/java/fit/UserManagementSource.java:12 src/main/java/fit/UserManagementSource.java:16 src/main/java/fit/UserManagementSource.java:19 src/main/java/fit/UserManagementSource.java:20 src/main/java/fit/UserManagementSource.java:21 src/main/java/fit/UserManagementSource.java:74 src/main/java/fit/UserManagementSource.java:75 src/main/java/fit/UserManagementSource.java:76 src/main/java/fit/UserManagementSource.java:77 src/main/java/fit/UserManagementSource.java:78 src/main/java/fit/UserManagementSource.java:79 src/main/java/fit/UserManagementSource.java:80 src/main/java/fit/UserManagementSource.java:81
+finalfit,src/feature/SubscriptionManagement.feature,11,step 12,weak,60,15,src/main/java/fit/UserManagementSource.java:8 src/main/java/fit/UserManagementSource.java:11 src/main/java/fit/UserManagementSource.java:12 src/main/java/fit/UserManagementSource.java:16 src/main/java/fit/UserManagementSource.java:19 src/main/java/fit/UserManagementSource.java:20 src/main/java/fit/UserManagementSource.java:21 src/main/java/fit/UserManagementSource.java:74 src/main/java/fit/UserManagementSource.java:75 src/main/java/fit/UserManagementSource.java:76 src/main/java/fit/UserManagementSource.java:77 src/main/java/fit/UserManagementSource.java:78 src/main/java/fit/UserManagementSource.java:79 src/main/java/fit/UserManagementSource.java:80 src/main/java/fit/UserManagementSource.java:81
+finalfit,src/feature/SubscriptionManagement.feature,11,step 14,weak,60,5,src/main/java/fit/SubscriptionManagementSource.java:78 src/main/java/fit/SubscriptionManagementSource.java:79 src/main/java/fit/SubscriptionManagementSource.java:80 src/main/java/fit/SubscriptionManagementSource.java:81 src/main/java/fit/SubscriptionManagementSource.java:82
+finalfit,src/feature/SubscriptionManagement.feature,11,group 12 14,weak,60,20,src/main/java/fit/SubscriptionManagementSource.java:78 src/main/java/fit/SubscriptionManagementSource.java:79 src/main/java/fit/SubscriptionManagementSource.java:80 src/main/java/fit/SubscriptionManagementSource.java:81 src/main/java/fit/SubscriptionManagementSource.java:82 src/main/java/fit/UserManagementSource.java:8 src/main/java/fit/UserManagementSource.java:11 src/main/java/fit/UserManagementSource.java:12 src/main/java/fit/UserManagementSource.java:16 src/main/java/fit/UserManagementSource.java:19 src/main/java/fit/UserManagementSource.java:20 src/main/java/fit/UserManagementSource.java:21 src/main/java/fit/UserManagementSource.java:74 src/main/java/fit/UserManagementSource.java:75 src/main/java/fit/UserManagementSource.java:76 src/main/java/fit/UserManagementSource.java:77 src/main/java/fit/UserManagementSource.java:78 src/main/java/fit/UserManagementSource.java:79 src/main/java/fit/UserManagementSource.java:80 src/main/java/fit/UserManagementSource.java:81
+finalfit,src/feature/SubscriptionManagement.feature,17,step 18,weak,65,15,src/main/java/fit/UserManagementSource.java:8 src/main/java/fit/UserManagementSource.java:11 src/main/java/fit/UserManagementSource.java:12 src/main/java/fit/UserManagementSource.java:16 src/main/java/fit/UserManagementSource.java:19 src/main/java/fit/UserManagementSource.java:20 src/main/java/fit/UserManagementSource.java:21 src/main/java/fit/UserManagementSource.java:74 src/main/java/fit/UserManagementSource.java:75 src/main/java/fit/UserManagementSource.java:76 src/main/java/fit/UserManagementSource.java:77 src/main/java/fit/UserManagementSource.java:78 src/main/java/fit/UserManagementSource.java:79 src/main/java/fit/UserManagementSource.java:80 src/main/java/fit/UserManagementSource.java:81

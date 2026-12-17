@@ -1,0 +1,83 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/execution_summary.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/execution_summary.feature:7  Validate passing tests summary format
+  line   8  not redundant  When I run the behavex command with "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  line  14  redundant      When I run the behavex command with "2" parallel processes and parallel scheme set as "scenario"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 14
+  cost: 3 runs 29.3 s baseline, 2 runs 5.6 s alone, 1 runs 1.3 s groups, 2 runs 19.8 s coverage, 8 runs 42.3 s mutation
+
+tests/features/execution_summary.feature:21  Validate failed tests summary format
+  line  22  not redundant  When I run the behavex command on "tests/features/secondary_features/failing_tests.feature" with "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  line  28  not redundant  When I run the behavex command on "tests/features/secondary_features/failing_tests.feature" with "2" parallel processes and parallel scheme set as "scenario"
+            without it, line 29 fails: Unexpected output when checking console outputs: |---------------------|------------------------------------------------------------------------------  [check fails]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 2 runs 4.3 s alone, 1 runs 1.4 s groups
+
+tests/features/execution_summary.feature:35  Validate skipped tests summary format
+  line  36  not redundant  When I run the behavex command on "tests/features/secondary_features/skipped_tests.feature" with "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  line  42  not redundant  When I run the behavex command on "tests/features/secondary_features/skipped_tests.feature" with "2" parallel processes and parallel scheme set as "scenario"
+            without it, line 43 fails: Unexpected output when checking console outputs: |---------------------|------------------------------------------------------------------------------  [check fails]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 2 runs 4.1 s alone, 1 runs 1.3 s groups
+
+tests/features/execution_summary.feature:49  Validate mixed status tests summary format
+  line  50  not redundant  When I run the behavex command on "tests/features/secondary_features/passing_tests.feature tests/features/secondary_features/failing_tests.feature tests/features/secondary_features/skipped_tests.feature" with "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 51 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  line  56  redundant      When I run the behavex command on "tests/features/secondary_features/passing_tests.feature tests/features/secondary_features/failing_tests.feature tests/features/secondary_features/skipped_tests.feature" with "2" parallel processes and parallel scheme set as "scenario"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  removable together: line 56
+  cost: 3 runs 17.9 s baseline, 2 runs 4.5 s alone, 1 runs 1.3 s groups, 2 runs 14.6 s coverage, 10 runs 40.6 s mutation
+
+tests/features/execution_summary.feature:63  Validate execution summary consistency between single and parallel execution
+  line  64  not redundant  When I run the behavex command on "tests/features/secondary_features/passing_tests.feature tests/features/secondary_features/failing_tests.feature" with "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 65 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  line  66  redundant      When I run the behavex command on "tests/features/secondary_features/passing_tests.feature tests/features/secondary_features/failing_tests.feature" with "2" parallel processes and parallel scheme set as "scenario"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 66
+  cost: 3 runs 17.5 s baseline, 2 runs 4.3 s alone, 1 runs 1.3 s groups, 2 runs 14.6 s coverage, 7 runs 32.5 s mutation
+
+tests/features/execution_summary.feature:69  Validate report consistency with console output
+  line  70  not redundant  When I run the behavex command on "tests/features/secondary_features/passing_tests.feature tests/features/secondary_features/failing_tests.feature" with "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 71 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  line  72  redundant      When I run the behavex command on "tests/features/secondary_features/passing_tests.feature tests/features/secondary_features/failing_tests.feature" with "2" parallel processes and parallel scheme set as "scenario"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  removable together: line 72
+  cost: 3 runs 17.7 s baseline, 2 runs 4.6 s alone, 1 runs 1.2 s groups, 2 runs 14.2 s coverage, 10 runs 43.6 s mutation
+
+tests/features/execution_summary.feature:75  Validate error categories are hidden when counts are zero
+  line  76  not redundant  When I run the behavex command on "tests/features/secondary_features/passing_tests.feature" with "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 77 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 9.0 s baseline, 1 runs 1.3 s alone, 0 runs 0.0 s groups
+
+tests/features/execution_summary.feature:79  Validate comprehensive mixed status summary including multiple statuses
+  line  80  not redundant  When I run the behavex command on "tests/features/secondary_features/passing_tests.feature tests/features/secondary_features/failing_tests.feature tests/features/secondary_features/skipped_tests.feature" with "1" parallel processes and parallel scheme set as "scenario"
+            without it, line 81 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  line  86  redundant      When I run the behavex command on "tests/features/secondary_features/passing_tests.feature tests/features/secondary_features/failing_tests.feature tests/features/secondary_features/skipped_tests.feature" with "2" parallel processes and parallel scheme set as "scenario"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  removable together: line 86
+  cost: 3 runs 17.6 s baseline, 2 runs 4.2 s alone, 1 runs 1.4 s groups, 2 runs 14.3 s coverage, 9 runs 44.9 s mutation
+
+=== 8 scenarios, 8 analysed, 0 left out
+15 steps checked, 5 redundant alone, 10 not redundant, 5 removable together
+why the needed steps are needed: 8 check crashes, 2 check fails
+group search: 8 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 5 redundant steps: 5 strong; 0 groups: -
+mutation: 30 mutants, 14 found by the unchanged scenario; finds lost without a redundant step: 9 of 14, without the group: 0 of 0
+
+cost: 24 runs 140.9 s baseline, 15 runs 33.0 s alone, 7 runs 9.3 s groups, 10 runs 77.5 s coverage, 44 runs 204.0 s mutation
+total: 100 runs of Behave in 464.6 s

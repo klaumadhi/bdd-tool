@@ -1,0 +1,439 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/constants.py:20,no,"DEFAULT_THEME = ""archi""",pass,yes,step 7,yes,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/constants.py:20,no,"DEFAULT_THEME = ""archi""",pass,yes,step 8,yes,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/constants.py:20,no,"DEFAULT_THEME = ""archi""",pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/constants.py:76,no,"loader: Callable[[], Callable[..., Any]]",pass,yes,step 7,yes,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/constants.py:76,no,"loader: Callable[[], Callable[..., Any]]",pass,yes,step 8,yes,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/constants.py:76,no,"loader: Callable[[], Callable[..., Any]]",pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/format/element_format.py:37,no,"TECHNOLOGY_DEVICE = ""technology_device""",pass,no,step 7,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/format/element_format.py:37,no,"TECHNOLOGY_DEVICE = ""technology_device""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/format/element_format.py:37,no,"TECHNOLOGY_DEVICE = ""technology_device""",pass,no,group 7 8,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/derivation.py:88,no,"_STRUCTURAL_INDEX: dict[str, int] = {name: i for i, name in enumerate(_STRUCTURAL_STRENGTH_ORDER)}",pass,no,step 7,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/derivation.py:88,no,"_STRUCTURAL_INDEX: dict[str, int] = {name: i for i, name in enumerate(_STRUCTURAL_STRENGTH_ORDER)}",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/derivation.py:88,no,"_STRUCTURAL_INDEX: dict[str, int] = {name: i for i, name in enumerate(_STRUCTURAL_STRENGTH_ORDER)}",pass,no,group 7 8,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/format/element_format.py:61,no,"font_style: str  # ""normal"", ""italic""",pass,no,step 7,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/format/element_format.py:61,no,"font_style: str  # ""normal"", ""italic""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/format/element_format.py:61,no,"font_style: str  # ""normal"", ""italic""",pass,no,group 7 8,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/routing/obstacle_map.py:24,no,resolution: float = 10.0,pass,no,step 7,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/routing/obstacle_map.py:24,no,resolution: float = 10.0,pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,10,src/pyArchimate/view/layout/routing/obstacle_map.py:24,no,resolution: float = 10.0,pass,no,group 7 8,,no
+pyArchimate,tests/features/business_interaction.feature,16,src/pyArchimate/relationship.py:518,no,"__all__ = [""Relationship""]",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,16,src/pyArchimate/element.py:167,no,self._parent_uuid: str | None = None,pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,16,src/pyArchimate/constants.py:134,no,"if ""archimate_rels"" in data:",if False:,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,16,src/pyArchimate/logger.py:12,no,"formatter = logging.Formatter(""%(asctime)s | %(name)s | %(levelname)s | %(message)s"")",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,16,src/pyArchimate/readers/archiReader.py:81,no,"for p in root.findall(""property""):",for p in []:,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,16,src/pyArchimate/derivation.py:267,no,"target: ""Element""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,23,src/pyArchimate/view/layout/format/element_format.py:59,no,font_family: str,pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,23,src/pyArchimate/constants.py:136,no,"if ""ARIS_type_map"" in data:",if False:,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,23,src/pyArchimate/viewpoint_registry.py:40,no,"__all__ = [""STANDARD_VIEWPOINTS"", ""get_viewpoint"", ""validate_viewpoint_slug""]",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,23,src/pyArchimate/model.py:313,no,"if isinstance(concept_type, Profile):",if False:,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,23,src/pyArchimate/view/layout/core.py:46,no,"routing_style: str = ""orthogonal""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,23,src/pyArchimate/enums.py:140,no,"Value = ""Value""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,30,src/pyArchimate/enums.py:102,no,"ApplicationEvent = ""ApplicationEvent""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,30,src/pyArchimate/readers/_archireader_helpers.py:312,no,"for f in tag.findall(""folder""):",for f in []:,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,30,src/pyArchimate/writers/__init__.py:72,no,key = writer,pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,30,src/pyArchimate/writers/archiWriter.py:430,no,"if file_path.endswith("".archimate""):",if False:,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,30,src/pyArchimate/writers/__init__.py:90,no,"__all__ = [""register_writer"", ""_resolve_writer"", ""_ensure_default_writers"", ""_detect_writer_from_extension""]",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,30,src/pyArchimate/enums.py:97,no,"ApplicationInterface = ""ApplicationInterface""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,38,src/pyArchimate/enums.py:178,no,"Triggering = ""Triggering""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,38,src/pyArchimate/model.py:287,no,"self._viewpoint_views: dict[str, str] = {}  # view UUID → primary viewpoint slug",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,38,src/pyArchimate/model.py:285,no,"self.theme = ""archi""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,38,src/pyArchimate/enums.py:111,no,"CommunicationNetwork = ""CommunicationNetwork""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,38,src/pyArchimate/view/layout/core.py:41,no,spacing: float = 50.0,pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,38,src/pyArchimate/enums.py:81,no,"BusinessRole = ""BusinessRole""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,45,src/pyArchimate/view/layout/format/element_format.py:58,no,default_height: float,pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,45,src/pyArchimate/element.py:157,no,"self.parent: Model = cast(""Model"", parent)",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,45,src/pyArchimate/enums.py:135,no,"Outcome = ""Outcome""",pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,45,src/pyArchimate/view/layout/routing/obstacle_map.py:24,no,resolution: float = 10.0,pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,45,src/pyArchimate/view/layout/format/element_format.py:57,no,default_width: float,pass,no,step 8,,no
+pyArchimate,tests/features/business_interaction.feature,45,src/pyArchimate/writers/archimateWriter.py:75,no,"if e.desc is not None and e.desc != """":",if False:,no,step 8,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/relationship.py:29,yes,return str(uuid_obj) == uuid_to_test,pass,no,step 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/relationship.py:29,yes,return str(uuid_obj) == uuid_to_test,pass,no,group 29 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/element.py:150,no,"if ARCHI_CATEGORY[elem_type] == ""Relationship"":",if False:,no,step 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/element.py:150,yes,"if ARCHI_CATEGORY[elem_type] == ""Relationship"":",if False:,no,group 29 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/model.py:1031,yes,"if r.type == ""Composition"":",if False:,no,step 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/model.py:1031,yes,"if r.type == ""Composition"":",if False:,no,group 29 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/enums.py:90,no,"Contract = ""Contract""",pass,no,step 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/enums.py:90,no,"Contract = ""Contract""",pass,no,group 29 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/derivation.py:88,no,"_STRUCTURAL_INDEX: dict[str, int] = {name: i for i, name in enumerate(_STRUCTURAL_STRENGTH_ORDER)}",pass,no,step 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/derivation.py:88,no,"_STRUCTURAL_INDEX: dict[str, int] = {name: i for i, name in enumerate(_STRUCTURAL_STRENGTH_ORDER)}",pass,no,group 29 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/enums.py:164,no,"Junction = ""Junction""",pass,no,step 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,28,src/pyArchimate/enums.py:164,no,"Junction = ""Junction""",pass,no,group 29 30,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/relationship.py:40,yes,_id = str(uuid4()) if (uuid is None) else uuid,pass,yes,step 36,no (the line does not run),yes
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/relationship.py:40,yes,_id = str(uuid4()) if (uuid is None) else uuid,pass,yes,group 35 36,no (the line does not run),yes
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/relationship.py:41,yes,if _is_valid_uuid(_id):,if False:,no,step 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/relationship.py:41,yes,if _is_valid_uuid(_id):,if False:,no,group 35 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/relationship.py:186,yes,if parent is not None:,if False:,no,step 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/relationship.py:186,yes,if parent is not None:,if False:,no,group 35 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/view/layout/utils/__init__.py:3,no,__all__ = [],pass,no,step 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/view/layout/utils/__init__.py:3,no,__all__ = [],pass,no,group 35 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/enums.py:101,no,"ApplicationProcess = ""ApplicationProcess""",pass,no,step 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/enums.py:101,no,"ApplicationProcess = ""ApplicationProcess""",pass,no,group 35 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/writers/__init__.py:12,no,_default_writers_initialized = False,pass,no,step 36,,no
+pyArchimate,tests/features/composition_aggregation_conflict.feature,34,src/pyArchimate/writers/__init__.py:12,no,_default_writers_initialized = False,pass,no,group 35 36,,no
+pyArchimate,tests/features/derived_relationships.feature,38,src/pyArchimate/relationship.py:68,no,"if not hasattr(ArchiType, rel_type) or ARCHI_CATEGORY[rel_type] != ""Relationship"":",if False:,no,step 40,,no
+pyArchimate,tests/features/derived_relationships.feature,38,src/pyArchimate/viewpoint.py:17,no,description: str,pass,yes,step 40,yes,no
+pyArchimate,tests/features/derived_relationships.feature,38,src/pyArchimate/view/layout/format/element_format.py:25,no,"BUSINESS_SERVICE = ""business_service""",pass,no,step 40,,no
+pyArchimate,tests/features/derived_relationships.feature,38,src/pyArchimate/enums.py:151,no,"WorkPackage = ""WorkPackage""",pass,no,step 40,,no
+pyArchimate,tests/features/derived_relationships.feature,38,src/pyArchimate/derivation.py:376,no,"key = (rel._source, rel._target, rel.type)",pass,no,step 40,,no
+pyArchimate,tests/features/derived_relationships.feature,38,src/pyArchimate/enums.py:174,no,"Composition = ""Composition""",pass,no,step 40,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/derivation.py:135,no,"weaker_index = max(_STRUCTURAL_INDEX[leg1_type], _STRUCTURAL_INDEX[leg2_type])",pass,yes,step 47,yes,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/derivation.py:135,yes,"weaker_index = max(_STRUCTURAL_INDEX[leg1_type], _STRUCTURAL_INDEX[leg2_type])",pass,yes,group 46 47,no (the line does not run),yes
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/derivation.py:240,no,if leg2._target == leg1._source:,if False:,no,step 47,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/derivation.py:240,yes,if leg2._target == leg1._source:,if False:,no,group 46 47,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/element.py:165,no,self.junction_type: str | None = None,pass,no,step 47,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/element.py:165,yes,self.junction_type: str | None = None,pass,no,group 46 47,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/enums.py:108,no,"Node = ""Node""",pass,no,step 47,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/enums.py:108,no,"Node = ""Node""",pass,no,group 46 47,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/enums.py:116,no,"TechnologyProcess = ""TechnologyProcess""",pass,no,step 47,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/enums.py:116,no,"TechnologyProcess = ""TechnologyProcess""",pass,no,group 46 47,,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/derivation.py:374,no,findings: list[DuplicateFinding] = [],pass,yes,step 47,yes,no
+pyArchimate,tests/features/derived_relationships.feature,45,src/pyArchimate/derivation.py:374,no,findings: list[DuplicateFinding] = [],pass,yes,group 46 47,yes,no
+pyArchimate,tests/features/derived_relationships.feature,52,src/pyArchimate/element.py:152,yes,"if parent is not None and not hasattr(parent, ""elems_dict""):",if False:,no,step 53,,no
+pyArchimate,tests/features/derived_relationships.feature,52,src/pyArchimate/element.py:148,yes,"if elem_type is None or not hasattr(ArchiType, elem_type):",if False:,no,step 53,,no
+pyArchimate,tests/features/derived_relationships.feature,52,src/pyArchimate/element.py:161,yes,self.desc: str | None = desc,pass,no,step 53,,no
+pyArchimate,tests/features/derived_relationships.feature,52,src/pyArchimate/model.py:282,no,self.views_dict = {},pass,no,step 53,,no
+pyArchimate,tests/features/derived_relationships.feature,52,src/pyArchimate/view/layout/format/element_format.py:37,no,"TECHNOLOGY_DEVICE = ""technology_device""",pass,no,step 53,,no
+pyArchimate,tests/features/derived_relationships.feature,52,src/pyArchimate/constants.py:127,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,yes,step 53,no,yes
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/derivation.py:365,yes,"chains = find_chains(model, include_dependency)",pass,yes,step 83,no (the line does not run),yes
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/derivation.py:365,no,"chains = find_chains(model, include_dependency)",pass,yes,step 84,yes,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/derivation.py:365,yes,"chains = find_chains(model, include_dependency)",pass,yes,group 83 84,no (the line does not run),yes
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/model.py:1062,yes,"return find_duplicate_relationships(self, include_dependency)",pass,no,step 83,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/model.py:1062,no,"return find_duplicate_relationships(self, include_dependency)",pass,no,step 84,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/model.py:1062,yes,"return find_duplicate_relationships(self, include_dependency)",pass,no,group 83 84,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/derivation.py:237,no,"if not _qualifies_for_chaining(leg1, model, include_dependency):",if False:,no,step 83,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/derivation.py:237,no,"if not _qualifies_for_chaining(leg1, model, include_dependency):",if False:,no,step 84,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/derivation.py:237,yes,"if not _qualifies_for_chaining(leg1, model, include_dependency):",if False:,no,group 83 84,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/writers/archiWriter.py:105,no,if desc is not None:,if False:,no,step 83,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/writers/archiWriter.py:105,no,if desc is not None:,if False:,no,step 84,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/writers/archiWriter.py:105,no,if desc is not None:,if False:,no,group 83 84,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/constants.py:39,no,"RELATIONSHIP_KEYS: dict[str, str] = {}",pass,yes,step 83,yes,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/constants.py:39,no,"RELATIONSHIP_KEYS: dict[str, str] = {}",pass,yes,step 84,yes,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/constants.py:39,no,"RELATIONSHIP_KEYS: dict[str, str] = {}",pass,yes,group 83 84,yes,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/view/__init__.py:295,no,self.label_expression: str | None = None,pass,no,step 83,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/view/__init__.py:295,no,self.label_expression: str | None = None,pass,no,step 84,,no
+pyArchimate,tests/features/derived_relationships.feature,81,src/pyArchimate/view/__init__.py:295,no,self.label_expression: str | None = None,pass,no,group 83 84,,no
+pyArchimate,tests/features/derived_relationships.feature,105,src/pyArchimate/relationship.py:84,yes,"if ""Junction"" in source_type:",if False:,no,step 106,,no
+pyArchimate,tests/features/derived_relationships.feature,105,src/pyArchimate/relationship.py:204,yes,self._access_type = access_type,pass,no,step 106,,no
+pyArchimate,tests/features/derived_relationships.feature,105,src/pyArchimate/relationship.py:210,yes,"dst_type = _get_concept_type(self._target, self.model.elems_dict, self.model.rels_dict)",pass,yes,step 106,no (the line does not run),yes
+pyArchimate,tests/features/derived_relationships.feature,105,src/pyArchimate/enums.py:110,no,"Path = ""Path""",pass,no,step 106,,no
+pyArchimate,tests/features/derived_relationships.feature,105,src/pyArchimate/view/layout/format/element_format.py:16,no,"BUSINESS_ACTOR = ""business_actor""",pass,no,step 106,,no
+pyArchimate,tests/features/derived_relationships.feature,105,src/pyArchimate/derivation.py:236,no,for leg1 in relationships:,for leg1 in []:,no,step 106,,no
+pyArchimate,tests/features/derived_relationships.feature,124,src/pyArchimate/relationship.py:45,yes,return _id,pass,no,step 125,,no
+pyArchimate,tests/features/derived_relationships.feature,124,src/pyArchimate/relationship.py:197,yes,self._uuid = set_id(uuid),pass,yes,step 125,no (the line does not run),yes
+pyArchimate,tests/features/derived_relationships.feature,124,src/pyArchimate/relationship.py:44,yes,"_id = ""id-"" + _id",pass,no,step 125,,no
+pyArchimate,tests/features/derived_relationships.feature,124,src/pyArchimate/derivation.py:365,no,"chains = find_chains(model, include_dependency)",pass,yes,step 125,yes,no
+pyArchimate,tests/features/derived_relationships.feature,124,src/pyArchimate/element.py:657,no,"__all__ = [""Element""]",pass,no,step 125,,no
+pyArchimate,tests/features/derived_relationships.feature,124,src/pyArchimate/derivation.py:267,no,"target: ""Element""",pass,no,step 125,,no
+pyArchimate,tests/features/grouping.feature,29,src/pyArchimate/model.py:1264,yes,"if self._would_create_cycle(parent_uuid, child_uuid):",if False:,no,group 32 33,,no
+pyArchimate,tests/features/grouping.feature,29,src/pyArchimate/model.py:1243,yes,depth = 0,pass,yes,group 32 33,no (the line does not run),yes
+pyArchimate,tests/features/grouping.feature,29,src/pyArchimate/model.py:1288,yes,self.elems_dict[child_uuid]._parent_uuid = None,pass,no,group 32 33,,no
+pyArchimate,tests/features/grouping.feature,29,src/pyArchimate/constants.py:77,no,supports_merge: bool = False,pass,yes,group 32 33,yes,no
+pyArchimate,tests/features/grouping.feature,29,src/pyArchimate/element.py:164,no,self._profile: str | None = profile,pass,no,group 32 33,,no
+pyArchimate,tests/features/grouping.feature,29,src/pyArchimate/view/layout/format/element_format.py:26,no,"BUSINESS_CONTRACT = ""business_contract""",pass,no,group 32 33,,no
+pyArchimate,tests/features/grouping.feature,55,src/pyArchimate/view/layout/routing/segment_separation.py:7,no,_EPSILON = 0.5  # tolerance for coordinate comparison (only detect truly collinear segments),pass,no,step 56,,no
+pyArchimate,tests/features/grouping.feature,55,src/pyArchimate/model.py:275,no,self._properties = {},pass,no,step 56,,no
+pyArchimate,tests/features/grouping.feature,55,src/pyArchimate/view/layout/format/element_format.py:28,no,"APPLICATION_COMPONENT = ""application_component""",pass,no,step 56,,no
+pyArchimate,tests/features/grouping.feature,55,src/pyArchimate/model.py:1224,no,visited: set[str] = set(),pass,yes,step 56,yes,no
+pyArchimate,tests/features/grouping.feature,55,src/pyArchimate/enums.py:84,no,"BusinessProcess = ""BusinessProcess""",pass,yes,step 56,yes,no
+pyArchimate,tests/features/grouping.feature,55,src/pyArchimate/model.py:1433,no,"__all__ = [""Model""]",pass,no,step 56,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/core.py:154,no,elements_processed: int,pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/core.py:154,no,elements_processed: int,pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/core.py:154,no,elements_processed: int,pass,no,group 7 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/logger.py:12,no,"formatter = logging.Formatter(""%(asctime)s | %(name)s | %(levelname)s | %(message)s"")",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/logger.py:12,no,"formatter = logging.Formatter(""%(asctime)s | %(name)s | %(levelname)s | %(message)s"")",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/logger.py:12,no,"formatter = logging.Formatter(""%(asctime)s | %(name)s | %(levelname)s | %(message)s"")",pass,no,group 7 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/element.py:226,no,return self._uuid,pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/element.py:226,no,return self._uuid,pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/element.py:226,no,return self._uuid,pass,no,group 7 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/constants.py:141,no,"ARCHI_CATEGORY.update(data[""archi_category""])",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/constants.py:141,no,"ARCHI_CATEGORY.update(data[""archi_category""])",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/constants.py:141,no,"ARCHI_CATEGORY.update(data[""archi_category""])",pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/format/element_format.py:45,no,"PHYSICAL_ELEMENT = ""physical_element""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/format/element_format.py:45,no,"PHYSICAL_ELEMENT = ""physical_element""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/format/element_format.py:45,no,"PHYSICAL_ELEMENT = ""physical_element""",pass,no,group 7 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/utils/geometry.py:37,no,width: float,pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/utils/geometry.py:37,no,width: float,pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,10,src/pyArchimate/view/layout/utils/geometry.py:37,no,width: float,pass,no,group 7 8,,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/relationship.py:254,no,if _id in self.parent.elems_dict:,if False:,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/relationship.py:254,no,if _id in self.parent.elems_dict:,if False:,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/derivation.py:104,no,"_EXTENDED_DEPENDENCY_TYPES: frozenset[str] = frozenset({""Access"", ""Influence"", ""Association""})",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/derivation.py:104,no,"_EXTENDED_DEPENDENCY_TYPES: frozenset[str] = frozenset({""Access"", ""Influence"", ""Association""})",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/enums.py:44,no,"ReadWrite = ""ReadWrite""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/enums.py:44,no,"ReadWrite = ""ReadWrite""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/relationship.py:26,no,"uuid_obj = UUID(uuid_to_test, version=version)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/relationship.py:26,no,"uuid_obj = UUID(uuid_to_test, version=version)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/view/layout/core.py:152,no,view_id: str,pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/view/layout/core.py:152,no,view_id: str,pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/constants.py:36,no,"ARIS_TYPE_MAP: dict[str, str] = {}",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,15,src/pyArchimate/constants.py:36,no,"ARIS_TYPE_MAP: dict[str, str] = {}",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/readers/_archireader_helpers.py:363,no,"_add_resolved_rel(e, type_e, folder, model, merge_flg, src, dst)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/readers/_archireader_helpers.py:363,no,"_add_resolved_rel(e, type_e, folder, model, merge_flg, src, dst)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/readers/_archireader_helpers.py:197,no,"at = e.get(""accessType"")",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/readers/_archireader_helpers.py:197,no,"at = e.get(""accessType"")",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/constants.py:187,no,MAX_DEPTH = 5,pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/constants.py:187,no,MAX_DEPTH = 5,pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/enums.py:103,no,"ApplicationService = ""ApplicationService""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/enums.py:103,no,"ApplicationService = ""ApplicationService""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/enums.py:146,no,"CourseOfAction = ""CourseOfAction""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/enums.py:146,no,"CourseOfAction = ""CourseOfAction""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/model.py:718,no,"reader, root, entry = self._prepare_reader(file_path, ""read"")",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,21,src/pyArchimate/model.py:718,no,"reader, root, entry = self._prepare_reader(file_path, ""read"")",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/view/layout/core.py:44,no,excluded_element_ids: list[int] = field(default_factory=list),pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/view/layout/core.py:44,no,excluded_element_ids: list[int] = field(default_factory=list),pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/view/layout/core.py:153,no,algorithm_used: str,pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/view/layout/core.py:153,no,algorithm_used: str,pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/model.py:554,no,"return writer_callable(self, file_path)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/model.py:554,no,"return writer_callable(self, file_path)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/enums.py:89,no,"BusinessObject = ""BusinessObject""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/enums.py:89,no,"BusinessObject = ""BusinessObject""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/constants.py:127,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/constants.py:127,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/readers/archiReader.py:92,no,"get_folders_elem(f, model, xsi, merge_flg)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,27,src/pyArchimate/readers/archiReader.py:92,no,"get_folders_elem(f, model, xsi, merge_flg)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/view/layout/core.py:157,no,"quality_metrics: dict[str, Any] = field(default_factory=dict)",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/view/layout/core.py:157,no,"quality_metrics: dict[str, Any] = field(default_factory=dict)",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/view/layout/routing/obstacle_map.py:28,no,"_canvas_h: int = field(default=0, init=False)",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/view/layout/routing/obstacle_map.py:28,no,"_canvas_h: int = field(default=0, init=False)",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/enums.py:120,no,"Artifact = ""Artifact""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/enums.py:120,no,"Artifact = ""Artifact""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/model.py:691,no,"if data != """":",if False:,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/model.py:691,no,"if data != """":",if False:,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/enums.py:97,no,"ApplicationInterface = ""ApplicationInterface""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/enums.py:97,no,"ApplicationInterface = ""ApplicationInterface""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/enums.py:147,no,"ValueStream = ""ValueStream""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,34,src/pyArchimate/enums.py:147,no,"ValueStream = ""ValueStream""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/view/layout/core.py:160,no,node_moves: list[NodeMove] = field(default_factory=list),pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/view/layout/core.py:160,no,node_moves: list[NodeMove] = field(default_factory=list),pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/view/layout/format/element_format.py:20,no,"BUSINESS_PROCESS = ""business_process""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/view/layout/format/element_format.py:20,no,"BUSINESS_PROCESS = ""business_process""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/viewpoint.py:17,no,description: str,pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/viewpoint.py:17,no,description: str,pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/readers/archiReader.py:72,no,"if ""archimate"" not in root.tag:",if False:,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/readers/archiReader.py:72,no,"if ""archimate"" not in root.tag:",if False:,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/element.py:163,no,"self._properties: dict[str, object] = {}",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/element.py:163,no,"self._properties: dict[str, object] = {}",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/enums.py:159,no,"Grouping = ""Grouping""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,41,src/pyArchimate/enums.py:159,no,"Grouping = ""Grouping""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/element.py:34,no,"uuid_obj = UUID(uuid_to_test, version=version)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/element.py:34,no,"uuid_obj = UUID(uuid_to_test, version=version)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/view/layout/core.py:157,no,"quality_metrics: dict[str, Any] = field(default_factory=dict)",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/view/layout/core.py:157,no,"quality_metrics: dict[str, Any] = field(default_factory=dict)",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/readers/_archireader_helpers.py:293,no,if parent_id:,if False:,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/readers/_archireader_helpers.py:293,no,if parent_id:,if False:,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/view/layout/format/element_format.py:61,no,"font_style: str  # ""normal"", ""italic""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/view/layout/format/element_format.py:61,no,"font_style: str  # ""normal"", ""italic""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/enums.py:171,no,"Assignment = ""Assignment""",pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/enums.py:171,no,"Assignment = ""Assignment""",pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/relationship.py:371,no,if len(pn) == 1:,if False:,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,48,src/pyArchimate/relationship.py:371,no,if len(pn) == 1:,if False:,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:175,no,"prop_id = _get_prop_def_id(model, ""influenceStrength"")",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:175,no,"prop_id = _get_prop_def_id(model, ""influenceStrength"")",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:175,yes,"prop_id = _get_prop_def_id(model, ""influenceStrength"")",pass,yes,step 60,no (the line does not run),yes
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:175,yes,"prop_id = _get_prop_def_id(model, ""influenceStrength"")",pass,yes,group 7 60,no (the line does not run),yes
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:378,no,root.text = None,pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:378,no,root.text = None,pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:378,yes,root.text = None,pass,no,step 60,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:378,yes,root.text = None,pass,no,group 7 60,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:197,no,orgs_dict[e.folder].append(e.uuid),pass,no,step 7,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:197,no,orgs_dict[e.folder].append(e.uuid),pass,no,step 8,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:197,yes,orgs_dict[e.folder].append(e.uuid),pass,no,step 60,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archimateWriter.py:197,yes,orgs_dict[e.folder].append(e.uuid),pass,no,group 7 60,,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archiWriter.py:146,no,"source = getattr(rel, ""source"", None)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archiWriter.py:146,no,"source = getattr(rel, ""source"", None)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archiWriter.py:146,no,"source = getattr(rel, ""source"", None)",pass,yes,step 60,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/writers/archiWriter.py:146,no,"source = getattr(rel, ""source"", None)",pass,yes,group 7 60,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/element.py:159,no,self.name: str | None = name,pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/element.py:159,no,self.name: str | None = name,pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/element.py:159,no,self.name: str | None = name,pass,yes,step 60,no,yes
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/element.py:159,no,self.name: str | None = name,pass,yes,group 7 60,no,yes
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/enums.py:20,no,archimate = 2,pass,yes,step 7,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/enums.py:20,no,archimate = 2,pass,yes,step 8,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/enums.py:20,no,archimate = 2,pass,yes,step 60,yes,no
+pyArchimate,tests/features/influence_strength.feature,55,src/pyArchimate/enums.py:20,no,archimate = 2,pass,yes,group 7 60,yes,no
+pyArchimate,tests/features/layout/svg_export.feature,101,src/pyArchimate/view/__init__.py:294,no,self.text_position = None,pass,no,step 104,,no
+pyArchimate,tests/features/layout/svg_export.feature,101,src/pyArchimate/viewpoint_registry.py:40,no,"__all__ = [""STANDARD_VIEWPOINTS"", ""get_viewpoint"", ""validate_viewpoint_slug""]",pass,no,step 104,,no
+pyArchimate,tests/features/layout/svg_export.feature,101,src/pyArchimate/view/layout/format/element_format.py:19,no,"BUSINESS_INTERFACE = ""business_interface""",pass,no,step 104,,no
+pyArchimate,tests/features/layout/svg_export.feature,101,src/pyArchimate/view/layout/export/svg_export.py:764,no,if not self.show_stereotypes:,if False:,no,step 104,,no
+pyArchimate,tests/features/layout/svg_export.feature,101,src/pyArchimate/view/layout/export/svg_export.py:117,no,"if rel_type not in (""CompositionRelationship"", ""Composition"", ""AggregationRelationship"", ""Aggregation""):",if False:,no,step 104,,no
+pyArchimate,tests/features/layout/svg_export.feature,101,src/pyArchimate/view/layout/export/symbols/archimate_relationships.py:15,no,"stroke_color: str  # HEX color code (e.g., ""#4A90E2"")",pass,yes,step 104,yes,no
+pyArchimate,tests/features/placeholder.feature,4,src/pyArchimate/enums.py:86,no,"BusinessInteraction = ""BusinessInteraction""",pass,no,step 5,,no
+pyArchimate,tests/features/placeholder.feature,4,src/pyArchimate/view/layout/routing/obstacle_map.py:24,no,resolution: float = 10.0,pass,no,step 5,,no
+pyArchimate,tests/features/placeholder.feature,4,src/pyArchimate/enums.py:64,no,"Right = ""2""",pass,no,step 5,,no
+pyArchimate,tests/features/placeholder.feature,4,src/pyArchimate/derivation.py:267,no,"target: ""Element""",pass,no,step 5,,no
+pyArchimate,tests/features/placeholder.feature,4,src/pyArchimate/constants.py:117,no,DEFAULT_WRITERS_INITIALIZED = False,pass,no,step 5,,no
+pyArchimate,tests/features/placeholder.feature,4,src/pyArchimate/view/layout/format/element_format.py:20,no,"BUSINESS_PROCESS = ""business_process""",pass,no,step 5,,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/relationship.py:109,no,"uid = cast(str, ref.uuid)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/relationship.py:109,no,"uid = cast(str, ref.uuid)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/enums.py:125,no,"Facility = ""Facility""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/enums.py:125,no,"Facility = ""Facility""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/element.py:164,no,self._profile: str | None = profile,pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/element.py:164,no,self._profile: str | None = profile,pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/view/layout/format/element_format.py:40,no,"TECHNOLOGY_INTERFACE = ""technology_interface""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/view/layout/format/element_format.py:40,no,"TECHNOLOGY_INTERFACE = ""technology_interface""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/model.py:693,no,"root = et.fromstring(data.encode(), parser=parser)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/model.py:693,no,"root = et.fromstring(data.encode(), parser=parser)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/view/layout/routing/obstacle_map.py:23,no,_obstacles: list[Rectangle],pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,10,src/pyArchimate/view/layout/routing/obstacle_map.py:23,no,_obstacles: list[Rectangle],pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/writers/archimateWriter.py:44,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/writers/archimateWriter.py:44,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/writers/archimateWriter.py:44,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,no,step 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/writers/archimateWriter.py:44,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,no,group 7 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/relationship.py:212,no,"check_valid_relationship(self.type, src_type, dst_type)",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/relationship.py:212,no,"check_valid_relationship(self.type, src_type, dst_type)",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/relationship.py:212,no,"check_valid_relationship(self.type, src_type, dst_type)",pass,no,step 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/relationship.py:212,no,"check_valid_relationship(self.type, src_type, dst_type)",pass,no,group 7 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/view/layout/core.py:46,no,"routing_style: str = ""orthogonal""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/view/layout/core.py:46,no,"routing_style: str = ""orthogonal""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/view/layout/core.py:46,no,"routing_style: str = ""orthogonal""",pass,no,step 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/view/layout/core.py:46,no,"routing_style: str = ""orthogonal""",pass,no,group 7 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/element.py:226,no,return self._uuid,pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/element.py:226,no,return self._uuid,pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/element.py:226,no,return self._uuid,pass,yes,step 18,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/element.py:226,no,return self._uuid,pass,yes,group 7 18,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/view/layout/core.py:50,no,high_degree_threshold: int = 5,pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/view/layout/core.py:50,no,high_degree_threshold: int = 5,pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/view/layout/core.py:50,no,high_degree_threshold: int = 5,pass,no,step 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/view/layout/core.py:50,no,high_degree_threshold: int = 5,pass,no,group 7 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/model.py:288,no,"self._element_hierarchy: dict[str, str | None] = {}  # child_uuid → parent_uuid",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/model.py:288,no,"self._element_hierarchy: dict[str, str | None] = {}  # child_uuid → parent_uuid",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/model.py:288,no,"self._element_hierarchy: dict[str, str | None] = {}  # child_uuid → parent_uuid",pass,no,step 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,16,src/pyArchimate/model.py:288,no,"self._element_hierarchy: dict[str, str | None] = {}  # child_uuid → parent_uuid",pass,no,group 7 18,,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/model.py:324,no,return _e,pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/model.py:324,no,return _e,pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/view/layout/format/element_format.py:57,no,default_width: float,pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/view/layout/format/element_format.py:57,no,default_width: float,pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/view/layout/utils/geometry.py:12,no,y: float,pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/view/layout/utils/geometry.py:12,no,y: float,pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/writers/archiWriter.py:412,no,"xsi = et.QName(xsi_url, ""type"")",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/writers/archiWriter.py:412,no,"xsi = et.QName(xsi_url, ""type"")",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/model.py:274,no,self.desc = desc,pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/model.py:274,no,self.desc = desc,pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/view/layout/routing/obstacle_map.py:28,no,"_canvas_h: int = field(default=0, init=False)",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,22,src/pyArchimate/view/layout/routing/obstacle_map.py:28,no,"_canvas_h: int = field(default=0, init=False)",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/model.py:284,no,self.orgs = defaultdict(list),pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/model.py:284,no,self.orgs = defaultdict(list),pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/relationship.py:323,no,return self._type,pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/relationship.py:323,no,return self._type,pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/readers/_archireader_helpers.py:363,no,"_add_resolved_rel(e, type_e, folder, model, merge_flg, src, dst)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/readers/_archireader_helpers.py:363,no,"_add_resolved_rel(e, type_e, folder, model, merge_flg, src, dst)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/writers/archiWriter.py:445,no,return xml_str.decode(),pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/writers/archiWriter.py:445,no,return xml_str.decode(),pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/writers/__init__.py:57,no,"if file_path_lower.endswith("".archimate""):",if False:,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/writers/__init__.py:57,no,"if file_path_lower.endswith("".archimate""):",if False:,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/view/layout/utils/__init__.py:3,no,__all__ = [],pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,28,src/pyArchimate/view/layout/utils/__init__.py:3,no,__all__ = [],pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/enums.py:112,no,"SystemSoftware = ""SystemSoftware""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/enums.py:112,no,"SystemSoftware = ""SystemSoftware""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/element.py:236,no,return self._type,pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/element.py:236,no,return self._type,pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/derivation.py:347,no,"relationship: ""Relationship""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/derivation.py:347,no,"relationship: ""Relationship""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/readers/archimateReader.py:422,no,if doc is not None:,if False:,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/readers/archimateReader.py:422,no,if doc is not None:,if False:,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/writers/archimateWriter.py:384,no,"name = et.SubElement(root, ""name"")",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/writers/archimateWriter.py:384,no,"name = et.SubElement(root, ""name"")",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/model.py:682,no,for entry in MODEL_READER_REGISTRY:,for entry in []:,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,35,src/pyArchimate/model.py:682,no,for entry in MODEL_READER_REGISTRY:,for entry in []:,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:554,no,"return writer_callable(self, file_path)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:554,no,"return writer_callable(self, file_path)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:554,no,"return writer_callable(self, file_path)",pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/view/layout/format/element_format.py:21,no,"BUSINESS_FUNCTION = ""business_function""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/view/layout/format/element_format.py:21,no,"BUSINESS_FUNCTION = ""business_function""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/view/layout/format/element_format.py:21,no,"BUSINESS_FUNCTION = ""business_function""",pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/enums.py:160,no,"Location = ""Location""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/enums.py:160,no,"Location = ""Location""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/enums.py:160,no,"Location = ""Location""",pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:624,no,for file_info in zf.filelist:,for file_info in []:,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:624,no,for file_info in zf.filelist:,for file_info in []:,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:624,no,for file_info in zf.filelist:,for file_info in []:,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/enums.py:173,no,"Serving = ""Serving""",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/enums.py:173,no,"Serving = ""Serving""",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/enums.py:173,no,"Serving = ""Serving""",pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:289,no,"self._element_children: dict[str, set[str]] = {}  # parent_uuid → child_uuids",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:289,no,"self._element_children: dict[str, set[str]] = {}  # parent_uuid → child_uuids",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,42,src/pyArchimate/model.py:289,no,"self._element_children: dict[str, set[str]] = {}  # parent_uuid → child_uuids",pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/element.py:166,no,self._viewpoints: list[str] = []  # list of canonical viewpoint slugs,pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/element.py:166,no,self._viewpoints: list[str] = []  # list of canonical viewpoint slugs,pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/element.py:166,no,self._viewpoints: list[str] = []  # list of canonical viewpoint slugs,pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/view/layout/format/element_format.py:57,no,default_width: float,pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/view/layout/format/element_format.py:57,no,default_width: float,pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/view/layout/format/element_format.py:57,no,default_width: float,pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/writers/archiWriter.py:34,no,"f_strategy = et.SubElement(root, ""folder"", name=""Strategy"", id=set_id(), type=""strategy"")",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/writers/archiWriter.py:34,no,"f_strategy = et.SubElement(root, ""folder"", name=""Strategy"", id=set_id(), type=""strategy"")",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/writers/archiWriter.py:34,no,"f_strategy = et.SubElement(root, ""folder"", name=""Strategy"", id=set_id(), type=""strategy"")",pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/enums.py:44,no,"ReadWrite = ""ReadWrite""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/enums.py:44,no,"ReadWrite = ""ReadWrite""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/enums.py:44,no,"ReadWrite = ""ReadWrite""",pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/element.py:55,no,return _id,pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/element.py:55,no,return _id,pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/element.py:55,no,return _id,pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/model.py:652,no,if self._detect_zip_file(file_path):,if False:,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/model.py:652,no,if self._detect_zip_file(file_path):,if False:,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,48,src/pyArchimate/model.py:652,no,if self._detect_zip_file(file_path):,if False:,yes,group 7 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/writers/archiWriter.py:174,no,if influence_strength is not None:,if False:,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/writers/archiWriter.py:174,no,if influence_strength is not None:,if False:,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/writers/archiWriter.py:174,no,if influence_strength is not None:,if False:,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/readers/archiReader.py:22,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/readers/archiReader.py:22,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/readers/archiReader.py:22,no,"__location__ = os.path.realpath(os.path.join(os.getcwd(), os.path.dirname(__file__)))",pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/writers/archiWriter.py:79,no,prev_f = folders[first_folder],pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/writers/archiWriter.py:79,no,prev_f = folders[first_folder],pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/writers/archiWriter.py:79,no,prev_f = folders[first_folder],pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/relationship.py:107,no,"if not (isinstance(ref, Element) or isinstance(ref, Relationship) or hasattr(ref, ""uuid"")):",if False:,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/relationship.py:107,no,"if not (isinstance(ref, Element) or isinstance(ref, Relationship) or hasattr(ref, ""uuid"")):",if False:,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/relationship.py:107,no,"if not (isinstance(ref, Element) or isinstance(ref, Relationship) or hasattr(ref, ""uuid"")):",if False:,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/enums.py:176,no,"Access = ""Access""",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/enums.py:176,no,"Access = ""Access""",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/enums.py:176,no,"Access = ""Access""",pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/view/layout/routing/obstacle_map.py:25,no,"_cells: set[tuple[int, int]] = field(default_factory=set, init=False, repr=False)",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/view/layout/routing/obstacle_map.py:25,no,"_cells: set[tuple[int, int]] = field(default_factory=set, init=False, repr=False)",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,54,src/pyArchimate/view/layout/routing/obstacle_map.py:25,no,"_cells: set[tuple[int, int]] = field(default_factory=set, init=False, repr=False)",pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/enums.py:178,no,"Triggering = ""Triggering""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/enums.py:178,no,"Triggering = ""Triggering""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/enums.py:178,no,"Triggering = ""Triggering""",pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/readers/_archireader_helpers.py:323,no,elem.folder = folder,pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/readers/_archireader_helpers.py:323,no,elem.folder = folder,pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/readers/_archireader_helpers.py:323,no,elem.folder = folder,pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/readers/_archireader_helpers.py:355,no,"if ""Relationship"" not in type_e:",if False:,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/readers/_archireader_helpers.py:355,no,"if ""Relationship"" not in type_e:",if False:,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/readers/_archireader_helpers.py:355,no,"if ""Relationship"" not in type_e:",if False:,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/view/layout/routing/obstacle_map.py:24,no,resolution: float = 10.0,pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/view/layout/routing/obstacle_map.py:24,no,resolution: float = 10.0,pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/view/layout/routing/obstacle_map.py:24,no,resolution: float = 10.0,pass,no,group 7 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/model.py:412,no,return list(self._profiles_dict.values()),pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/model.py:412,no,return list(self._profiles_dict.values()),pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/model.py:412,no,return list(self._profiles_dict.values()),pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/enums.py:173,no,"Serving = ""Serving""",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/enums.py:173,no,"Serving = ""Serving""",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,60,src/pyArchimate/enums.py:173,no,"Serving = ""Serving""",pass,yes,group 7 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/readers/archiReader.py:31,no,"elem_id = elem.get(""id"")",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/readers/archiReader.py:31,no,"elem_id = elem.get(""id"")",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/enums.py:53,no,"Middle = ""1""",pass,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/enums.py:53,no,"Middle = ""1""",pass,no,step 8,,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/relationship.py:26,no,"uuid_obj = UUID(uuid_to_test, version=version)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/relationship.py:26,no,"uuid_obj = UUID(uuid_to_test, version=version)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/relationship.py:192,no,"self.parent: Model = cast(""Model"", parent)",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/relationship.py:192,no,"self.parent: Model = cast(""Model"", parent)",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/writers/archiWriter.py:412,no,"xsi = et.QName(xsi_url, ""type"")",pass,yes,step 7,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/writers/archiWriter.py:412,no,"xsi = et.QName(xsi_url, ""type"")",pass,yes,step 8,yes,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/readers/_archireader_helpers.py:260,no,if merge_flg and elem_id in model.elems_dict:,if False:,no,step 7,,no
+pyArchimate,tests/features/relationship_documentation.feature,66,src/pyArchimate/readers/_archireader_helpers.py:260,no,if merge_flg and elem_id in model.elems_dict:,if False:,no,step 8,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,2,src/pyArchimate/derivation.py:267,no,"target: ""Element""",pass,no,step 5,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,2,src/pyArchimate/derivation.py:270,no,is_derived: bool = True,pass,no,step 5,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,2,src/pyArchimate/model.py:286,no,"self._viewpoint_elements: dict[str, set[str]] = {}  # slug → set of element UUIDs",pass,yes,step 5,yes,no
+pyArchimate,tests/features/viewpoint_filtering.feature,2,src/pyArchimate/element.py:52,no,"_id = _id.replace(""-"", """")",pass,no,step 5,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,2,src/pyArchimate/model.py:279,no,self.rels_dict = {},pass,no,step 5,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,2,src/pyArchimate/view/layout/format/element_format.py:26,no,"BUSINESS_CONTRACT = ""business_contract""",pass,no,step 5,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,9,src/pyArchimate/view/layout/core.py:120,no,corner_clearance_pct: float = 0.10,pass,no,step 12,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,9,src/pyArchimate/view/layout/core.py:151,no,success: bool,pass,no,step 12,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,9,src/pyArchimate/enums.py:64,no,"Right = ""2""",pass,no,step 12,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,9,src/pyArchimate/derivation.py:347,no,"relationship: ""Relationship""",pass,no,step 12,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,9,src/pyArchimate/logger.py:11,no,log.setLevel(logging.WARNING),pass,no,step 12,,no
+pyArchimate,tests/features/viewpoint_filtering.feature,9,src/pyArchimate/enums.py:102,no,"ApplicationEvent = ""ApplicationEvent""",pass,no,step 12,,no
+pyArchimate,tests/features/visual_style.feature,34,src/pyArchimate/readers/_archireader_helpers.py:236,yes,"key = prop.get(""key"")",pass,yes,step 36,no (the line does not run),yes
+pyArchimate,tests/features/visual_style.feature,34,src/pyArchimate/writers/archiWriter.py:118,yes,"et.SubElement(e, ""property"", key=key, value=str(visual_style[key]))",pass,yes,step 36,no (the line does not run),yes
+pyArchimate,tests/features/visual_style.feature,34,src/pyArchimate/readers/_archireader_helpers.py:241,yes,"elif key == ""junctionType"":",elif False:,no,step 36,,no
+pyArchimate,tests/features/visual_style.feature,34,src/pyArchimate/writers/__init__.py:85,no,return _writer_registry[key],pass,yes,step 36,yes,no
+pyArchimate,tests/features/visual_style.feature,34,src/pyArchimate/enums.py:87,no,"BusinessEvent = ""BusinessEvent""",pass,no,step 36,,no
+pyArchimate,tests/features/visual_style.feature,34,src/pyArchimate/enums.py:108,no,"Node = ""Node""",pass,no,step 36,,no

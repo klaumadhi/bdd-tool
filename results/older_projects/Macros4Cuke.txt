@@ -1,0 +1,98 @@
+Project:   C:\gh\cand_4_Dec\Macros4Cuke
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/1_the_basics/demo01.feature:9  Defining a simple macro-step
+  line  13  not redundant  Given I define the step "* I [log in]" to mean:
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 15.1 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+features/1_the_basics/demo01.feature:23  Let's use the macro we created above
+  left out: does not pass when run alone ('failed',)
+
+features/2_Macros_with_arguments/demo02.feature:10  Defining a macro-step with one argument (userid)
+  line  15  not redundant  Given I define the step "* I [log in as <userid>]" to mean:
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 13.9 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups
+
+features/2_Macros_with_arguments/demo02.feature:25  Use the macro created above pass it a user id
+  left out: does not pass when run alone ('failed',)
+
+features/2_Macros_with_arguments/demo02.feature:40  Use the macro with another user id
+  left out: does not pass when run alone ('failed',)
+
+features/2_Macros_with_arguments/demo03.feature:9  Defining a macro with multiple arguments
+  line  13  not redundant  Given I define the step "* I [enter my userid <userid> and password <password>]" to mean:
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 13.5 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+features/2_Macros_with_arguments/demo03.feature:22  Using the macro with multiple arguments
+  left out: does not pass when run alone ('failed',)
+
+features/2_Macros_with_arguments/demo03.feature:36  Using the macro in a scenario outline with argument values from example rows
+  left out: does not pass when run alone ('failed', 'failed')
+
+features/3_Macros_with_table_arguments/demo04.feature:9  Defining a macro to be used with multiple arguments in a table
+  line  14  not redundant  Given I define the step "* I [enter my credentials as]:" to mean:
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 14.3 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+features/3_Macros_with_table_arguments/demo04.feature:23  Using the macro we created above
+  left out: does not pass when run alone ('failed',)
+
+features/3_Macros_with_table_arguments/demo05.feature:9  Defining a macro to be used with multiple arguments in a table
+  line  14  not redundant  Given I define the step "* I [enter my profile as]:" to mean:
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 14.5 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/3_Macros_with_table_arguments/demo05.feature:22  Using the macro we created above
+  left out: does not pass when run alone ('failed',)
+
+features/4_Conditional_steps/demo06.feature:8  Defining a macro with conditional substeps
+  line   9  not redundant  Given I define the step "* I [fill in the form with]:" to mean:
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 7.9 s alone, 0 runs 0.0 s groups
+
+features/4_Conditional_steps/demo06.feature:33  An exception is forced by invoking the above macro with a triple quote string instead of a data table.
+  line  34  not redundant  When I generate a DataTableNotFound exception
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 19.7 s baseline, 1 runs 7.4 s alone, 0 runs 0.0 s groups
+
+features/4_Conditional_steps/demo06.feature:37  Let's use the macro-step WITHOUT the optional argument values.
+  left out: does not pass when run alone ('failed',)
+
+features/4_Conditional_steps/demo06.feature:61  Let's use the macro-step WITH the optional argument values.
+  left out: does not pass when run alone ('failed',)
+
+features/5_Goodies/demo07.feature:9  Create a macro that uses another, existing, macro (YES, it's possible!)
+  line  10  not redundant  Given I define the step "* I [enter my credentials]" to mean:
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 15.4 s baseline, 1 runs 4.3 s alone, 0 runs 0.0 s groups
+
+features/5_Goodies/demo07.feature:16  Invoking the coarse-grained macro
+  left out: does not pass when run alone ('failed',)
+
+features/5_Goodies/demo08.feature:8  Listing all encountered macro-steps definitions
+  line  15  not redundant  When I want to list all the macros in the file "all_macros.feature"
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 17.6 s baseline, 1 runs 7.2 s alone, 0 runs 0.0 s groups
+
+=== 19 scenarios, 9 analysed, 10 left out
+9 steps checked, 0 redundant alone, 9 not redundant, 0 removable together
+why the needed steps are needed: 9 other
+group search: 9 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 57 runs 298.1 s baseline, 9 runs 52.3 s alone, 0 runs 0.0 s groups
+total: 66 runs of Cucumber-Ruby in 350.4 s

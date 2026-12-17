@@ -1,0 +1,459 @@
+Project:   C:\gh\rb2\rspec\rspec-mocks
+Framework: cucumber-ruby (--framework)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/basics/allowing_messages.feature:8  Allowed messages return nil by default
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/basics/allowing_messages.feature:22  Messages can be allowed in bulk using `receive_messages`
+  line  23  not redundant  Given a file named "receive_messages_spec.rb" with:
+            without it, line 35 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  34  not redundant  When I run `rspec receive_messages_spec.rb`
+            without it, line 35 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 62.6 s baseline, 2 runs 25.3 s alone, 1 runs 7.2 s groups
+
+features/basics/expecting_messages.feature:7  Failing positive message expectation
+  line   8  not redundant  Given a file named "unfulfilled_message_expectation_spec.rb" with:
+            without it, line 18 fails: expected "rspec unfulfilled_message_expectation_spec.rb" not to be successfully executed (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  17  not redundant  When I run `rspec unfulfilled_message_expectation_spec.rb`
+            without it, line 18 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 40.1 s baseline, 2 runs 31.7 s alone, 1 runs 7.5 s groups
+
+features/basics/expecting_messages.feature:28  Passing positive message expectation
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('failed',)
+
+features/basics/expecting_messages.feature:42  Failing negative message expectation
+  left out: does not pass when run alone ('failed',)
+
+features/basics/expecting_messages.feature:64  Passing negative message expectation
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/basics/expecting_messages.feature:77  Failing positive message expectation with a custom failure message
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/basics/expecting_messages.feature:95  Failing negative message expectation with a custom failure message
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('passed',)
+
+features/basics/null_object_doubles.feature:8  `as_null_object` allows arbitrarily deep message chains and returns itself
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/basics/null_object_doubles.feature:21  Individual methods can still be allowed or expected
+  left out: does not pass when run alone ('failed',)
+
+features/basics/partial_test_doubles.feature:26  Only the specified methods are redefined
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('passed',)
+
+features/basics/partial_test_doubles.feature:47  The original method is restored when the example completes
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/basics/scope.feature:21  Cannot create doubles in a `before(:context)` hook
+  line  22  not redundant  Given a file named "before_context_spec.rb" with:
+            without it, line 35 fails: expected `rspec before_context_spec.rb` to have output string includes: "The use of doubles or partial doubles from rspec-mocks outside of the per-tes  [check fails]
+  line  34  not redundant  When I run `rspec before_context_spec.rb`
+            without it, line 35 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 33.3 s baseline, 2 runs 21.6 s alone, 1 runs 8.1 s groups
+
+features/basics/scope.feature:40  Use `with_temporary_scope` to create and use a double in a `before(:context)` hook
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+features/basics/scope.feature:59  Doubles cannot be reused in another example
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/basics/spies.feature:18  Using a spy
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/basics/spies.feature:32  Spy on a method on a partial double
+  left out: does not pass when run alone ('failed',)
+
+features/basics/spies.feature:50  Failure when the message has not been received
+  line  51  not redundant  Given a file named "failure_spec.rb" with:
+            without it, line 70 fails: expected `rspec failure_spec.rb --order defined` to have output string includes: "  1) failure when the message has not been received for a spy\n       [check fails]
+  line  69  not redundant  When I run `rspec failure_spec.rb --order defined`
+            without it, line 70 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 38.1 s baseline, 2 runs 21.5 s alone, 1 runs 8.5 s groups
+
+features/basics/spies.feature:89  Set constraints using the fluent interface
+  line  90  not redundant  Given a file named "setting_constraints_spec.rb" with:
+            without it, line 120 fails: expected "\nAn error occurred while loading ./setting_constraints_spec.rb.\nFailure/Error: __send__(method, fi...les took 0.61648 seconds to load)\n0   [check fails]
+  line 119  not redundant  When I run `rspec setting_constraints_spec.rb --order defined`
+            without it, line 120 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 37.9 s baseline, 2 runs 27.4 s alone, 1 runs 13.5 s groups
+
+features/basics/test_doubles.feature:13  Doubles are strict by default
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/basics/test_doubles.feature:29  A hash can be used to define allowed messages and return values
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('passed',)
+
+features/configuring_responses/block_implementation.feature:18  Use a block to specify a return value with a terser syntax
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/configuring_responses/block_implementation.feature:32  Use a block to verify arguments
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+features/configuring_responses/block_implementation.feature:53  Use a block to perform a calculation
+  line  54  not redundant  Given a file named "perform_calculation_spec.rb" with:
+            without it, line 70 fails: expected that command "rspec perform_calculation_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  69  not redundant  When I run `rspec perform_calculation_spec.rb`
+            without it, line 70 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 44.2 s baseline, 2 runs 27.7 s alone, 1 runs 10.5 s groups
+
+features/configuring_responses/block_implementation.feature:72  Yield to the caller's block
+  line  73  not redundant  Given a file named "yield_to_caller_spec.rb" with:
+            without it, line 84 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  83  not redundant  When I run `rspec yield_to_caller_spec.rb`
+            without it, line 84 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 44.6 s baseline, 2 runs 23.7 s alone, 1 runs 6.9 s groups
+
+features/configuring_responses/block_implementation.feature:86  Delegate to partial double's original implementation within the block
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('passed',)
+
+features/configuring_responses/block_implementation.feature:110  Simulating a transient network failure
+  line 111  not redundant  Given a file named "simulate_transient_network_failure_spec.rb" with:
+            without it, line 131 fails: expected that command "rspec simulate_transient_network_failure_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetE  [check fails]
+  line 130  not redundant  When I run `rspec simulate_transient_network_failure_spec.rb`
+            without it, line 131 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 31.9 s baseline, 2 runs 33.0 s alone, 1 runs 8.2 s groups
+
+features/configuring_responses/calling_the_original_implementation.feature:21  `and_call_original` makes the partial double respond as it normally would
+  line  12  not redundant  Given a file named "lib/calculator.rb" with:
+            without it, line 34 fails: expected that command "rspec spec/and_call_original_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  22  not redundant  Given a file named "spec/and_call_original_spec.rb" with:
+            without it, line 34 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  33  not redundant  When I run `rspec spec/and_call_original_spec.rb`
+            without it, line 34 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 36.2 s baseline, 3 runs 45.0 s alone, 4 runs 51.2 s groups
+
+features/configuring_responses/calling_the_original_implementation.feature:36  `and_call_original` can configure a default response that can be overridden for specific args
+  line  12  not redundant  Given a file named "lib/calculator.rb" with:
+            without it, line 52 fails: expected that command "rspec spec/and_call_original_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  37  not redundant  Given a file named "spec/and_call_original_spec.rb" with:
+            without it, line 52 fails: expected that command "rspec spec/and_call_original_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  51  not redundant  When I run `rspec spec/and_call_original_spec.rb`
+            without it, line 52 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 34.9 s baseline, 3 runs 31.8 s alone, 4 runs 37.0 s groups
+
+features/configuring_responses/mixed_responses.feature:11  Mixed responses
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/configuring_responses/mixed_responses.feature:27  Block arguments
+  line  28  not redundant  Given a file named "yields_and_raises.rb" with:
+            without it, line 44 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  43  not redundant  When I run `rspec yields_and_raises.rb`
+            without it, line 44 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 45.7 s baseline, 2 runs 31.6 s alone, 1 runs 14.5 s groups
+
+features/configuring_responses/raising_an_error.feature:10  Raising an error
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/configuring_responses/returning_a_value.feature:9  Nil is returned by default
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/configuring_responses/returning_a_value.feature:23  Specify a return value
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/configuring_responses/returning_a_value.feature:37  Specify different return values for multiple calls
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/configuring_responses/throwing.feature:8  Throw a symbol
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/configuring_responses/wrapping_the_original_implementation.feature:22  `and_wrap_original` wraps the original partial double response
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/configuring_responses/wrapping_the_original_implementation.feature:37  `and_wrap_original` can configure a default response that can be overridden for specific args
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+features/configuring_responses/wrapping_the_original_implementation.feature:56  `and_wrap_original` can configure a default response that can be overridden for specific keyword arguments
+  line  13  redundant      Given a file named "lib/api.rb" with:
+            coverage: not measured, the scenario gives another result with coverage on
+  line  57  not redundant  Given a file named "lib/kw_api.rb" with:
+            without it, line 81 fails: expected that command "rspec spec/and_wrap_original_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  65  redundant      Given a file named "spec/and_wrap_original_spec.rb" with:
+            coverage: not measured, the scenario gives another result with coverage on
+  line  80  not redundant  When I run `rspec spec/and_wrap_original_spec.rb`
+            without it, line 81 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 13 and 65
+  together: coverage not measured, the scenario gives another result with coverage on
+  cost: 3 runs 40.3 s baseline, 4 runs 53.8 s alone, 7 runs 96.0 s groups, 1 runs 18.5 s coverage
+
+features/configuring_responses/yielding.feature:8  Yield an argument
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/configuring_responses/yielding.feature:26  It fails when the caller does not provide a block
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/configuring_responses/yielding.feature:43  It fails when the caller's block does not accept the provided arguments
+  line  44  not redundant  Given a file named "arg_mismatch_spec.rb" with:
+            without it, line 55 fails: expected "rspec arg_mismatch_spec.rb" not to be successfully executed (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  54  not redundant  When I run `rspec arg_mismatch_spec.rb`
+            without it, line 55 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 34.9 s baseline, 2 runs 26.6 s alone, 1 runs 10.0 s groups
+
+features/configuring_responses/yielding.feature:60  Yield multiple times
+  line  61  not redundant  Given a file named "yield_multiple_times_spec.rb" with:
+            without it, line 76 fails: expected that command "rspec yield_multiple_times_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  75  not redundant  When I run `rspec yield_multiple_times_spec.rb`
+            without it, line 76 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 37.6 s baseline, 2 runs 28.6 s alone, 1 runs 18.3 s groups
+
+features/mutating_constants/hide_defined_constant.feature:5  Hide top-level constant
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/mutating_constants/hide_defined_constant.feature:24  Hide nested constant
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/mutating_constants/hide_defined_constant.feature:49  Hiding undefined constant
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+features/mutating_constants/hide_undefined_constant.feature:7  Hiding undefined constant
+  line   8  not redundant  Given a file named "hide_const_spec.rb" with:
+            without it, line 22 fails: expected that command "rspec hide_const_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  21  not redundant  When I run `rspec hide_const_spec.rb`
+            without it, line 22 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 49.9 s baseline, 2 runs 38.7 s alone, 1 runs 24.5 s groups
+
+features/mutating_constants/stub_defined_constant.feature:6  Stub top-level constant
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/mutating_constants/stub_defined_constant.feature:25  Stub nested constant
+  line  26  not redundant  Given a file named "stub_const_spec.rb" with:
+            without it, line 44 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  43  not redundant  When I run `rspec stub_const_spec.rb`
+            without it, line 44 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 43.7 s baseline, 2 runs 27.7 s alone, 1 runs 11.6 s groups
+
+features/mutating_constants/stub_defined_constant.feature:46  Transfer nested constants
+  line  47  not redundant  Given a file named "stub_const_spec.rb" with:
+            without it, line 77 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  76  not redundant  When I run `rspec stub_const_spec.rb`
+            without it, line 77 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 54.2 s baseline, 2 runs 35.1 s alone, 1 runs 9.4 s groups
+
+features/mutating_constants/stub_undefined_constant.feature:8  Stub top-level constant
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/mutating_constants/stub_undefined_constant.feature:25  Stub nested constant
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/outside_rspec/any_test_framework.feature:16  Use rspec-mocks with Minitest
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/outside_rspec/minitest.feature:5  Use rspec-mocks with Minitest::Test
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/outside_rspec/minitest.feature:85  Use rspec-mocks with Minitest::Spec
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/outside_rspec/minitest.feature:132  Load rspec-mocks before rspec-expectations, with Minitest::Spec
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('failed',)
+
+features/outside_rspec/minitest.feature:185  Load rspec-mocks after rspec-expectations, with Minitest::Spec
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+features/outside_rspec/standalone.feature:6  Allow a message outside RSpec
+  line   7  not redundant  Given a file named "example.rb" with:
+            without it, line 16 fails: expected "C:\\gh\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- example.rb (LoadError)" to string includes: "Hello!" (RSpec::Expectations:  [check fails]
+  line  15  not redundant  When I run `ruby example.rb`
+            without it, line 16 fails: expected "" to string includes: "Hello!" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 54.9 s baseline, 2 runs 49.3 s alone, 1 runs 16.5 s groups
+
+features/outside_rspec/standalone.feature:18  Expect a message outside RSpec
+  line  19  not redundant  Given a file named "example.rb" with:
+            without it, line 29 fails: expected "C:\\gh\\tools\\ruby34\\bin\\ruby.exe: No such file or directory -- example.rb (LoadError)\n" to match table "(Double \"greeter\").say_hi(*(a  [check fails]
+  line  28  not redundant  When I run `ruby example.rb`
+            without it, line 29 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 48.5 s baseline, 2 runs 31.6 s alone, 1 runs 17.9 s groups
+
+features/setting_constraints/matching_arguments.feature:28  Basic example
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/setting_constraints/matching_arguments.feature:54  Using keyword arguments
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+features/setting_constraints/matching_arguments.feature:84  Using keyword arguments on Rubies that differentiate hashes from keyword arguments
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('failed',)
+
+features/setting_constraints/matching_arguments.feature:110  Using a RSpec matcher
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/setting_constraints/matching_arguments.feature:136  Using satisfy for complex custom expecations
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+features/setting_constraints/matching_arguments.feature:166  Using a custom matcher
+  left out: does not pass when run alone ('failed',)
+
+features/setting_constraints/matching_arguments.feature:195  Responding differently based on the arguments
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/setting_constraints/message_order.feature:8  Passing example
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('passed',)
+
+features/setting_constraints/message_order.feature:29  Failing examples
+  line  30  not redundant  Given a file named "failing_examples_spec.rb" with:
+            without it, line 56 fails: expected that command "rspec failing_examples_spec.rb --order defined" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetErr  [check fails]
+  line  55  not redundant  When I run `rspec failing_examples_spec.rb --order defined`
+            without it, line 56 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 49.1 s baseline, 2 runs 34.7 s alone, 1 runs 22.4 s groups
+
+features/setting_constraints/receive_counts.feature:35  Passing examples
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('failed',)
+
+features/setting_constraints/receive_counts.feature:117  Failing examples
+  left out: does not pass when run alone ('failed',)
+
+features/verifying_doubles/class_doubles.feature:53  Replacing existing constants
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/verifying_doubles/class_doubles.feature:57  Renaming `ConsoleNotifier.notify` to `send_notification`
+  line  14  not redundant  Given a file named "lib/user.rb" with:
+            without it, line 69 fails: expected "\nAn error occurred while loading ./spec/user_spec.rb.\nFailure/Error: require 'user'\n\nLoadError:\...files took 0.53216 seconds to load)\n  [check fails]
+  line  23  redundant      Given a file named "lib/console_notifier.rb" with:
+            coverage: not measured, the scenario gives another result with coverage on
+  line  34  not redundant  Given a file named "spec/user_spec.rb" with:
+            without it, line 69 fails: expected "" to string includes: "1 example, 1 failure" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  58  not redundant  Given a file named "lib/console_notifier.rb" with:
+            without it, line 69 fails: expected "" to string includes: "1 example, 1 failure" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  68  not redundant  When I run `rspec spec/user_spec.rb`
+            without it, line 69 fails: expected "" to string includes: "1 example, 1 failure" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 23
+  cost: 3 runs 52.6 s baseline, 5 runs 98.2 s alone, 17 runs 249.7 s groups, 1 runs 17.1 s coverage
+
+features/verifying_doubles/dynamic_classes.feature:56  Fails with method missing
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/verifying_doubles/dynamic_classes.feature:69  Workaround with explicit definitions
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('passed',)
+
+features/verifying_doubles/dynamic_classes.feature:84  Workaround using callback
+  line  20  not redundant  Given a file named "lib/fake_active_record.rb" with:
+            without it, line 109 fails: expected that command "rspec -r fake_record_helper spec/user_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetErro  [check fails]
+  line  45  not redundant  Given a file named "spec/user_spec.rb" with:
+            without it, line 109 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  86  not redundant  Given a file named "lib/user.rb" with:
+            without it, line 109 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  93  not redundant  And a file named "spec/fake_record_helper.rb" with:
+            without it, line 109 fails: expected that command "rspec -r fake_record_helper spec/user_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetErro  [check fails]
+  line 108  not redundant  When I run `rspec -r fake_record_helper spec/user_spec.rb`
+            without it, line 109 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 62.2 s baseline, 5 runs 88.1 s alone, 18 runs 325.3 s groups
+
+features/verifying_doubles/instance_doubles.feature:65  Spec passes in isolation
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/verifying_doubles/instance_doubles.feature:69  Spec passes with dependencies loaded and method implemented
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('failed',)
+
+features/verifying_doubles/instance_doubles.feature:82  Spec fails with dependencies loaded and method unimplemented
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/verifying_doubles/instance_doubles.feature:92  Spec fails with dependencies loaded and incorrect arity
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/verifying_doubles/object_doubles.feature:15  Doubling an existing object
+  line  16  not redundant  Given a file named "spec/user_spec.rb" with:
+            without it, line 35 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  34  not redundant  When I run `rspec spec/user_spec.rb`
+            without it, line 35 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 49.8 s baseline, 2 runs 30.2 s alone, 1 runs 16.8 s groups
+
+features/verifying_doubles/object_doubles.feature:37  Doubling a constant object
+  line  38  not redundant  Given a file named "spec/email_spec.rb" with:
+            without it, line 62 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  61  not redundant  When I run `rspec spec/email_spec.rb`
+            without it, line 62 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 45.2 s baseline, 2 runs 27.0 s alone, 1 runs 9.3 s groups
+
+features/verifying_doubles/partial_doubles.feature:7  Doubling an existing object
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/verifying_doubles/partial_doubles.feature:29  Stubbing a non-existent or a dynamic method
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('failed',)
+
+features/working_with_legacy_code/any_instance.feature:29  Use `allow_any_instance_of` to stub a method
+  line  30  not redundant  Given a file named "example_spec.rb" with:
+            without it, line 45 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  44  not redundant  When I run `rspec example_spec.rb`
+            without it, line 45 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 53.7 s baseline, 2 runs 30.6 s alone, 1 runs 10.6 s groups
+
+features/working_with_legacy_code/any_instance.feature:47  Use `allow_any_instance_of` to stub multiple methods
+  line  48  not redundant  Given a file named "example_spec.rb" with:
+            without it, line 67 fails: expected that command "rspec example_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  66  not redundant  When I run `rspec example_spec.rb`
+            without it, line 67 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 43.7 s baseline, 2 runs 25.0 s alone, 1 runs 8.0 s groups
+
+features/working_with_legacy_code/any_instance.feature:69  Stubbing any instance of a class with specific arguments
+  line  70  not redundant  Given a file named "example_spec.rb" with:
+            without it, line 89 fails: expected that command "rspec example_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  88  not redundant  When I run `rspec example_spec.rb`
+            without it, line 89 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 36.1 s baseline, 2 runs 24.5 s alone, 1 runs 10.8 s groups
+
+features/working_with_legacy_code/any_instance.feature:91  Block implementation is passed the receiver as first arg
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+features/working_with_legacy_code/any_instance.feature:107  Use `expect_any_instance_of` to set a message expectation on any instance
+  line 108  not redundant  Given a file named "example_spec.rb" with:
+            without it, line 131 fails: expected that command "rspec example_spec.rb" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 130  not redundant  When I run `rspec example_spec.rb`
+            without it, line 131 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 38.0 s baseline, 2 runs 25.7 s alone, 1 runs 8.4 s groups
+
+features/working_with_legacy_code/any_instance.feature:135  Specify different return values for multiple calls in combination with allow_any_instance_of
+  line 140  not redundant  Given a file named "multiple_calls_spec_with_allow_any_instance_of.rb" with:
+            without it, line 174 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 173  not redundant  When I run `rspec multiple_calls_spec_with_allow_any_instance_of.rb`
+            without it, line 174 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 38.4 s baseline, 2 runs 28.6 s alone, 1 runs 15.0 s groups
+
+features/working_with_legacy_code/message_chains.feature:48  Use `receive_message_chain` on a double
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/working_with_legacy_code/message_chains.feature:73  Use `receive_message_chain` on any instance of a class
+  line  74  not redundant  Given a file named "receive_message_chain_spec.rb" with:
+            without it, line 100 fails: expected that command "rspec receive_message_chain_spec.rb" has exit status of "0", but has "1". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  99  not redundant  When I run `rspec receive_message_chain_spec.rb`
+            without it, line 100 fails: expected "" to string includes: "0 failures" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 36.9 s baseline, 2 runs 35.9 s alone, 1 runs 12.6 s groups
+
+=== 91 scenarios, 30 analysed, 61 left out
+70 steps checked, 3 redundant alone, 67 not redundant, 3 removable together
+why the needed steps are needed: 59 check fails, 8 check crashes
+group search: 28 scenarios with the exact search (every set tried: the largest group), 2 with ddmin + pair check (more Given/When steps)
+coverage: 3 redundant steps: 3 not measured; 1 groups: 1 not measured
+
+cost: 273 runs 4608.9 s baseline, 70 runs 1060.4 s alone, 75 runs 1066.2 s groups, 2 runs 35.7 s coverage
+total: 420 runs of Cucumber-Ruby in 6771.2 s

@@ -1,0 +1,283 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+atmosphere,features/cmdline.allocation_source.feature,6,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 7,,no
+atmosphere,features/cmdline.allocation_source.feature,6,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 7,,no
+atmosphere,features/cmdline.allocation_source.feature,6,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 7,no (the line does not run),yes
+atmosphere,features/cmdline.allocation_source.feature,6,behave4cmd0/command_shell.py:42,no,self._output = None,pass,yes,step 7,yes,no
+atmosphere,features/cmdline.allocation_source.feature,6,behave4cmd0/command_shell_proc.py:126,no,self.output_parts = output_parts,pass,no,step 7,,no
+atmosphere,features/cmdline.allocation_source.feature,6,behave4cmd0/command_util.py:33,no,if not destdir:,if False:,yes,step 7,yes,no
+atmosphere,features/cmdline.allocation_source.feature,19,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 20,,no
+atmosphere,features/cmdline.allocation_source.feature,19,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 20,no (the line does not run),yes
+atmosphere,features/cmdline.allocation_source.feature,19,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 20,,no
+atmosphere,features/cmdline.allocation_source.feature,19,behave4cmd0/command_util.py:70,no,context.workdir = os.path.abspath(WORKDIR),pass,yes,step 20,yes,no
+atmosphere,features/cmdline.allocation_source.feature,19,behave4cmd0/command_shell.py:56,no,return self._output,pass,yes,step 20,yes,no
+atmosphere,features/cmdline.allocation_source.feature,19,behave4cmd0/command_shell.py:39,no,"self.returncode = kwargs.pop(""returncode"", 0)",pass,no,step 20,,no
+atmosphere,features/cmdline.groups.feature,6,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 7,no (the line does not run),yes
+atmosphere,features/cmdline.groups.feature,6,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 7,,no
+atmosphere,features/cmdline.groups.feature,6,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 7,no (the line does not run),yes
+atmosphere,features/cmdline.groups.feature,6,behave4cmd0/textutil.py:262,no,expected_part2 = text_normalize(expected_part),pass,yes,step 7,yes,no
+atmosphere,features/cmdline.groups.feature,6,behave4cmd0/command_shell.py:106,no,"assert isinstance(command, six.string_types)",pass,no,step 7,,no
+atmosphere,features/cmdline.groups.feature,6,behave4cmd0/command_shell.py:108,no,command_result.command = command,pass,no,step 7,,no
+atmosphere,features/cmdline.groups.feature,19,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 20,,no
+atmosphere,features/cmdline.groups.feature,19,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 20,no (the line does not run),yes
+atmosphere,features/cmdline.groups.feature,19,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 20,,no
+atmosphere,features/cmdline.groups.feature,19,behave4cmd0/command_shell.py:160,no,if postprocessors:,if False:,no,step 20,,no
+atmosphere,features/cmdline.groups.feature,19,behave4cmd0/command_util.py:33,no,if not destdir:,if False:,yes,step 20,yes,no
+atmosphere,features/cmdline.groups.feature,19,behave4cmd0/command_shell_proc.py:174,no,"super(LineCommandOutputProcessor, self).__init__(self.enabled)",pass,no,step 20,,no
+atmosphere,features/cmdline.identity.feature,6,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 7,,no
+atmosphere,features/cmdline.identity.feature,6,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 7,no (the line does not run),yes
+atmosphere,features/cmdline.identity.feature,6,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 7,,no
+atmosphere,features/cmdline.identity.feature,6,behave4cmd0/command_shell.py:160,no,if postprocessors:,if False:,no,step 7,,no
+atmosphere,features/cmdline.identity.feature,6,behave4cmd0/command_shell.py:50,no,output = self.stdout,pass,yes,step 7,yes,no
+atmosphere,features/cmdline.identity.feature,6,behave4cmd0/command_shell.py:49,no,if self._output is None:,if False:,yes,step 7,yes,no
+atmosphere,features/cmdline.identity.feature,20,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 21,,no
+atmosphere,features/cmdline.identity.feature,20,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 21,no (the line does not run),yes
+atmosphere,features/cmdline.identity.feature,20,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 21,no (the line does not run),yes
+atmosphere,features/cmdline.identity.feature,20,behave4cmd0/command_shell.py:200,no,"return Command.run(command, cwd=cwd, **kwargs)",pass,yes,step 21,yes,no
+atmosphere,features/cmdline.identity.feature,20,behave4cmd0/command_shell_proc.py:116,no,enabled = True,pass,no,step 21,,no
+atmosphere,features/cmdline.identity.feature,20,behave4cmd0/command_shell.py:80,no,POSTPROCESSOR_MAP = {},pass,yes,step 21,yes,no
+atmosphere,features/cmdline.images.feature,6,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 7,,no
+atmosphere,features/cmdline.images.feature,6,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 7,,no
+atmosphere,features/cmdline.images.feature,6,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 7,,no
+atmosphere,features/cmdline.images.feature,6,behave4cmd0/command_shell.py:75,no,DEBUG = False,pass,yes,step 7,yes,no
+atmosphere,features/cmdline.images.feature,6,behave4cmd0/command_shell.py:80,no,POSTPROCESSOR_MAP = {},pass,yes,step 7,yes,no
+atmosphere,features/cmdline.images.feature,6,behave4cmd0/command_util.py:70,no,context.workdir = os.path.abspath(WORKDIR),pass,yes,step 7,yes,no
+atmosphere,features/cmdline.images.feature,28,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 29,,no
+atmosphere,features/cmdline.images.feature,28,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 29,,no
+atmosphere,features/cmdline.images.feature,28,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 29,no (the line does not run),yes
+atmosphere,features/cmdline.images.feature,28,behave4cmd0/command_shell_proc.py:124,no,output_parts = self.__class__.output_parts,pass,no,step 29,,no
+atmosphere,features/cmdline.images.feature,28,behave4cmd0/command_shell.py:150,no,if cls.DEBUG:,if False:,no,step 29,,no
+atmosphere,features/cmdline.images.feature,28,behave4cmd0/command_shell.py:79,no,PREPROCESSOR_MAP = {},pass,yes,step 29,yes,no
+atmosphere,features/cmdline.images.feature,51,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 52,no (the line does not run),yes
+atmosphere,features/cmdline.images.feature,51,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 52,,no
+atmosphere,features/cmdline.images.feature,51,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 52,no (the line does not run),yes
+atmosphere,features/cmdline.images.feature,51,behave4cmd0/command_shell_proc.py:120,no,if enabled is None:,if False:,no,step 52,,no
+atmosphere,features/cmdline.images.feature,51,behave4cmd0/command_shell.py:50,no,output = self.stdout,pass,yes,step 52,yes,no
+atmosphere,features/cmdline.images.feature,51,behave4cmd0/command_shell.py:128,no,if preprocessors:,if False:,no,step 52,,no
+atmosphere,features/cmdline.images.feature,72,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 73,,no
+atmosphere,features/cmdline.images.feature,72,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 73,,no
+atmosphere,features/cmdline.images.feature,72,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 73,,no
+atmosphere,features/cmdline.images.feature,72,behave4cmd0/command_shell.py:50,no,output = self.stdout,pass,yes,step 73,yes,no
+atmosphere,features/cmdline.images.feature,72,behave4cmd0/__setup.py:9,no,HERE    = os.path.dirname(__file__),pass,yes,step 73,yes,no
+atmosphere,features/cmdline.images.feature,72,behave4cmd0/command_util.py:60,no,"setattr(context, name, default_value)",pass,yes,step 73,yes,no
+atmosphere,features/cmdline.images.feature,87,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 88,no (the line does not run),yes
+atmosphere,features/cmdline.images.feature,87,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 88,,no
+atmosphere,features/cmdline.images.feature,87,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 88,,no
+atmosphere,features/cmdline.images.feature,87,behave4cmd0/command_shell.py:49,no,if self._output is None:,if False:,yes,step 88,yes,no
+atmosphere,features/cmdline.images.feature,87,behave4cmd0/command_shell.py:200,no,"return Command.run(command, cwd=cwd, **kwargs)",pass,yes,step 88,yes,no
+atmosphere,features/cmdline.images.feature,87,behave4cmd0/command_shell.py:149,no,command_result.returncode = process.returncode,pass,no,step 88,,no
+atmosphere,features/cmdline.images.feature,122,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 123,,no
+atmosphere,features/cmdline.images.feature,122,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 123,,no
+atmosphere,features/cmdline.images.feature,122,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 123,,no
+atmosphere,features/cmdline.images.feature,122,behave4cmd0/command_shell_proc.py:126,no,self.output_parts = output_parts,pass,no,step 123,,no
+atmosphere,features/cmdline.images.feature,122,behave4cmd0/command_shell.py:119,no,cmdargs = shlex.split(command),pass,yes,step 123,yes,no
+atmosphere,features/cmdline.images.feature,122,behave4cmd0/command_shell_proc.py:40,no,"file_pattern = re.compile(r'\s\s+File ""(?P<path>.*)"", line .*')",pass,no,step 123,,no
+atmosphere,features/cmdline.images.feature,165,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 166,,no
+atmosphere,features/cmdline.images.feature,165,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 166,,no
+atmosphere,features/cmdline.images.feature,165,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 166,,no
+atmosphere,features/cmdline.images.feature,165,behave4cmd0/command_shell.py:51,no,if self.stderr:,if False:,no,step 166,,no
+atmosphere,features/cmdline.images.feature,165,behave4cmd0/textutil.py:302,no,"if __name__ == ""__main__"":",if False:,no,step 166,,no
+atmosphere,features/cmdline.images.feature,165,behave4cmd0/command_util.py:68,no,"ensure_context_attribute_exists(context, ""workdir"", None)",pass,no,step 166,,no
+atmosphere,features/cmdline.images.feature,195,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 196,,no
+atmosphere,features/cmdline.images.feature,195,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 196,,no
+atmosphere,features/cmdline.images.feature,195,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 196,,no
+atmosphere,features/cmdline.images.feature,195,behave4cmd0/command_shell.py:75,no,DEBUG = False,pass,yes,step 196,yes,no
+atmosphere,features/cmdline.images.feature,195,behave4cmd0/command_util.py:35,no,if os.path.abspath(workdir) == os.path.abspath(destdir):,if False:,no,step 196,,no
+atmosphere,features/cmdline.images.feature,195,behave4cmd0/command_shell.py:213,no,"if __name__ == ""__main__"":",if False:,no,step 196,,no
+atmosphere,features/cmdline.instances.feature,6,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 7,,no
+atmosphere,features/cmdline.instances.feature,6,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 7,,no
+atmosphere,features/cmdline.instances.feature,6,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 7,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,6,behave4cmd0/command_shell_proc.py:169,no,line_processors = [TracebackLineNormalizer()],pass,no,step 7,,no
+atmosphere,features/cmdline.instances.feature,6,behave4cmd0/command_shell.py:75,no,DEBUG = False,pass,yes,step 7,yes,no
+atmosphere,features/cmdline.instances.feature,6,behave4cmd0/textutil.py:267,no,"assert_text_should_contain(actual_text, expected_part2)",pass,no,step 7,,no
+atmosphere,features/cmdline.instances.feature,19,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 20,,no
+atmosphere,features/cmdline.instances.feature,19,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 20,,no
+atmosphere,features/cmdline.instances.feature,19,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 20,,no
+atmosphere,features/cmdline.instances.feature,19,behave4cmd0/command_shell.py:79,no,PREPROCESSOR_MAP = {},pass,yes,step 20,yes,no
+atmosphere,features/cmdline.instances.feature,19,behave4cmd0/command_shell_proc.py:28,no,self.marker = marker,pass,no,step 20,,no
+atmosphere,features/cmdline.instances.feature,19,behave4cmd0/command_shell.py:147,no,command_result.stdout = out,pass,yes,step 20,yes,no
+atmosphere,features/cmdline.instances.feature,58,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 59,,no
+atmosphere,features/cmdline.instances.feature,58,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 59,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,58,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 59,,no
+atmosphere,features/cmdline.instances.feature,58,behave4cmd0/command_shell.py:119,no,cmdargs = shlex.split(command),pass,yes,step 59,yes,no
+atmosphere,features/cmdline.instances.feature,58,behave4cmd0/command_shell_proc.py:126,no,self.output_parts = output_parts,pass,no,step 59,,no
+atmosphere,features/cmdline.instances.feature,58,behave4cmd0/command_shell.py:75,no,DEBUG = False,pass,yes,step 59,yes,no
+atmosphere,features/cmdline.instances.feature,82,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 83,,no
+atmosphere,features/cmdline.instances.feature,82,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 83,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,82,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 83,,no
+atmosphere,features/cmdline.instances.feature,82,behave4cmd0/pathutil.py:125,no,if context:,if False:,no,step 83,,no
+atmosphere,features/cmdline.instances.feature,82,behave4cmd0/command_shell.py:127,no,preprocessors = cls.PREPROCESSOR_MAP.get(command0),pass,yes,step 83,yes,no
+atmosphere,features/cmdline.instances.feature,82,behave4cmd0/command_shell_proc.py:169,no,line_processors = [TracebackLineNormalizer()],pass,no,step 83,,no
+atmosphere,features/cmdline.instances.feature,104,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 105,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,104,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 105,,no
+atmosphere,features/cmdline.instances.feature,104,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 105,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,104,behave4cmd0/command_shell.py:49,no,if self._output is None:,if False:,yes,step 105,yes,no
+atmosphere,features/cmdline.instances.feature,104,behave4cmd0/command_shell.py:23,no,if six.PY2:,if False:,no,step 105,,no
+atmosphere,features/cmdline.instances.feature,104,behave4cmd0/command_shell.py:160,no,if postprocessors:,if False:,no,step 105,,no
+atmosphere,features/cmdline.instances.feature,126,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 127,,no
+atmosphere,features/cmdline.instances.feature,126,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 127,,no
+atmosphere,features/cmdline.instances.feature,126,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 127,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,126,behave4cmd0/command_shell_proc.py:44,no,self.traceback_section = False,pass,no,step 127,,no
+atmosphere,features/cmdline.instances.feature,126,behave4cmd0/__setup.py:11,no,TOPA    = os.path.abspath(TOP),pass,yes,step 127,yes,no
+atmosphere,features/cmdline.instances.feature,126,behave4cmd0/command_shell_proc.py:241,no,"enabled = sys.platform.startswith(""win"") or True",pass,no,step 127,,no
+atmosphere,features/cmdline.instances.feature,135,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 136,,no
+atmosphere,features/cmdline.instances.feature,135,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 136,,no
+atmosphere,features/cmdline.instances.feature,135,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 136,,no
+atmosphere,features/cmdline.instances.feature,135,behave4cmd0/command_shell.py:162,no,return command_result,pass,yes,step 136,yes,no
+atmosphere,features/cmdline.instances.feature,135,behave4cmd0/pathutil.py:134,no,"assert os.path.isdir(real_dirname),  ""ENSURE isa dir: %s"" % dirname",pass,no,step 136,,no
+atmosphere,features/cmdline.instances.feature,135,behave4cmd0/command_shell_proc.py:126,no,self.output_parts = output_parts,pass,no,step 136,,no
+atmosphere,features/cmdline.instances.feature,144,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 145,,no
+atmosphere,features/cmdline.instances.feature,144,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 145,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,144,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 145,,no
+atmosphere,features/cmdline.instances.feature,144,behave4cmd0/log/__init__.py:1,no,__author__ = 'jens',pass,no,step 145,,no
+atmosphere,features/cmdline.instances.feature,144,behave4cmd0/command_util.py:34,no,destdir = TOPA,pass,yes,step 145,yes,no
+atmosphere,features/cmdline.instances.feature,144,behave4cmd0/command_shell.py:149,no,command_result.returncode = process.returncode,pass,no,step 145,,no
+atmosphere,features/cmdline.instances.feature,153,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 154,,no
+atmosphere,features/cmdline.instances.feature,153,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 154,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,153,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 154,,no
+atmosphere,features/cmdline.instances.feature,153,behave4cmd0/command_shell_proc.py:120,no,if enabled is None:,if False:,no,step 154,,no
+atmosphere,features/cmdline.instances.feature,153,behave4cmd0/command_shell.py:162,no,return command_result,pass,yes,step 154,yes,no
+atmosphere,features/cmdline.instances.feature,153,behave4cmd0/command_shell_proc.py:223,no,self.output_parts = self.command_output_processor.output_parts,pass,no,step 154,,no
+atmosphere,features/cmdline.instances.feature,162,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 163,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,162,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 163,,no
+atmosphere,features/cmdline.instances.feature,162,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 163,,no
+atmosphere,features/cmdline.instances.feature,162,behave4cmd0/command_shell_proc.py:120,no,if enabled is None:,if False:,no,step 163,,no
+atmosphere,features/cmdline.instances.feature,162,behave4cmd0/command_shell_proc.py:125,no,self.enabled = enabled,pass,no,step 163,,no
+atmosphere,features/cmdline.instances.feature,162,behave4cmd0/command_shell.py:55,no,self._output = output,pass,yes,step 163,yes,no
+atmosphere,features/cmdline.instances.feature,171,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 172,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,171,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 172,,no
+atmosphere,features/cmdline.instances.feature,171,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 172,,no
+atmosphere,features/cmdline.instances.feature,171,behave4cmd0/command_shell.py:23,no,if six.PY2:,if False:,no,step 172,,no
+atmosphere,features/cmdline.instances.feature,171,behave4cmd0/command_shell.py:55,no,self._output = output,pass,yes,step 172,yes,no
+atmosphere,features/cmdline.instances.feature,171,behave4cmd0/command_shell.py:145,no,process.poll(),pass,no,step 172,,no
+atmosphere,features/cmdline.instances.feature,180,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 181,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,180,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 181,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,180,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 181,,no
+atmosphere,features/cmdline.instances.feature,180,behave4cmd0/command_shell.py:124,no,if real_command:,if False:,no,step 181,,no
+atmosphere,features/cmdline.instances.feature,180,behave4cmd0/command_shell_proc.py:241,no,"enabled = sys.platform.startswith(""win"") or True",pass,no,step 181,,no
+atmosphere,features/cmdline.instances.feature,180,behave4cmd0/command_shell_proc.py:221,no,self.command_output_processor = command_output_processor,pass,yes,step 181,yes,no
+atmosphere,features/cmdline.instances.feature,189,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 190,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,189,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 190,,no
+atmosphere,features/cmdline.instances.feature,189,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 190,,no
+atmosphere,features/cmdline.instances.feature,189,behave4cmd0/pathutil.py:134,no,"assert os.path.isdir(real_dirname),  ""ENSURE isa dir: %s"" % dirname",pass,no,step 190,,no
+atmosphere,features/cmdline.instances.feature,189,behave4cmd0/command_shell_proc.py:169,no,line_processors = [TracebackLineNormalizer()],pass,no,step 190,,no
+atmosphere,features/cmdline.instances.feature,189,behave4cmd0/command_shell_proc.py:28,no,self.marker = marker,pass,no,step 190,,no
+atmosphere,features/cmdline.instances.feature,198,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 199,,no
+atmosphere,features/cmdline.instances.feature,198,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 199,,no
+atmosphere,features/cmdline.instances.feature,198,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 199,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,198,behave4cmd0/pathutil.py:125,no,if context:,if False:,no,step 199,,no
+atmosphere,features/cmdline.instances.feature,198,behave4cmd0/__setup.py:10,no,"TOP     = os.path.join(HERE, "".."")",pass,yes,step 199,yes,no
+atmosphere,features/cmdline.instances.feature,198,behave4cmd0/command_shell_proc.py:40,no,"file_pattern = re.compile(r'\s\s+File ""(?P<path>.*)"", line .*')",pass,no,step 199,,no
+atmosphere,features/cmdline.instances.feature,207,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 208,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,207,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 208,,no
+atmosphere,features/cmdline.instances.feature,207,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 208,no (the line does not run),yes
+atmosphere,features/cmdline.instances.feature,207,behave4cmd0/textutil.py:302,no,"if __name__ == ""__main__"":",if False:,no,step 208,,no
+atmosphere,features/cmdline.instances.feature,207,behave4cmd0/command_shell_proc.py:172,no,if line_processors is None:,if False:,yes,step 208,yes,no
+atmosphere,features/cmdline.instances.feature,207,behave4cmd0/command_shell_proc.py:168,no,enabled = True,pass,no,step 208,,no
+atmosphere,features/cmdline.instances.feature,216,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 217,,no
+atmosphere,features/cmdline.instances.feature,216,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 217,,no
+atmosphere,features/cmdline.instances.feature,216,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 217,,no
+atmosphere,features/cmdline.instances.feature,216,behave4cmd0/textutil.py:302,no,"if __name__ == ""__main__"":",if False:,no,step 217,,no
+atmosphere,features/cmdline.instances.feature,216,behave4cmd0/command_shell.py:107,no,command_result = CommandResult(),pass,yes,step 217,yes,no
+atmosphere,features/cmdline.instances.feature,216,behave4cmd0/command_shell.py:123,no,"real_command = cls.COMMAND_MAP.get(command0, None)",pass,yes,step 217,yes,no
+atmosphere,features/cmdline.instances.feature,251,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 252,,no
+atmosphere,features/cmdline.instances.feature,251,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 252,,no
+atmosphere,features/cmdline.instances.feature,251,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 252,,no
+atmosphere,features/cmdline.instances.feature,251,behave4cmd0/textutil.py:263,no,actual_text    = text_normalize(text.strip()),pass,yes,step 252,yes,no
+atmosphere,features/cmdline.instances.feature,251,behave4cmd0/command_shell_proc.py:241,no,"enabled = sys.platform.startswith(""win"") or True",pass,no,step 252,,no
+atmosphere,features/cmdline.instances.feature,251,behave4cmd0/command_shell.py:55,no,self._output = output,pass,yes,step 252,yes,no
+atmosphere,features/cmdline.maintenance_record.feature,6,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 7,,no
+atmosphere,features/cmdline.maintenance_record.feature,6,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 7,,no
+atmosphere,features/cmdline.maintenance_record.feature,6,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 7,,no
+atmosphere,features/cmdline.maintenance_record.feature,6,behave4cmd0/command_shell_proc.py:222,no,self.enabled = self.command_output_processor.enabled,pass,no,step 7,,no
+atmosphere,features/cmdline.maintenance_record.feature,6,behave4cmd0/textutil.py:302,no,"if __name__ == ""__main__"":",if False:,no,step 7,,no
+atmosphere,features/cmdline.maintenance_record.feature,6,behave4cmd0/command_shell.py:107,no,command_result = CommandResult(),pass,yes,step 7,yes,no
+atmosphere,features/cmdline.maintenance_record.feature,36,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 37,,no
+atmosphere,features/cmdline.maintenance_record.feature,36,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 37,no (the line does not run),yes
+atmosphere,features/cmdline.maintenance_record.feature,36,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 37,,no
+atmosphere,features/cmdline.maintenance_record.feature,36,behave4cmd0/command_shell_proc.py:117,no,"output_parts = (""stderr"", ""stdout"")",pass,yes,step 37,yes,no
+atmosphere,features/cmdline.maintenance_record.feature,36,behave4cmd0/command_util.py:34,no,destdir = TOPA,pass,yes,step 37,yes,no
+atmosphere,features/cmdline.maintenance_record.feature,36,behave4cmd0/textutil.py:267,no,"assert_text_should_contain(actual_text, expected_part2)",pass,no,step 37,,no
+atmosphere,features/cmdline.maintenance_record.feature,44,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 45,,no
+atmosphere,features/cmdline.maintenance_record.feature,44,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 45,,no
+atmosphere,features/cmdline.maintenance_record.feature,44,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 45,,no
+atmosphere,features/cmdline.maintenance_record.feature,44,behave4cmd0/pathutil.py:127,no,if not os.path.exists(real_dirname):,if False:,yes,step 45,yes,no
+atmosphere,features/cmdline.maintenance_record.feature,44,behave4cmd0/command_shell.py:56,no,return self._output,pass,yes,step 45,yes,no
+atmosphere,features/cmdline.maintenance_record.feature,44,behave4cmd0/pathutil.py:134,no,"assert os.path.isdir(real_dirname),  ""ENSURE isa dir: %s"" % dirname",pass,no,step 45,,no
+atmosphere,features/cmdline.projects.feature,7,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 8,,no
+atmosphere,features/cmdline.projects.feature,7,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 8,,no
+atmosphere,features/cmdline.projects.feature,7,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 8,no (the line does not run),yes
+atmosphere,features/cmdline.projects.feature,7,behave4cmd0/textutil.py:187,no,lines = [ line.strip()  for line in text.splitlines()  if line.strip() ],pass,yes,step 8,yes,no
+atmosphere,features/cmdline.projects.feature,7,behave4cmd0/command_shell.py:80,no,POSTPROCESSOR_MAP = {},pass,yes,step 8,yes,no
+atmosphere,features/cmdline.projects.feature,7,behave4cmd0/command_shell.py:107,no,command_result = CommandResult(),pass,yes,step 8,yes,no
+atmosphere,features/cmdline.projects.feature,21,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 22,,no
+atmosphere,features/cmdline.projects.feature,21,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 22,,no
+atmosphere,features/cmdline.projects.feature,21,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 22,,no
+atmosphere,features/cmdline.projects.feature,21,behave4cmd0/command_shell.py:50,no,output = self.stdout,pass,yes,step 22,yes,no
+atmosphere,features/cmdline.projects.feature,21,behave4cmd0/command_util.py:25,no,"WORKDIR = os.path.join(TOP, ""__WORKDIR__"")",pass,yes,step 22,yes,no
+atmosphere,features/cmdline.projects.feature,21,behave4cmd0/command_shell.py:147,no,command_result.stdout = out,pass,yes,step 22,yes,no
+atmosphere,features/cmdline.projects.feature,47,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 48,,no
+atmosphere,features/cmdline.projects.feature,47,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 48,,no
+atmosphere,features/cmdline.projects.feature,47,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 48,,no
+atmosphere,features/cmdline.projects.feature,47,behave4cmd0/__setup.py:11,no,TOPA    = os.path.abspath(TOP),pass,yes,step 48,yes,no
+atmosphere,features/cmdline.projects.feature,47,behave4cmd0/command_util.py:59,no,"if not hasattr(context, name):",if False:,yes,step 48,yes,no
+atmosphere,features/cmdline.projects.feature,47,behave4cmd0/command_shell.py:49,no,if self._output is None:,if False:,yes,step 48,yes,no
+atmosphere,features/cmdline.provider.feature,6,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 7,,no
+atmosphere,features/cmdline.provider.feature,6,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 7,,no
+atmosphere,features/cmdline.provider.feature,6,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 7,no (the line does not run),yes
+atmosphere,features/cmdline.provider.feature,6,behave4cmd0/command_util.py:35,no,if os.path.abspath(workdir) == os.path.abspath(destdir):,if False:,no,step 7,,no
+atmosphere,features/cmdline.provider.feature,6,behave4cmd0/command_shell.py:140,no,"out, err = process.communicate()",pass,yes,step 7,yes,no
+atmosphere,features/cmdline.provider.feature,6,behave4cmd0/command_shell.py:119,no,cmdargs = shlex.split(command),pass,yes,step 7,yes,no
+atmosphere,features/cmdline.provider.feature,19,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 20,no (the line does not run),yes
+atmosphere,features/cmdline.provider.feature,19,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 20,,no
+atmosphere,features/cmdline.provider.feature,19,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 20,,no
+atmosphere,features/cmdline.provider.feature,19,behave4cmd0/command_shell_proc.py:123,no,if output_parts is None:,if False:,no,step 20,,no
+atmosphere,features/cmdline.provider.feature,19,behave4cmd0/command_util.py:33,no,if not destdir:,if False:,yes,step 20,yes,no
+atmosphere,features/cmdline.provider.feature,19,behave4cmd0/command_shell.py:23,no,if six.PY2:,if False:,no,step 20,,no
+atmosphere,features/cmdline.sizes.feature,6,behave4cmd0/pathutil.py:62,yes,for iteration in range(max_iterations):,for iteration in []:,yes,step 7,no (the line does not run),yes
+atmosphere,features/cmdline.sizes.feature,6,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 7,,no
+atmosphere,features/cmdline.sizes.feature,6,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 7,no (the line does not run),yes
+atmosphere,features/cmdline.sizes.feature,6,behave4cmd0/command_shell_proc.py:43,no,"super(TracebackLineNormalizer, self).__init__(self.marker)",pass,no,step 7,,no
+atmosphere,features/cmdline.sizes.feature,6,behave4cmd0/command_util.py:60,no,"setattr(context, name, default_value)",pass,yes,step 7,yes,no
+atmosphere,features/cmdline.sizes.feature,6,behave4cmd0/pathutil.py:133,no,"assert os.path.exists(real_dirname), ""ENSURE dir exists: %s"" % dirname",pass,no,step 7,,no
+atmosphere,features/cmdline.sizes.feature,24,behave4cmd0/pathutil.py:64,yes,os.makedirs(directory),pass,yes,step 25,no (the line does not run),yes
+atmosphere,features/cmdline.sizes.feature,24,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 25,,no
+atmosphere,features/cmdline.sizes.feature,24,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 25,,no
+atmosphere,features/cmdline.sizes.feature,24,behave4cmd0/command_shell_proc.py:44,no,self.traceback_section = False,pass,no,step 25,,no
+atmosphere,features/cmdline.sizes.feature,24,behave4cmd0/textutil.py:302,no,"if __name__ == ""__main__"":",if False:,no,step 25,,no
+atmosphere,features/cmdline.sizes.feature,24,behave4cmd0/command_shell.py:38,no,"self.command = kwargs.pop(""command"", None)",pass,no,step 25,,no
+atmosphere,features/cmdline.sizes.feature,32,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 33,,no
+atmosphere,features/cmdline.sizes.feature,32,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 33,,no
+atmosphere,features/cmdline.sizes.feature,32,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 33,,no
+atmosphere,features/cmdline.sizes.feature,32,behave4cmd0/command_shell.py:41,no,"self.stderr = kwargs.pop(""stderr"", """")",pass,no,step 33,,no
+atmosphere,features/cmdline.sizes.feature,32,behave4cmd0/command_shell.py:23,no,if six.PY2:,if False:,no,step 33,,no
+atmosphere,features/cmdline.sizes.feature,32,behave4cmd0/command_shell.py:114,no,"if six.PY2 and isinstance(command, six.text_type):",if False:,no,step 33,,no
+atmosphere,features/cmdline.version.feature,6,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 7,,no
+atmosphere,features/cmdline.version.feature,6,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 7,,no
+atmosphere,features/cmdline.version.feature,6,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 7,,no
+atmosphere,features/cmdline.version.feature,6,behave4cmd0/command_shell.py:162,no,return command_result,pass,yes,step 7,yes,no
+atmosphere,features/cmdline.version.feature,6,behave4cmd0/textutil.py:188,no,"return ""\n"".join(lines)",pass,yes,step 7,yes,no
+atmosphere,features/cmdline.version.feature,6,behave4cmd0/command_shell.py:119,no,cmdargs = shlex.split(command),pass,yes,step 7,yes,no
+atmosphere,features/cmdline.volumes.feature,7,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 8,,no
+atmosphere,features/cmdline.volumes.feature,7,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 8,no (the line does not run),yes
+atmosphere,features/cmdline.volumes.feature,7,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 8,,no
+atmosphere,features/cmdline.volumes.feature,7,behave4cmd0/textutil.py:188,no,"return ""\n"".join(lines)",pass,yes,step 8,yes,no
+atmosphere,features/cmdline.volumes.feature,7,behave4cmd0/__setup.py:10,no,"TOP     = os.path.join(HERE, "".."")",pass,yes,step 8,yes,no
+atmosphere,features/cmdline.volumes.feature,7,behave4cmd0/command_shell_proc.py:44,no,self.traceback_section = False,pass,no,step 8,,no
+atmosphere,features/cmdline.volumes.feature,20,behave4cmd0/pathutil.py:71,yes,if os.path.isdir(directory):,if False:,no,step 21,,no
+atmosphere,features/cmdline.volumes.feature,20,behave4cmd0/pathutil.py:128,yes,mas_iterations = 2,pass,no,step 21,,no
+atmosphere,features/cmdline.volumes.feature,20,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 21,no (the line does not run),yes
+atmosphere,features/cmdline.volumes.feature,20,behave4cmd0/command_shell.py:42,no,self._output = None,pass,yes,step 21,yes,no
+atmosphere,features/cmdline.volumes.feature,20,behave4cmd0/command_shell_proc.py:120,no,if enabled is None:,if False:,no,step 21,,no
+atmosphere,features/cmdline.volumes.feature,20,behave4cmd0/command_util.py:60,no,"setattr(context, name, default_value)",pass,yes,step 21,yes,no
+atmosphere,features/cmdline.volumes.feature,45,behave4cmd0/pathutil.py:131,yes,"ensure_makedirs(real_dirname, mas_iterations)",pass,yes,step 46,no (the line does not run),yes
+atmosphere,features/cmdline.volumes.feature,45,behave4cmd0/pathutil.py:130,yes,mas_iterations = 10,pass,no,step 46,,no
+atmosphere,features/cmdline.volumes.feature,45,behave4cmd0/pathutil.py:129,yes,"if sys.platform.startswith(""win""):",if False:,no,step 46,,no
+atmosphere,features/cmdline.volumes.feature,45,behave4cmd0/command_util.py:34,no,destdir = TOPA,pass,yes,step 46,yes,no
+atmosphere,features/cmdline.volumes.feature,45,behave4cmd0/textutil.py:184,no,"if isinstance(text, bytes):",if False:,no,step 46,,no
+atmosphere,features/cmdline.volumes.feature,45,behave4cmd0/command_shell.py:80,no,POSTPROCESSOR_MAP = {},pass,yes,step 46,yes,no
+atmosphere,features/cmdline.volumes.feature,66,behave4cmd0/pathutil.py:61,yes,exception_text = None,pass,no,step 67,,no
+atmosphere,features/cmdline.volumes.feature,66,behave4cmd0/pathutil.py:72,yes,return,pass,no,step 67,,no
+atmosphere,features/cmdline.volumes.feature,66,behave4cmd0/pathutil.py:60,yes,iteration = 0,pass,no,step 67,,no
+atmosphere,features/cmdline.volumes.feature,66,behave4cmd0/command_shell.py:108,no,command_result.command = command,pass,no,step 67,,no
+atmosphere,features/cmdline.volumes.feature,66,behave4cmd0/command_shell.py:81,no,"USE_SHELL = sys.platform.startswith(""win"")",pass,yes,step 67,yes,no
+atmosphere,features/cmdline.volumes.feature,66,behave4cmd0/command_shell_proc.py:168,no,enabled = True,pass,no,step 67,,no

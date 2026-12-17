@@ -1,0 +1,666 @@
+Project:   C:\gh\cand_11_Dec\SW-Project
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/java/Features
+Maven compiled the copy once in 60.4 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/java/Features/Admin/ContentManagement.feature:6  Approve a wellness article
+  line   7  redundant      Given the wellness article "Healthy Eating Tips" is pending approval
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Admin.java:228, 229
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line   8  not redundant  When I approve the article
+            without it, line 9 crashes: org.junit.ComparisonFailure: expected:<[Approved]> but was:<[Pending]>  [check crashes]
+  removable together: lines 7 and 8
+  together: coverage weak, 6 product lines run only because of the group: src/main/java/org/example/Admin.java:228, 229, 258, 259, src/main/java/org/example/Article.java:41, 42
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 22.4 s baseline, 2 runs 13.3 s alone, 1 runs 6.8 s groups, 3 runs 35.7 s coverage, 8 runs 92.1 s mutation
+
+src/test/java/Features/Admin/ContentManagement.feature:11  Reject a wellness article
+  line  12  redundant      Given the wellness article "Healthy Eating Tips" is pending approval
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Admin.java:228, 229
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  13  not redundant  When I reject the article
+            without it, line 14 crashes: org.junit.ComparisonFailure: expected:<[Rejected]> but was:<[Pending]>  [check crashes]
+  removable together: line 12
+  cost: 3 runs 20.7 s baseline, 2 runs 14.2 s alone, 1 runs 7.4 s groups, 2 runs 22.0 s coverage, 7 runs 95.8 s mutation
+
+src/test/java/Features/Admin/ContentManagement.feature:16  Handle user feedback and complaints
+  line  17  redundant      Given the user has submitted a complaint about "Program A"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Admin.java:250, 251
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  18  not redundant  When I review the complaint
+            without it, line 19 crashes: org.junit.ComparisonFailure: expected:<[Resolved]> but was:<[Pending]>  [check crashes]
+  removable together: line 17
+  cost: 3 runs 23.5 s baseline, 2 runs 13.5 s alone, 1 runs 7.3 s groups, 2 runs 20.3 s coverage, 6 runs 95.5 s mutation
+
+src/test/java/Features/Admin/ContentManagement.feature:21  Approve a health tip shared by an instructor
+  line  22  redundant      Given the health tip "Staying Hydrated" is pending approval
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Admin.java:233, 234
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  23  not redundant  When I approve the tip
+            without it, line 24 crashes: org.junit.ComparisonFailure: expected:<[Approved]> but was:<[Pending]>  [check crashes]
+  removable together: line 22
+  cost: 3 runs 27.0 s baseline, 2 runs 16.2 s alone, 1 runs 6.1 s groups, 2 runs 21.4 s coverage, 7 runs 86.3 s mutation
+
+src/test/java/Features/Admin/ContentManagement.feature:26  Reject a recipe shared by an instructor
+  line  27  redundant      Given the recipe "Vegan Pasta" is pending approval
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Admin.java:242, 243
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  28  not redundant  When I reject the recipe
+            without it, line 29 crashes: org.junit.ComparisonFailure: expected:<[Rejected]> but was:<[Pending]>  [check crashes]
+  removable together: line 27
+  cost: 3 runs 20.8 s baseline, 2 runs 12.5 s alone, 1 runs 7.7 s groups, 2 runs 19.1 s coverage, 7 runs 108.1 s mutation
+
+src/test/java/Features/Admin/ProgramMonitoring.feature:7  View statistics on the most popular programs by enrollment
+  line   8  redundant      Given the admin is logged in
+            coverage: weak, 1 product line runs only because of it: src/main/java/org/example/Admin.java:58
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line   9  not redundant  When the admin requests statistics on program enrollments
+            without it, line 10 fails: java.lang.AssertionError: Program enrollment statistics do not match. expected:<[{Program Name=Program B, Enrollment Count=5}, {Program Name=Program A  [check fails]
+  removable together: line 8
+  cost: 3 runs 17.3 s baseline, 2 runs 15.0 s alone, 1 runs 6.0 s groups, 2 runs 18.1 s coverage, 6 runs 113.3 s mutation
+
+src/test/java/Features/Admin/ProgramMonitoring.feature:18  Generate a revenue report
+  line  19  redundant      Given the admin is logged in
+            coverage: weak, 1 product line runs only because of it: src/main/java/org/example/Admin.java:58
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  20  not redundant  When the admin generates a revenue report for the last quarter
+            without it, line 21 fails: java.lang.AssertionError: expected:<[]> but was:<[{Program Name=Program A, Revenue=140.0}, {Program Name=Program B, Revenue=150.0}, {Program Name=Prog  [check fails]
+  removable together: line 19
+  cost: 3 runs 21.1 s baseline, 2 runs 13.8 s alone, 1 runs 7.0 s groups, 2 runs 15.5 s coverage, 8 runs 100.9 s mutation
+
+src/test/java/Features/Admin/ProgramMonitoring.feature:28  Track active and completed programs
+  left out: does not pass when run alone ('failed',)
+
+src/test/java/Features/Admin/SinginAndSingUp.feature:3  Sign up for instructor successfully
+  line   4  not redundant  Given "instructor" provides the following details:
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "String.endsWith(String)" because "EMAIL" is null  [step breaks]
+  line   9  not redundant  When the "instructor" attempts to sign up
+            without it, line 10 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 24.5 s baseline, 2 runs 15.9 s alone, 1 runs 5.2 s groups
+
+src/test/java/Features/Admin/SinginAndSingUp.feature:14  Sign up for client successfully
+  line  15  not redundant  Given "client" provides the following details:
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "String.endsWith(String)" because "EMAIL" is null  [step breaks]
+  line  20  not redundant  When the "client" attempts to sign up
+            without it, line 21 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 15.6 s baseline, 2 runs 12.2 s alone, 1 runs 9.2 s groups
+
+src/test/java/Features/Admin/SinginAndSingUp.feature:25  Sign up unsuccessfully
+  line  26  not redundant  Given "instructor" provides the following details:
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "String.endsWith(String)" because "EMAIL" is null  [step breaks]
+  line  31  redundant      When the "instructor" attempts to sign up
+            coverage: weak, 6 product lines run only because of it: src/main/java/org/example/Admin.java:360, 361, 362, 382, src/main/java/org/example/Role.java:3, 4
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 26 and 31
+  together: coverage weak, 6 product lines run only because of the group: src/main/java/org/example/Admin.java:360, 361, 362, 382, src/main/java/org/example/Role.java:3, 4
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 20.5 s baseline, 2 runs 10.6 s alone, 1 runs 4.2 s groups, 3 runs 28.6 s coverage, 8 runs 107.5 s mutation
+
+src/test/java/Features/Admin/SinginAndSingUp.feature:34  Sign up unsuccessfully
+  left out: does not pass when run alone ('failed',)
+
+src/test/java/Features/Admin/SinginAndSingUp.feature:44  Sign in successfully
+  line  45  not redundant  Given the following accounts exist:
+            without it, line 51 fails: java.lang.AssertionError  [check fails]
+  line  50  not redundant  When the user attempts to sign in
+            without it, line 51 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 2 runs 13.6 s alone, 1 runs 6.5 s groups
+
+src/test/java/Features/Admin/SinginAndSingUp.feature:55  Sign in with unfounded account
+  line  56  redundant      Given the following accounts exist:
+            coverage: weak, 21 product lines run only because of it: src/main/java/org/example/Admin.java:387, 388, 389, 390, 391, 393, 414, 420, 421, src/main/java/org/example/Client.java:159 and 11 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  62  redundant      When the user attempts to sign in
+            coverage: weak, 21 product lines run only because of it: src/main/java/org/example/Admin.java:387, 388, 389, 390, 391, 393, 414, 420, 421, src/main/java/org/example/Client.java:159 and 11 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 56 and 62
+  together: coverage weak, 21 product lines run only because of the group: src/main/java/org/example/Admin.java:387, 388, 389, 390, 391, 393, 414, 420, 421, src/main/java/org/example/Client.java:159 and 11 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 21.3 s baseline, 2 runs 15.2 s alone, 1 runs 5.4 s groups, 4 runs 36.5 s coverage, 9 runs 103.3 s mutation
+
+src/test/java/Features/Admin/SubscriptionManagement.feature:6  Assign a Basic subscription to a client
+  line   7  redundant      Given the client "Mohammed" is registered with email "Mo@gmail.com" and password "123456"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   8  redundant      When I assign the "Basic" subscription plan to "Mohammed"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 7 and 8
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 21.1 s baseline, 2 runs 13.9 s alone, 1 runs 6.9 s groups, 4 runs 43.7 s coverage, 9 runs 114.2 s mutation
+
+src/test/java/Features/Admin/SubscriptionManagement.feature:11  Assign a Premium subscription to an instructor
+  line  12  redundant      Given the instructor "Dina" is registered with email "Dina@gmail.com" and password "423536"
+            coverage: weak, 4 product lines run only because of it: src/main/java/org/example/Instructor.java:234, 235, src/main/java/org/example/SubscriptionService.java:31, 32
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  13  redundant      When I assign the "Premium" subscription plan to "Dina"
+            coverage: weak, 4 product lines run only because of it: src/main/java/org/example/Instructor.java:234, 235, src/main/java/org/example/SubscriptionService.java:31, 32
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 12 and 13
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/org/example/Instructor.java:234, 235, src/main/java/org/example/SubscriptionService.java:31, 32
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 21.5 s baseline, 2 runs 14.5 s alone, 1 runs 9.7 s groups, 4 runs 39.5 s coverage, 9 runs 108.3 s mutation
+
+src/test/java/Features/Admin/SubscriptionManagement.feature:16  Change a client's subscription from Basic to Premium
+  line  17  redundant      Given the client "Ali" has a "Basic" subscription And He registered with email "Ali@gmail.com" and password "423536"
+            coverage: weak, 7 product lines run only because of it: src/main/java/org/example/Client.java:195, 198, 199, src/main/java/org/example/SubscriptionService.java:21, 22, 41, 42
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  18  not redundant  When I change "Ali"'s subscription to "Premium"
+            without it, line 19 fails: java.lang.AssertionError: expected:<PREMIUM> but was:<BASIC>  [check fails]
+  removable together: lines 17 and 18
+  together: coverage weak, 7 product lines run only because of the group: src/main/java/org/example/Client.java:195, 198, 199, src/main/java/org/example/SubscriptionService.java:21, 22, 41, 42
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 22.3 s baseline, 2 runs 11.7 s alone, 1 runs 6.7 s groups, 3 runs 30.3 s coverage, 6 runs 88.9 s mutation
+
+src/test/java/Features/Admin/SubscriptionManagement.feature:21  View all available subscription plans
+  line  22  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  23  redundant      When I view the available subscription plans
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 22 and 23
+  together: coverage weak, 3 product lines run only because of the group: src/main/java/org/example/Admin.java:49, 50, 58
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 20.2 s baseline, 2 runs 14.2 s alone, 1 runs 6.3 s groups, 4 runs 35.9 s coverage, 13 runs 136.6 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:5  View pending instructor accounts
+  line   6  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line   7  not redundant  And there are pending instructor accounts:
+            without it, line 12 fails: java.lang.AssertionError: expected:<2> but was:<0>  [check fails]
+  line  11  redundant      When I click on "Approve Instructors" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 6 and 11
+  together: coverage weak, 3 product lines run only because of the group: src/main/java/org/example/Admin.java:49, 50, 58
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 19.9 s baseline, 3 runs 21.0 s alone, 3 runs 22.4 s groups, 4 runs 39.2 s coverage, 7 runs 95.7 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:17  No pending instructor accounts
+  line  18  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  19  redundant      And there are no pending instructor accounts
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  20  redundant      When I click on "Approve Instructors" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 18, 19 and 20
+  together: coverage weak, 3 product lines run only because of the group: src/main/java/org/example/Admin.java:49, 50, 58
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.9 s baseline, 3 runs 25.2 s alone, 1 runs 6.4 s groups, 5 runs 45.6 s coverage, 8 runs 95.1 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:23  View pending client accounts
+  line  24  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  25  not redundant  And there are pending Client accounts:
+            without it, line 30 fails: java.lang.AssertionError: expected:<2> but was:<0>  [check fails]
+  line  29  redundant      When I click on "Approve Client" page
+            coverage: weak, 4 product lines run only because of it: src/main/java/org/example/Admin.java:78, src/main/java/org/example/ClientRepository.java:16, 17, 18
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 24 and 29
+  together: coverage weak, 7 product lines run only because of the group: src/main/java/org/example/Admin.java:49, 50, 58, 78, src/main/java/org/example/ClientRepository.java:16, 17, 18
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 20.8 s baseline, 3 runs 23.6 s alone, 3 runs 18.1 s groups, 4 runs 40.5 s coverage, 11 runs 140.3 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:35  No pending client accounts
+  line  36  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  37  redundant      And there are no pending client accounts
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  38  redundant      When I click on "Approve Client" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 36, 37 and 38
+  together: coverage weak, 3 product lines run only because of the group: src/main/java/org/example/Admin.java:49, 50, 58
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.4 s baseline, 3 runs 18.0 s alone, 1 runs 4.6 s groups, 5 runs 51.7 s coverage, 12 runs 151.0 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:42  Update instructor account information
+  line  43  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  44  not redundant  And the following instructor exists:
+            without it, line 47 fails: java.lang.AssertionError: there is no such account  [step breaks]
+  line  47  not redundant  When I update the instructor account with:
+            without it, line 50 crashes: org.junit.ComparisonFailure: Incorrect password expected:<[UpdatedPass]> but was:<[InstructorOne]>  [check crashes]
+  removable together: line 43
+  cost: 3 runs 21.7 s baseline, 3 runs 19.4 s alone, 4 runs 25.0 s groups, 2 runs 17.4 s coverage, 6 runs 86.4 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:54  Update client account information
+  line  55  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  56  not redundant  And the following client exists:
+            without it, line 59 fails: java.lang.AssertionError  [step breaks]
+  line  59  redundant      When I update the client account with:
+            coverage: weak, 9 product lines run only because of it: src/main/java/org/example/Client.java:163, 164, 170, 171, src/main/java/org/example/ClientRepository.java:25, 26, 27, 28, 29
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: lines 55, 56 and 59
+  together: coverage weak, 15 product lines run only because of the group: src/main/java/org/example/Admin.java:49, 50, 58, src/main/java/org/example/Client.java:159, 163, 164, 170, 171, src/main/java/org/example/ClientRepository.java:25, 26 and 5 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.8 s baseline, 3 runs 18.2 s alone, 1 runs 6.4 s groups, 4 runs 43.2 s coverage, 8 runs 94.9 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:67  Deactivate an instructor account
+  line  68  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  69  not redundant  And the following instructor exists:
+            without it, line 72 crashes: java.lang.IllegalArgumentException: Instructor with email instructor1@test.com not found.  [step breaks]
+  line  72  redundant      When I deactivate the instructor account with email "instructor1@test.com"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Instructor.java:127, 128
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 68 and 72
+  together: coverage weak, 5 product lines run only because of the group: src/main/java/org/example/Admin.java:49, 50, 58, src/main/java/org/example/Instructor.java:127, 128
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 16.2 s baseline, 3 runs 25.4 s alone, 3 runs 19.7 s groups, 4 runs 43.7 s coverage, 13 runs 124.8 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:77  Deactivate a client account
+  line  78  redundant      Given I am logged in as an admin
+            coverage: weak, 3 product lines run only because of it: src/main/java/org/example/Admin.java:49, 50, 58
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  79  not redundant  And the following client exists:
+            without it, line 82 crashes: java.lang.IllegalArgumentException: Instructor with email client1@test.com not found.  [step breaks]
+  line  82  redundant      When I deactivate the client account with email "client1@test.com"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Client.java:189, 190
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 78 and 82
+  together: coverage weak, 5 product lines run only because of the group: src/main/java/org/example/Admin.java:49, 50, 58, src/main/java/org/example/Client.java:189, 190
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 13.3 s baseline, 3 runs 13.7 s alone, 3 runs 12.7 s groups, 4 runs 32.2 s coverage, 10 runs 96.3 s mutation
+
+src/test/java/Features/Admin/UserManagement.feature:88  View user activity and engagement statistics
+  line  89  not redundant  Given the admin has selected the "monitor user activity" option
+            without it, line 90 crashes: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because the return value of "org.example.Admin.getSelectedOption()" is null  [step breaks]
+  line  90  redundant      When the admin views activity reports
+            coverage: weak, 29 product lines run only because of it: src/main/java/org/example/Admin.java:291, 292, 293, 294, 296, 297, 298, 300, 301, 302 and 19 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 89 and 90
+  together: coverage weak, 45 product lines run only because of the group: src/main/java/org/example/Admin.java:88, 106, 284, 285, 287, 291, 292, 293, 294, 296 and 35 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.3 s baseline, 2 runs 9.2 s alone, 1 runs 3.1 s groups, 3 runs 24.6 s coverage, 7 runs 64.1 s mutation
+
+src/test/java/Features/Client/Account Management.feature:5  Create Profile
+  line   4  not redundant  Given the user logs in with valid "validId" and "validPassword"
+            without it, line 6 crashes: java.lang.IllegalStateException: User must be logged in first.  [step breaks]
+  line   6  redundant      Given I am logged in
+            coverage: weak, 1 product line runs only because of it: src/main/java/org/example/User.java:46
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   7  redundant      When I navigate to Create Profile
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   8  not redundant  And I enter my personal details depends on 1 and "Taqwa Odeh"
+            without it, line 13 fails: java.lang.AssertionError: Profile should be created  [check fails]
+  line   9  redundant      And I enter my age depends on 2 and "21"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Profile.java:45, 46
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  10  redundant      And I set my fitness goal depends on 3 and "Weight Loss"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Profile.java:61, 62
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  11  redundant      And I specify my dietary preferences depends on 4 and "Vegan"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Profile.java:78, 79
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  12  redundant      And I add dietary restrictions depends on 5 and "Gluten-Free"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Profile.java:94, 95
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 4, 6, 7, 9, 10, 11 and 12
+  together: coverage weak, 18 product lines run only because of the group: src/main/java/org/example/Profile.java:45, 46, 61, 62, 78, 79, 94, 95, src/main/java/org/example/User.java:20, 21 and 8 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 13.2 s baseline, 8 runs 33.2 s alone, 6 runs 32.6 s groups, 8 runs 68.1 s coverage, 13 runs 114.4 s mutation
+
+src/test/java/Features/Client/Account Management.feature:15  Customize Profile
+  line   4  not redundant  Given the user logs in with valid "validId" and "validPassword"
+            without it, line 16 crashes: java.lang.IllegalStateException: User must be logged in first.  [step breaks]
+  line  16  redundant      Given I am logged in
+            coverage: weak, 1 product line runs only because of it: src/main/java/org/example/User.java:46
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  17  redundant      When I navigate to My Profile
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  18  not redundant  And I update my fitness goal depends on 1 and "Muscle Building"
+            without it, line 21 fails: java.lang.AssertionError: Profile should be updated  [check fails]
+  line  19  redundant      And I update my dietary preferences depends on 2 and "Vegetarian"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Profile.java:78, 79
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  20  redundant      And I update my dietary restrictions depends on 3 and "Lactose-Free"
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Profile.java:94, 95
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 4, 16, 17, 19 and 20
+  together: coverage weak, 14 product lines run only because of the group: src/main/java/org/example/Profile.java:78, 79, 94, 95, src/main/java/org/example/User.java:20, 21, 26, 27, 37, 38 and 4 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 14.8 s baseline, 6 runs 35.0 s alone, 4 runs 25.2 s groups, 6 runs 49.9 s coverage, 10 runs 80.7 s mutation
+
+src/test/java/Features/Client/Account Management.feature:23  View Profile
+  line   4  not redundant  Given the user logs in with valid "validId" and "validPassword"
+            without it, line 24 crashes: java.lang.IllegalStateException: User must be logged in first.  [step breaks]
+  line  24  redundant      Given I am logged in
+            coverage: weak, 1 product line runs only because of it: src/main/java/org/example/User.java:46
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  25  redundant      When I navigate to My Profile
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 4, 24 and 25
+  together: coverage weak, 10 product lines run only because of the group: src/main/java/org/example/User.java:20, 21, 26, 27, 37, 38, 39, 40, 42, 46
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.6 s baseline, 3 runs 22.7 s alone, 1 runs 6.9 s groups, 4 runs 34.6 s coverage, 11 runs 128.7 s mutation
+
+src/test/java/Features/Client/Feedback And Reviews.feature:6  Rate a completed program
+  line   7  redundant      Given I have completed a fitness program named "Beginner Weight Loss Plan"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   8  not redundant  When I rate the program with a score of 4 out of 5
+            without it, line 9 fails: java.lang.AssertionError: Average rating is incorrect  [check fails]
+  removable together: line 7
+  cost: 3 runs 13.5 s baseline, 2 runs 12.0 s alone, 1 runs 3.7 s groups, 2 runs 12.7 s coverage, 7 runs 59.2 s mutation
+
+src/test/java/Features/Client/Feedback And Reviews.feature:12  Write a review for a completed program
+  line  13  redundant      Given I have completed a fitness program named "Advanced Muscle Building Plan"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  14  not redundant  When I submit a review saying "This program really helped me build strength!"
+            without it, line 15 fails: java.lang.AssertionError: Review is not visible  [check fails]
+  removable together: line 13
+  cost: 3 runs 18.8 s baseline, 2 runs 14.8 s alone, 1 runs 8.4 s groups, 2 runs 20.2 s coverage, 7 runs 81.0 s mutation
+
+src/test/java/Features/Client/Feedback And Reviews.feature:17  Submit an improvement suggestion to an instructor
+  line  18  redundant      Given I have completed a fitness program named "Yoga for Beginners"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  19  redundant      When I submit a suggestion saying "Include more advanced poses for progression."
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/FeedbackAndReviewsManager.java:77, 78
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 18 and 19
+  together: coverage weak, 2 product lines run only because of the group: src/main/java/org/example/FeedbackAndReviewsManager.java:77, 78
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 23.4 s baseline, 2 runs 14.7 s alone, 1 runs 3.7 s groups, 4 runs 33.4 s coverage, 6 runs 51.1 s mutation
+
+src/test/java/Features/Client/Program Exploration and Enrollment.feature:7  Filter programs by difficulty level
+  line   8  redundant      Given I navigate to the "Programs" section
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  When I filter programs by difficulty level "Beginner"
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because "this.programsList" is null  [check crashes]
+  removable together: line 8
+  cost: 3 runs 12.3 s baseline, 2 runs 8.1 s alone, 1 runs 5.3 s groups, 2 runs 14.5 s coverage, 7 runs 92.1 s mutation
+
+src/test/java/Features/Client/Program Exploration and Enrollment.feature:12  Filter programs by focus area
+  line  13  redundant      Given I navigate to the "Programs" section
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  14  not redundant  When I filter programs by focus area "Weight Loss"
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because "this.programsList" is null  [check crashes]
+  removable together: line 13
+  cost: 3 runs 15.2 s baseline, 2 runs 9.4 s alone, 1 runs 8.3 s groups, 2 runs 12.4 s coverage, 7 runs 60.1 s mutation
+
+src/test/java/Features/Client/Program Exploration and Enrollment.feature:17  Enroll in a program
+  line  18  redundant      Given I navigate to the "Programs" section
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  19  not redundant  And I select a program named "Beginner Weight Loss Plan"
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "java.util.Map.get(Object)" because "this.programDetails" is null  [check crashes]
+  line  20  redundant      When I click on "Enroll"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 18 and 20
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 13.5 s baseline, 3 runs 17.7 s alone, 3 runs 17.6 s groups, 4 runs 31.2 s coverage, 6 runs 83.6 s mutation
+
+src/test/java/Features/Client/Program Exploration and Enrollment.feature:25  View program details
+  line  26  redundant      Given I navigate to the "Programs" section
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  27  not redundant  And I select a program named "Advanced Muscle Building Plan"
+            without it, line 29 crashes: java.lang.NullPointerException: Cannot invoke "java.util.Map.get(Object)" because "this.programDetails" is null  [check crashes]
+  line  28  redundant      When I click on "View Details"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 26 and 28
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 20.8 s baseline, 3 runs 16.7 s alone, 3 runs 14.8 s groups, 4 runs 28.7 s coverage, 6 runs 59.7 s mutation
+
+src/test/java/Features/Client/Progress Tracking.feature:5  Track fitness milestones
+  line   6  redundant      Given I am logged in and on the "Progress Tracking" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   7  not redundant  When I input my personal fitness data (weight, BMI, attendance)
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "java.util.Map.get(Object)" because "this.progressData" is null  [check crashes]
+  removable together: line 6
+  cost: 3 runs 16.6 s baseline, 2 runs 10.1 s alone, 1 runs 5.4 s groups, 2 runs 17.2 s coverage, 7 runs 77.3 s mutation
+
+src/test/java/Features/Client/Progress Tracking.feature:9  View achievements and badges
+  line  10  not redundant  Given I have completed a fitness program
+            without it, line 12 fails: java.lang.AssertionError: Achievement not found: Completed 8-week program  [check fails]
+  line  11  redundant      When I view my progress
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 11
+  cost: 3 runs 26.4 s baseline, 2 runs 14.1 s alone, 1 runs 5.5 s groups, 2 runs 24.9 s coverage, 8 runs 74.9 s mutation
+
+src/test/java/Features/Client/Progress Tracking.feature:16  Track progress over time
+  line  17  not redundant  Given I have entered my fitness milestones (weight, BMI, attendance) at different times
+            without it, line 19 fails: java.lang.AssertionError: No record found for date: 2024-10-01  [check fails]
+  line  18  redundant      When I check my progress history
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 18
+  cost: 3 runs 11.1 s baseline, 2 runs 11.6 s alone, 1 runs 3.7 s groups, 2 runs 15.2 s coverage, 6 runs 62.1 s mutation
+
+src/test/java/Features/Client/Progress Tracking.feature:23  View overall fitness progress summary
+  line  24  redundant      Given I have completed multiple programs and entered various fitness milestones
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  25  redundant      When I check my overall progress summary
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 24 and 25
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.6 s baseline, 2 runs 9.5 s alone, 1 runs 3.9 s groups, 4 runs 25.9 s coverage, 12 runs 73.3 s mutation
+
+src/test/java/Features/Instructor/clientInteraction.feature:2  Sending a Personalized Message
+  line   3  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   4  not redundant  And the instructor has an active program "Fitness Program" with enrolled clients
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "org.example.Program.getClientsEnrolled()" because "org.example.AcceptanceTest.clientInteractionStep.pro  [step breaks]
+  line   5  not redundant  When the instructor selects a client "tala" and sends a personalized message "You are doing a great job!"
+            without it, line 6 fails: java.lang.AssertionError  [check fails]
+  removable together: line 3
+  cost: 3 runs 11.6 s baseline, 3 runs 10.6 s alone, 4 runs 14.9 s groups, 2 runs 11.9 s coverage, 9 runs 65.5 s mutation
+
+src/test/java/Features/Instructor/clientInteraction.feature:8  Posting a Forum Message
+  line   9  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  10  not redundant  And the instructor has an active program "Fitness Program" with a discussion forum
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "org.example.Client.receiveMessage(String)" because "org.example.AcceptanceTest.clientInteractionStep.cl  [step breaks]
+  line  11  not redundant  When the instructor posts a message to the forum
+            without it, line 12 fails: java.lang.AssertionError  [check fails]
+  removable together: line 9
+  cost: 3 runs 10.5 s baseline, 3 runs 11.3 s alone, 4 runs 14.9 s groups, 2 runs 13.3 s coverage, 7 runs 63.6 s mutation
+
+src/test/java/Features/Instructor/clientInteraction.feature:14  Providing Feedback to a Client
+  left out: does not pass when run alone ('failed',)
+
+src/test/java/Features/Instructor/notificationsAndUpdates.feature:9  Notify clients about changes to program schedules
+  line   7  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  10  redundant      Given the instructor has an existing program "Fitness Program" schedule
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Instructor.java:83, src/main/java/org/example/Program.java:88
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  11  not redundant  When the instructor updates the program schedule with the following details:
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "org.example.Schedule.toString()" because "this.updatedSchedule" is null  [check crashes]
+  removable together: lines 7 and 10
+  together: coverage weak, 2 product lines run only because of the group: src/main/java/org/example/Instructor.java:83, src/main/java/org/example/Program.java:88
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 13.5 s baseline, 3 runs 14.4 s alone, 2 runs 7.9 s groups, 4 runs 25.4 s coverage, 8 runs 61.3 s mutation
+
+src/test/java/Features/Instructor/notificationsAndUpdates.feature:16  Announce a new fitness program
+  line   7  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  17  redundant      When the instructor creates a new program with the following details:
+            coverage: weak, 20 product lines run only because of it: src/main/java/org/example/Program.java:36, 37, 38, 39, 40, 41, 42, 43, 44, 45 and 10 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  24  redundant      And the program includes schedules with the following details:
+            coverage: weak, 2 product lines run only because of it: src/main/java/org/example/Program.java:75, 76
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 7, 17 and 24
+  together: coverage weak, 22 product lines run only because of the group: src/main/java/org/example/Program.java:36, 37, 38, 39, 40, 41, 42, 43, 44, 45 and 12 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 9.5 s baseline, 3 runs 9.5 s alone, 1 runs 7.4 s groups, 5 runs 33.5 s coverage, 6 runs 47.1 s mutation
+
+src/test/java/Features/Instructor/notificationsAndUpdates.feature:29  Announce a special offer
+  line   7  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  30  not redundant  When the instructor creates a special offer Discount 0.5 for an existing program "Bootcamp 2025"
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<[29.99] $> but was:<[0.0] $>  [check crashes]
+  removable together: line 7
+  cost: 3 runs 12.4 s baseline, 2 runs 9.4 s alone, 1 runs 2.9 s groups, 2 runs 16.8 s coverage, 6 runs 46.5 s mutation
+
+src/test/java/Features/Instructor/ProgramManagment.feature:5  Create a fitness program
+  line   3  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   6  redundant      When the following details are provided
+            coverage: weak, 22 product lines run only because of it: src/main/java/org/example/Content.java:103, src/main/java/org/example/Program.java:134, 143, 152, 155, 161, src/main/java/org/example/ProgramService.java:95, 98, 99, 100 and 12 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 3 and 6
+  together: coverage weak, 22 product lines run only because of the group: src/main/java/org/example/Content.java:103, src/main/java/org/example/Program.java:134, 143, 152, 155, 161, src/main/java/org/example/ProgramService.java:95, 98, 99, 100 and 12 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 9.4 s baseline, 2 runs 7.3 s alone, 1 runs 2.6 s groups, 4 runs 26.7 s coverage, 9 runs 75.0 s mutation
+
+src/test/java/Features/Instructor/ProgramManagment.feature:21  Update a fitness program Successfully
+  line   3  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  22  not redundant  Given a fitness program with the title "Get Fit & Moving Challenge" exists
+            without it, line 35 fails: java.lang.AssertionError: Updated program should exist  [check fails]
+  line  23  not redundant  When the instructor updates the program with the following details
+            without it, line 35 crashes: java.lang.NullPointerException: Cannot invoke "java.util.Map.get(Object)" because "this.programDetails" is null  [check crashes]
+  removable together: line 3
+  cost: 3 runs 10.7 s baseline, 3 runs 9.3 s alone, 4 runs 15.7 s groups, 2 runs 10.8 s coverage, 6 runs 51.8 s mutation
+
+src/test/java/Features/Instructor/ProgramManagment.feature:38  Update a non-existing fitness program
+  line   3  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  39  redundant      Given a fitness program with the title "Get Fit" doesn't exist
+            coverage: weak, 5 product lines run only because of it: src/main/java/org/example/Program.java:88, src/main/java/org/example/ProgramService.java:163, 164, 167, 168
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  40  redundant      When the instructor updates the program with the following details
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 3, 39 and 40
+  together: coverage weak, 5 product lines run only because of the group: src/main/java/org/example/Program.java:88, src/main/java/org/example/ProgramService.java:163, 164, 167, 168
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.1 s baseline, 3 runs 11.5 s alone, 1 runs 7.6 s groups, 5 runs 30.0 s coverage, 8 runs 84.7 s mutation
+
+src/test/java/Features/Instructor/ProgramManagment.feature:54  Delete a fitness program (Success and Failure)
+  line   3  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  55  not redundant  When the instructor attempts to delete the program with title "<program_title>"
+            without it, line 56 fails: java.lang.AssertionError: expected:<Success> but was:<null>  [check fails]
+  removable together: line 3
+  cost: 3 runs 11.4 s baseline, 2 runs 8.2 s alone, 1 runs 6.0 s groups, 2 runs 17.3 s coverage, 8 runs 88.4 s mutation
+
+src/test/java/Features/Instructor/progressTracking.feature:8  Instructor views a client's completion rate
+  line   5  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   6  redundant      And the instructor has an active program "Fitness Program" with enrolled clients
+            coverage: weak, 15 product lines run only because of it: src/main/java/org/example/Content.java:33, 34, 35, 36, 37, 47, 56, 57, 65, 74 and 5 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   9  redundant      Given "Alice" has completed 7 out of 10 workouts in "Fitness Program"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  10  redundant      When the instructor views "Alice"'s progress report
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 5, 6, 9 and 10
+  together: coverage weak, 15 product lines run only because of the group: src/main/java/org/example/Content.java:33, 34, 35, 36, 37, 47, 56, 57, 65, 74 and 5 more
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.3 s baseline, 4 runs 17.5 s alone, 1 runs 4.9 s groups, 6 runs 35.7 s coverage, 16 runs 87.4 s mutation
+
+src/test/java/Features/Instructor/progressTracking.feature:13  Instructor views a client's attendance
+  line   5  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   6  redundant      And the instructor has an active program "Fitness Program" with enrolled clients
+            coverage: weak, 15 product lines run only because of it: src/main/java/org/example/Content.java:33, 34, 35, 36, 37, 47, 56, 57, 65, 74 and 5 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  14  redundant      Given "Bob" has attended 8 out of 12 sessions of "Fitness Program"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  15  redundant      When the instructor views "Bob"'s progress report
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 5, 6, 14 and 15
+  together: coverage weak, 15 product lines run only because of the group: src/main/java/org/example/Content.java:33, 34, 35, 36, 37, 47, 56, 57, 65, 74 and 5 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 10.9 s baseline, 4 runs 15.8 s alone, 1 runs 5.0 s groups, 6 runs 45.8 s coverage, 6 runs 57.0 s mutation
+
+src/test/java/Features/Instructor/progressTracking.feature:18  Instructor sends a motivational reminder for low completion rate
+  line   5  redundant      Given the instructor is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   6  redundant      And the instructor has an active program "Fitness Program" with enrolled clients
+            coverage: weak, 15 product lines run only because of it: src/main/java/org/example/Content.java:33, 34, 35, 36, 37, 47, 56, 57, 65, 74 and 5 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  19  redundant      Given "Charlie" has completed 3 out of 10 workouts in "Fitness Program"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  20  not redundant  When the instructor sends a motivational reminder to "Charlie"
+            without it, line 21 fails: java.lang.AssertionError: expected:<Keep pushing, Charlie! You've got this!> but was:<null>  [check fails]
+  removable together: lines 5, 6 and 19
+  together: coverage weak, 15 product lines run only because of the group: src/main/java/org/example/Content.java:33, 34, 35, 36, 37, 47, 56, 57, 65, 74 and 5 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 10.8 s baseline, 4 runs 18.3 s alone, 2 runs 9.2 s groups, 5 runs 32.7 s coverage, 6 runs 51.7 s mutation
+
+=== 54 scenarios, 51 analysed, 3 left out
+135 steps checked, 88 redundant alone, 47 not redundant, 96 removable together
+why the needed steps are needed: 20 check fails, 14 check crashes, 13 step breaks
+group search: 49 scenarios with the exact search (every set tried: the largest group), 2 with ddmin + pair check (more Given/When steps)
+19 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 88 redundant steps: 43 strong, 45 weak; 29 groups: 4 strong, 25 weak
+mutation: 288 mutants, 60 found by the unchanged scenario; finds lost without a redundant step: 23 of 106, without the group: 23 of 39
+
+cost: 162 runs 929.9 s baseline, 135 runs 767.1 s alone, 85 runs 470.8 s groups, 165 runs 1393.4 s coverage, 393 runs 4177.6 s mutation
+total: 940 runs of Cucumber-JVM in 7738.9 s

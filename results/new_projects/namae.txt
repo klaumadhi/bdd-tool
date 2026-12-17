@@ -1,0 +1,261 @@
+Project:   C:\gh\cand_11_Dec\namae
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/bibtex.feature:5  Name splitting
+  line   6  not redundant  When I parse the name "<name>"
+            without it, line 7 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 48.7 s baseline, 1 runs 14.7 s alone, 0 runs 0.0 s groups
+
+features/examples.feature:5  Name parsing
+  line   6  not redundant  When I parse the name "<name>"
+            without it, line 7 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 51.1 s baseline, 1 runs 14.2 s alone, 0 runs 0.0 s groups
+
+features/issues.feature:5  Reported names
+  line   6  not redundant  When I parse the name "<name>"
+            without it, line 7 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 44.7 s baseline, 1 runs 17.2 s alone, 0 runs 0.0 s groups
+
+features/issues.feature:36  #39 Capitalized particles in the family name
+  line  37  not redundant  Given I want to include particles in the family name
+            without it, line 39 fails: expected: {"family" => "De Silva", "given" => "Carlos", "particle" => ""}  [check fails]
+  line  38  not redundant  When I parse the name "Carlos De Silva"
+            without it, line 39 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 47.2 s baseline, 2 runs 31.2 s alone, 1 runs 13.3 s groups
+
+features/issues.feature:43  Reported names with particles, suffixes and nicknames
+  line  44  not redundant  When I parse the name "<name>"
+            without it, line 45 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 45.1 s baseline, 1 runs 14.8 s alone, 0 runs 0.0 s groups
+
+features/issues.feature:69  #50 Particles with suffixes and titles
+  line  70  not redundant  When I parse the name "Dr. Bob Van Barker Jr."
+            without it, line 71 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 45.7 s baseline, 1 runs 16.5 s alone, 0 runs 0.0 s groups
+
+features/issues.feature:75  #45 Pronouns
+  line  76  not redundant  When I parse the name "<name>"
+            without it, line 77 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 45.1 s baseline, 1 runs 14.5 s alone, 0 runs 0.0 s groups
+
+features/issues.feature:88  Adding pronouns
+  line  89  not redundant  Given I add "elle" to the pronouns
+            without it, line 91 crashes: Failed to parse name "Alex Martin (elle/iel)": unmatched data at offset 12 (ArgumentError)  [step breaks]
+  line  90  not redundant  And I add "iel" to the pronouns
+            without it, line 91 crashes: Failed to parse name "Alex Martin (elle/iel)": unmatched data at offset 12 (ArgumentError)  [step breaks]
+  line  91  not redundant  When I parse the name "Alex Martin (elle/iel)"
+            without it, line 92 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 46.1 s baseline, 3 runs 46.5 s alone, 4 runs 59.1 s groups
+
+features/issues.feature:97  Reported names we may want to address
+  left out: does not pass when run alone ()
+
+features/issues.feature:123  #38 Family name shared by names joined by 'and'
+  left out: does not pass when run alone ()
+
+features/lists.feature:5  A list of names separated by 'and'
+  line   6  not redundant  When I parse the names "Plato and Archimedes and Publius Ovidius Naso"
+            without it, line 7 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 47.3 s baseline, 1 runs 14.0 s alone, 0 runs 0.0 s groups
+
+features/lists.feature:13  A list of sort-order names separated by commas
+  line  14  not redundant  When I parse the names "Kernighan, Brian, Ritchie, Dennis, Knuth, Donald"
+            without it, line 15 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line  20  redundant      Given a parser that prefers commas as separators
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  21  redundant      When I parse the names "Kernighan, Brian, Ritchie, Dennis, Knuth, Donald"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  removable together: lines 20 and 21
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 42.4 s baseline, 3 runs 44.3 s alone, 4 runs 61.5 s groups, 4 runs 62.8 s coverage, 18 runs 244.5 s mutation
+
+features/lists.feature:28  A list of names separated by semicolons
+  line  29  not redundant  When I parse the names "John D. Smith; Jack R. Johnson; Emily Tanner"
+            without it, line 30 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line  35  redundant      When I parse the names "Smith, John D.; Johnson, Jack R.; Tanner, Emily"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  removable together: line 35
+  cost: 3 runs 42.0 s baseline, 2 runs 26.5 s alone, 1 runs 13.4 s groups, 2 runs 31.0 s coverage, 10 runs 151.8 s mutation
+
+features/lists.feature:42  A list of sort-order names with initials separated by commas
+  line  43  not redundant  When I parse the names "Kernighan, B., Ritchie, D., Knuth, D."
+            without it, line 44 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 49.5 s baseline, 1 runs 14.3 s alone, 0 runs 0.0 s groups
+
+features/lists.feature:50  A list of mixed names separated by commas and 'and'
+  line  51  not redundant  When I parse the names "Kernighan, Brian, Ritchie, Dennis and Donald Knuth"
+            without it, line 52 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 50.0 s baseline, 1 runs 19.6 s alone, 0 runs 0.0 s groups
+
+features/lists.feature:58  A list of mixed names separated by semicolons, commas and '&'
+  line  59  redundant      Given a parser that prefers commas as separators
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  60  not redundant  When I parse the names "John D. Smith, Jack R. Johnson & Emily Tanner"
+            without it, line 61 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line  66  not redundant  When I parse the names "C. Foster; C. Hamel, C. Desroches"
+            without it, line 67 fails: expected: {"family" => "Foster", "given" => "C."}  [check fails]
+  removable together: line 59
+  cost: 3 runs 52.0 s baseline, 3 runs 55.0 s alone, 4 runs 70.5 s groups, 2 runs 31.7 s coverage, 9 runs 149.3 s mutation
+
+features/lists.feature:73  A list of display-order names separated by commas and 'and'
+  line  74  not redundant  Given a parser that prefers commas as separators
+            without it, line 76 fails: expected: 3  [check fails]
+  line  75  not redundant  When I parse the names "Brian Kernighan, Dennis Ritchie, and Donald Knuth"
+            without it, line 76 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 52.7 s baseline, 2 runs 35.2 s alone, 1 runs 20.1 s groups
+
+features/lists.feature:82  A list of names with initials separated by commas and '&'
+  line  83  redundant      Given a parser that prefers commas as separators
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  84  not redundant  When I parse the names "G. Proctor, M. Cooper, P. Sanders & B. Malcom"
+            without it, line 85 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line  91  not redundant  When I parse the names "G Proctor, M Cooper, PJ Sanders & B Malcom"
+            without it, line 92 fails: expected: {"family" => "Proctor", "given" => "G"}  [check fails]
+  removable together: line 83
+  cost: 3 runs 55.0 s baseline, 3 runs 56.1 s alone, 4 runs 73.6 s groups, 2 runs 39.3 s coverage, 10 runs 203.8 s mutation
+
+features/lists.feature:99  A list of names with particles separated by commas
+  line 100  not redundant  Given I want to include particles in the family name
+            without it, line 103 fails: expected: {"family" => "Di Proctor", "given" => "M."}  [check fails]
+  line 101  redundant      And a parser that prefers commas as separators
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 102  not redundant  When I parse the names "Di Proctor, M., von Cooper, P."
+            without it, line 103 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line 107  not redundant  When I parse the names "Di Proctor, M, von Cooper, P"
+            without it, line 108 fails: expected: {"family" => "Di Proctor", "given" => "M"}  [check fails]
+  removable together: line 101
+  cost: 3 runs 60.8 s baseline, 4 runs 61.2 s alone, 11 runs 158.9 s groups, 2 runs 25.8 s coverage, 9 runs 107.5 s mutation
+
+features/lists.feature:113  A list of names with two consecutive accented characters
+  line 114  redundant      Given I want to include particles in the family name
+            coverage: weak, 4 product lines run only because of it: lib/namae/name.rb:187, 188, 189, 190
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 115  redundant      And a parser that prefers commas as separators
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 116  not redundant  When I parse the names "Çakıroğlu, Ü., Başıbüyük, B."
+            without it, line 117 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: lines 114 and 115
+  together: coverage weak, 4 product lines run only because of the group: lib/namae/name.rb:187, 188, 189, 190
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 33.3 s baseline, 3 runs 39.1 s alone, 2 runs 21.3 s groups, 4 runs 40.4 s coverage, 9 runs 91.7 s mutation
+
+features/lists.feature:122  A list of names with trailing titles
+  line 123  not redundant  When I parse the names "John Smith, MD and Jane Doe, PhD"
+            without it, line 124 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 32.1 s baseline, 1 runs 9.5 s alone, 0 runs 0.0 s groups
+
+features/lists.feature:129  A list of names with internet handles
+  line 130  not redundant  When I parse the names "Alice and @jdoe and 42jdoe"
+            without it, line 131 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 24.0 s baseline, 1 runs 7.6 s alone, 0 runs 0.0 s groups
+
+features/lists.feature:137  A list with an inverted first name and an Oxford comma
+  line 138  not redundant  When I parse the names "Smith, John, Jane Doe, and Bob Lee"
+            without it, line 139 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 20.6 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+features/lists.feature:145  A list of display-order names with initials separated by commas
+  line 146  not redundant  When I parse the names "Brian W. Kernighan, Dennis M. Ritchie, and D. E. Knuth"
+            without it, line 147 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 24.0 s baseline, 1 runs 7.0 s alone, 0 runs 0.0 s groups
+
+features/lists.feature:153  A list of sort-order names with multi-word family names
+  line 154  redundant      Given a parser that prefers commas as separators
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 155  not redundant  When I parse the names "Brinch Hansen, Per, Carreño Quiñones, María-Jose, Jane Doe"
+            without it, line 156 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: line 154
+  cost: 3 runs 22.9 s baseline, 2 runs 15.4 s alone, 1 runs 7.0 s groups, 2 runs 16.8 s coverage, 7 runs 55.4 s mutation
+
+features/lists.feature:162  A list ending with et al.
+  line 163  not redundant  When I parse the names "<names>"
+            without it, line 164 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.7 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/lists.feature:175  A list of sort-order names with particles and multi-word given names
+  line 176  redundant      Given a parser that prefers commas as separators
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 177  not redundant  When I parse the names "Da Silva, Luiz Inácio, Van der Berg, Anna Maria"
+            without it, line 178 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: line 176
+  cost: 3 runs 19.6 s baseline, 2 runs 14.6 s alone, 1 runs 11.0 s groups, 2 runs 16.4 s coverage, 8 runs 65.9 s mutation
+
+features/lists.feature:183  A list of names with a custom separator
+  line 184  not redundant  Given I add "und" to the separators
+            without it, line 186 fails: expected: 2  [check fails]
+  line 185  not redundant  When I parse the names "Max Weber und Karl Marx"
+            without it, line 186 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line 190  not redundant  When I parse the names "Anna Grundmann"
+            without it, line 191 fails: expected: 1  [check fails]
+  removable together: none
+  cost: 3 runs 23.5 s baseline, 3 runs 23.0 s alone, 4 runs 29.9 s groups
+
+features/lists.feature:196  A list of display-order names with suffixes separated by commas
+  left out: does not pass when run alone ()
+
+features/suffix.feature:5  Names with a suffix
+  line   6  not redundant  When I parse the name "<name>"
+            without it, line 7 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 23.9 s baseline, 1 runs 7.3 s alone, 0 runs 0.0 s groups
+
+features/suffix.feature:24  A list of names with suffixes
+  line  25  not redundant  When I parse the names "Griffey, Jr., Ken and Ken Griffey, Jr. and Griffey, Ken, Jr. and Ken Griffey Jr."
+            without it, line 26 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 24.3 s baseline, 1 runs 7.7 s alone, 0 runs 0.0 s groups
+
+features/title.feature:5  Names with a title
+  line   6  not redundant  When I parse the name "<name>"
+            without it, line 7 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 24.3 s baseline, 1 runs 7.6 s alone, 0 runs 0.0 s groups
+
+features/title.feature:60  Adding titles
+  line  61  not redundant  Given I add "<word>" to the <list>
+            without it, line 63 fails: expected: {"family" => "Cohen", "given" => "David", "title" => "Cantor"}  [check fails]
+  line  62  not redundant  When I parse the name "<name>"
+            without it, line 63 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 23.9 s baseline, 2 runs 15.2 s alone, 1 runs 7.4 s groups
+
+=== 33 scenarios, 30 analysed, 3 left out
+51 steps checked, 10 redundant alone, 41 not redundant, 10 removable together
+why the needed steps are needed: 30 check crashes, 9 check fails, 2 step breaks
+group search: 30 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 10 redundant steps: 9 strong, 1 weak; 2 groups: 1 strong, 1 weak
+mutation: 48 mutants, 22 found by the unchanged scenario; finds lost without a redundant step: 0 of 27, without the group: 0 of 5
+
+cost: 99 runs 1251.9 s baseline, 51 runs 662.8 s alone, 39 runs 547.0 s groups, 20 runs 264.3 s coverage, 80 runs 1069.9 s mutation
+total: 289 runs of Cucumber-Ruby in 3795.8 s

@@ -1,0 +1,14 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+table_print,features/adding_columns.feature,2,step 8,strong,411,0,
+table_print,features/adding_columns.feature,2,step 9,strong,411,0,
+table_print,features/adding_columns.feature,2,group 8 9,strong,411,0,
+table_print,features/sensible_defaults.feature,10,step 12,strong,381,0,
+table_print,features/sensible_defaults.feature,10,step 13,strong,381,0,
+table_print,features/sensible_defaults.feature,10,step 17,strong,381,0,
+table_print,features/sensible_defaults.feature,10,step 18,strong,381,0,
+table_print,features/sensible_defaults.feature,10,group 11 12 13 17 18,strong,381,0,
+table_print,features/sensible_defaults.feature,29,step 32,strong,381,0,
+table_print,features/sensible_defaults.feature,29,step 33,strong,381,0,
+table_print,features/sensible_defaults.feature,29,step 41,strong,381,0,
+table_print,features/sensible_defaults.feature,29,group 32 33 41,strong,381,0,
+table_print,features/sensible_defaults.feature,52,step 61,weak,406,2,lib/table_print/row_group.rb:235 lib/table_print/row_group.rb:236

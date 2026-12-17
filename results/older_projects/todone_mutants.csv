@@ -1,0 +1,37 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+todone,todone/tests/features/list.feature,28,todone/printers.py:26,yes,print('[{}]'.format(project.action)),pass,no,step 30,,no
+todone,todone/tests/features/list.feature,28,todone/parser/factory.py:63,yes,return None,pass,no,step 30,,no
+todone,todone/tests/features/list.feature,28,todone/printers.py:16,yes,_print_project_header(todo.parent),pass,no,step 30,,no
+todone,todone/tests/features/list.feature,28,todone/parser/factory.py:30,no,optional_switch = 3,pass,yes,step 30,yes,no
+todone,todone/tests/features/list.feature,28,todone/commands/list.py:63,no,query = backend.Todo.query(**parsed_args),pass,yes,step 30,yes,no
+todone,todone/tests/features/list.feature,28,todone/commands/new.py:45,no,parsed_args = parse_args(args),pass,yes,step 30,yes,no
+todone,todone/tests/features/move.feature,29,todone/commands/move.py:24,yes,target.parent = parsed_args['parent'],pass,yes,step 31,no (the line does not run),yes
+todone,todone/tests/features/move.feature,29,todone/commands/move.py:24,yes,target.parent = parsed_args['parent'],pass,yes,group 30 31,no (the line does not run),yes
+todone,todone/tests/features/move.feature,29,todone/backend/db.py:234,yes,savedlist = SavedList.get(SavedList.name == listname),pass,yes,step 31,no (the line does not run),yes
+todone,todone/tests/features/move.feature,29,todone/backend/db.py:234,yes,savedlist = SavedList.get(SavedList.name == listname),pass,yes,group 30 31,no (the line does not run),yes
+todone,todone/tests/features/move.feature,29,todone/backend/db.py:242,yes,return cls.get_todos_in_list(MOST_RECENT_SEARCH),pass,yes,step 31,no (the line does not run),yes
+todone,todone/tests/features/move.feature,29,todone/backend/db.py:242,yes,return cls.get_todos_in_list(MOST_RECENT_SEARCH),pass,yes,group 30 31,no (the line does not run),yes
+todone,todone/tests/features/move.feature,29,todone/backend/loader.py:9,no,"SQL_TYPES = ['sqlite3', 'postgresql']",pass,yes,step 31,yes,no
+todone,todone/tests/features/move.feature,29,todone/backend/loader.py:9,no,"SQL_TYPES = ['sqlite3', 'postgresql']",pass,yes,group 30 31,yes,no
+todone,todone/tests/features/move.feature,29,todone/commands/new.py:48,no,if parsed_args['parent']:,if False:,no,step 31,,no
+todone,todone/tests/features/move.feature,29,todone/commands/new.py:48,no,if parsed_args['parent']:,if False:,no,group 30 31,,no
+todone,todone/tests/features/move.feature,29,todone/parser/match.py:110,no,regex = r'(?P<start>[^[]*)\[(?P<folder>[^\]]+)\](?P<end>.*)',pass,yes,step 31,yes,no
+todone,todone/tests/features/move.feature,29,todone/parser/match.py:110,no,regex = r'(?P<start>[^[]*)\[(?P<folder>[^\]]+)\](?P<end>.*)',pass,yes,group 30 31,yes,no
+todone,todone/tests/features/setup.feature,3,todone/parser/textparser.py:80,no,"return CustomArgument(name, *args, **kwargs)",pass,yes,step 4,yes,no
+todone,todone/tests/features/setup.feature,3,todone/parser/textparser.py:34,no,self.name = name,pass,yes,step 4,yes,no
+todone,todone/tests/features/setup.feature,3,todone/parser/match.py:43,no,if len(matches) == 1:,if False:,yes,step 4,yes,no
+todone,todone/tests/features/setup.feature,3,todone/commands/dispatch.py:72,no,self.parser.parse(self.args),pass,yes,step 4,yes,no
+todone,todone/tests/features/setup.feature,3,todone/parser/match.py:41,no,if keyword.lower().startswith(args[0].lower()):,if False:,yes,step 4,yes,no
+todone,todone/tests/features/setup.feature,3,todone/commands/dispatch.py:63,no,self.parser = factory.ParserFactory.from_arg_list(parser_initialization),pass,yes,step 4,yes,no
+todone,todone/tests/features/setup.feature,8,todone/parser/textparser.py:83,no,parsed = [],pass,yes,step 9,yes,no
+todone,todone/tests/features/setup.feature,8,todone/backend/loader.py:94,no,if config.settings['database']['type'] in SQL_TYPES:,if False:,yes,step 9,yes,no
+todone,todone/tests/features/setup.feature,8,todone/commands/folder.py:65,no,elif len(folders) > MAX_FOLDERS[command]:,elif False:,no,step 9,,no
+todone,todone/tests/features/setup.feature,8,todone/backend/db.py:25,no,"cls.database.create_tables([Folder, Todo,  SavedList, ListItem])",pass,yes,step 9,yes,no
+todone,todone/tests/features/setup.feature,8,todone/commands/setup.py:24,no,if not config.settings['database']['name']:,if False:,no,step 9,,no
+todone,todone/tests/features/setup.feature,8,todone/application.py:4,no,SCRIPT_DESCRIPTION = 'Command-line agenda and todo-list manager.',pass,no,step 9,,no
+todone,todone/tests/features/setup.feature,26,todone/config.py:45,no,"os.makedirs(os.path.dirname(filename), exist_ok=True)",pass,no,step 27,,no
+todone,todone/tests/features/setup.feature,26,todone/parser/match.py:17,no,"super().__init__(*args, **kwargs)",pass,yes,step 27,yes,no
+todone,todone/tests/features/setup.feature,26,todone/config.py:11,no,DEFAULT_CONFIG_FILE = '~/.config/todone/config.ini',pass,yes,step 27,yes,no
+todone,todone/tests/features/setup.feature,26,todone/parser/textparser.py:12,no,"self.arguments.append(Argument.create(*args, **kwargs))",pass,yes,step 27,yes,no
+todone,todone/tests/features/setup.feature,26,todone/backend/loader.py:95,no,return backend.db,pass,yes,step 27,yes,no
+todone,todone/tests/features/setup.feature,26,todone/commands/setup.py:30,no,backend.Database.create(),pass,no,step 27,,no

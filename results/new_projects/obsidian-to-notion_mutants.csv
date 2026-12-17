@@ -1,0 +1,55 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+obsidian-to-notion,tests/integration/features/notion_client.feature,43,src/obsidian_to_notion/config.py:18,no,path: str,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,43,src/obsidian_to_notion/notion/client.py:215,no,if properties:,if False:,yes,step 8,yes,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,43,src/obsidian_to_notion/config.py:40,no,token: Optional[str] = None,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,43,src/obsidian_to_notion/main.py:527,no,"if __name__ == ""__main__"":",if False:,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,43,src/obsidian_to_notion/config.py:58,no,migration: MigrationConfig,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,43,src/obsidian_to_notion/config.py:41,no,database_id: Optional[str] = None,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,63,src/obsidian_to_notion/notion/client.py:30,no,self.rate_limit_rps = rate_limit_rps,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,63,src/obsidian_to_notion/notion/client.py:28,no,self.client = Client(auth=token),pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,63,src/obsidian_to_notion/config.py:41,no,database_id: Optional[str] = None,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,63,src/obsidian_to_notion/config.py:60,no,logging: LoggingConfig,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,63,src/obsidian_to_notion/main.py:527,no,"if __name__ == ""__main__"":",if False:,no,step 8,,no
+obsidian-to-notion,tests/integration/features/notion_client.feature,63,src/obsidian_to_notion/utils/error_handling.py:131,no,if phase:,if False:,no,step 8,,no
+obsidian-to-notion,tests/integration/features/obsidian_parser.feature,9,src/obsidian_to_notion/config.py:38,no,timeout: int = 30,pass,no,step 10,,no
+obsidian-to-notion,tests/integration/features/obsidian_parser.feature,9,src/obsidian_to_notion/config.py:48,no,"level: str = ""INFO""",pass,no,step 10,,no
+obsidian-to-notion,tests/integration/features/obsidian_parser.feature,9,src/obsidian_to_notion/config.py:39,no,rate_limit_requests_per_second: int = 3,pass,no,step 10,,no
+obsidian-to-notion,tests/integration/features/obsidian_parser.feature,9,src/obsidian_to_notion/parsers/obsidian_parser.py:28,no,self.attachments: List[Path] = [],pass,yes,step 10,yes,no
+obsidian-to-notion,tests/integration/features/obsidian_parser.feature,9,src/obsidian_to_notion/config.py:57,no,vault: VaultConfig,pass,no,step 10,,no
+obsidian-to-notion,tests/integration/features/obsidian_parser.feature,9,src/obsidian_to_notion/config.py:26,no,parallel_workers: int = 3,pass,no,step 10,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/notion/__init__.py:5,no,"__all__ = [""NotionMigrationClient"", ""DeduplicationManager""]",pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/notion/__init__.py:5,no,"__all__ = [""NotionMigrationClient"", ""DeduplicationManager""]",pass,no,group 7 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/config.py:48,no,"level: str = ""INFO""",pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/config.py:48,no,"level: str = ""INFO""",pass,no,group 7 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/config.py:27,no,retry_attempts: int = 3,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/config.py:27,no,retry_attempts: int = 3,pass,no,group 7 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/config.py:11,no,load_dotenv(),pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/config.py:11,no,load_dotenv(),pass,no,group 7 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/config.py:18,no,path: str,pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/config.py:18,no,path: str,pass,no,group 7 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/utils/error_handling.py:10,no,logger = logging.getLogger(__name__),pass,no,step 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,6,src/obsidian_to_notion/utils/error_handling.py:10,no,logger = logging.getLogger(__name__),pass,no,group 7 8,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/config.py:27,no,retry_attempts: int = 3,pass,no,step 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/config.py:27,no,retry_attempts: int = 3,pass,no,group 12 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/config.py:25,no,batch_size: int = 50,pass,no,step 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/config.py:25,no,batch_size: int = 50,pass,no,group 12 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/main.py:527,no,"if __name__ == ""__main__"":",if False:,no,step 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/main.py:527,no,"if __name__ == ""__main__"":",if False:,no,group 12 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/config.py:30,no,max_file_size_mb: int = 5,pass,no,step 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/config.py:30,no,max_file_size_mb: int = 5,pass,no,group 12 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/notion/__init__.py:5,no,"__all__ = [""NotionMigrationClient"", ""DeduplicationManager""]",pass,no,step 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/notion/__init__.py:5,no,"__all__ = [""NotionMigrationClient"", ""DeduplicationManager""]",pass,no,group 12 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/config.py:40,no,token: Optional[str] = None,pass,no,step 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,11,src/obsidian_to_notion/config.py:40,no,token: Optional[str] = None,pass,no,group 12 13,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/config.py:60,no,logging: LoggingConfig,pass,no,step 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/config.py:60,no,logging: LoggingConfig,pass,no,group 17 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/config.py:48,no,"level: str = ""INFO""",pass,no,step 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/config.py:48,no,"level: str = ""INFO""",pass,no,group 17 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/config.py:26,no,parallel_workers: int = 3,pass,no,step 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/config.py:26,no,parallel_workers: int = 3,pass,no,group 17 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/config.py:27,no,retry_attempts: int = 3,pass,no,step 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/config.py:27,no,retry_attempts: int = 3,pass,no,group 17 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/utils/error_handling.py:10,no,logger = logging.getLogger(__name__),pass,no,step 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/utils/error_handling.py:10,no,logger = logging.getLogger(__name__),pass,no,group 17 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/notion/client.py:15,no,logger = logging.getLogger(__name__),pass,no,step 18,,no
+obsidian-to-notion,tests/integration/features/readme_documentation.feature,16,src/obsidian_to_notion/notion/client.py:15,no,logger = logging.getLogger(__name__),pass,no,group 17 18,,no

@@ -1,0 +1,60 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+New_Car_acce,src/test/resources/features/AdminDash.feature,2,step 3,strong,69,0,
+New_Car_acce,src/test/resources/features/AdminDash.feature,6,step 7,strong,64,0,
+New_Car_acce,src/test/resources/features/AdminDash.feature,10,step 11,strong,68,0,
+New_Car_acce,src/test/resources/features/AdminDash.feature,14,step 15,strong,68,0,
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,step 19,strong,60,0,
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,step 20,weak,60,2,src/main/java/today/edu/MyAppT.java:40 src/main/java/today/edu/MyAppT.java:41
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,group 19 20,weak,60,2,src/main/java/today/edu/MyAppT.java:40 src/main/java/today/edu/MyAppT.java:41
+New_Car_acce,src/test/resources/features/Catalog.feature,3,step 4,strong,68,0,
+New_Car_acce,src/test/resources/features/Catalog.feature,8,step 9,strong,88,0,
+New_Car_acce,src/test/resources/features/Catalog.feature,8,step 10,weak,88,12,src/main/java/today/edu/MyAppT.java:134 src/main/java/today/edu/MyAppT.java:135 src/main/java/today/edu/MyAppT.java:136 src/main/java/today/edu/MyAppT.java:137 src/main/java/today/edu/MyAppT.java:139 src/main/java/today/edu/MyAppT.java:140 src/main/java/today/edu/MyAppT.java:141 src/main/java/today/edu/MyAppT.java:142 src/main/java/today/edu/MyAppT.java:143 src/main/java/today/edu/MyAppT.java:144 src/main/java/today/edu/MyAppT.java:146 src/main/java/today/edu/MyAppT.java:147
+New_Car_acce,src/test/resources/features/Catalog.feature,8,group 9 10,weak,88,12,src/main/java/today/edu/MyAppT.java:134 src/main/java/today/edu/MyAppT.java:135 src/main/java/today/edu/MyAppT.java:136 src/main/java/today/edu/MyAppT.java:137 src/main/java/today/edu/MyAppT.java:139 src/main/java/today/edu/MyAppT.java:140 src/main/java/today/edu/MyAppT.java:141 src/main/java/today/edu/MyAppT.java:142 src/main/java/today/edu/MyAppT.java:143 src/main/java/today/edu/MyAppT.java:144 src/main/java/today/edu/MyAppT.java:146 src/main/java/today/edu/MyAppT.java:147
+New_Car_acce,src/test/resources/features/Catalog.feature,13,step 14,strong,71,0,
+New_Car_acce,src/test/resources/features/Catalog.feature,13,step 15,weak,71,5,src/main/java/today/edu/Car.java:38 src/main/java/today/edu/MyAppT.java:260 src/main/java/today/edu/MyAppT.java:261 src/main/java/today/edu/MyAppT.java:264 src/main/java/today/edu/MyAppT.java:265
+New_Car_acce,src/test/resources/features/Catalog.feature,13,group 14 15,weak,71,5,src/main/java/today/edu/Car.java:38 src/main/java/today/edu/MyAppT.java:260 src/main/java/today/edu/MyAppT.java:261 src/main/java/today/edu/MyAppT.java:264 src/main/java/today/edu/MyAppT.java:265
+New_Car_acce,src/test/resources/features/Catalog.feature,18,step 19,strong,72,0,
+New_Car_acce,src/test/resources/features/Catalog.feature,18,step 20,weak,72,6,src/main/java/today/edu/Car.java:26 src/main/java/today/edu/MyAppT.java:25 src/main/java/today/edu/MyAppT.java:268 src/main/java/today/edu/MyAppT.java:269 src/main/java/today/edu/MyAppT.java:272 src/main/java/today/edu/MyAppT.java:273
+New_Car_acce,src/test/resources/features/Catalog.feature,18,group 19 20,weak,72,6,src/main/java/today/edu/Car.java:26 src/main/java/today/edu/MyAppT.java:25 src/main/java/today/edu/MyAppT.java:268 src/main/java/today/edu/MyAppT.java:269 src/main/java/today/edu/MyAppT.java:272 src/main/java/today/edu/MyAppT.java:273
+New_Car_acce,src/test/resources/features/Catalog.feature,23,step 24,strong,71,0,
+New_Car_acce,src/test/resources/features/Catalog.feature,23,step 25,strong,71,0,
+New_Car_acce,src/test/resources/features/Catalog.feature,23,step 26,weak,71,5,src/main/java/today/edu/Car.java:26 src/main/java/today/edu/MyAppT.java:275 src/main/java/today/edu/MyAppT.java:276 src/main/java/today/edu/MyAppT.java:279 src/main/java/today/edu/MyAppT.java:280
+New_Car_acce,src/test/resources/features/Catalog.feature,23,group 24 25 26,weak,71,5,src/main/java/today/edu/Car.java:26 src/main/java/today/edu/MyAppT.java:275 src/main/java/today/edu/MyAppT.java:276 src/main/java/today/edu/MyAppT.java:279 src/main/java/today/edu/MyAppT.java:280
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,step 7,strong,86,0,
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,step 8,strong,86,0,
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,group 7 8,strong,86,0,
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,step 15,strong,81,0,
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,step 16,strong,81,0,
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,step 18,weak,81,10,src/main/java/today/edu/MyAppT.java:37 src/main/java/today/edu/MyAppT.java:226 src/main/java/today/edu/MyAppT.java:229 src/main/java/today/edu/MyAppT.java:232 src/main/java/today/edu/MyAppT.java:233 src/main/java/today/edu/MyAppT.java:238 src/main/java/today/edu/MyAppT.java:239 src/main/java/today/edu/MyAppT.java:240 src/main/java/today/edu/MyAppT.java:245 src/main/java/today/edu/MyAppT.java:246
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,group 15 16 18,weak,81,10,src/main/java/today/edu/MyAppT.java:37 src/main/java/today/edu/MyAppT.java:226 src/main/java/today/edu/MyAppT.java:229 src/main/java/today/edu/MyAppT.java:232 src/main/java/today/edu/MyAppT.java:233 src/main/java/today/edu/MyAppT.java:238 src/main/java/today/edu/MyAppT.java:239 src/main/java/today/edu/MyAppT.java:240 src/main/java/today/edu/MyAppT.java:245 src/main/java/today/edu/MyAppT.java:246
+New_Car_acce,src/test/resources/features/login.feature,3,step 4,weak,68,2,src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,9,step 10,weak,65,2,src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,9,step 11,weak,65,4,src/main/java/today/edu/MyAppT.java:101 src/main/java/today/edu/MyAppT.java:102 src/main/java/today/edu/MyAppT.java:105 src/main/java/today/edu/MyAppT.java:106
+New_Car_acce,src/test/resources/features/login.feature,9,group 10 11,weak,65,6,src/main/java/today/edu/MyAppT.java:101 src/main/java/today/edu/MyAppT.java:102 src/main/java/today/edu/MyAppT.java:105 src/main/java/today/edu/MyAppT.java:106 src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,15,step 16,weak,66,2,src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,15,step 17,weak,66,5,src/main/java/today/edu/MyAppT.java:108 src/main/java/today/edu/MyAppT.java:109 src/main/java/today/edu/MyAppT.java:112 src/main/java/today/edu/MyAppT.java:113 src/main/java/today/edu/User.java:17
+New_Car_acce,src/test/resources/features/login.feature,15,group 16 17,weak,66,7,src/main/java/today/edu/MyAppT.java:108 src/main/java/today/edu/MyAppT.java:109 src/main/java/today/edu/MyAppT.java:112 src/main/java/today/edu/MyAppT.java:113 src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125 src/main/java/today/edu/User.java:17
+New_Car_acce,src/test/resources/features/login.feature,21,step 22,weak,64,2,src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,21,step 23,weak,64,3,src/main/java/today/edu/MyAppT.java:115 src/main/java/today/edu/MyAppT.java:116 src/main/java/today/edu/MyAppT.java:117
+New_Car_acce,src/test/resources/features/login.feature,21,group 22 23,weak,64,5,src/main/java/today/edu/MyAppT.java:115 src/main/java/today/edu/MyAppT.java:116 src/main/java/today/edu/MyAppT.java:117 src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,26,step 27,weak,64,2,src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,26,step 28,weak,64,3,src/main/java/today/edu/MyAppT.java:119 src/main/java/today/edu/MyAppT.java:120 src/main/java/today/edu/MyAppT.java:121
+New_Car_acce,src/test/resources/features/login.feature,26,group 27 28,weak,64,5,src/main/java/today/edu/MyAppT.java:119 src/main/java/today/edu/MyAppT.java:120 src/main/java/today/edu/MyAppT.java:121 src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,31,step 32,weak,84,2,src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,36,step 37,weak,70,2,src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/login.feature,36,step 38,weak,70,2,src/main/java/today/edu/MyAppT.java:47 src/main/java/today/edu/MyAppT.java:48
+New_Car_acce,src/test/resources/features/login.feature,36,group 37 38,weak,70,4,src/main/java/today/edu/MyAppT.java:47 src/main/java/today/edu/MyAppT.java:48 src/main/java/today/edu/MyAppT.java:124 src/main/java/today/edu/MyAppT.java:125
+New_Car_acce,src/test/resources/features/Notifications.feature,4,step 5,strong,57,0,
+New_Car_acce,src/test/resources/features/Notifications.feature,4,step 6,weak,57,1,src/main/java/today/edu/MyAppT.java:53
+New_Car_acce,src/test/resources/features/Notifications.feature,4,step 7,strong,57,0,
+New_Car_acce,src/test/resources/features/Notifications.feature,4,group 5 6 7,weak,57,1,src/main/java/today/edu/MyAppT.java:53
+New_Car_acce,src/test/resources/features/Notifications.feature,10,step 11,strong,56,0,
+New_Car_acce,src/test/resources/features/Notifications.feature,10,step 12,strong,56,0,
+New_Car_acce,src/test/resources/features/Notifications.feature,10,group 11 12,strong,56,0,
+New_Car_acce,src/test/resources/features/role.feature,3,step 6,weak,65,6,src/main/java/today/edu/MyAppT.java:216 src/main/java/today/edu/MyAppT.java:217 src/main/java/today/edu/MyAppT.java:218 src/main/java/today/edu/MyAppT.java:219 src/main/java/today/edu/MyAppT.java:222 src/main/java/today/edu/User.java:17
+New_Car_acce,src/test/resources/features/role.feature,12,step 15,weak,63,4,src/main/java/today/edu/MyAppT.java:216 src/main/java/today/edu/MyAppT.java:217 src/main/java/today/edu/MyAppT.java:221 src/main/java/today/edu/MyAppT.java:222
+New_Car_acce,src/test/resources/features/role.feature,21,step 24,weak,65,6,src/main/java/today/edu/MyAppT.java:216 src/main/java/today/edu/MyAppT.java:217 src/main/java/today/edu/MyAppT.java:218 src/main/java/today/edu/MyAppT.java:219 src/main/java/today/edu/MyAppT.java:222 src/main/java/today/edu/User.java:17
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,step 4,strong,66,0,
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,step 6,strong,66,0,
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,group 4 6,strong,66,0,
+New_Car_acce,src/test/resources/features/UserProfile.feature,9,step 10,strong,68,0,

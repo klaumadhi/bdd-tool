@@ -1,0 +1,703 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Admin.java:258,no,"article.setStatus(UserStatus.valueOf(""Approved""));",;,yes,step 7,no,yes
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Admin.java:258,yes,"article.setStatus(UserStatus.valueOf(""Approved""));",;,yes,group 7 8,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Article.java:41,no,this.status = status;,;,yes,step 7,no,yes
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Article.java:41,yes,this.status = status;,;,yes,group 7 8,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Admin.java:228,yes,articles.add(article);,;,no,step 7,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Admin.java:228,yes,articles.add(article);,;,no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Instructor.java:32,no,this.email = mail;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Instructor.java:32,no,this.email = mail;,;,no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,step 7,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Main.java:12,no,private static ProgramManager programManager = new ProgramManager();,private static ProgramManager programManager;,no,step 7,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,6,src/main/java/org/example/Main.java:12,no,private static ProgramManager programManager = new ProgramManager();,private static ProgramManager programManager;,no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,11,src/main/java/org/example/Admin.java:228,yes,articles.add(article);,;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,11,src/main/java/org/example/InstructorRepository.java:12,no,instructors.add(instructor);,;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,11,src/main/java/org/example/Main.java:13,no,private static FeedbackAndReviewsManager feedbackManager = new FeedbackAndReviewsManager();,private static FeedbackAndReviewsManager feedbackManager;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,11,src/main/java/org/example/Instructor.java:32,no,this.email = mail;,;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,11,src/main/java/org/example/Instructor.java:58,no,this.name = name;,;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,11,src/main/java/org/example/ProgramService.java:26,no,programList = new ArrayList<>();,programList = null;,yes,step 12,yes,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,16,src/main/java/org/example/Admin.java:250,yes,complaints.add(complaint);,;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,16,src/main/java/org/example/Program.java:64,no,this.difficultyLevel  = difficultyLevel;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,16,src/main/java/org/example/Program.java:66,no,this.content = content;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,16,src/main/java/org/example/Admin.java:40,no,this.instructorRepository = instructorRepository;,this.instructorRepository = null;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,16,src/main/java/org/example/Admin.java:41,no,this.clientRepository = clientRepository;,this.clientRepository = null;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,16,src/main/java/org/example/FeedbackAndReviewsManager.java:22,no,"private Map<String, List<String>> programReviews = new HashMap<>();","private Map<String, List<String>> programReviews;",no,step 17,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,21,src/main/java/org/example/Admin.java:233,yes,tips.add(tip);,;,no,step 22,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,21,src/main/java/org/example/User.java:6,no,private boolean loggedIn = false;,private boolean loggedIn;,no,step 22,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,21,src/main/java/org/example/Program.java:64,no,this.difficultyLevel  = difficultyLevel;,;,no,step 22,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,21,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,no,step 22,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,21,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 22,yes,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,21,src/main/java/org/example/Content.java:25,no,this.image = image;,;,no,step 22,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,26,src/main/java/org/example/Admin.java:242,yes,recipes.add(recipe);,;,no,step 27,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,26,src/main/java/org/example/User.java:6,no,private boolean loggedIn = false;,private boolean loggedIn;,no,step 27,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,26,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,step 27,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,26,src/main/java/org/example/ProgramService.java:26,no,programList = new ArrayList<>();,programList = null;,yes,step 27,yes,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,26,src/main/java/org/example/Main.java:14,no,private static ProgressManager progressManager = new ProgressManager();,private static ProgressManager progressManager;,no,step 27,,no
+SW-Project,src/test/java/Features/Admin/ContentManagement.feature,26,src/main/java/org/example/Client.java:35,no,this.email = email;,;,no,step 27,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,7,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 8,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,7,src/main/java/org/example/Complaint.java:9,no,this.status =status;,;,no,step 8,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,7,src/main/java/org/example/Client.java:101,no,return clientName;,return null;,no,step 8,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,7,src/main/java/org/example/Main.java:12,no,private static ProgramManager programManager = new ProgramManager();,private static ProgramManager programManager;,no,step 8,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,7,src/main/java/org/example/Main.java:13,no,private static FeedbackAndReviewsManager feedbackManager = new FeedbackAndReviewsManager();,private static FeedbackAndReviewsManager feedbackManager;,no,step 8,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,7,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,step 8,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,18,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 19,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,18,src/main/java/org/example/Main.java:10,no,private static User currentUser = new User();,private static User currentUser;,no,step 19,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,18,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,18,src/main/java/org/example/Client.java:22,no,boolean approved =false ;,boolean approved;,no,step 19,,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,18,src/main/java/org/example/Program.java:62,no,this.programTitle = title;,;,yes,step 19,yes,no
+SW-Project,src/test/java/Features/Admin/ProgramMonitoring.feature,18,src/main/java/org/example/Program.java:68,no,this.price = price;,;,yes,step 19,yes,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Admin.java:360,yes,"if (!EMAIL.endsWith(""@gmail.com"") || Age < 18 || PASSWORD.length() < 8) {",if (false) {,yes,step 31,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Admin.java:360,yes,"if (!EMAIL.endsWith(""@gmail.com"") || Age < 18 || PASSWORD.length() < 8) {",if (false) {,yes,group 26 31,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Admin.java:362,yes,"System.out.println( ""The operation is not allowed: Invalid EMAIL, age must be 18 or older or PASSWORD must be at least 8 characters."");",;,no,step 31,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Admin.java:362,yes,"System.out.println( ""The operation is not allowed: Invalid EMAIL, age must be 18 or older or PASSWORD must be at least 8 characters."");",;,no,group 26 31,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Admin.java:382,yes,return signUpResult;,return false;,no,step 31,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Admin.java:382,yes,return signUpResult;,return false;,no,group 26 31,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Instructor.java:32,no,this.email = mail;,;,no,step 31,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Instructor.java:32,no,this.email = mail;,;,no,group 26 31,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/ProgramService.java:26,no,programList = new ArrayList<>();,programList = null;,yes,step 31,yes,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/ProgramService.java:26,no,programList = new ArrayList<>();,programList = null;,yes,group 26 31,yes,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Client.java:44,no,this.clientName = name;,;,no,step 31,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,25,src/main/java/org/example/Client.java:44,no,this.clientName = name;,;,no,group 26 31,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Admin.java:420,yes,"System.out.println(""Invalid EMAIL or PASSWORD."");",;,no,step 56,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Admin.java:420,yes,"System.out.println(""Invalid EMAIL or PASSWORD."");",;,no,step 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Admin.java:420,yes,"System.out.println(""Invalid EMAIL or PASSWORD."");",;,no,group 56 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/InstructorRepository.java:36,yes,if (instructor.getEmail().equals(email)) {,if (false) {,no,step 56,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/InstructorRepository.java:36,yes,if (instructor.getEmail().equals(email)) {,if (false) {,no,step 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/InstructorRepository.java:36,yes,if (instructor.getEmail().equals(email)) {,if (false) {,no,group 56 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Admin.java:414,yes,if(password.equals(String.valueOf(PASSWORD) ) ){,if (false) {,no,step 56,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Admin.java:414,yes,if(password.equals(String.valueOf(PASSWORD) ) ){,if (false) {,no,step 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Admin.java:414,yes,if(password.equals(String.valueOf(PASSWORD) ) ){,if (false) {,no,group 56 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:134,no,this.totalSessions = totalSessions;,;,no,step 56,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:134,no,this.totalSessions = totalSessions;,;,no,step 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:134,no,this.totalSessions = totalSessions;,;,no,group 56 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,step 56,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,step 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,group 56 62,,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 56,yes,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 62,yes,no
+SW-Project,src/test/java/Features/Admin/SinginAndSingUp.feature,55,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,group 56 62,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Program.java:169,no,if (!clientsEnrolled.contains(client)) {,if (false) {,no,step 7,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Program.java:169,no,if (!clientsEnrolled.contains(client)) {,if (false) {,no,step 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Program.java:169,no,if (!clientsEnrolled.contains(client)) {,if (false) {,no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Admin.java:29,no,private final ArrayList<Program> programs = new ArrayList<>();,private final ArrayList<Program> programs = null;,yes,step 7,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Admin.java:29,no,private final ArrayList<Program> programs = new ArrayList<>();,private final ArrayList<Program> programs = null;,yes,step 8,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Admin.java:29,no,private final ArrayList<Program> programs = new ArrayList<>();,private final ArrayList<Program> programs = null;,yes,group 7 8,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 7,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,step 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/FeedbackAndReviewsManager.java:17,no,"private Map<String, List<Integer>> programRatings = new HashMap<>();","private Map<String, List<Integer>> programRatings;",no,step 7,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/FeedbackAndReviewsManager.java:17,no,"private Map<String, List<Integer>> programRatings = new HashMap<>();","private Map<String, List<Integer>> programRatings;",no,step 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/FeedbackAndReviewsManager.java:17,no,"private Map<String, List<Integer>> programRatings = new HashMap<>();","private Map<String, List<Integer>> programRatings;",no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 7,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,6,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,group 7 8,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/SubscriptionService.java:31,yes,instructor.setSubscriptionPlan(plan);,;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/SubscriptionService.java:31,yes,instructor.setSubscriptionPlan(plan);,;,no,step 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/SubscriptionService.java:31,yes,instructor.setSubscriptionPlan(plan);,;,no,group 12 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Instructor.java:234,yes,this.subscriptionPlan = subscriptionPlan;,;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Instructor.java:234,yes,this.subscriptionPlan = subscriptionPlan;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Instructor.java:234,yes,this.subscriptionPlan = subscriptionPlan;,;,no,group 12 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Admin.java:30,no,private static final Logger logger = Logger.getLogger(Main.class.getName());,private static final Logger logger = null;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Admin.java:30,no,private static final Logger logger = Logger.getLogger(Main.class.getName());,private static final Logger logger = null;,no,step 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Admin.java:30,no,private static final Logger logger = Logger.getLogger(Main.class.getName());,private static final Logger logger = null;,no,group 12 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Schedule.java:19,no,this.time = time;,;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Schedule.java:19,no,this.time = time;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Schedule.java:19,no,this.time = time;,;,no,group 12 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,step 12,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,group 12 13,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/SubscriptionPlan.java:16,no,"PREMIUM(""Premium"");",;,yes,step 12,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/SubscriptionPlan.java:16,no,"PREMIUM(""Premium"");",;,yes,step 13,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,11,src/main/java/org/example/SubscriptionPlan.java:16,no,"PREMIUM(""Premium"");",;,yes,group 12 13,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Client.java:195,yes,return subscriptionPlan;,return null;,yes,step 17,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Client.java:195,yes,return subscriptionPlan;,return null;,yes,group 17 18,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Client.java:198,yes,this.subscriptionPlan = subscriptionPlan;,;,yes,step 17,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Client.java:198,yes,this.subscriptionPlan = subscriptionPlan;,;,yes,group 17 18,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/SubscriptionService.java:21,yes,client.setSubscriptionPlan(plan);,;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/SubscriptionService.java:21,yes,client.setSubscriptionPlan(plan);,;,no,group 17 18,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Instructor.java:57,no,programs = new ArrayList<>();,;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Instructor.java:57,no,programs = new ArrayList<>();,;,no,group 17 18,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Main.java:10,no,private static User currentUser = new User();,private static User currentUser;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Main.java:10,no,private static User currentUser = new User();,private static User currentUser;,no,group 17 18,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,16,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,group 17 18,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,step 22,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 23,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,group 22 23,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 22,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 23,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,group 22 23,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Client.java:67,no,clientName = name;,;,no,step 22,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Client.java:67,no,clientName = name;,;,no,step 23,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Client.java:67,no,clientName = name;,;,no,group 22 23,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 22,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 23,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,group 22 23,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Schedule.java:20,no,this.scheduleType = scheduleType;,;,no,step 22,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Schedule.java:20,no,this.scheduleType = scheduleType;,;,no,step 23,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/Schedule.java:20,no,this.scheduleType = scheduleType;,;,no,group 22 23,,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/SubscriptionService.java:60,no,"return Arrays.asList(SubscriptionPlan.BASIC, SubscriptionPlan.PREMIUM);",return null;,yes,step 22,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/SubscriptionService.java:60,no,"return Arrays.asList(SubscriptionPlan.BASIC, SubscriptionPlan.PREMIUM);",return null;,yes,step 23,yes,no
+SW-Project,src/test/java/Features/Admin/SubscriptionManagement.feature,21,src/main/java/org/example/SubscriptionService.java:60,no,"return Arrays.asList(SubscriptionPlan.BASIC, SubscriptionPlan.PREMIUM);",return null;,yes,group 22 23,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,group 6 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 6,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 11,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,group 6 11,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 6,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,group 6 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,group 6 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Client.java:31,no,enrolledPrograms = new ArrayList<>();,;,no,step 6,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Client.java:31,no,enrolledPrograms = new ArrayList<>();,;,no,step 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/Client.java:31,no,enrolledPrograms = new ArrayList<>();,;,no,group 6 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/InstructorRepository.java:12,no,instructors.add(instructor);,;,no,step 6,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/InstructorRepository.java:12,no,instructors.add(instructor);,;,no,step 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,5,src/main/java/org/example/InstructorRepository.java:12,no,instructors.add(instructor);,;,no,group 6 11,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 18,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 19,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 20,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,group 18 19 20,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,group 18 19 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,group 18 19 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Client.java:31,no,enrolledPrograms = new ArrayList<>();,;,no,step 18,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Client.java:31,no,enrolledPrograms = new ArrayList<>();,;,no,step 19,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Client.java:31,no,enrolledPrograms = new ArrayList<>();,;,no,step 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Client.java:31,no,enrolledPrograms = new ArrayList<>();,;,no,group 18 19 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,step 18,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,step 19,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,step 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,group 18 19 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 18,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 19,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,17,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,group 18 19 20,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 24,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 29,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,group 24 29,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 29,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,group 24 29,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:78,no,return clientRepository.findPendingClients();,return null;,yes,step 24,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:78,yes,return clientRepository.findPendingClients();,return null;,yes,step 29,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Admin.java:78,yes,return clientRepository.findPendingClients();,return null;,yes,group 24 29,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,step 29,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,group 24 29,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Main.java:12,no,private static ProgramManager programManager = new ProgramManager();,private static ProgramManager programManager;,no,step 24,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Main.java:12,no,private static ProgramManager programManager = new ProgramManager();,private static ProgramManager programManager;,no,step 29,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/Main.java:12,no,private static ProgramManager programManager = new ProgramManager();,private static ProgramManager programManager;,no,group 24 29,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 24,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 29,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,23,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,group 24 29,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,step 36,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 37,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 38,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,group 36 37 38,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 36,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 37,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 38,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,group 36 37 38,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,step 36,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,step 37,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,step 38,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,group 36 37 38,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:29,no,private final ArrayList<Program> programs = new ArrayList<>();,private final ArrayList<Program> programs = null;,yes,step 36,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:29,no,private final ArrayList<Program> programs = new ArrayList<>();,private final ArrayList<Program> programs = null;,yes,step 37,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:29,no,private final ArrayList<Program> programs = new ArrayList<>();,private final ArrayList<Program> programs = null;,yes,step 38,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Admin.java:29,no,private final ArrayList<Program> programs = new ArrayList<>();,private final ArrayList<Program> programs = null;,yes,group 36 37 38,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,step 36,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,step 37,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,step 38,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,group 36 37 38,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Client.java:101,no,return clientName;,return null;,no,step 36,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Client.java:101,no,return clientName;,return null;,no,step 37,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Client.java:101,no,return clientName;,return null;,no,step 38,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,35,src/main/java/org/example/Client.java:101,no,return clientName;,return null;,no,group 36 37 38,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,42,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 43,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,42,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,step 43,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,42,src/main/java/org/example/Recipe.java:9,no,this.status = status;,;,no,step 43,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,42,src/main/java/org/example/Client.java:46,no,this.Age = Age;,;,no,step 43,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,42,src/main/java/org/example/FeedbackAndReviewsManager.java:17,no,"private Map<String, List<Integer>> programRatings = new HashMap<>();","private Map<String, List<Integer>> programRatings;",no,step 43,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,42,src/main/java/org/example/Client.java:128,no,this.workoutsCompleted = doneWorkouts;,;,no,step 43,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:159,no,return email;,return false;,yes,step 55,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:159,no,return email;,return false;,yes,step 59,no,yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:159,yes,return email;,return false;,yes,group 55 56 59,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/ClientRepository.java:27,no,client.setPassword(newPassword);,;,no,step 55,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/ClientRepository.java:27,yes,client.setPassword(newPassword);,;,no,step 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/ClientRepository.java:27,yes,client.setPassword(newPassword);,;,no,group 55 56 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/ClientRepository.java:28,no,client.setName(newName);,;,no,step 55,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/ClientRepository.java:28,yes,client.setName(newName);,;,no,step 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/ClientRepository.java:28,yes,client.setName(newName);,;,no,group 55 56 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 55,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,group 55 56 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:46,no,this.Age = Age;,;,no,step 55,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:46,no,this.Age = Age;,;,no,step 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Client.java:46,no,this.Age = Age;,;,no,group 55 56 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Main.java:7,no,private static List<Program> programs = new ArrayList<>();,private static List<Program> programs;,no,step 55,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Main.java:7,no,private static List<Program> programs = new ArrayList<>();,private static List<Program> programs;,no,step 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,54,src/main/java/org/example/Main.java:7,no,private static List<Program> programs = new ArrayList<>();,private static List<Program> programs;,no,group 55 56 59,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Instructor.java:127,no,this.status = status;,;,no,step 68,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Instructor.java:127,yes,this.status = status;,;,no,step 72,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Instructor.java:127,yes,this.status = status;,;,no,group 68 72,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,step 68,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 72,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,group 68 72,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 68,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 72,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,group 68 72,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:88,no,return instructorRepository.getAllInstructors();,return null;,yes,step 68,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:88,no,return instructorRepository.getAllInstructors();,return null;,yes,step 72,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Admin.java:88,no,return instructorRepository.getAllInstructors();,return null;,yes,group 68 72,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Main.java:9,no,private static ProgramService programService = new ProgramService();,private static ProgramService programService;,no,step 68,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Main.java:9,no,private static ProgramService programService = new ProgramService();,private static ProgramService programService;,no,step 72,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Main.java:9,no,private static ProgramService programService = new ProgramService();,private static ProgramService programService;,no,group 68 72,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 68,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 72,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,67,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,group 68 72,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,step 78,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:58,no,return loggedIn;,return false;,yes,step 82,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:58,yes,return loggedIn;,return false;,yes,group 78 82,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Client.java:189,no,this.status = status;,;,no,step 78,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Client.java:189,yes,this.status = status;,;,no,step 82,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Client.java:189,yes,this.status = status;,;,no,group 78 82,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,step 78,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:49,no,loggedIn=true;,;,no,step 82,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:49,yes,loggedIn=true;,;,no,group 78 82,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,yes,step 78,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,yes,step 82,no,yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,yes,group 78 82,no,yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:30,no,private static final Logger logger = Logger.getLogger(Main.class.getName());,private static final Logger logger = null;,no,step 78,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:30,no,private static final Logger logger = Logger.getLogger(Main.class.getName());,private static final Logger logger = null;,no,step 82,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/Admin.java:30,no,private static final Logger logger = Logger.getLogger(Main.class.getName());,private static final Logger logger = null;,no,group 78 82,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/ProgramService.java:35,no,programList.add(program);,;,no,step 78,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/ProgramService.java:35,no,programList.add(program);,;,no,step 82,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,77,src/main/java/org/example/ProgramService.java:35,no,programList.add(program);,;,no,group 78 82,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Admin.java:291,yes,"System.out.println(""+------------------------+------------------------------------+"");",;,no,step 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Admin.java:291,yes,"System.out.println(""+------------------------+------------------------------------+"");",;,no,group 89 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Client.java:41,no,this.status = status;,;,no,step 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Client.java:41,yes,this.status = status;,;,no,group 89 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/InstructorRepository.java:21,no,return instructors;,return null;,yes,step 90,yes,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/InstructorRepository.java:21,yes,return instructors;,return null;,yes,group 89 90,no (the line does not run),yes
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Instructor.java:32,no,this.email = mail;,;,no,step 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Instructor.java:32,no,this.email = mail;,;,no,group 89 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Program.java:171,no,"System.out.println(client.getName() + "" has been enrolled in the program."");",;,no,step 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Program.java:171,no,"System.out.println(client.getName() + "" has been enrolled in the program."");",;,no,group 89 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Content.java:23,no,tutorial = videoTutorial;,;,no,step 90,,no
+SW-Project,src/test/java/Features/Admin/UserManagement.feature,88,src/main/java/org/example/Content.java:23,no,tutorial = videoTutorial;,;,no,group 89 90,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 9,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 10,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/User.java:20,yes,this.id = id;,;,no,group 4 6 7 9 10 11 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:61,no,this.fitnessGoal = fitnessGoal;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:61,no,this.fitnessGoal = fitnessGoal;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:61,no,this.fitnessGoal = fitnessGoal;,;,no,step 9,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:61,yes,this.fitnessGoal = fitnessGoal;,;,no,step 10,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:61,no,this.fitnessGoal = fitnessGoal;,;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:61,no,this.fitnessGoal = fitnessGoal;,;,no,step 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:61,yes,this.fitnessGoal = fitnessGoal;,;,no,group 4 6 7 9 10 11 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:45,no,this.age = age;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:45,no,this.age = age;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:45,yes,this.age = age;,;,no,step 9,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:45,no,this.age = age;,;,no,step 10,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:45,no,this.age = age;,;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:45,no,this.age = age;,;,no,step 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Profile.java:45,yes,this.age = age;,;,no,group 4 6 7 9 10 11 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 9,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 10,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,group 4 6 7 9 10 11 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 6,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 7,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 9,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 10,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 11,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 12,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,group 4 6 7 9 10 11 12,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,no,step 9,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,no,step 10,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,no,step 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,5,src/main/java/org/example/UserStatus.java:8,no,Deactivated,;,no,group 4 6 7 9 10 11 12,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:26,no,this.password = password;,;,no,step 16,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:26,no,this.password = password;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:26,no,this.password = password;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:26,no,this.password = password;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:26,yes,this.password = password;,;,no,group 4 16 17 19 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:40,no,result= true;,;,yes,step 16,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:40,no,result= true;,;,yes,step 17,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:40,no,result= true;,;,yes,step 19,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:40,no,result= true;,;,yes,step 20,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:40,yes,result= true;,;,yes,group 4 16 17 19 20,no (the line does not run),yes
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 16,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:20,no,this.id = id;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/User.java:20,yes,this.id = id;,;,no,group 4 16 17 19 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Content.java:23,no,tutorial = videoTutorial;,;,no,step 16,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Content.java:23,no,tutorial = videoTutorial;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Content.java:23,no,tutorial = videoTutorial;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Content.java:23,no,tutorial = videoTutorial;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Content.java:23,no,tutorial = videoTutorial;,;,no,group 4 16 17 19 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,step 16,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:31,no,this.name = name;,;,no,group 4 16 17 19 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:55,no,this.email = email;,;,no,step 16,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:55,no,this.email = email;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:55,no,this.email = email;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:55,no,this.email = email;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,15,src/main/java/org/example/Instructor.java:55,no,this.email = email;,;,no,group 4 16 17 19 20,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:42,no,return result;,return false;,yes,step 24,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:42,no,return result;,return false;,yes,step 25,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:42,yes,return result;,return false;,yes,group 4 24 25,no (the line does not run),yes
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:39,no,loggedIn = true;,;,yes,step 24,no,yes
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:39,no,loggedIn = true;,;,yes,step 25,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:39,yes,loggedIn = true;,;,yes,group 4 24 25,no (the line does not run),yes
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:46,yes,return loggedIn;,return false;,yes,step 24,no (the line does not run),yes
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:46,no,return loggedIn;,return false;,yes,step 25,yes,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/User.java:46,yes,return loggedIn;,return false;,yes,group 4 24 25,no (the line does not run),yes
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Main.java:9,no,private static ProgramService programService = new ProgramService();,private static ProgramService programService;,no,step 24,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Main.java:9,no,private static ProgramService programService = new ProgramService();,private static ProgramService programService;,no,step 25,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Main.java:9,no,private static ProgramService programService = new ProgramService();,private static ProgramService programService;,no,group 4 24 25,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Instructor.java:56,no,this.password = password;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Instructor.java:56,no,this.password = password;,;,no,step 25,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Instructor.java:56,no,this.password = password;,;,no,group 4 24 25,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,step 24,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,step 25,,no
+SW-Project,src/test/java/Features/Client/Account Management.feature,23,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,group 4 24 25,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,6,src/main/java/org/example/Content.java:23,no,tutorial = videoTutorial;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,6,src/main/java/org/example/Instructor.java:58,no,this.name = name;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,6,src/main/java/org/example/Content.java:24,no,this.documentation = documentation;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,6,src/main/java/org/example/ClientRepository.java:9,no,private List<Client> clients = new ArrayList<>();,private List<Client> clients;,yes,step 7,yes,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,6,src/main/java/org/example/HealthTip.java:8,no,this.name = name;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,6,src/main/java/org/example/Schedule.java:19,no,this.time = time;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,12,src/main/java/org/example/Schedule.java:38,no,return days;,return null;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,12,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,12,src/main/java/org/example/Client.java:46,no,this.Age = Age;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,12,src/main/java/org/example/Program.java:65,no,this.goals = goals;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,12,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 13,yes,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,12,src/main/java/org/example/Article.java:23,no,this.status = status;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/FeedbackAndReviewsManager.java:77,no,"programSuggestions.put(programName, suggestion);",;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/FeedbackAndReviewsManager.java:77,yes,"programSuggestions.put(programName, suggestion);",;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/FeedbackAndReviewsManager.java:77,yes,"programSuggestions.put(programName, suggestion);",;,no,group 18 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:35,no,this.email = email;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:35,no,this.email = email;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:35,no,this.email = email;,;,no,group 18 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:30,no,this.password = password;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:30,no,this.password = password;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:30,no,this.password = password;,;,no,group 18 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Instructor.java:33,no,this.Age = Age;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Instructor.java:33,no,this.Age = Age;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Instructor.java:33,no,this.Age = Age;,;,no,group 18 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Program.java:203,no,this.endDate = startDate;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Program.java:203,no,this.endDate = startDate;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Program.java:203,no,this.endDate = startDate;,;,no,group 18 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:128,no,this.workoutsCompleted = doneWorkouts;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:128,no,this.workoutsCompleted = doneWorkouts;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Client/Feedback And Reviews.feature,17,src/main/java/org/example/Client.java:128,no,this.workoutsCompleted = doneWorkouts;,;,no,group 18 19,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,7,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,step 8,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,7,src/main/java/org/example/Main.java:14,no,private static ProgressManager progressManager = new ProgressManager();,private static ProgressManager progressManager;,no,step 8,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,7,src/main/java/org/example/Schedule.java:46,no,this.days = days;,;,no,step 8,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,7,src/main/java/org/example/ClientRepository.java:9,no,private List<Client> clients = new ArrayList<>();,private List<Client> clients;,yes,step 8,yes,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,7,src/main/java/org/example/Admin.java:30,no,private static final Logger logger = Logger.getLogger(Main.class.getName());,private static final Logger logger = null;,no,step 8,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,7,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,step 8,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,12,src/main/java/org/example/Admin.java:27,no,private final List<Recipe> recipes = new ArrayList<>();,private final List<Recipe> recipes = null;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,12,src/main/java/org/example/Admin.java:124,no,programs.add(program);,;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,12,src/main/java/org/example/Article.java:22,no,this.name = name;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,12,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 13,yes,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,12,src/main/java/org/example/Instructor.java:56,no,this.password = password;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,12,src/main/java/org/example/HealthTip.java:8,no,this.name = name;,;,no,step 13,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,group 18 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/FeedbackAndReviewsManager.java:27,no,"private Map<String, String> programSuggestions = new HashMap<>();","private Map<String, String> programSuggestions;",no,step 18,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/FeedbackAndReviewsManager.java:27,no,"private Map<String, String> programSuggestions = new HashMap<>();","private Map<String, String> programSuggestions;",no,step 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/FeedbackAndReviewsManager.java:27,no,"private Map<String, String> programSuggestions = new HashMap<>();","private Map<String, String> programSuggestions;",no,group 18 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Program.java:170,no,clientsEnrolled.add(client);,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Program.java:170,no,clientsEnrolled.add(client);,;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Program.java:170,no,clientsEnrolled.add(client);,;,no,group 18 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Program.java:66,no,this.content = content;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Program.java:66,no,this.content = content;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Program.java:66,no,this.content = content;,;,no,group 18 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Schedule.java:18,no,this.days = days;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Schedule.java:18,no,this.days = days;,;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Schedule.java:18,no,this.days = days;,;,no,group 18 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,step 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,17,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,group 18 20,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Schedule.java:18,no,this.days = days;,;,no,step 26,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Schedule.java:18,no,this.days = days;,;,no,step 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Schedule.java:18,no,this.days = days;,;,no,group 26 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Instructor.java:56,no,this.password = password;,;,no,step 26,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Instructor.java:56,no,this.password = password;,;,no,step 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Instructor.java:56,no,this.password = password;,;,no,group 26 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,step 26,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,step 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Client.java:29,no,this.email = email;,;,no,group 26 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Instructor.java:58,no,this.name = name;,;,no,step 26,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Instructor.java:58,no,this.name = name;,;,no,step 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Instructor.java:58,no,this.name = name;,;,no,group 26 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Schedule.java:46,no,this.days = days;,;,no,step 26,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Schedule.java:46,no,this.days = days;,;,no,step 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Schedule.java:46,no,this.days = days;,;,no,group 26 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Admin.java:41,no,this.clientRepository = clientRepository;,this.clientRepository = null;,no,step 26,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Admin.java:41,no,this.clientRepository = clientRepository;,this.clientRepository = null;,no,step 28,,no
+SW-Project,src/test/java/Features/Client/Program Exploration and Enrollment.feature,25,src/main/java/org/example/Admin.java:41,no,this.clientRepository = clientRepository;,this.clientRepository = null;,no,group 26 28,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,5,src/main/java/org/example/Admin.java:30,no,private static final Logger logger = Logger.getLogger(Main.class.getName());,private static final Logger logger = null;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,5,src/main/java/org/example/Admin.java:25,no,private final List<Article> articles = new ArrayList<>();,private final List<Article> articles = null;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,5,src/main/java/org/example/HealthTip.java:9,no,this.status =status;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,5,src/main/java/org/example/Instructor.java:100,no,programs.add(program);,;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,5,src/main/java/org/example/ProgressManager.java:34,no,"progressData.put(""Weight"", weight);",;,yes,step 6,yes,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,5,src/main/java/org/example/Program.java:170,no,clientsEnrolled.add(client);,;,no,step 6,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,9,src/main/java/org/example/Schedule.java:62,no,this.time = time;,;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,9,src/main/java/org/example/ProgressManager.java:63,no,return achievements;,return null;,yes,step 11,yes,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,9,src/main/java/org/example/ClientRepository.java:9,no,private List<Client> clients = new ArrayList<>();,private List<Client> clients;,yes,step 11,yes,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,9,src/main/java/org/example/Main.java:14,no,private static ProgressManager progressManager = new ProgressManager();,private static ProgressManager progressManager;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,9,src/main/java/org/example/Admin.java:27,no,private final List<Recipe> recipes = new ArrayList<>();,private final List<Recipe> recipes = null;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,9,src/main/java/org/example/User.java:12,no,"this.password = """";",;,no,step 11,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,16,src/main/java/org/example/Client.java:46,no,this.Age = Age;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,16,src/main/java/org/example/Admin.java:40,no,this.instructorRepository = instructorRepository;,this.instructorRepository = null;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,16,src/main/java/org/example/Program.java:63,no,this.duration = duration;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,16,src/main/java/org/example/Client.java:25,no,private final List<String> feedbacks = new ArrayList<>();,private final List<String> feedbacks = null;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,16,src/main/java/org/example/Program.java:64,no,this.difficultyLevel  = difficultyLevel;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,16,src/main/java/org/example/Schedule.java:19,no,this.time = time;,;,no,step 18,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,step 25,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,group 24 25,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/ClientRepository.java:9,no,private List<Client> clients = new ArrayList<>();,private List<Client> clients;,yes,step 24,yes,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/ClientRepository.java:9,no,private List<Client> clients = new ArrayList<>();,private List<Client> clients;,yes,step 25,yes,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/ClientRepository.java:9,no,private List<Client> clients = new ArrayList<>();,private List<Client> clients;,yes,group 24 25,yes,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Program.java:169,no,if (!clientsEnrolled.contains(client)) {,if (false) {,no,step 24,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Program.java:169,no,if (!clientsEnrolled.contains(client)) {,if (false) {,no,step 25,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Program.java:169,no,if (!clientsEnrolled.contains(client)) {,if (false) {,no,group 24 25,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Schedule.java:20,no,this.scheduleType = scheduleType;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Schedule.java:20,no,this.scheduleType = scheduleType;,;,no,step 25,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Schedule.java:20,no,this.scheduleType = scheduleType;,;,no,group 24 25,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Schedule.java:62,no,this.time = time;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Schedule.java:62,no,this.time = time;,;,no,step 25,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/Schedule.java:62,no,this.time = time;,;,no,group 24 25,,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/ProgressManager.java:104,no,"summary.put(""BMI Reduction"", bmiReduction);",;,yes,step 24,yes,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/ProgressManager.java:104,no,"summary.put(""BMI Reduction"", bmiReduction);",;,yes,step 25,yes,no
+SW-Project,src/test/java/Features/Client/Progress Tracking.feature,23,src/main/java/org/example/ProgressManager.java:104,no,"summary.put(""BMI Reduction"", bmiReduction);",;,yes,group 24 25,yes,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,2,src/main/java/org/example/Schedule.java:38,no,return days;,return null;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,2,src/main/java/org/example/Client.java:24,no,private final List<String> messages = new ArrayList<>();,private final List<String> messages = null;,yes,step 3,yes,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,2,src/main/java/org/example/ProgramService.java:15,no,private List<Client> clients = new ArrayList<>();,;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,2,src/main/java/org/example/Instructor.java:33,no,this.Age = Age;,;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,2,src/main/java/org/example/Client.java:47,no,enrolledPrograms = new ArrayList<>();,;,yes,step 3,yes,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,2,src/main/java/org/example/Client.java:44,no,this.clientName = name;,;,yes,step 3,yes,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,8,src/main/java/org/example/ProgramService.java:26,no,programList = new ArrayList<>();,programList = null;,yes,step 9,yes,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,8,src/main/java/org/example/Instructor.java:119,no,return name;,return null;,no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,8,src/main/java/org/example/Article.java:23,no,this.status = status;,;,no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,8,src/main/java/org/example/InstructorRepository.java:12,no,instructors.add(instructor);,;,no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,8,src/main/java/org/example/Instructor.java:32,no,this.email = mail;,;,no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/clientInteraction.feature,8,src/main/java/org/example/FeedbackAndReviewsManager.java:17,no,"private Map<String, List<Integer>> programRatings = new HashMap<>();","private Map<String, List<Integer>> programRatings;",no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Instructor.java:83,no,return programs;,return null;,yes,step 7,yes,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Instructor.java:83,yes,return programs;,return null;,yes,step 10,no (the line does not run),yes
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Instructor.java:83,yes,return programs;,return null;,yes,group 7 10,no (the line does not run),yes
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Program.java:88,no,return programTitle;,return null;,yes,step 7,yes,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Program.java:88,yes,return programTitle;,return null;,yes,step 10,no (the line does not run),yes
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Program.java:88,yes,return programTitle;,return null;,yes,group 7 10,no (the line does not run),yes
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Article.java:22,no,this.name = name;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Article.java:22,no,this.name = name;,;,no,step 10,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Article.java:22,no,this.name = name;,;,no,group 7 10,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Schedule.java:19,no,this.time = time;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Schedule.java:19,no,this.time = time;,;,no,step 10,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Schedule.java:19,no,this.time = time;,;,no,group 7 10,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Client.java:34,no,this.clientName = clientName;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Client.java:34,no,this.clientName = clientName;,;,no,step 10,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Client.java:34,no,this.clientName = clientName;,;,no,group 7 10,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Instructor.java:99,no,if (!programs.contains(program)) {,if (false) {,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Instructor.java:99,no,if (!programs.contains(program)) {,if (false) {,no,step 10,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,9,src/main/java/org/example/Instructor.java:99,no,if (!programs.contains(program)) {,if (false) {,no,group 7 10,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:131,no,this.price = price;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:131,yes,this.price = price;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:131,no,this.price = price;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:131,yes,this.price = price;,;,no,group 7 17 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:75,no,this.schedule = schedule;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:75,no,this.schedule = schedule;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:75,yes,this.schedule = schedule;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:75,yes,this.schedule = schedule;,;,no,group 7 17 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:42,no,"schedule = new Schedule(new String[] {""Sunday"",""Tuesday"",""Thursday""},""5:00 Pm - 7:00 Pm"",""Online"");",;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:42,yes,"schedule = new Schedule(new String[] {""Sunday"",""Tuesday"",""Thursday""},""5:00 Pm - 7:00 Pm"",""Online"");",;,no,step 17,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:42,no,"schedule = new Schedule(new String[] {""Sunday"",""Tuesday"",""Thursday""},""5:00 Pm - 7:00 Pm"",""Online"");",;,no,step 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:42,yes,"schedule = new Schedule(new String[] {""Sunday"",""Tuesday"",""Thursday""},""5:00 Pm - 7:00 Pm"",""Online"");",;,no,group 7 17 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Instructor.java:57,no,programs = new ArrayList<>();,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Instructor.java:57,no,programs = new ArrayList<>();,;,no,step 17,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Instructor.java:57,no,programs = new ArrayList<>();,;,no,step 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Instructor.java:57,no,programs = new ArrayList<>();,;,no,group 7 17 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,step 17,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,step 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Client.java:133,no,this.sessionsAttended = sessionsAttended;,;,no,group 7 17 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:243,no,"sb.append(""Schedule: "").append(schedule.toString()).append(""\n"");",;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:243,no,"sb.append(""Schedule: "").append(schedule.toString()).append(""\n"");",;,no,step 17,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:243,no,"sb.append(""Schedule: "").append(schedule.toString()).append(""\n"");",;,no,step 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,16,src/main/java/org/example/Program.java:243,no,"sb.append(""Schedule: "").append(schedule.toString()).append(""\n"");",;,no,group 7 17 24,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,29,src/main/java/org/example/Program.java:65,no,this.goals = goals;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,29,src/main/java/org/example/Schedule.java:62,no,this.time = time;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,29,src/main/java/org/example/Client.java:67,no,clientName = name;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,29,src/main/java/org/example/Complaint.java:9,no,this.status =status;,;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,29,src/main/java/org/example/Main.java:14,no,private static ProgressManager progressManager = new ProgressManager();,private static ProgressManager progressManager;,no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/notificationsAndUpdates.feature,29,src/main/java/org/example/FeedbackAndReviewsManager.java:22,no,"private Map<String, List<String>> programReviews = new HashMap<>();","private Map<String, List<String>> programReviews;",no,step 7,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:100,no,System.out.println(programDetailsAsString(program));,;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:100,yes,System.out.println(programDetailsAsString(program));,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:100,yes,System.out.println(programDetailsAsString(program));,;,no,group 3 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/Program.java:152,no,return goals;,return null;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/Program.java:152,yes,return goals;,return null;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/Program.java:152,yes,return goals;,return null;,no,group 3 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:98,no,"System.out.println(""Available Programs:"");",;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:98,yes,"System.out.println(""Available Programs:"");",;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:98,yes,"System.out.println(""Available Programs:"");",;,no,group 3 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/Client.java:72,no,if (!enrolledPrograms.contains(program)) {,if (false) {,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/Client.java:72,no,if (!enrolledPrograms.contains(program)) {,if (false) {,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/Client.java:72,no,if (!enrolledPrograms.contains(program)) {,if (false) {,no,group 3 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/User.java:11,no,"this.id = """";",;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/User.java:11,no,"this.id = """";",;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/User.java:11,no,"this.id = """";",;,no,group 3 6,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:26,no,programList = new ArrayList<>();,programList = null;,yes,step 3,yes,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:26,no,programList = new ArrayList<>();,programList = null;,yes,step 6,yes,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,5,src/main/java/org/example/ProgramService.java:26,no,programList = new ArrayList<>();,programList = null;,yes,group 3 6,yes,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,21,src/main/java/org/example/Admin.java:20,no,private boolean loggedIn=true;,private boolean loggedIn;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,21,src/main/java/org/example/Client.java:24,no,private final List<String> messages = new ArrayList<>();,private final List<String> messages = null;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,21,src/main/java/org/example/Client.java:36,no,this.password = password;,;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,21,src/main/java/org/example/Client.java:45,no,this.email = email;,;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,21,src/main/java/org/example/ProgramService.java:47,no,return program;,;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,21,src/main/java/org/example/Program.java:170,no,clientsEnrolled.add(client);,;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Program.java:88,no,return programTitle;,return null;,yes,step 3,yes,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Program.java:88,yes,return programTitle;,return null;,yes,step 39,no (the line does not run),yes
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Program.java:88,no,return programTitle;,return null;,yes,step 40,yes,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Program.java:88,yes,return programTitle;,return null;,yes,group 3 39 40,no (the line does not run),yes
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/ProgramService.java:164,no,if (program.getTitle().equalsIgnoreCase(programTitle)) {,if (false) {,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/ProgramService.java:164,yes,if (program.getTitle().equalsIgnoreCase(programTitle)) {,if (false) {,no,step 39,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/ProgramService.java:164,no,if (program.getTitle().equalsIgnoreCase(programTitle)) {,if (false) {,no,step 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/ProgramService.java:164,yes,if (program.getTitle().equalsIgnoreCase(programTitle)) {,if (false) {,no,group 3 39 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,step 39,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,step 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Admin.java:28,no,private final List<Complaint> complaints = new ArrayList<>();,private final List<Complaint> complaints = null;,no,group 3 39 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/User.java:12,no,"this.password = """";",;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/User.java:12,no,"this.password = """";",;,no,step 39,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/User.java:12,no,"this.password = """";",;,no,step 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/User.java:12,no,"this.password = """";",;,no,group 3 39 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,step 39,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,step 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Client.java:73,no,enrolledPrograms.add(program);,;,no,group 3 39 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Main.java:10,no,private static User currentUser = new User();,private static User currentUser;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Main.java:10,no,private static User currentUser = new User();,private static User currentUser;,no,step 39,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Main.java:10,no,private static User currentUser = new User();,private static User currentUser;,no,step 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,38,src/main/java/org/example/Main.java:10,no,private static User currentUser = new User();,private static User currentUser;,no,group 3 39 40,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,54,src/main/java/org/example/FeedbackAndReviewsManager.java:22,no,"private Map<String, List<String>> programReviews = new HashMap<>();","private Map<String, List<String>> programReviews;",no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,54,src/main/java/org/example/Client.java:101,no,return clientName;,return null;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,54,src/main/java/org/example/Admin.java:27,no,private final List<Recipe> recipes = new ArrayList<>();,private final List<Recipe> recipes = null;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,54,src/main/java/org/example/Program.java:83,no,return schedule;,return null;,yes,step 3,yes,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,54,src/main/java/org/example/ProgramService.java:83,no,"deletionStatus = ""Success"";",;,yes,step 3,yes,no
+SW-Project,src/test/java/Features/Instructor/ProgramManagment.feature,54,src/main/java/org/example/Main.java:11,no,private static Profile currentProfile = new Profile();,private static Profile currentProfile;,no,step 3,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:65,no,return documentation;,return null;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:65,yes,return documentation;,return null;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:65,no,return documentation;,return null;,no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:65,no,return documentation;,return null;,no,step 10,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:65,yes,return documentation;,return null;,no,group 5 6 9 10,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:34,no,this.tutorial = content.getVideoTutorials();,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:34,yes,this.tutorial = content.getVideoTutorials();,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:34,no,this.tutorial = content.getVideoTutorials();,;,no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:34,no,this.tutorial = content.getVideoTutorials();,;,no,step 10,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:34,yes,this.tutorial = content.getVideoTutorials();,;,no,group 5 6 9 10,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:93,no,tutorial = videoTutorial;,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:93,yes,tutorial = videoTutorial;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:93,no,tutorial = videoTutorial;,;,no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:93,no,tutorial = videoTutorial;,;,no,step 10,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Content.java:93,yes,tutorial = videoTutorial;,;,no,group 5 6 9 10,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 5,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 6,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 9,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,step 10,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/InstructorRepository.java:9,no,private List<Instructor> instructors = new ArrayList<>();,private List<Instructor> instructors;,yes,group 5 6 9 10,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Instructor.java:34,no,programs = new ArrayList<>();,;,yes,step 5,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Instructor.java:34,no,programs = new ArrayList<>();,;,yes,step 6,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Instructor.java:34,no,programs = new ArrayList<>();,;,yes,step 9,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Instructor.java:34,no,programs = new ArrayList<>();,;,yes,step 10,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/Instructor.java:34,no,programs = new ArrayList<>();,;,yes,group 5 6 9 10,yes,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 9,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 10,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,8,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,group 5 6 9 10,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:47,no,return image;,return null;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:47,yes,return image;,return null;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:47,no,return image;,return null;,no,step 14,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:47,no,return image;,return null;,no,step 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:47,yes,return image;,return null;,no,group 5 6 14 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:35,no,this.documentation = content.getDocumentation();,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:35,yes,this.documentation = content.getDocumentation();,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:35,no,this.documentation = content.getDocumentation();,;,no,step 14,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:35,no,this.documentation = content.getDocumentation();,;,no,step 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:35,yes,this.documentation = content.getDocumentation();,;,no,group 5 6 14 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:92,no,System.out.println(tutorial);,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:92,yes,System.out.println(tutorial);,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:92,no,System.out.println(tutorial);,;,no,step 14,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:92,no,System.out.println(tutorial);,;,no,step 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Content.java:92,yes,System.out.println(tutorial);,;,no,group 5 6 14 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 14,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,step 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/ProgressManager.java:16,no,"private Map<String, String> progressData = new HashMap<>();","private Map<String, String> progressData;",no,group 5 6 14 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Program.java:193,no,this.startDate = startDate;,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Program.java:193,no,this.startDate = startDate;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Program.java:193,no,this.startDate = startDate;,;,no,step 14,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Program.java:193,no,this.startDate = startDate;,;,no,step 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Program.java:193,no,this.startDate = startDate;,;,no,group 5 6 14 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 14,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,step 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,13,src/main/java/org/example/Main.java:8,no,private static List<Instructor> instructors = new ArrayList<>();,private static List<Instructor> instructors;,no,group 5 6 14 15,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:83,no,return tutorial;,return null;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:83,yes,return tutorial;,return null;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:83,no,return tutorial;,return null;,no,step 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:83,yes,return tutorial;,return null;,no,group 5 6 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:35,no,this.documentation = content.getDocumentation();,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:35,yes,this.documentation = content.getDocumentation();,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:35,no,this.documentation = content.getDocumentation();,;,no,step 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:35,yes,this.documentation = content.getDocumentation();,;,no,group 5 6 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:93,no,tutorial = videoTutorial;,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:93,yes,tutorial = videoTutorial;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:93,no,tutorial = videoTutorial;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Content.java:93,yes,tutorial = videoTutorial;,;,no,group 5 6 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/ClientRepository.java:12,no,clients.add(client);,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/ClientRepository.java:12,no,clients.add(client);,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/ClientRepository.java:12,no,clients.add(client);,;,no,step 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/ClientRepository.java:12,no,clients.add(client);,;,no,group 5 6 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Program.java:63,no,this.duration = duration;,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Program.java:63,no,this.duration = duration;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Program.java:63,no,this.duration = duration;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Program.java:63,no,this.duration = duration;,;,no,group 5 6 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Schedule.java:46,no,this.days = days;,;,no,step 5,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Schedule.java:46,no,this.days = days;,;,no,step 6,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Schedule.java:46,no,this.days = days;,;,no,step 19,,no
+SW-Project,src/test/java/Features/Instructor/progressTracking.feature,18,src/main/java/org/example/Schedule.java:46,no,this.days = days;,;,no,group 5 6 19,,no

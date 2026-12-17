@@ -1,0 +1,103 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+02160_roborally,src/test/resources/featureFiles/Initialization.feature,16,src/main/java/model/game/board/mat/ProgrammingDeck.java:48,no,for (int i = 0; i < ProgrammingDeck.NUMBER_OF_CARDBACKUP; i++),;,no,step 17,,no
+02160_roborally,src/test/resources/featureFiles/Initialization.feature,16,src/main/java/model/game/board/mat/ProgrammingDeck.java:39,no,add(new CardMove2());,;,no,step 17,,no
+02160_roborally,src/test/resources/featureFiles/Initialization.feature,16,src/main/java/controller/server/ServerConnection.java:41,no,connection.setRequestMethod(this.method);,;,no,step 17,,no
+02160_roborally,src/test/resources/featureFiles/Initialization.feature,16,src/main/java/model/game/board/mat/ProgrammingDeck.java:28,no,this.shuffle(this.cards);,;,no,step 17,,no
+02160_roborally,src/test/resources/featureFiles/Initialization.feature,16,src/main/java/model/game/board/mat/ProgrammingDeck.java:50,no,for (int i = 0; i < ProgrammingDeck.NUMBER_OF_CARDPOWERUP; i++),;,no,step 17,,no
+02160_roborally,src/test/resources/featureFiles/Initialization.feature,16,src/main/java/model/game/board/mat/ProgrammingDeck.java:46,no,for (int i = 0; i < ProgrammingDeck.NUMBER_OF_CARDUTURN; i++),;,no,step 17,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,17,src/main/java/model/Game.java:32,no,INSTANCE = new Game();,;,yes,step 20,yes,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,17,src/main/java/controller/server/ServerConnection.java:39,no,URL url = new URL(SERVER_URL + this.path);,URL url = null;,no,step 20,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,17,src/main/java/controller/server/ServerConnection.java:105,no,this.method = method;,;,no,step 20,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,17,src/main/java/content/RobotNameEnum.java:10,no,"TRUNDLE_BOT(""TRUNDLE_BOT"");",;,no,step 20,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,17,src/main/java/model/game/board/mat/ProgrammingDeck.java:38,no,for (int i = 0; i < ProgrammingDeck.NUMBER_OF_CARDMOVE2; i++),;,yes,step 20,yes,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,17,src/main/java/model/game/Player.java:32,no,this.discardPile = new DiscardPile();,;,yes,step 20,yes,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,30,src/main/java/model/game/board/mat/ProgrammingDeck.java:34,no,for (int i = 0; i < ProgrammingDeck.NUMBER_OF_CARDAGAIN; i++),;,no,step 33,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,30,src/main/java/controller/server/ServerConnection.java:40,no,HttpURLConnection connection = (HttpURLConnection) url.openConnection();,HttpURLConnection connection = null;,no,step 33,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,30,src/main/java/model/game/Player.java:37,no,this.programmingDeck = new ProgrammingDeck();,;,yes,step 33,yes,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,30,src/main/java/model/game/Player.java:29,no,this.name = name;,;,yes,step 33,yes,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,30,src/main/java/model/game/board/mat/ProgrammingDeck.java:28,no,this.shuffle(this.cards);,;,no,step 33,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,30,src/main/java/content/RobotNameEnum.java:10,no,"TRUNDLE_BOT(""TRUNDLE_BOT"");",;,no,step 33,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,40,src/main/java/model/Game.java:58,yes,if (this.userName.equals(participant.getName())) {,if (false) {,yes,step 42,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,40,src/main/java/model/Game.java:59,yes,return participant;,;,yes,step 42,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,40,src/main/java/controller/server/UserController.java:39,no,return this.getResponse();,return null;,no,step 42,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,40,src/main/java/controller/server/ServerConnection.java:33,no,private JSONObject response = new JSONObject();,private JSONObject response;,no,step 42,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,40,src/main/java/controller/server/ServerConnection.java:105,no,this.method = method;,;,no,step 42,,no
+02160_roborally,src/test/resources/featureFiles/Interaction.feature,40,src/main/java/model/game/board/mat/ProgrammingDeck.java:37,no,add(new CardMove1());,;,no,step 42,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,14,src/main/java/controller/server/UserController.java:39,no,return this.getResponse();,return null;,no,step 16,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,14,src/main/java/model/game/Player.java:39,no,this.registerArea = new RegisterArea();,;,yes,step 16,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,14,src/main/java/model/game/board/mat/ProgrammingDeck.java:40,no,for (int i = 0; i < ProgrammingDeck.NUMBER_OF_CARDMOVE3; i++),;,no,step 16,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,14,src/main/java/controller/server/ServerConnection.java:105,no,this.method = method;,;,no,step 16,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,14,src/main/java/model/Game.java:28,no,return INSTANCE;,return null;,yes,step 16,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,14,src/main/java/model/game/board/mat/DiscardPile.java:16,no,this.discards = new ArrayList<>();,;,no,step 16,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/model/Game.java:170,yes,if (player.getRobot().getPosition().equals(newPos)) {,if (false) {,yes,step 117,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/model/Game.java:170,yes,if (player.getRobot().getPosition().equals(newPos)) {,if (false) {,yes,group 116 117,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/model/game/card/behaviour/Movement.java:50,yes,"tile = GameMap.getInstance().getTileAtPosition(new Position(row, col));",;,no,step 117,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/model/game/card/behaviour/Movement.java:50,yes,"tile = GameMap.getInstance().getTileAtPosition(new Position(row, col));",;,no,group 116 117,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/content/OrientationEnum.java:23,yes,return S;,;,no,step 117,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/content/OrientationEnum.java:23,yes,return S;,;,no,group 116 117,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/model/game/board/map/element/ConveyorBelt.java:21,no,super(position);,;,no,step 117,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/model/game/board/map/element/ConveyorBelt.java:21,no,super(position);,;,no,group 116 117,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/model/game/board/map/element/Charger.java:9,no,super(position);,;,no,step 117,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/model/game/board/map/element/Charger.java:9,no,super(position);,;,no,group 116 117,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/utils/MapReader.java:142,no,return result;,return null;,yes,step 117,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,113,src/main/java/utils/MapReader.java:142,no,return result;,return null;,yes,group 116 117,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/model/game/card/behaviour/Movement.java:50,yes,"tile = GameMap.getInstance().getTileAtPosition(new Position(row, col));",;,yes,step 171,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/model/game/card/behaviour/Movement.java:50,yes,"tile = GameMap.getInstance().getTileAtPosition(new Position(row, col));",;,yes,group 170 171,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/model/game/card/CardMove1.java:17,yes,return this;,return null;,no,step 171,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/model/game/card/CardMove1.java:17,yes,return this;,return null;,no,group 170 171,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/content/OrientationEnum.java:23,yes,return S;,;,no,step 171,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/content/OrientationEnum.java:23,yes,return S;,;,no,group 170 171,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/model/game/Player.java:33,no,this.registerArea = new RegisterArea();,;,yes,step 171,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/model/game/Player.java:33,no,this.registerArea = new RegisterArea();,;,yes,group 170 171,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/controller/server/ServerConnection.java:97,no,return this.response;,return null;,no,step 171,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/controller/server/ServerConnection.java:97,no,return this.response;,return null;,no,group 170 171,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/utils/MapReader.java:80,no,"return createLaser(row, col, false);",;,yes,step 171,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,167,src/main/java/utils/MapReader.java:80,no,"return createLaser(row, col, false);",;,yes,group 170 171,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/model/game/card/behaviour/Movement.java:17,yes,"newPos = new Position(currentPos.getRow() - amount, currentPos.getCol());",newPos = null;,yes,step 183,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/model/game/card/behaviour/Movement.java:17,yes,"newPos = new Position(currentPos.getRow() - amount, currentPos.getCol());",newPos = null;,yes,group 182 183,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/model/game/card/behaviour/Movement.java:24,yes,break;,;,no,step 183,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/model/game/card/behaviour/Movement.java:24,yes,break;,;,no,group 182 183,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/model/game/card/CardMove1.java:15,yes,"Position newPos = Movement.calculateNewPosition(robotOrientation, currentPos, 1);",Position newPos = null;,yes,step 183,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/model/game/card/CardMove1.java:15,yes,"Position newPos = Movement.calculateNewPosition(robotOrientation, currentPos, 1);",Position newPos = null;,yes,group 182 183,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/utils/MapReader.java:56,no,"return createConveyorBelt(row, col, OrientationEnum.E, 2);",;,yes,step 183,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/utils/MapReader.java:56,no,"return createConveyorBelt(row, col, OrientationEnum.E, 2);",;,yes,group 182 183,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/utils/MapReader.java:102,no,Class<?> clz = Class.forName(FULLY_QUALIFIED_NAME_OF_CONVEYORBELT);,Class<?> clz = null;,yes,step 183,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/utils/MapReader.java:102,no,Class<?> clz = Class.forName(FULLY_QUALIFIED_NAME_OF_CONVEYORBELT);,Class<?> clz = null;,yes,group 182 183,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/model/game/board/map/GameMap.java:51,no,this.content = MapReader.txtToTileMatrix(mapName);,;,yes,step 183,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,179,src/main/java/model/game/board/map/GameMap.java:51,no,this.content = MapReader.txtToTileMatrix(mapName);,;,yes,group 182 183,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/content/OrientationEnum.java:23,yes,return S;,;,no,step 196,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/content/OrientationEnum.java:23,yes,return S;,;,no,group 195 196,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/model/game/card/CardBackUp.java:11,yes,OrientationEnum robotOrientation = robot.getOrientation();,OrientationEnum robotOrientation = null;,yes,step 196,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/model/game/card/CardBackUp.java:11,yes,OrientationEnum robotOrientation = robot.getOrientation();,OrientationEnum robotOrientation = null;,yes,group 195 196,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/model/game/card/behaviour/Movement.java:43,yes,if (movement == 1) {,if (false) {,no,step 196,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/model/game/card/behaviour/Movement.java:43,yes,if (movement == 1) {,if (false) {,no,group 195 196,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/model/Game.java:26,no,INSTANCE = new Game();,;,yes,step 196,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/model/Game.java:26,no,INSTANCE = new Game();,;,yes,group 195 196,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/utils/MapReader.java:32,no,"BufferedReader readerBuf = new BufferedReader(new InputStreamReader(is, ""UTF-8""));",BufferedReader readerBuf = null;,yes,step 196,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/utils/MapReader.java:32,no,"BufferedReader readerBuf = new BufferedReader(new InputStreamReader(is, ""UTF-8""));",BufferedReader readerBuf = null;,yes,group 195 196,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/model/game/board/map/element/ConveyorBelt.java:31,no,this.distance = distance;,;,no,step 196,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,192,src/main/java/model/game/board/map/element/ConveyorBelt.java:31,no,this.distance = distance;,;,no,group 195 196,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/behaviour/Movement.java:36,no,if (!(row >= 0 && row < GameMap.getInstance().getHeight() && col >= 0 && col < GameMap.getInstance().getWidth())) {,if (false) {,yes,step 207,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/behaviour/Movement.java:36,yes,if (!(row >= 0 && row < GameMap.getInstance().getHeight() && col >= 0 && col < GameMap.getInstance().getWidth())) {,if (false) {,yes,step 208,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/behaviour/Movement.java:36,yes,if (!(row >= 0 && row < GameMap.getInstance().getHeight() && col >= 0 && col < GameMap.getInstance().getWidth())) {,if (false) {,yes,group 207 208,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/CardMove1.java:11,no,OrientationEnum robotOrientation = robot.getOrientation();,OrientationEnum robotOrientation = null;,yes,step 207,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/CardMove1.java:11,yes,OrientationEnum robotOrientation = robot.getOrientation();,OrientationEnum robotOrientation = null;,yes,step 208,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/CardMove1.java:11,yes,OrientationEnum robotOrientation = robot.getOrientation();,OrientationEnum robotOrientation = null;,yes,group 207 208,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/behaviour/Movement.java:38,no,return false;,;,yes,step 207,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/behaviour/Movement.java:38,yes,return false;,;,yes,step 208,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/card/behaviour/Movement.java:38,yes,return false;,;,yes,group 207 208,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/board/map/element/Wall.java:38,no,break;,;,no,step 207,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/board/map/element/Wall.java:38,no,break;,;,no,step 208,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/board/map/element/Wall.java:38,no,break;,;,no,group 207 208,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/board/map/element/Wall.java:32,no,break;,;,no,step 207,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/board/map/element/Wall.java:32,no,break;,;,no,step 208,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/model/game/board/map/element/Wall.java:32,no,break;,;,no,group 207 208,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/utils/MapReader.java:104,no,return conveyorBelt;,return null;,yes,step 207,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/utils/MapReader.java:104,no,return conveyorBelt;,return null;,yes,step 208,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,204,src/main/java/utils/MapReader.java:104,no,return conveyorBelt;,return null;,yes,group 207 208,yes,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,232,src/main/java/model/game/card/behaviour/Movement.java:26,yes,"newPos = new Position(currentPos.getRow(), currentPos.getCol() - amount);",newPos = null;,yes,step 235,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,232,src/main/java/model/game/card/behaviour/Movement.java:17,yes,"newPos = new Position(currentPos.getRow() - amount, currentPos.getCol());",newPos = null;,yes,step 235,no (the line does not run),yes
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,232,src/main/java/model/game/card/behaviour/Movement.java:18,yes,break;,;,no,step 235,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,232,src/main/java/model/game/board/map/element/Laser.java:18,no,"this(new Position(row, col), isVertical);",;,no,step 235,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,232,src/main/java/model/game/board/mat/ProgrammingDeck.java:34,no,for (int i = 0; i < ProgrammingDeck.NUMBER_OF_CARDAGAIN; i++),;,no,step 235,,no
+02160_roborally,src/test/resources/featureFiles/MapElement.feature,232,src/main/java/controller/server/ServerConnection.java:24,no,"connection.setRequestMethod(""GET"");",;,no,step 235,,no

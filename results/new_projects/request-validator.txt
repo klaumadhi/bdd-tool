@@ -1,0 +1,535 @@
+Project:   C:\gh\cand_11_Dec\request-validator
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/features
+Maven compiled the copy once in 99.4 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/features/array_not_empty_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 48 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 38 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line   7  not redundant  And the following json request body:
+            without it, line 12 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [currencies supplied should be a non-empty array] ==>   [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 48 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 38 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.9 s baseline, 2 runs 8.7 s alone, 1 runs 3.8 s groups, 3 runs 29.3 s coverage, 8 runs 75.4 s mutation
+
+src/test/resources/features/array_not_empty_rule.feature:15  Providing a value that does meets the requirements
+  line  16  not redundant  Given the following rules:
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [currencies supplied should be a non-empty array  [check fails]
+  line  18  redundant      And the following json request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  22  not redundant  And validate request
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [currencies supplied should be a non-empty array  [check fails]
+  line  26  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  28  redundant      And the following json request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  32  redundant      And validate request
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 18, 26, 28 and 32
+  together: coverage weak, 2 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 14.1 s baseline, 6 runs 27.6 s alone, 7 runs 33.6 s groups, 6 runs 46.4 s coverage, 21 runs 154.8 s mutation
+
+src/test/resources/features/combined_rules.feature:4  Validating a user signup form that satisfy the requirements
+  line   5  redundant      Given the following rules:
+            coverage: weak, 119 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 109 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  20  not redundant  And the following json request body:
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [firstName is required, firstName requires a maximum l  [check fails]
+  removable together: lines 5 and 20
+  together: coverage weak, 119 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 109 more
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 20.6 s baseline, 2 runs 10.2 s alone, 1 runs 4.8 s groups, 3 runs 16.9 s coverage, 10 runs 88.4 s mutation
+
+src/test/resources/features/combined_rules.feature:49  Providing a value that does meets the requirements
+  line  50  not redundant  Given the following rules:
+            without it, line 86 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [firstName is required, firstName requires a max  [check fails]
+  line  65  not redundant  And the following json request body:
+            without it, line 86 fails: org.opentest4j.AssertionFailedError: Returned errors: [firstName is required, firstName requires a maximum length of 250 chars, lastName is required,   [check fails]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 2 runs 9.5 s alone, 1 runs 4.0 s groups
+
+src/test/resources/features/custom_prefix_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 45 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 35 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [customField should start with custom_] ==> expected:   [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 45 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 35 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 10.8 s baseline, 2 runs 10.2 s alone, 1 runs 3.1 s groups, 3 runs 28.1 s coverage, 6 runs 67.4 s mutation
+
+src/test/resources/features/custom_prefix_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [customField should start with custom_] ==> iter  [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  18  not redundant  And validate custom request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [customField should start with custom_] ==> iter  [check fails]
+  removable together: line 16
+  cost: 3 runs 13.1 s baseline, 3 runs 15.2 s alone, 4 runs 19.1 s groups, 2 runs 13.7 s coverage, 7 runs 77.5 s mutation
+
+src/test/resources/features/digit_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 48 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 38 more
+            mutants: without it the scenario misses 3 of the 6 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [size parameter requires only digit values] ==> expect  [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 48 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 38 more
+  together: mutants: without the group the scenario misses 3 of the 6 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 13.7 s baseline, 2 runs 10.6 s alone, 1 runs 6.5 s groups, 3 runs 20.9 s coverage, 12 runs 103.8 s mutation
+
+src/test/resources/features/digit_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [size parameter requires only digit values] ==>   [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [size parameter requires only digit values] ==>   [check fails]
+  line  22  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  24  redundant      And the following table request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  26  redundant      And validate request
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 16, 22, 24 and 26
+  together: coverage weak, 2 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 12.4 s baseline, 6 runs 30.4 s alone, 7 runs 33.5 s groups, 6 runs 35.6 s coverage, 6 runs 57.5 s mutation
+
+src/test/resources/features/email_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 49 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 39 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [userEmail supplied is invalid] ==> expected: <true> b  [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 49 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 39 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 9.7 s baseline, 2 runs 11.0 s alone, 1 runs 2.9 s groups, 3 runs 26.0 s coverage, 6 runs 51.5 s mutation
+
+src/test/resources/features/email_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [userEmail supplied is invalid] ==> iterable len  [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [userEmail supplied is invalid] ==> iterable len  [check fails]
+  removable together: line 16
+  cost: 3 runs 11.6 s baseline, 3 runs 13.1 s alone, 4 runs 17.4 s groups, 2 runs 13.4 s coverage, 8 runs 69.2 s mutation
+
+src/test/resources/features/in_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 53 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 43 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [The selected status is invalid. (Valid status: PENDIN  [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 53 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 43 more
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 11.8 s baseline, 2 runs 8.6 s alone, 1 runs 3.7 s groups, 3 runs 20.8 s coverage, 8 runs 76.9 s mutation
+
+src/test/resources/features/in_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The selected status is invalid. (Valid status:   [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The selected status is invalid. (Valid status:   [check fails]
+  removable together: line 16
+  cost: 3 runs 9.3 s baseline, 3 runs 12.2 s alone, 4 runs 13.1 s groups, 2 runs 11.8 s coverage, 9 runs 85.9 s mutation
+
+src/test/resources/features/length_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 54 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 44 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [accountNumber requires an exact length of 10 chars] =  [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 54 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 44 more
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.4 s baseline, 2 runs 15.7 s alone, 1 runs 6.3 s groups, 3 runs 25.6 s coverage, 10 runs 144.3 s mutation
+
+src/test/resources/features/length_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [accountNumber requires an exact length of 10 ch  [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [accountNumber requires an exact length of 10 ch  [check fails]
+  line  22  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  24  redundant      And the following table request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  26  redundant      And validate request
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 16, 22, 24 and 26
+  together: coverage weak, 2 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 19.3 s baseline, 6 runs 31.6 s alone, 7 runs 50.4 s groups, 6 runs 53.6 s coverage, 11 runs 131.7 s mutation
+
+src/test/resources/features/max_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 54 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 44 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [firstName requires a maximum length of 10 chars] ==>   [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 54 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 44 more
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 24.3 s baseline, 2 runs 15.1 s alone, 1 runs 9.5 s groups, 3 runs 32.1 s coverage, 10 runs 117.5 s mutation
+
+src/test/resources/features/max_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [firstName requires a maximum length of 10 chars  [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [firstName requires a maximum length of 10 chars  [check fails]
+  removable together: line 16
+  cost: 3 runs 20.9 s baseline, 3 runs 13.0 s alone, 4 runs 21.3 s groups, 2 runs 20.2 s coverage, 9 runs 100.4 s mutation
+
+src/test/resources/features/min_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 54 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 44 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [firstName requires a min length of 5 chars] ==> expec  [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 54 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 44 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 23.7 s baseline, 2 runs 10.0 s alone, 1 runs 3.5 s groups, 3 runs 19.5 s coverage, 8 runs 99.3 s mutation
+
+src/test/resources/features/min_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [firstName requires a min length of 20 chars] ==  [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [firstName requires a min length of 20 chars] ==  [check fails]
+  removable together: line 16
+  cost: 3 runs 16.3 s baseline, 3 runs 12.2 s alone, 4 runs 15.2 s groups, 2 runs 10.3 s coverage, 10 runs 85.1 s mutation
+
+src/test/resources/features/numeric_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 48 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 38 more
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [amount parameter requires only numeric values] ==> ex  [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 48 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 38 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.6 s baseline, 2 runs 8.2 s alone, 1 runs 5.4 s groups, 3 runs 28.4 s coverage, 6 runs 94.4 s mutation
+
+src/test/resources/features/numeric_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [amount parameter requires only numeric values]   [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [amount parameter requires only numeric values]   [check fails]
+  removable together: line 16
+  cost: 3 runs 20.0 s baseline, 3 runs 12.3 s alone, 4 runs 15.9 s groups, 2 runs 13.9 s coverage, 7 runs 79.4 s mutation
+
+src/test/resources/features/regex_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 57 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 47 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [Invalid pattern supplied for birthDate] ==> expected:  [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 57 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 47 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.0 s baseline, 2 runs 16.5 s alone, 1 runs 5.1 s groups, 3 runs 26.9 s coverage, 8 runs 106.1 s mutation
+
+src/test/resources/features/regex_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [Invalid pattern supplied for birthDate] ==> ite  [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/validators/RegexRuleValidator.java:31
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [Invalid pattern supplied for birthDate] ==> ite  [check fails]
+  removable together: line 16
+  cost: 3 runs 23.2 s baseline, 3 runs 19.2 s alone, 4 runs 25.9 s groups, 2 runs 13.2 s coverage, 9 runs 150.7 s mutation
+
+src/test/resources/features/required_if_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 76 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 66 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line   8  redundant      And the following table request body:
+            coverage: weak, 11 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:19, 23, 27, 34, src/main/java/com/smattme/requestvalidator/validators/LengthRuleValidator.java:9, 10, 11, src/main/java/com/smattme/requestvalidator/validators/OptionalRuleValidator.java:20, src/main/java/com/smattme/requestvalidator/validators/RequiredIfRuleValidator.java:39 and 1 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 5 and 8
+  together: coverage weak, 76 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 66 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 20.5 s baseline, 2 runs 7.1 s alone, 1 runs 9.4 s groups, 4 runs 38.6 s coverage, 11 runs 143.4 s mutation
+
+src/test/resources/features/required_if_rule.feature:15  Providing a value that does meets the requirements
+  line  16  not redundant  Given the following rules:
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The bvn field is required when if idType = BVN]  [check fails]
+  line  19  not redundant  And the following table request body:
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The bvn field is required when if idType = BVN]  [check fails]
+  line  22  not redundant  And validate request
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The bvn field is required when if idType = BVN]  [check fails]
+  line  26  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  29  redundant      And the following table request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  32  redundant      And validate request
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  36  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  39  not redundant  And the following table request body:
+            without it, line 43 fails: org.opentest4j.AssertionFailedError: Returned errors: [The bvn field is required when if idType = BVN] does not contain all of the expected errors: [b  [check fails]
+  line  42  not redundant  And validate request
+            without it, line 43 fails: org.opentest4j.AssertionFailedError: Returned errors: [The bvn field is required when if idType = BVN] does not contain all of the expected errors: [b  [check fails]
+  removable together: lines 26, 29, 32 and 36
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 22.0 s baseline, 9 runs 39.1 s alone, 42 runs 271.1 s groups, 6 runs 46.1 s coverage, 26 runs 198.6 s mutation
+
+src/test/resources/features/required_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 53 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 43 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line   7  not redundant  And the following table request body:
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [lastName is required] ==> expected: <true> but was: <  [check fails]
+  removable together: lines 5 and 7
+  together: coverage weak, 53 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 43 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.9 s baseline, 2 runs 12.2 s alone, 1 runs 5.9 s groups, 3 runs 27.7 s coverage, 8 runs 146.2 s mutation
+
+src/test/resources/features/required_rule.feature:13  Providing a value that does meets the requirements
+  line  14  not redundant  Given the following rules:
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [lastName is required] ==> iterable lengths diff  [check fails]
+  line  16  redundant      And the following table request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  18  not redundant  And validate request
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [lastName is required] ==> iterable lengths diff  [check fails]
+  line  22  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  24  redundant      And the following table request body:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  26  redundant      And validate request
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 16, 22, 24 and 26
+  together: coverage weak, 2 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 16.4 s baseline, 6 runs 36.1 s alone, 7 runs 44.0 s groups, 6 runs 46.5 s coverage, 18 runs 166.7 s mutation
+
+src/test/resources/features/required_with_any_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 7 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:19, 23, 27, 34, src/main/java/com/smattme/requestvalidator/validators/OptionalRuleValidator.java:20, src/main/java/com/smattme/requestvalidator/validators/RequiredWithAnyRuleValidator.java:21
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line   8  redundant      And the following table request body:
+            coverage: weak, 7 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:19, 23, 27, 34, src/main/java/com/smattme/requestvalidator/validators/OptionalRuleValidator.java:20, src/main/java/com/smattme/requestvalidator/validators/RequiredWithAnyRuleValidator.java:21
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  14  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  17  redundant      And the following table request body:
+            coverage: weak, 10 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:227, 228, 258, 259, 260, src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:16, 35, 36, 37, src/main/java/com/smattme/requestvalidator/validators/RequiredWithAnyRuleValidator.java:27
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 5, 8, 14 and 17
+  together: coverage weak, 74 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 64 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.3 s baseline, 4 runs 25.0 s alone, 1 runs 6.5 s groups, 6 runs 53.5 s coverage, 19 runs 151.1 s mutation
+
+src/test/resources/features/required_with_any_rule.feature:23  Providing a value that does meets the requirements
+  line  24  not redundant  Given the following rules:
+            without it, line 31 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The lastName field is required when firstName/m  [check fails]
+  line  27  not redundant  And the following table request body:
+            without it, line 31 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The lastName field is required when firstName/m  [check fails]
+  line  30  not redundant  And validate request
+            without it, line 31 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The lastName field is required when firstName/m  [check fails]
+  line  34  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  37  redundant      And the following table request body:
+            coverage: weak, 3 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:258, 259, 260
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  40  redundant      And validate request
+            coverage: weak, 4 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:258, 259, 260, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 34, 37 and 40
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:258, 259, 260, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 19.5 s baseline, 6 runs 37.2 s alone, 8 runs 48.3 s groups, 5 runs 48.1 s coverage, 15 runs 150.1 s mutation
+
+src/test/resources/features/required_with_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/smattme/requestvalidator/validators/OptionalRuleValidator.java:20, src/main/java/com/smattme/requestvalidator/validators/RequiredWithRuleValidator.java:27
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   9  not redundant  And the following table request body:
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [accountNumber is required] ==> expected: <true> but w  [check fails]
+  line  16  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  20  redundant      And the following table request body:
+            coverage: weak, 10 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:227, 228, 258, 259, 260, src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:16, 35, 36, 37, src/main/java/com/smattme/requestvalidator/validators/RequiredWithRuleValidator.java:34
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 5, 9, 16 and 20
+  together: coverage weak, 78 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 68 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.9 s baseline, 4 runs 25.1 s alone, 1 runs 7.0 s groups, 5 runs 39.6 s coverage, 16 runs 169.5 s mutation
+
+src/test/resources/features/required_with_rule.feature:26  Providing a value that does meets the requirements
+  line  27  not redundant  Given the following rules:
+            without it, line 36 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The accountName field is required when accountN  [check fails]
+  line  31  not redundant  And the following table request body:
+            without it, line 36 fails: org.opentest4j.AssertionFailedError: Returned errors: [accountNumber is required] does not contain all of the expected errors: [The accountName field   [check fails]
+  line  35  not redundant  And validate request
+            without it, line 36 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The accountName field is required when accountN  [check fails]
+  line  39  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  43  redundant      And the following table request body:
+            coverage: weak, 3 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:258, 259, 260
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  46  redundant      And validate request
+            coverage: weak, 4 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:258, 259, 260, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 39, 43 and 46
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:258, 259, 260, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 15.2 s baseline, 6 runs 32.0 s alone, 8 runs 53.8 s groups, 5 runs 46.8 s coverage, 15 runs 153.3 s mutation
+
+src/test/resources/features/required_without_any_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:34
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   9  not redundant  And the following table request body:
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [The fullName field is required when firstName/lastNam  [check fails]
+  line  16  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  20  redundant      And the following table request body:
+            coverage: weak, 6 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:258, 259, 260, src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:35, 36, 37
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 5, 9, 16 and 20
+  together: coverage weak, 72 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 62 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 20.2 s baseline, 4 runs 24.5 s alone, 1 runs 4.1 s groups, 5 runs 44.3 s coverage, 16 runs 158.7 s mutation
+
+src/test/resources/features/required_without_any_rule.feature:26  Providing a value that does meets the requirements
+  line  27  not redundant  Given the following rules:
+            without it, line 35 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The fullName field is required when firstName/l  [check fails]
+  line  31  redundant      And the following table request body:
+            coverage: weak, 8 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:240, 242, src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:19, 23, 27, 34, src/main/java/com/smattme/requestvalidator/validators/OptionalRuleValidator.java:20, src/main/java/com/smattme/requestvalidator/validators/ValidationResult.java:17
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  34  not redundant  And validate request
+            without it, line 35 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The fullName field is required when firstName/l  [check fails]
+  line  38  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  42  redundant      And the following table request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  44  redundant      And validate request
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 31, 38, 42 and 44
+  together: coverage weak, 10 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:240, 242, 257, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28, src/main/java/com/smattme/requestvalidator/helpers/ValidationHelper.java:19, 23, 27, 34, src/main/java/com/smattme/requestvalidator/validators/OptionalRuleValidator.java:20, src/main/java/com/smattme/requestvalidator/validators/ValidationResult.java:17
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 16.1 s baseline, 6 runs 32.5 s alone, 7 runs 49.1 s groups, 6 runs 54.7 s coverage, 19 runs 177.8 s mutation
+
+src/test/resources/features/required_without_rule.feature:4  Providing a value that satisfy the rules
+  line   5  redundant      Given the following rules:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/validators/RequiredWithoutRuleValidator.java:22
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line   9  not redundant  And the following table request body:
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Expected no errors but the following errors were returned: [The fullName field is required when firstName and las  [check fails]
+  line  16  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  20  redundant      And the following table request body:
+            coverage: weak, 5 product lines run only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:258, 259, 260, src/main/java/com/smattme/requestvalidator/validators/OptionalRuleValidator.java:20, src/main/java/com/smattme/requestvalidator/validators/RequiredWithoutRuleValidator.java:29
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 5, 9, 16 and 20
+  together: coverage weak, 71 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:135, 137, 148, 149, 150, 152, 155, 156, 157, 158 and 61 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.5 s baseline, 4 runs 23.1 s alone, 1 runs 5.8 s groups, 5 runs 44.7 s coverage, 13 runs 134.5 s mutation
+
+src/test/resources/features/required_without_rule.feature:27  Providing a value that does meets the requirements
+  line  28  not redundant  Given the following rules:
+            without it, line 35 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The fullName field is required when firstName a  [check fails]
+  line  32  redundant      And the following table request body:
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  34  not redundant  And validate request
+            without it, line 35 fails: org.opentest4j.AssertionFailedError: Returned errors: [] does not contain all of the expected errors: [The fullName field is required when firstName a  [check fails]
+  line  38  redundant      Given the following rules:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  42  redundant      And the following table request body:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  44  redundant      And validate request
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 32, 38, 42 and 44
+  together: coverage weak, 2 product lines run only because of the group: src/main/java/com/smattme/requestvalidator/RequestValidator.java:257, src/main/java/com/smattme/requestvalidator/config/SpringContextAwareObjectMapperFactory.java:28
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 21.0 s baseline, 6 runs 39.0 s alone, 7 runs 44.8 s groups, 6 runs 60.0 s coverage, 14 runs 152.4 s mutation
+
+=== 34 scenarios, 34 analysed, 0 left out
+122 steps checked, 68 redundant alone, 54 not redundant, 83 removable together
+why the needed steps are needed: 54 check fails
+group search: 25 scenarios with the exact search (every set tried: the largest group), 9 with ddmin + pair check (more Given/When steps)
+17 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 68 redundant steps: 25 strong, 43 weak; 26 groups: 1 strong, 25 weak
+mutation: 198 mutants, 82 found by the unchanged scenario; finds lost without a redundant step: 32 of 170, without the group: 31 of 65
+
+cost: 102 runs 568.6 s baseline, 122 runs 654.2 s alone, 146 runs 853.8 s groups, 127 runs 1057.2 s coverage, 379 runs 3919.5 s mutation
+total: 876 runs of Cucumber-JVM in 7053.3 s

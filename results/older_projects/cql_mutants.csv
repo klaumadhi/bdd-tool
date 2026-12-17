@@ -1,0 +1,709 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:72,yes,value || original_value,nil,no,step 26,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:72,no,value || original_value,nil,no,step 101,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:72,no,value || original_value,nil,no,step 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:72,yes,value || original_value,nil,no,group 26 101 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:120,no,new_names[key] << (attribute == key ? value.shift : nil),nil,no,step 26,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:120,no,new_names[key] << (attribute == key ? value.shift : nil),nil,no,step 101,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:120,no,new_names[key] << (attribute == key ? value.shift : nil),nil,no,step 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:120,yes,new_names[key] << (attribute == key ? value.shift : nil),nil,no,group 26 101 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:48,yes,"key = determine_key(attribute, index)",nil,no,step 26,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:48,no,"key = determine_key(attribute, index)",nil,no,step 101,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:48,no,"key = determine_key(attribute, index)",nil,no,step 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:48,yes,"key = determine_key(attribute, index)",nil,no,group 26 101 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 26,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 101,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,group 26 101 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 26,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 101,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,group 26 101 108,,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 26,yes,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 101,yes,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 108,yes,no
+cql,testing/cucumber/features/clauses/as_clause.feature,87,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,group 26 101 108,yes,no
+cql,testing/cucumber/features/clauses/from_clause.feature,82,lib/cql/query.rb:65,yes,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,82,lib/cql/map_reduce.rb:92,yes,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,82,lib/cql/query.rb:72,yes,value || original_value,nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,82,lib/cql/queriable.rb:12,no,"raise(ArgumentError, 'Query cannot be run. No query root has been set.') unless @query_root",nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,82,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,82,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 29,yes,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 29,no,yes
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 110,yes,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/query.rb:27,yes,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,group 28 29 104 110,no (the line does not run),yes
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,no,step 110,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/dsl.rb:57,yes,@from.concat(targets),nil,no,group 28 29 104 110,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,step 110,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/dsl.rb:33,yes,what = [:self] if what.empty?,nil,no,group 28 29 104 110,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,.simplecov:20,no,add_filter '/environments/',nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,.simplecov:20,no,add_filter '/environments/',nil,no,step 110,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,.simplecov:20,no,add_filter '/environments/',nil,no,group 28 29 104 110,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,step 29,yes,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,step 110,yes,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,group 28 29 104 110,no,yes
+cql,testing/cucumber/features/clauses/from_clause.feature,99,.simplecov:17,no,"coverage_dir ""#{ENV['CQL_REPORT_FOLDER']}/coverage""",nil,no,step 29,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,.simplecov:17,no,"coverage_dir ""#{ENV['CQL_REPORT_FOLDER']}/coverage""",nil,no,step 110,,no
+cql,testing/cucumber/features/clauses/from_clause.feature,99,.simplecov:17,no,"coverage_dir ""#{ENV['CQL_REPORT_FOLDER']}/coverage""",nil,no,group 28 29 104 110,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:64,no,"@filters << { negate: false, filter: block } if block",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:64,no,"@filters << { negate: false, filter: block } if block",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:64,no,"@filters << { negate: false, filter: block } if block",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/dsl.rb:64,no,"@filters << { negate: false, filter: block } if block",nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:72,no,value || original_value,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:72,no,value || original_value,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:72,no,value || original_value,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:72,no,value || original_value,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,135,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:65,no,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:65,no,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:65,no,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:65,no,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,.simplecov:19,no,add_filter '/testing/',nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,.simplecov:19,no,add_filter '/testing/',nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,.simplecov:19,no,add_filter '/testing/',nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,.simplecov:19,no,add_filter '/testing/',nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/filters.rb:100,no,test.tags.size,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/filters.rb:100,no,test.tags.size,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/filters.rb:100,no,test.tags.size,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,146,lib/cql/filters.rb:100,no,test.tags.size,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:36,no,@what.concat(what),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:36,no,@what.concat(what),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:36,no,@what.concat(what),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:36,no,@what.concat(what),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:42,no,CQL::NameFilter.new args[0],nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:42,no,CQL::NameFilter.new args[0],nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:42,no,CQL::NameFilter.new args[0],nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/dsl.rb:42,no,CQL::NameFilter.new args[0],nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,.simplecov:23,no,merge_timeout 300,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,.simplecov:23,no,merge_timeout 300,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,.simplecov:23,no,merge_timeout 300,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,157,.simplecov:23,no,merge_timeout 300,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/query.rb:61,no,key || attribute,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/query.rb:61,no,key || attribute,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/query.rb:61,no,key || attribute,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/query.rb:61,no,key || attribute,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/filters.rb:88,no,content_match?([object.name]),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/filters.rb:88,no,content_match?([object.name]),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/filters.rb:88,no,content_match?([object.name]),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/filters.rb:88,no,content_match?([object.name]),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/dsl.rb:42,no,CQL::NameFilter.new args[0],nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/dsl.rb:42,no,CQL::NameFilter.new args[0],nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/dsl.rb:42,no,CQL::NameFilter.new args[0],nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/dsl.rb:42,no,CQL::NameFilter.new args[0],nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/dsl.rb:33,no,what = [:self] if what.empty?,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,168,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,.simplecov:23,no,merge_timeout 300,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,.simplecov:23,no,merge_timeout 300,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,.simplecov:23,no,merge_timeout 300,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,.simplecov:23,no,merge_timeout 300,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,.simplecov:19,no,add_filter '/testing/',nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,.simplecov:19,no,add_filter '/testing/',nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,.simplecov:19,no,add_filter '/testing/',nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,.simplecov:19,no,add_filter '/testing/',nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:47,no,return 'line' if args.empty?,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:47,no,return 'line' if args.empty?,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:47,no,return 'line' if args.empty?,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:47,no,return 'line' if args.empty?,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/sso_filters.rb:21,no,method_for_filtering = negate ? :reject : :select,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/sso_filters.rb:21,no,method_for_filtering = negate ? :reject : :select,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/sso_filters.rb:21,no,method_for_filtering = negate ? :reject : :select,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/sso_filters.rb:21,no,method_for_filtering = negate ? :reject : :select,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,180,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:67,no,if @value_transforms,if false,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:67,no,if @value_transforms,if false,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:67,no,if @value_transforms,if false,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:67,no,if @value_transforms,if false,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:112,no,return unless @name_transforms.is_a?(Hash),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:112,no,return unless @name_transforms.is_a?(Hash),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:112,no,return unless @name_transforms.is_a?(Hash),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:112,no,return unless @name_transforms.is_a?(Hash),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:51,no,result[key] = value,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:51,no,result[key] = value,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:51,no,result[key] = value,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/query.rb:51,no,result[key] = value,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/filters.rb:39,no,"raise(ArgumentError, ""Can only match a String or Regexp. Got #{pattern.class}."") unless pattern.is_a?(String) || pattern.is_a?(Regexp)",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/filters.rb:39,no,"raise(ArgumentError, ""Can only match a String or Regexp. Got #{pattern.class}."") unless pattern.is_a?(String) || pattern.is_a?(Regexp)",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/filters.rb:39,no,"raise(ArgumentError, ""Can only match a String or Regexp. Got #{pattern.class}."") unless pattern.is_a?(String) || pattern.is_a?(Regexp)",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,192,lib/cql/filters.rb:39,no,"raise(ArgumentError, ""Can only match a String or Regexp. Got #{pattern.class}."") unless pattern.is_a?(String) || pattern.is_a?(Regexp)",nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,.simplecov:20,no,add_filter '/environments/',nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,.simplecov:20,no,add_filter '/environments/',nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,.simplecov:20,no,add_filter '/environments/',nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,.simplecov:20,no,add_filter '/environments/',nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/model_dsl.rb:16,no,original_initialize(source_text),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/model_dsl.rb:16,no,original_initialize(source_text),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/model_dsl.rb:16,no,original_initialize(source_text),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/model_dsl.rb:16,no,original_initialize(source_text),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,203,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,group 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/query.rb:22,no,"raise(ArgumentError, ""A query must specify a 'from' clause"") unless @from",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/query.rb:22,no,"raise(ArgumentError, ""A query must specify a 'from' clause"") unless @from",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/query.rb:22,no,"raise(ArgumentError, ""A query must specify a 'from' clause"") unless @from",nil,no,group 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/dsl.rb:122,no,"Comparison.new '>', amount",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/dsl.rb:122,no,"Comparison.new '>', amount",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/dsl.rb:122,no,"Comparison.new '>', amount",nil,yes,group 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,group 93 118,no,yes
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,group 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/filters.rb:65,no,@comparison = comparison,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/filters.rb:65,no,@comparison = comparison,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,214,lib/cql/filters.rb:65,no,@comparison = comparison,nil,yes,group 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/filters.rb:64,no,@types = types,nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/filters.rb:64,no,@types = types,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/filters.rb:64,no,@types = types,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/filters.rb:64,no,@types = types,nil,yes,group 48 77 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,group 48 77 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,group 48 77 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,.simplecov:17,no,"coverage_dir ""#{ENV['CQL_REPORT_FOLDER']}/coverage""",nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,.simplecov:17,no,"coverage_dir ""#{ENV['CQL_REPORT_FOLDER']}/coverage""",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,.simplecov:17,no,"coverage_dir ""#{ENV['CQL_REPORT_FOLDER']}/coverage""",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,.simplecov:17,no,"coverage_dir ""#{ENV['CQL_REPORT_FOLDER']}/coverage""",nil,no,group 48 77 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,group 48 77 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/filters.rb:65,no,@comparison = comparison,nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/filters.rb:65,no,@comparison = comparison,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/filters.rb:65,no,@comparison = comparison,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,226,lib/cql/filters.rb:65,no,@comparison = comparison,nil,yes,group 48 77 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,group 48 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/query.rb:108,no,space_transforms,nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/query.rb:108,no,space_transforms,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/query.rb:108,no,space_transforms,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/query.rb:108,no,space_transforms,nil,no,group 48 77 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,group 48 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,group 48 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,yes,group 48 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,237,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,group 48 77 93,no,yes
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,group 48 77 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,group 48 77 93,no,yes
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,group 48 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,group 48 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/repository.rb:6,no,include Queriable,nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/repository.rb:6,no,include Queriable,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/repository.rb:6,no,include Queriable,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/repository.rb:6,no,include Queriable,nil,yes,group 48 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,248,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,group 48 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/dsl.rb:102,no,"CQL::SsoLineCountFilter.new('lc', comparison)",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/dsl.rb:102,no,"CQL::SsoLineCountFilter.new('lc', comparison)",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/dsl.rb:102,no,"CQL::SsoLineCountFilter.new('lc', comparison)",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/dsl.rb:102,no,"CQL::SsoLineCountFilter.new('lc', comparison)",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/query.rb:65,no,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/query.rb:65,no,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/query.rb:65,no,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/query.rb:65,no,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/repository.rb:15,no,root = repository_root,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/repository.rb:15,no,root = repository_root,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/repository.rb:15,no,root = repository_root,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/repository.rb:15,no,root = repository_root,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/query.rb:90,no,element.send(attribute),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,cql_project_settings.rb:1,no,"ENV['CQL_REPORT_FOLDER'] ||= ""#{__dir__}/reports""",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,cql_project_settings.rb:1,no,"ENV['CQL_REPORT_FOLDER'] ||= ""#{__dir__}/reports""",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,cql_project_settings.rb:1,no,"ENV['CQL_REPORT_FOLDER'] ||= ""#{__dir__}/reports""",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,cql_project_settings.rb:1,no,"ENV['CQL_REPORT_FOLDER'] ||= ""#{__dir__}/reports""",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,259,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/dsl.rb:9,no,method_name.to_s,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/dsl.rb:9,no,method_name.to_s,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/dsl.rb:9,no,method_name.to_s,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/dsl.rb:9,no,method_name.to_s,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/query.rb:49,no,"value = determine_value(element, attribute, index)",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/query.rb:49,no,"value = determine_value(element, attribute, index)",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/query.rb:49,no,"value = determine_value(element, attribute, index)",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/query.rb:49,no,"value = determine_value(element, attribute, index)",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/dsl.rb:188,no,return CukeModeler.const_get(where) if CukeModeler.const_defined?(where),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/dsl.rb:188,no,return CukeModeler.const_get(where) if CukeModeler.const_defined?(where),nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/dsl.rb:188,no,return CukeModeler.const_get(where) if CukeModeler.const_defined?(where),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/dsl.rb:188,no,return CukeModeler.const_get(where) if CukeModeler.const_defined?(where),nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,271,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/queriable.rb:12,no,"raise(ArgumentError, 'Query cannot be run. No query root has been set.') unless @query_root",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/queriable.rb:12,no,"raise(ArgumentError, 'Query cannot be run. No query root has been set.') unless @query_root",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/queriable.rb:12,no,"raise(ArgumentError, 'Query cannot be run. No query root has been set.') unless @query_root",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/queriable.rb:12,no,"raise(ArgumentError, 'Query cannot be run. No query root has been set.') unless @query_root",nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/filters.rb:71,no,method = negate ? :reject : :select,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/filters.rb:71,no,method = negate ? :reject : :select,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/filters.rb:71,no,method = negate ? :reject : :select,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/filters.rb:71,no,method = negate ? :reject : :select,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/query.rb:42,no,space_data,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/query.rb:42,no,space_data,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/query.rb:42,no,space_data,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/query.rb:42,no,space_data,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/dsl.rb:89,no,@operator = operator,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/dsl.rb:89,no,@operator = operator,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/dsl.rb:89,no,@operator = operator,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,lib/cql/dsl.rb:89,no,@operator = operator,nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,282,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:128,no,return unless @value_transforms.is_a?(Hash),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:27,no,"@data = CQL::MapReduce.gather_objects(@data, @from, @filters)",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:30,no,@data = format_output(@data),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:30,no,@data = format_output(@data),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:30,no,@data = format_output(@data),nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:30,no,@data = format_output(@data),nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:59,no,"key = mapped_attribute(@name_transforms, attribute, index) if @name_transforms",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:59,no,"key = mapped_attribute(@name_transforms, attribute, index) if @name_transforms",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:59,no,"key = mapped_attribute(@name_transforms, attribute, index) if @name_transforms",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,294,lib/cql/query.rb:59,no,"key = mapped_attribute(@name_transforms, attribute, index) if @name_transforms",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:67,no,if @value_transforms,if false,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:67,no,if @value_transforms,if false,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:67,no,if @value_transforms,if false,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:67,no,if @value_transforms,if false,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,cql_project_settings.rb:1,no,"ENV['CQL_REPORT_FOLDER'] ||= ""#{__dir__}/reports""",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,cql_project_settings.rb:1,no,"ENV['CQL_REPORT_FOLDER'] ||= ""#{__dir__}/reports""",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,cql_project_settings.rb:1,no,"ENV['CQL_REPORT_FOLDER'] ||= ""#{__dir__}/reports""",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,cql_project_settings.rb:1,no,"ENV['CQL_REPORT_FOLDER'] ||= ""#{__dir__}/reports""",nil,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/map_reduce.rb:19,no,if filters,if false,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/map_reduce.rb:19,no,if filters,if false,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/map_reduce.rb:19,no,if filters,if false,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/map_reduce.rb:19,no,if filters,if false,yes,group 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:88,no,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:88,no,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:88,no,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,306,lib/cql/query.rb:88,no,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,group 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:48,yes,"key = determine_key(attribute, index)",nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:48,no,"key = determine_key(attribute, index)",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:48,no,"key = determine_key(attribute, index)",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:48,no,"key = determine_key(attribute, index)",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:48,yes,"key = determine_key(attribute, index)",nil,no,group 48 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:72,yes,value || original_value,nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:72,no,value || original_value,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:72,no,value || original_value,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:72,no,value || original_value,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/query.rb:72,yes,value || original_value,nil,no,group 48 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/filters.rb:74,no,"type_count(object).send(comparison.operator, comparison.amount)",nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/filters.rb:74,no,"type_count(object).send(comparison.operator, comparison.amount)",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/filters.rb:74,no,"type_count(object).send(comparison.operator, comparison.amount)",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/filters.rb:74,no,"type_count(object).send(comparison.operator, comparison.amount)",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/filters.rb:74,yes,"type_count(object).send(comparison.operator, comparison.amount)",nil,no,group 48 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/map_reduce.rb:22,no,filter = filter[:filter],nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/map_reduce.rb:22,no,filter = filter[:filter],nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/map_reduce.rb:22,no,filter = filter[:filter],nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/map_reduce.rb:22,no,filter = filter[:filter],nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/map_reduce.rb:22,no,filter = filter[:filter],nil,yes,group 48 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,no,group 48 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,318,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,group 48 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/filters.rb:100,no,test.tags.size,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/filters.rb:100,no,test.tags.size,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/filters.rb:100,no,test.tags.size,nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/dsl.rb:53,no,@from ||= [],nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/dsl.rb:53,no,@from ||= [],nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/dsl.rb:53,no,@from ||= [],nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,cql_project_settings.rb:2,no,ENV['CQL_RSPEC_REPORT_NAME'] ||= 'rspec_report',nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,cql_project_settings.rb:2,no,ENV['CQL_RSPEC_REPORT_NAME'] ||= 'rspec_report',nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,cql_project_settings.rb:2,no,ENV['CQL_RSPEC_REPORT_NAME'] ||= 'rspec_report',nil,no,group 77 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/map_reduce.rb:56,no,"gathered_objects = filter_with_predefined(gathered_objects, filter, negate)",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/map_reduce.rb:56,no,"gathered_objects = filter_with_predefined(gathered_objects, filter, negate)",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/map_reduce.rb:56,no,"gathered_objects = filter_with_predefined(gathered_objects, filter, negate)",nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/model_dsl.rb:16,no,original_initialize(source_text),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/model_dsl.rb:16,no,original_initialize(source_text),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/model_dsl.rb:16,no,original_initialize(source_text),nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,353,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,no,group 77 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:90,no,element.send(attribute),nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:90,no,element.send(attribute),nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:90,no,element.send(attribute),nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:90,no,element.send(attribute),nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:90,yes,element.send(attribute),nil,no,group 48 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:92,yes,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,group 48 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:61,no,key || attribute,nil,no,step 48,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:61,no,key || attribute,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:61,no,key || attribute,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:61,no,key || attribute,nil,no,step 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/query.rb:61,yes,key || attribute,nil,no,group 48 77 93 118,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/map_reduce.rb:17,no,"gathered_objects = [].tap { |objects| collect_all_in(target_classes, current_object, objects) }",nil,yes,group 48 77 93 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/filters.rb:64,no,@types = types,nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/filters.rb:64,no,@types = types,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/filters.rb:64,no,@types = types,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/filters.rb:64,no,@types = types,nil,yes,step 118,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/filters.rb:64,no,@types = types,nil,yes,group 48 77 93 118,no,yes
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/dsl.rb:76,no,"@filters << { negate: true, filter: condition }",nil,yes,step 48,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/dsl.rb:76,no,"@filters << { negate: true, filter: condition }",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/dsl.rb:76,no,"@filters << { negate: true, filter: condition }",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/dsl.rb:76,no,"@filters << { negate: true, filter: condition }",nil,yes,step 118,no,yes
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,367,lib/cql/dsl.rb:76,no,"@filters << { negate: true, filter: condition }",nil,yes,group 48 77 93 118,no,yes
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 77,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,group 77 93,,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/dsl.rb:66,no,"@filters << { negate: false, filter: condition }",nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/query.rb:72,no,value || original_value,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/query.rb:72,no,value || original_value,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/query.rb:72,no,value || original_value,nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/map_reduce.rb:49,no,true,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/map_reduce.rb:49,no,true,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/map_reduce.rb:49,no,true,nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/dsl.rb:36,no,@what.concat(what),nil,yes,step 77,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/dsl.rb:36,no,@what.concat(what),nil,yes,step 93,yes,no
+cql,testing/cucumber/features/clauses/predefined_with_filters.feature,381,lib/cql/dsl.rb:36,no,@what.concat(what),nil,yes,group 77 93,yes,no
+cql,testing/cucumber/features/clauses/select_clause.feature,102,lib/cql/query.rb:67,yes,if @value_transforms,if false,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,102,lib/cql/query.rb:51,yes,result[key] = value,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,102,lib/cql/query.rb:61,yes,key || attribute,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,102,cql_project_settings.rb:2,no,ENV['CQL_RSPEC_REPORT_NAME'] ||= 'rspec_report',nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,102,cql_project_settings.rb:4,no,ENV['CQL_CUCUMBER_REPORT_NAME'] ||= 'cucumber_report',nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,102,lib/cql/map_reduce.rb:89,no,return unless current_object.respond_to?(method_for_children),nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,115,lib/cql/map_reduce.rb:92,yes,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,115,lib/cql/query.rb:49,yes,"value = determine_value(element, attribute, index)",nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,115,lib/cql/query.rb:51,yes,result[key] = value,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,115,lib/cql/map_reduce.rb:12,no,extend Dsl,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/select_clause.feature,115,lib/cql/repository.rb:20,no,@query_root = root,nil,yes,step 24,yes,no
+cql,testing/cucumber/features/clauses/select_clause.feature,115,cql_project_settings.rb:4,no,ENV['CQL_CUCUMBER_REPORT_NAME'] ||= 'cucumber_report',nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,60,lib/cql/query.rb:103,yes,value,nil,no,step 25,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,60,lib/cql/query.rb:48,yes,"key = determine_key(attribute, index)",nil,no,step 25,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,60,lib/cql/query.rb:65,yes,"original_value = attribute.is_a?(Symbol) ? determine_special_value(element, attribute) : determine_normal_value(element, attribute)",nil,no,step 25,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,60,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 25,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,60,lib/cql/dsl.rb:161,no,starting_value = transforms.first.is_a?(Hash) ? {} : [],nil,yes,step 25,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,60,.simplecov:23,no,merge_timeout 300,nil,no,step 25,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/query.rb:51,yes,result[key] = value,nil,no,step 25,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/query.rb:51,no,result[key] = value,nil,no,step 116,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/query.rb:51,yes,result[key] = value,nil,no,group 25 116,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/query.rb:59,yes,"key = mapped_attribute(@name_transforms, attribute, index) if @name_transforms",nil,no,step 25,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/query.rb:59,no,"key = mapped_attribute(@name_transforms, attribute, index) if @name_transforms",nil,no,step 116,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/query.rb:59,yes,"key = mapped_attribute(@name_transforms, attribute, index) if @name_transforms",nil,no,group 25 116,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/map_reduce.rb:92,yes,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 25,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 116,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/map_reduce.rb:92,yes,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,group 25 116,,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/dsl.rb:161,no,starting_value = transforms.first.is_a?(Hash) ? {} : [],nil,yes,step 25,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/dsl.rb:161,no,starting_value = transforms.first.is_a?(Hash) ? {} : [],nil,yes,step 116,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/dsl.rb:161,no,starting_value = transforms.first.is_a?(Hash) ? {} : [],nil,yes,group 25 116,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/repository.rb:6,no,include Queriable,nil,yes,step 25,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/repository.rb:6,no,include Queriable,nil,yes,step 116,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/repository.rb:6,no,include Queriable,nil,yes,group 25 116,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,step 25,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,step 116,yes,no
+cql,testing/cucumber/features/clauses/transform_clause.feature,101,lib/cql/map_reduce.rb:61,no,gathered_objects,nil,yes,group 25 116,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,group 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,group 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/dsl.rb:57,no,@from.concat(targets),nil,yes,group 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/queriable.rb:14,no,"Query.new(@query_root, &block).data",nil,yes,group 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,cql_project_settings.rb:5,no,"ENV['CQL_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_CUCUMBER_REPORT_NAME']}.html""",nil,yes,group 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,97,lib/cql/model_dsl.rb:11,no,alias original_initialize initialize,nil,yes,group 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/map_reduce.rb:92,no,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/map_reduce.rb:92,yes,"collect_all_in(targeted_classes, child_object, accumulated_objects)",nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/model_dsl.rb:7,no,include CQL::Queriable,nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,.simplecov:3,no,SimpleCov.command_name(ENV['CQL_SIMPLECOV_COMMAND_NAME']),nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 24,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,108,lib/cql/dsl.rb:157,no,where.split('_').map(&:capitalize).join,nil,yes,group 24 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/map_reduce.rb:87,no,method_for_children = Gem.loaded_specs['cuke_modeler'].version.version[/^0/] ? :contains : :children,nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/map_reduce.rb:87,no,method_for_children = Gem.loaded_specs['cuke_modeler'].version.version[/^0/] ? :contains : :children,nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/map_reduce.rb:87,no,method_for_children = Gem.loaded_specs['cuke_modeler'].version.version[/^0/] ? :contains : :children,nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/map_reduce.rb:87,no,method_for_children = Gem.loaded_specs['cuke_modeler'].version.version[/^0/] ? :contains : :children,nil,yes,group 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/query.rb:24,no,"warn(""Multiple selections made without using an 'as' clause"") unless @name_transforms || (@what.count == @what.uniq.count)",nil,no,group 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/dsl.rb:191,no,return CukeModeler.const_get(where.chop) if CukeModeler.const_defined?(where.chop),nil,yes,group 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/repository.rb:6,no,include Queriable,nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/repository.rb:6,no,include Queriable,nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/repository.rb:6,no,include Queriable,nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/repository.rb:6,no,include Queriable,nil,yes,group 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/dsl.rb:9,no,method_name.to_s,nil,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/dsl.rb:9,no,method_name.to_s,nil,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/dsl.rb:9,no,method_name.to_s,nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,lib/cql/dsl.rb:9,no,method_name.to_s,nil,yes,group 47 60 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,.simplecov:7,no,config.report_with_single_file = true,nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,.simplecov:7,no,config.report_with_single_file = true,nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,.simplecov:7,no,config.report_with_single_file = true,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,122,.simplecov:7,no,config.report_with_single_file = true,nil,no,group 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:40,no,filter[filtered_class].call(object) && !negate,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:40,no,filter[filtered_class].call(object) && !negate,nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:40,no,filter[filtered_class].call(object) && !negate,nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:40,no,filter[filtered_class].call(object) && !negate,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:40,yes,filter[filtered_class].call(object) && !negate,nil,no,group 24 47 60 82 164,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:90,no,element.send(attribute),nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:90,no,element.send(attribute),nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:90,no,element.send(attribute),nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:90,no,element.send(attribute),nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:90,yes,element.send(attribute),nil,no,group 24 47 60 82 164,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:49,no,"value = determine_value(element, attribute, index)",nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:49,no,"value = determine_value(element, attribute, index)",nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:49,no,"value = determine_value(element, attribute, index)",nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:49,no,"value = determine_value(element, attribute, index)",nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:49,yes,"value = determine_value(element, attribute, index)",nil,no,group 24 47 60 82 164,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:26,no,"gathered_objects = filter_with_proc(gathered_objects, filter, negate)",nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:26,no,"gathered_objects = filter_with_proc(gathered_objects, filter, negate)",nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:26,no,"gathered_objects = filter_with_proc(gathered_objects, filter, negate)",nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:26,no,"gathered_objects = filter_with_proc(gathered_objects, filter, negate)",nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/map_reduce.rb:26,no,"gathered_objects = filter_with_proc(gathered_objects, filter, negate)",nil,no,group 24 47 60 82 164,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:21,no,"raise(ArgumentError, ""A query must specify a 'select' clause"") unless @what",nil,no,group 24 47 60 82 164,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,149,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,group 24 47 60 82 164,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,179,lib/cql/query.rb:59,no,"key = mapped_attribute(@name_transforms, attribute, index) if @name_transforms",nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,179,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,179,lib/cql/query.rb:51,no,result[key] = value,nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,179,lib/cql/map_reduce.rb:40,no,filter[filtered_class].call(object) && !negate,nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,179,lib/cql/query.rb:72,no,value || original_value,nil,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,179,.simplecov:23,no,merge_timeout 300,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:72,no,value || original_value,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:72,no,value || original_value,nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:72,no,value || original_value,nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:72,no,value || original_value,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:72,yes,value || original_value,nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:51,no,result[key] = value,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:51,no,result[key] = value,nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:51,no,result[key] = value,nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:51,no,result[key] = value,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:51,yes,result[key] = value,nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:88,no,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:88,no,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:88,no,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:88,no,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:88,yes,"raise(ArgumentError, ""'#{attribute}' is not a valid attribute for selection from a '#{element.class}'."") unless element.respond_to?(attribute)",nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/model_dsl.rb:18,no,@query_root = self,nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 24,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 47,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 60,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,step 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/query.rb:30,no,@data = format_output(@data),nil,no,group 24 47 60 82,,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,yes,step 24,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,yes,step 47,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,yes,step 60,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,yes,step 82,yes,no
+cql,testing/cucumber/features/clauses/with_clause.feature,194,lib/cql/map_reduce.rb:25,no,if filter.is_a?(Proc),if false,yes,group 24 47 60 82,yes,no
+cql,testing/cucumber/features/dsl.feature,50,lib/cql/query.rb:49,yes,"value = determine_value(element, attribute, index)",nil,no,step 28,,no
+cql,testing/cucumber/features/dsl.feature,50,lib/cql/query.rb:61,yes,key || attribute,nil,no,step 28,,no
+cql,testing/cucumber/features/dsl.feature,50,lib/cql/query.rb:51,yes,result[key] = value,nil,no,step 28,,no
+cql,testing/cucumber/features/dsl.feature,50,lib/cql/map_reduce.rb:87,no,method_for_children = Gem.loaded_specs['cuke_modeler'].version.version[/^0/] ? :contains : :children,nil,no,step 28,,no
+cql,testing/cucumber/features/dsl.feature,50,lib/cql/dsl.rb:185,no,where = translate_shorthand(where),nil,yes,step 28,yes,no
+cql,testing/cucumber/features/dsl.feature,50,cql_project_settings.rb:3,no,"ENV['CQL_RSPEC_REPORT_HTML_FILE'] ||= ""#{ENV['CQL_RSPEC_REPORT_NAME']}.html""",nil,no,step 28,,no

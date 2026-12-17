@@ -1,0 +1,150 @@
+Project:   C:\gh\js\scrybble
+Framework: cucumber-js (package.json has @cucumber/cucumber)
+Runner:    C:\Program Files\nodejs\node.EXE
+Features:  features
+Coverage:  Node's own V8 coverage (NODE_V8_COVERAGE), node v22.14.0; only .js, .cjs and .mjs files
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/Authentication.feature:3  Logging in using device flow
+  line   4  not redundant  When The plugin initializes
+            without it, line 6 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'Connect to Scrybble'  [check fails]
+  line   5  not redundant  * The user opens the Scrybble interface
+            without it, line 6 crashes: TypeError: Cannot read properties of null (reading 'innerText')  [check crashes]
+  line   8  redundant      When The user clicks on the "Files" button
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  10  not redundant  And The user clicks on the "Sign in with Scrybble" button
+            without it, line 11 fails: AssertionError: expected initiateDeviceFlow to have been called exactly once, but it was called 0 times  [check fails]
+  line  15  not redundant  When The user clicks on the "Open Authorization Page" button
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  18  not redundant  When The user authorizes the login on the server
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  19  not redundant  And The server creates access tokens for the user
+            without it, line 20 fails: AssertionError  [step breaks]
+  line  20  not redundant  * The user should be logged in
+            without it, line 22 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'Welcome back Test user'  [check fails]
+  removable together: line 8
+  cost: 3 runs 77.2 s baseline, 8 runs 220.8 s alone, 46 runs 1123.7 s groups, 2 runs 65.5 s coverage, 2 runs 10.5 s mutation
+
+features/Authentication.feature:25  Accessing file tree and sync history is only possible when logged in
+  line  26  not redundant  When The plugin initializes
+            without it, line 28 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'Connect to Scrybble'  [check fails]
+  line  27  not redundant  * The user opens the Scrybble interface
+            without it, line 28 crashes: TypeError: Cannot read properties of null (reading 'innerText')  [check crashes]
+  line  31  redundant      When The user clicks on the "Files" button
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  34  not redundant  When The user clicks on the "Sign in with Scrybble" button
+            without it, line 37 fails: AssertionError: expected undefined to equal 'test_access_token'  [step breaks]
+  line  35  not redundant  * The user authorizes the login on the server
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  36  not redundant  * The server creates access tokens for the user
+            without it, line 37 fails: AssertionError  [step breaks]
+  line  37  not redundant  * The user should be logged in
+            without it, line 41 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'reMarkable file tree'  [check fails]
+  line  40  not redundant  When The user clicks on the "Files" button
+            without it, line 41 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'reMarkable file tree'  [check fails]
+  removable together: line 31
+  cost: 3 runs 57.6 s baseline, 8 runs 173.6 s alone, 46 runs 1018.7 s groups, 2 runs 50.3 s coverage, 2 runs 5.1 s mutation
+
+features/Authentication.feature:43  Canceling OAuth authentication flow
+  line  44  not redundant  When The plugin initializes
+            without it, line 46 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'Connect to Scrybble'  [check fails]
+  line  45  not redundant  * The user opens the Scrybble interface
+            without it, line 46 crashes: TypeError: Cannot read properties of null (reading 'innerText')  [check crashes]
+  line  51  not redundant  When The user clicks on the "Cancel" button
+            without it, the run hangs and was stopped after 60 s  [time out]
+  removable together: none
+  cost: 3 runs 42.7 s baseline, 3 runs 92.2 s alone, 4 runs 63.1 s groups
+
+features/Authentication.feature:54  The access token has expired, and will be refreshed
+  line  55  not redundant  Given The user has logged in locally
+            without it, line 61 fails: AssertionError: expected fetchRefreshOAuthAccessToken to have been called exactly once, but it was called 0 times  [check fails]
+  line  56  redundant      * The user's access token has expired on the server
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  58  not redundant  When The plugin initializes
+            without it, line 61 fails: AssertionError: expected fetchRefreshOAuthAccessToken to have been called exactly once, but it was called 0 times  [check fails]
+  line  59  not redundant  * The user opens the Scrybble interface
+            without it, line 63 crashes: TypeError: Cannot read properties of null (reading 'querySelectorAll')  [check crashes]
+  removable together: line 56
+  cost: 3 runs 47.0 s baseline, 4 runs 71.3 s alone, 11 runs 163.5 s groups, 2 runs 53.3 s coverage, 2 runs 10.5 s mutation
+
+features/FileLinkVisibility.feature:12  File detection with configured output folder "<output_folder>" - no files present
+  line   7  not redundant  Given The user has logged in locally
+            without it, line 16 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'reMarkable file tree'  [check fails]
+  line   8  redundant      * The user's access token is valid on the server
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   9  not redundant  * The reMarkable has a file called "Diary" in the "/" folder
+            without it, line 17 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'Diary'  [check fails]
+  line  10  not redundant  * The file "Diary" in the folder "/" has been downloaded "2 weeks ago"
+            without it, line 18 crashes: TypeError: Cannot read properties of null (reading 'classList')  [check crashes]
+  line  13  redundant      Given The Scrybble folder is configured to be "<output_folder>"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  15  not redundant  When The user opens the Scrybble interface
+            without it, line 16 crashes: TypeError: Cannot read properties of null (reading 'innerText')  [check crashes]
+  removable together: lines 8 and 13
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 63.6 s baseline, 6 runs 128.8 s alone, 26 runs 407.5 s groups, 4 runs 102.7 s coverage, 4 runs 11.0 s mutation
+
+features/FileLinkVisibility.feature:32  File detection with configured output folder "<output_folder>" - PDF file present
+  left out: does not pass when run alone ('failed', 'failed', 'passed', 'failed', 'failed', 'passed', 'passed', 'failed')
+
+features/FileLinkVisibility.feature:53  File detection with configured output folder "<output_folder>" - MD file present
+  left out: does not pass when run alone ('failed', 'failed', 'passed', 'failed', 'failed', 'passed', 'passed', 'failed')
+
+features/FileLinkVisibility.feature:74  File detection with configured output folder "<output_folder>" - both files present
+  left out: does not pass when run alone ('failed', 'failed', 'passed', 'failed', 'failed', 'passed', 'passed', 'failed')
+
+features/navigation.feature:2  You can navigate to the support page when the server is unreachable
+  line   3  redundant      Given The plugin initializes
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   4  not redundant  When The user opens the Scrybble interface
+            without it, line 7 crashes: TypeError: Cannot read properties of null (reading 'querySelectorAll')  [step breaks]
+  line   6  redundant      But The server is unreachable
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   7  not redundant  When The user clicks on the "Support" button
+            without it, line 8 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'Scrybble Support'  [check fails]
+  removable together: lines 3 and 6
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 43.1 s baseline, 4 runs 64.4 s alone, 7 runs 110.6 s groups, 4 runs 90.3 s coverage, 4 runs 14.3 s mutation
+
+features/navigation.feature:10  Logging in
+  line  11  not redundant  Given The plugin initializes
+            without it, line 13 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'Connect to Scrybble'  [check fails]
+  line  12  not redundant  When The user opens the Scrybble interface
+            without it, line 13 crashes: TypeError: Cannot read properties of null (reading 'innerText')  [check crashes]
+  removable together: none
+  cost: 3 runs 43.5 s baseline, 2 runs 30.0 s alone, 1 runs 16.6 s groups
+
+features/navigation.feature:15  Opening Scrybble
+  line  16  not redundant  Given The user has logged in locally
+            without it, line 21 fails: AssertionError: expected '\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\…' to include 'reMarkable file tree'  [check fails]
+  line  17  redundant      * The user's access token is valid on the server
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  19  redundant      When The plugin initializes
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  20  not redundant  * The user opens the Scrybble interface
+            without it, line 21 crashes: TypeError: Cannot read properties of null (reading 'innerText')  [check crashes]
+  removable together: lines 17 and 19
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 44.5 s baseline, 4 runs 64.6 s alone, 9 runs 132.8 s groups, 4 runs 92.1 s coverage, 4 runs 12.3 s mutation
+
+=== 11 scenarios, 8 analysed, 3 left out
+39 steps checked, 9 redundant alone, 30 not redundant, 9 removable together
+why the needed steps are needed: 14 check fails, 8 check crashes, 4 time out, 4 step breaks
+group search: 5 scenarios with the exact search (every set tried: the largest group), 3 with ddmin + pair check (more Given/When steps)
+coverage: 9 redundant steps: 9 strong; 3 groups: 3 strong
+mutation: 6 mutants, 6 found by the unchanged scenario; finds lost without a redundant step: 0 of 9, without the group: 0 of 3
+
+cost: 33 runs 584.3 s baseline, 39 runs 845.9 s alone, 150 runs 3036.5 s groups, 18 runs 454.1 s coverage, 18 runs 63.7 s mutation
+total: 258 runs of Cucumber.js in 4984.5 s

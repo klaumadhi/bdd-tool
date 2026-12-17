@@ -1,0 +1,7 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/progress_bar.feature,8,behavex/global_vars.py:146,no,version_str = behave.__version__,pass,yes,step 4,yes,no
+behavex,tests/features/progress_bar.feature,8,behavex/runner.py:84,no,"os.environ.setdefault('EXECUTION_CODE', '1')",pass,no,step 4,,no
+behavex,tests/features/progress_bar.feature,8,behavex/utils.py:547,no,result = list(scenario_tags_set),pass,no,step 4,,no
+behavex,tests/features/progress_bar.feature,8,behavex/conf_mgr.py:133,no,if not arg:,if False:,yes,step 4,yes,no
+behavex,tests/features/progress_bar.feature,8,behavex/execution_singleton.py:6,no,if cls not in cls._instances:,if False:,yes,step 4,yes,no
+behavex,tests/features/progress_bar.feature,8,behavex/outputs/report_xml.py:75,no,scenarios = flatter_scenarios(get_all_feature_scenarios(feature_)) if isobject else feature_['scenarios'],pass,no,step 4,,no

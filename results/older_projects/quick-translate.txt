@@ -1,0 +1,58 @@
+Project:   C:\gh\js\quick-translate
+Framework: cucumber-js (package.json has @cucumber/cucumber)
+Runner:    C:\Program Files\nodejs\node.EXE
+Features:  features
+Coverage:  Node's own V8 coverage (NODE_V8_COVERAGE), node v22.14.0; only .js, .cjs and .mjs files
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/target_import.feature:4  Merging a target keeps existing values for ids not present in the import
+  line   5  not redundant  Given a source file "en.json" with messages
+            without it, line 10 crashes: RE_EXN_ID: 'Failure',  [step breaks]
+  line  10  not redundant  And an existing target file "de.json" with messages
+            without it, line 19 crashes: RE_EXN_ID: 'Failure',  [check crashes]
+  line  15  not redundant  When I merge an imported target file "de.json" with messages
+            without it, line 19 crashes: RE_EXN_ID: 'Failure',  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 3 runs 7.1 s alone, 4 runs 10.3 s groups
+
+features/target_import.feature:25  Replacing a target clears existing values for ids not present in the import
+  line  26  not redundant  Given a source file "en.json" with messages
+            without it, line 31 crashes: RE_EXN_ID: 'Failure',  [step breaks]
+  line  31  redundant      And an existing target file "de.json" with messages
+            coverage: weak, 16 product lines run only because of it: src/Source.res.mjs:89, 90, 91, 92, 93, 94, 95, 96, 97, 98 and 6 more
+            mutants: without it the scenario misses 3 of the 6 it finds (6 made)
+  line  36  not redundant  When I replace an imported target file "de.json" with messages
+            without it, line 40 crashes: RE_EXN_ID: 'Failure',  [check crashes]
+  removable together: line 31
+  cost: 3 runs 7.1 s baseline, 3 runs 6.8 s alone, 4 runs 9.5 s groups, 2 runs 6.3 s coverage, 9 runs 25.5 s mutation
+
+features/target_import.feature:46  Merging a target keeps empty imported values
+  line  47  not redundant  Given a source file "en.json" with messages
+            without it, line 52 crashes: RE_EXN_ID: 'Failure',  [step breaks]
+  line  52  not redundant  And an existing target file "de.json" with messages
+            without it, line 61 crashes: RE_EXN_ID: 'Failure',  [check crashes]
+  line  57  not redundant  When I merge an imported target file "de.json" with messages
+            without it, line 61 crashes: RE_EXN_ID: 'Failure',  [check crashes]
+  removable together: none
+  cost: 3 runs 7.6 s baseline, 3 runs 7.2 s alone, 4 runs 8.9 s groups
+
+features/target_import.feature:67  Replacing a target keeps empty imported values and clears missing ones
+  line  68  not redundant  Given a source file "en.json" with messages
+            without it, line 73 crashes: RE_EXN_ID: 'Failure',  [step breaks]
+  line  73  redundant      And an existing target file "de.json" with messages
+            coverage: weak, 16 product lines run only because of it: src/Source.res.mjs:89, 90, 91, 92, 93, 94, 95, 96, 97, 98 and 6 more
+            mutants: without it the scenario misses 3 of the 6 it finds (6 made)
+  line  78  not redundant  When I replace an imported target file "de.json" with messages
+            without it, line 82 crashes: RE_EXN_ID: 'Failure',  [check crashes]
+  removable together: line 73
+  cost: 3 runs 6.9 s baseline, 3 runs 6.8 s alone, 4 runs 9.2 s groups, 2 runs 5.2 s coverage, 9 runs 25.1 s mutation
+
+=== 4 scenarios, 4 analysed, 0 left out
+12 steps checked, 2 redundant alone, 10 not redundant, 2 removable together
+why the needed steps are needed: 6 check crashes, 4 step breaks
+group search: 4 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 2 redundant steps: 2 weak; 0 groups: -
+mutation: 12 mutants, 12 found by the unchanged scenario; finds lost without a redundant step: 6 of 12, without the group: 0 of 0
+
+cost: 12 runs 34.5 s baseline, 12 runs 27.9 s alone, 16 runs 38.0 s groups, 4 runs 11.4 s coverage, 18 runs 50.7 s mutation
+total: 62 runs of Cucumber.js in 162.5 s

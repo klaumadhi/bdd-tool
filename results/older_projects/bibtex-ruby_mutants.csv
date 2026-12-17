@@ -1,0 +1,55 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+bibtex-ruby,features/meta_content.feature,6,lib/bibtex/entry.rb:453,yes,self,nil,no,step 25,,no
+bibtex-ruby,features/meta_content.feature,6,lib/bibtex/bibliography.rb:284,yes,q(filter) { |e| e.replace(@strings.values) },nil,no,step 25,,no
+bibtex-ruby,features/meta_content.feature,6,lib/bibtex/entry.rb:452,yes,fields.each_value { |v| v.replace(*arguments) },nil,no,step 25,,no
+bibtex-ruby,features/meta_content.feature,6,lib/bibtex/bibliography.rb:166,no,data.each(&),nil,yes,step 25,yes,no
+bibtex-ruby,features/meta_content.feature,6,lib/bibtex/elements.rb:93,no,alias has_type? type?,nil,yes,step 25,yes,no
+bibtex-ruby,features/meta_content.feature,6,lib/bibtex/value.rb:115,no,self,nil,no,step 25,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/elements.rb:106,yes,query.to_s == id.to_s,nil,yes,step 38,no (the line does not run),yes
+bibtex-ruby,features/query.feature,6,lib/bibtex/elements.rb:106,no,query.to_s == id.to_s,nil,yes,step 50,yes,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/elements.rb:106,no,query.to_s == id.to_s,nil,yes,step 56,yes,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/elements.rb:106,no,query.to_s == id.to_s,nil,yes,step 58,yes,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/elements.rb:106,yes,query.to_s == id.to_s,nil,yes,group 38 50 56 58,no (the line does not run),yes
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:400,no,@mode = @active_object = :entry,nil,yes,step 38,yes,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:400,no,@mode = @active_object = :entry,nil,yes,step 50,yes,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:400,no,@mode = @active_object = :entry,nil,yes,step 56,yes,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:400,no,@mode = @active_object = :entry,nil,yes,step 58,yes,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:400,no,@mode = @active_object = :entry,nil,yes,group 38 50 56 58,yes,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/name_parser.rb:73,no,"@stack.push([:ANDFL,@src.matched])",nil,no,step 38,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/name_parser.rb:73,no,"@stack.push([:ANDFL,@src.matched])",nil,no,step 50,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/name_parser.rb:73,no,"@stack.push([:ANDFL,@src.matched])",nil,no,step 56,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/name_parser.rb:73,no,"@stack.push([:ANDFL,@src.matched])",nil,no,step 58,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/name_parser.rb:73,no,"@stack.push([:ANDFL,@src.matched])",nil,no,group 38 50 56 58,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/utilities.rb:37,no,elsif %r{\A[a-z]+://}i.match?(string),elsif false,no,step 38,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/utilities.rb:37,no,elsif %r{\A[a-z]+://}i.match?(string),elsif false,no,step 50,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/utilities.rb:37,no,elsif %r{\A[a-z]+://}i.match?(string),elsif false,no,step 56,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/utilities.rb:37,no,elsif %r{\A[a-z]+://}i.match?(string),elsif false,no,step 58,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/utilities.rb:37,no,elsif %r{\A[a-z]+://}i.match?(string),elsif false,no,group 38 50 56 58,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/value.rb:119,no,alias push add,nil,no,step 38,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/value.rb:119,no,alias push add,nil,no,step 50,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/value.rb:119,no,alias push add,nil,no,step 56,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/value.rb:119,no,alias push add,nil,no,step 58,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/value.rb:119,no,alias push add,nil,no,group 38 50 56 58,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:190,no,@include_errors = @options[:include].include?(:errors),nil,no,step 38,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:190,no,@include_errors = @options[:include].include?(:errors),nil,no,step 50,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:190,no,@include_errors = @options[:include].include?(:errors),nil,no,step 56,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:190,no,@include_errors = @options[:include].include?(:errors),nil,no,step 58,,no
+bibtex-ruby,features/query.feature,6,lib/bibtex/lexer.rb:190,no,@include_errors = @options[:include].include?(:errors),nil,no,group 38 50 56 58,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/bibliography.rb:292,no,self,nil,no,step 41,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/bibliography.rb:292,yes,self,nil,no,step 55,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/bibliography.rb:292,yes,self,nil,no,group 41 55,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/replaceable.rb:42,no,self,nil,no,step 41,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/replaceable.rb:42,yes,self,nil,no,step 55,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/replaceable.rb:42,yes,self,nil,no,group 41 55,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/replaceable.rb:37,yes,self,nil,no,step 41,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/replaceable.rb:37,no,self,nil,no,step 55,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/replaceable.rb:37,yes,self,nil,no,group 41 55,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/elements.rb:261,no,include Replaceable,nil,yes,step 41,yes,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/elements.rb:261,no,include Replaceable,nil,yes,step 55,yes,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/elements.rb:261,no,include Replaceable,nil,yes,group 41 55,yes,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/lexer.rb:184,no,@brace_level = 0,nil,no,step 41,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/lexer.rb:184,no,@brace_level = 0,nil,no,step 55,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/lexer.rb:184,no,@brace_level = 0,nil,no,group 41 55,,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/parser.rb:313,no,result,nil,yes,step 41,yes,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/parser.rb:313,no,result,nil,yes,step 55,yes,no
+bibtex-ruby,features/replacement.feature,8,lib/bibtex/parser.rb:313,no,result,nil,yes,group 41 55,yes,no

@@ -1,0 +1,238 @@
+Project:   C:\gh\cand_4_Dec_b\cucable-plugin\example-project
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/features
+Maven compiled the copy once in 36.1 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/features/ExampleRows.feature:4  This is a scenario outline with '<candy>'
+  line   5  redundant      Given I do something with '<candy>'
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   6  redundant      When I do something
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   7  redundant      And I do something with '<candy>'
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   8  redundant      And Scuzați-mă <amount>
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 5, 6, 7 and 8
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 10.2 s baseline, 4 runs 16.8 s alone, 1 runs 2.7 s groups, 1 runs 5.3 s coverage
+
+src/test/resources/features/ExampleRows.feature:17  This is a scenario outline with '<candy>'
+  line  18  redundant      Given I do something with '<candy>'
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 18
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 12.8 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups, 1 runs 7.7 s coverage
+
+src/test/resources/features/testfeature/123feature.feature:3  Scenario 1
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/testfeature/DuplicateName.feature:3  Some scenario
+  removable together: none
+  cost: 3 runs 14.7 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/testfeature/My-feature-dashes.feature:3  Scenario 1 in My-feature-dashes
+  removable together: none
+  cost: 3 runs 14.0 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/testfeature/MyTest1.feature:4  Scenario 1 in MyTest1
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/testfeature/MyTest1.feature:8  Scenario 2 in MyTest1
+  line   9  redundant      Given I do something
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 9
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 10.4 s baseline, 1 runs 3.5 s alone, 0 runs 0.0 s groups, 1 runs 8.1 s coverage
+
+src/test/resources/features/testfeature/MyTest1.feature:12  Scenario 3 in MyTest1
+  line  13  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  14  redundant      When I do something
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 13 and 14
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 9.9 s baseline, 2 runs 8.7 s alone, 1 runs 3.2 s groups, 1 runs 6.4 s coverage
+
+src/test/resources/features/testfeature/MyTest1.feature:17  Scenario 4 in MyTest1
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/testfeature/MyTest1.feature:19  Scenario 5 in MyTest1
+  line  20  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  21  redundant      When I do something with data
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 20 and 21
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 10.8 s baseline, 2 runs 6.7 s alone, 1 runs 2.6 s groups, 1 runs 5.4 s coverage
+
+src/test/resources/features/testfeature/MyTest10.feature:4  Tag test
+  line   5  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   6  redundant      When I do something
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 5 and 6
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 11.2 s baseline, 2 runs 7.6 s alone, 1 runs 3.0 s groups, 1 runs 5.7 s coverage
+
+src/test/resources/features/testfeature/MyTest2.feature:8  Scenario 1 in MyTest2
+  line   4  redundant      Given this is a background step with data
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   6  redundant      And this is a background step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   9  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  10  redundant      When I do something with data
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 4, 6, 9 and 10
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 10.9 s baseline, 4 runs 14.8 s alone, 1 runs 3.7 s groups, 1 runs 5.9 s coverage
+
+src/test/resources/features/testfeature/MyTest2.feature:15  Scenario 2 in MyTest2
+  line   4  redundant      Given this is a background step with data
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   6  redundant      And this is a background step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 4 and 6
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 12.2 s baseline, 2 runs 8.4 s alone, 1 runs 3.7 s groups, 1 runs 7.0 s coverage
+
+src/test/resources/features/testfeature/MyTest2.feature:18  Scenario 3 in MyTest2
+  line   4  redundant      Given this is a background step with data
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   6  redundant      And this is a background step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 4 and 6
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 9.6 s baseline, 2 runs 6.9 s alone, 1 runs 4.4 s groups, 1 runs 8.2 s coverage
+
+src/test/resources/features/testfeature/MyTest3.feature:7  This is a scenario outline with candy '<candy>'
+  line   8  redundant      Given I do something with data
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  10  redundant      When I do something
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 8 and 10
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 10.5 s baseline, 2 runs 8.7 s alone, 1 runs 4.1 s groups, 1 runs 6.9 s coverage
+
+src/test/resources/features/testfeature/MyTest4.feature:5  This is a scenario that should not be generated
+  line   6  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 6
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 13.6 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups, 1 runs 9.3 s coverage
+
+src/test/resources/features/testfeature/MyTest5.feature:5  Test <type> with scope <scopeID>
+  line   8  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 8
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups, 1 runs 6.3 s coverage
+
+src/test/resources/features/testfeature/MyTest5.feature:19  Second test <type> with scope <scopeID>
+  line  22  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 22
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 8.9 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups, 1 runs 6.2 s coverage
+
+src/test/resources/features/testfeature/MyTest6.feature:4  Docstring scenario
+  line   8  redundant      Given this is a given step with a docstring
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 8
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 9.6 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups, 1 runs 6.7 s coverage
+
+src/test/resources/features/testfeature/MyTest7.feature  not tested: it is written in language 'no'
+
+src/test/resources/features/testfeature/MyTest8.feature  not tested: it is written in language 'ro'
+
+src/test/resources/features/testfeature/MyTest9.feature:3  Line break in example table
+  line   4  redundant      Given I am on a page with text '<text>'
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 4
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 9.5 s baseline, 1 runs 4.1 s alone, 0 runs 0.0 s groups, 1 runs 6.6 s coverage
+
+src/test/resources/features/testfeature/MyTest9.feature:10  Line break in data table
+  line  11  redundant      Given I do something with data
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 11
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 9.9 s baseline, 1 runs 4.0 s alone, 0 runs 0.0 s groups, 1 runs 7.3 s coverage
+
+src/test/resources/features/testfeature/MyTest9.feature:16  Line break in data table
+  line  17  redundant      Given I do something with data
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 17
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 9.6 s baseline, 1 runs 3.5 s alone, 0 runs 0.0 s groups, 1 runs 5.7 s coverage
+
+src/test/resources/features/testfeature/sub/MyTest1.feature:4  Scenario 1 in duplicated MyTest1
+  removable together: none
+  cost: 3 runs 10.6 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/testfeature/sub/MyTestSub.feature:4  Scenario 1 in MyTestSub
+  line   5  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   6  redundant      When I do something
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 5 and 6
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.2 s baseline, 2 runs 9.2 s alone, 1 runs 4.2 s groups, 1 runs 7.3 s coverage
+
+src/test/resources/features/testfeature/sub/sub2/sub3/sub4/MyTest1.feature:4  Scenario in multiple sub folders
+  line   5  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   6  redundant      When I do something
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 5 and 6
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 12.1 s baseline, 2 runs 6.2 s alone, 1 runs 2.5 s groups, 1 runs 6.7 s coverage
+
+src/test/resources/features/testfeature2/DuplicateName.feature:3  Some scenario
+  removable together: none
+  cost: 3 runs 10.2 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/testfeature2/MyTest1InTestFeature2.feature:6  Scenario 1 in MyTest1InTestFeature2
+  line   7  redundant      Given I do something
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 7
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 10.1 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups, 1 runs 7.5 s coverage
+
+src/test/resources/features/testfeature2/MyTest1InTestFeature2.feature:10  Login
+  line  11  redundant      Given this is a given step
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  12  redundant      Given I am on a page with text 'İ'
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 11 and 12
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 10.6 s baseline, 2 runs 6.7 s alone, 1 runs 4.1 s groups, 1 runs 6.9 s coverage
+
+=== 28 scenarios, 28 analysed, 0 left out
+36 steps checked, 36 redundant alone, 0 not redundant, 36 removable together
+group search: 21 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+21 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 36 redundant steps: 36 not measurable; 11 groups: 11 not measurable
+
+not tested, not written in English: src/test/resources/features/testfeature/MyTest7.feature, src/test/resources/features/testfeature/MyTest8.feature
+
+cost: 84 runs 318.0 s baseline, 36 runs 140.5 s alone, 11 runs 38.1 s groups, 21 runs 143.1 s coverage
+total: 152 runs of Cucumber-JVM in 639.7 s

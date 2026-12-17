@@ -1,0 +1,40 @@
+Project:   C:\gh\jvm\up-java
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  up-spec/basics/uuri_uri_serialization.feature
+Maven compiled the copy once in 52.4 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+up-spec/basics/uuri_uri_serialization.feature:16  
+  line  26  not redundant  Given a UUri having authority <authority_name>
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<up:/[/my_vin/]10000001/2/1A> but was:<up:/[]10000001/2/1A>  [check crashes]
+  line  27  not redundant  And having entity identifier <entity_id>
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<up:/[1]/1/A1FB> but was:<up:/[0]/1/A1FB>  [check crashes]
+  line  28  not redundant  And having major version <version>
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<up:/1/[1]/A1FB> but was:<up:/1/[0]/A1FB>  [check crashes]
+  line  29  not redundant  And having resource identifier <resource_id>
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<up:/1/1/[A1FB]> but was:<up:/1/1/[0]>  [check crashes]
+  line  30  not redundant  When serializing the UUri to a URI
+            without it, line 31 fails: java.lang.AssertionError: expected:<up:/1/1/A1FB> but was:<null>  [check fails]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 5 runs 21.8 s alone, 18 runs 69.2 s groups
+
+up-spec/basics/uuri_uri_serialization.feature:48  
+  line  58  redundant      Given a URI string <uri_string>
+            coverage: weak, 55 product lines run only because of it: src/main/java/org/eclipse/uprotocol/uri/serializer/UriSerializer.java:109, 110, 127, 129, 130, 132, 133, 135, 136, 138 and 45 more
+            mutants: without it the scenario misses 4 of the 4 it finds (6 made)
+  line  59  not redundant  When deserializing the URI to a UUri
+            without it, line 60 fails: java.lang.AssertionError  [check fails]
+  removable together: line 58
+  cost: 3 runs 8.8 s baseline, 2 runs 6.4 s alone, 1 runs 3.8 s groups, 2 runs 11.9 s coverage, 6 runs 41.0 s mutation
+
+=== 2 scenarios, 2 analysed, 0 left out
+7 steps checked, 1 redundant alone, 6 not redundant, 1 removable together
+why the needed steps are needed: 4 check crashes, 2 check fails
+group search: 1 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+coverage: 1 redundant steps: 1 weak; 0 groups: -
+mutation: 6 mutants, 4 found by the unchanged scenario; finds lost without a redundant step: 4 of 4, without the group: 0 of 0
+
+cost: 6 runs 21.3 s baseline, 7 runs 28.2 s alone, 19 runs 72.9 s groups, 2 runs 11.9 s coverage, 6 runs 41.0 s mutation
+total: 40 runs of Cucumber-JVM in 175.3 s

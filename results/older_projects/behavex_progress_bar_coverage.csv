@@ -1,0 +1,2 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/progress_bar.feature,8,step 4,strong,558,0,

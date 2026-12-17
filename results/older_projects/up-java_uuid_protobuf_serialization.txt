@@ -1,0 +1,23 @@
+Project:   C:\gh\jvm\up-java
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  up-spec/basics/uuid_protobuf_serialization.feature
+Maven compiled the copy once in 106.3 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+up-spec/basics/uuid_protobuf_serialization.feature:16  
+  line  30  not redundant  Given a UUID having MSB <uuid_msb> and LSB <uuid_lsb>
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "org.eclipse.uprotocol.v1.UUID.toByteString()" because "this.uuid" is null  [step breaks]
+  line  31  not redundant  When serializing the UUID to its protobuf wire format
+            without it, line 32 crashes: java.lang.NullPointerException: Cannot invoke "com.google.protobuf.ByteString.newCodedInput()" because "data" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 14.3 s baseline, 2 runs 8.7 s alone, 1 runs 4.6 s groups
+
+=== 1 scenarios, 1 analysed, 0 left out
+2 steps checked, 0 redundant alone, 2 not redundant, 0 removable together
+why the needed steps are needed: 1 step breaks, 1 check crashes
+group search: 1 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 3 runs 14.3 s baseline, 2 runs 8.7 s alone, 1 runs 4.6 s groups
+total: 6 runs of Cucumber-JVM in 27.6 s

@@ -1,0 +1,73 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+namae,features/lists.feature,13,lib/namae/name.rb:91,no,@parts = members.map(&:to_sym).freeze,nil,yes,step 20,yes,no
+namae,features/lists.feature,13,lib/namae/name.rb:91,no,@parts = members.map(&:to_sym).freeze,nil,yes,step 21,yes,no
+namae,features/lists.feature,13,lib/namae/name.rb:91,no,@parts = members.map(&:to_sym).freeze,nil,yes,group 20 21,yes,no
+namae,features/lists.feature,13,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,step 20,,no
+namae,features/lists.feature,13,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,step 21,,no
+namae,features/lists.feature,13,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,group 20 21,,no
+namae,features/lists.feature,13,lib/namae/parser.rb:527,no,racc_reduce_n = 59,nil,yes,step 20,yes,no
+namae,features/lists.feature,13,lib/namae/parser.rb:527,no,racc_reduce_n = 59,nil,yes,step 21,yes,no
+namae,features/lists.feature,13,lib/namae/parser.rb:527,no,racc_reduce_n = 59,nil,yes,group 20 21,yes,no
+namae,features/lists.feature,13,.simplecov:5,no,enable_coverage :branch,nil,no,step 20,,no
+namae,features/lists.feature,13,.simplecov:5,no,enable_coverage :branch,nil,no,step 21,,no
+namae,features/lists.feature,13,.simplecov:5,no,enable_coverage :branch,nil,no,group 20 21,,no
+namae,features/lists.feature,13,lib/namae/parser.rb:545,no,racc_nt_base = 12,nil,yes,step 20,yes,no
+namae,features/lists.feature,13,lib/namae/parser.rb:545,no,racc_nt_base = 12,nil,yes,step 21,yes,no
+namae,features/lists.feature,13,lib/namae/parser.rb:545,no,racc_nt_base = 12,nil,yes,group 20 21,yes,no
+namae,features/lists.feature,13,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,step 20,yes,no
+namae,features/lists.feature,13,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,step 21,yes,no
+namae,features/lists.feature,13,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,group 20 21,yes,no
+namae,features/lists.feature,28,lib/namae/parser.rb:564,no,Ractor.make_shareable(Racc_arg) if defined?(Ractor),nil,no,step 35,,no
+namae,features/lists.feature,28,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,step 35,,no
+namae,features/lists.feature,28,lib/namae/parser.rb:601,no,Racc_debug_parser = false,nil,yes,step 35,yes,no
+namae,features/lists.feature,28,lib/namae/parser.rb:545,no,racc_nt_base = 12,nil,yes,step 35,yes,no
+namae,features/lists.feature,28,lib/namae/name.rb:128,no,super(*attributes.values_at(*Name.parts)),nil,yes,step 35,yes,no
+namae,features/lists.feature,28,lib/namae/parser.rb:527,no,racc_reduce_n = 59,nil,yes,step 35,yes,no
+namae,features/lists.feature,58,lib/namae/parser.rb:527,no,racc_reduce_n = 59,nil,yes,step 59,yes,no
+namae,features/lists.feature,58,lib/namae/utility.rb:19,no,module_function,nil,no,step 59,,no
+namae,features/lists.feature,58,.simplecov:3,no,skip 'features/',nil,no,step 59,,no
+namae,features/lists.feature,58,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,step 59,yes,no
+namae,features/lists.feature,58,lib/namae/parser.rb:599,no,Ractor.make_shareable(Racc_token_to_s_table) if defined?(Ractor),nil,no,step 59,,no
+namae,features/lists.feature,58,lib/namae/parser.rb:545,no,racc_nt_base = 12,nil,yes,step 59,yes,no
+namae,features/lists.feature,82,lib/namae/name.rb:128,no,super(*attributes.values_at(*Name.parts)),nil,yes,step 83,yes,no
+namae,features/lists.feature,82,lib/namae/utility.rb:19,no,module_function,nil,no,step 83,,no
+namae,features/lists.feature,82,.simplecov:3,no,skip 'features/',nil,no,step 83,,no
+namae,features/lists.feature,82,lib/namae/parser.rb:601,no,Racc_debug_parser = false,nil,yes,step 83,yes,no
+namae,features/lists.feature,82,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,step 83,yes,no
+namae,features/lists.feature,82,lib/namae/parser.rb:547,no,racc_use_result_var = true,nil,yes,step 83,yes,no
+namae,features/lists.feature,99,lib/namae/parser.rb:527,no,racc_reduce_n = 59,nil,yes,step 101,yes,no
+namae,features/lists.feature,99,lib/namae/parser.rb:599,no,Ractor.make_shareable(Racc_token_to_s_table) if defined?(Ractor),nil,no,step 101,,no
+namae,features/lists.feature,99,lib/namae/name.rb:188,no,self.dropping_particle = nil,nil,no,step 101,,no
+namae,features/lists.feature,99,lib/namae/name.rb:130,no,if sanitize && suffix && !given && family,if false,no,step 101,,no
+namae,features/lists.feature,99,lib/namae/name.rb:91,no,@parts = members.map(&:to_sym).freeze,nil,yes,step 101,yes,no
+namae,features/lists.feature,99,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,step 101,yes,no
+namae,features/lists.feature,113,lib/namae/name.rb:190,yes,self,nil,no,step 114,,no
+namae,features/lists.feature,113,lib/namae/name.rb:190,no,self,nil,no,step 115,,no
+namae,features/lists.feature,113,lib/namae/name.rb:190,yes,self,nil,no,group 114 115,,no
+namae,features/lists.feature,113,lib/namae/name.rb:189,yes,self.particle = nil,nil,no,step 114,,no
+namae,features/lists.feature,113,lib/namae/name.rb:189,no,self.particle = nil,nil,no,step 115,,no
+namae,features/lists.feature,113,lib/namae/name.rb:189,yes,self.particle = nil,nil,no,group 114 115,,no
+namae,features/lists.feature,113,lib/namae/name.rb:187,yes,"self.family = [dropping_particle, particle, family].compact.join(' ')",nil,no,step 114,,no
+namae,features/lists.feature,113,lib/namae/name.rb:187,no,"self.family = [dropping_particle, particle, family].compact.join(' ')",nil,no,step 115,,no
+namae,features/lists.feature,113,lib/namae/name.rb:187,yes,"self.family = [dropping_particle, particle, family].compact.join(' ')",nil,no,group 114 115,,no
+namae,features/lists.feature,113,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,step 114,,no
+namae,features/lists.feature,113,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,step 115,,no
+namae,features/lists.feature,113,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,group 114 115,,no
+namae,features/lists.feature,113,lib/namae/parser.rb:599,no,Ractor.make_shareable(Racc_token_to_s_table) if defined?(Ractor),nil,no,step 114,,no
+namae,features/lists.feature,113,lib/namae/parser.rb:599,no,Ractor.make_shareable(Racc_token_to_s_table) if defined?(Ractor),nil,no,step 115,,no
+namae,features/lists.feature,113,lib/namae/parser.rb:599,no,Ractor.make_shareable(Racc_token_to_s_table) if defined?(Ractor),nil,no,group 114 115,,no
+namae,features/lists.feature,113,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,step 114,yes,no
+namae,features/lists.feature,113,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,step 115,yes,no
+namae,features/lists.feature,113,lib/namae/parser.rb:529,no,racc_shift_n = 93,nil,yes,group 114 115,yes,no
+namae,features/lists.feature,153,lib/namae/name.rb:130,no,if sanitize && suffix && !given && family,if false,no,step 154,,no
+namae,features/lists.feature,153,lib/namae/utility.rb:19,no,module_function,nil,no,step 154,,no
+namae,features/lists.feature,153,lib/namae/parser.rb:601,no,Racc_debug_parser = false,nil,yes,step 154,yes,no
+namae,features/lists.feature,153,.simplecov:5,no,enable_coverage :branch,nil,no,step 154,,no
+namae,features/lists.feature,153,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,step 154,,no
+namae,features/lists.feature,153,.simplecov:2,no,skip 'spec/',nil,no,step 154,,no
+namae,features/lists.feature,175,lib/namae/parser.rb:545,no,racc_nt_base = 12,nil,yes,step 176,yes,no
+namae,features/lists.feature,175,lib/namae/utility.rb:19,no,module_function,nil,no,step 176,,no
+namae,features/lists.feature,175,.simplecov:5,no,enable_coverage :branch,nil,no,step 176,,no
+namae,features/lists.feature,175,lib/namae/name.rb:88,no,include NameFormatting,nil,yes,step 176,yes,no
+namae,features/lists.feature,175,lib/namae/name.rb:198,no,alias to_s display_order,nil,no,step 176,,no
+namae,features/lists.feature,175,.simplecov:2,no,skip 'spec/',nil,no,step 176,,no

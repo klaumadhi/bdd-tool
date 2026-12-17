@@ -1,0 +1,12 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/worker_hooks.feature,4,step 5,strong,558,0,
+behavex,tests/features/worker_hooks.feature,21,step 22,strong,558,0,
+behavex,tests/features/worker_hooks.feature,32,step 33,strong,558,0,
+behavex,tests/features/worker_hooks.feature,57,step 58,strong,558,0,
+behavex,tests/features/worker_hooks.feature,73,step 74,strong,558,0,
+behavex,tests/features/worker_hooks.feature,92,step 93,strong,558,0,
+behavex,tests/features/worker_hooks.feature,107,step 108,strong,558,0,
+behavex,tests/features/worker_hooks.feature,124,step 125,strong,558,0,
+behavex,tests/features/worker_hooks.feature,135,step 136,strong,558,0,
+behavex,tests/features/worker_hooks.feature,145,step 146,strong,558,0,
+behavex,tests/features/worker_hooks.feature,154,step 155,strong,558,0,

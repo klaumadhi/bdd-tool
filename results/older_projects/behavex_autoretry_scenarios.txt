@@ -1,0 +1,61 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/autoretry_scenarios.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/autoretry_scenarios.feature:4  Validate autoretry mechanism with different retry counts and parallel execution
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   6  not redundant  When I run the behavex command with autoretry tests using "<parallel_processes>" parallel processes and parallel scheme set as "<parallel_scheme>"
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 27.2 s baseline, 2 runs 10.2 s alone, 1 runs 1.5 s groups, 2 runs 23.3 s coverage, 9 runs 64.9 s mutation
+
+tests/features/autoretry_scenarios.feature:23  Validate autoretry mechanism with permanently failing scenarios
+  line  24  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  25  not redundant  When I run the behavex command with permanently failing autoretry tests using "<parallel_processes>" parallel processes and parallel scheme set as "<parallel_scheme>"
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 24
+  cost: 3 runs 18.4 s baseline, 2 runs 7.2 s alone, 1 runs 1.5 s groups, 2 runs 17.6 s coverage, 7 runs 34.2 s mutation
+
+tests/features/autoretry_scenarios.feature:40  Validate default autoretry behavior with @AUTORETRY tag (2 attempts)
+  line  41  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  42  not redundant  When I run the behavex command with default autoretry test scenarios
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 41
+  cost: 3 runs 9.6 s baseline, 2 runs 4.5 s alone, 1 runs 1.3 s groups, 2 runs 11.3 s coverage, 7 runs 19.3 s mutation
+
+tests/features/autoretry_scenarios.feature:51  Validate custom autoretry counts with @AUTORETRY_N tags
+  line  52  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  53  not redundant  When I run the behavex command with custom autoretry count test scenarios
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 52
+  cost: 3 runs 9.5 s baseline, 2 runs 4.8 s alone, 1 runs 1.3 s groups, 2 runs 12.0 s coverage, 6 runs 20.8 s mutation
+
+tests/features/autoretry_scenarios.feature:63  Validate mixed scenarios with and without autoretry
+  line  64  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  65  not redundant  When I run the behavex command with mixed autoretry and regular test scenarios
+            without it, line 66 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 64
+  cost: 3 runs 9.5 s baseline, 2 runs 4.6 s alone, 1 runs 1.2 s groups, 2 runs 11.6 s coverage, 8 runs 18.5 s mutation
+
+=== 5 scenarios, 5 analysed, 0 left out
+10 steps checked, 5 redundant alone, 5 not redundant, 5 removable together
+why the needed steps are needed: 5 check crashes
+group search: 5 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 5 redundant steps: 5 strong; 0 groups: -
+mutation: 30 mutants, 7 found by the unchanged scenario; finds lost without a redundant step: 0 of 7, without the group: 0 of 0
+
+cost: 15 runs 74.1 s baseline, 10 runs 31.3 s alone, 5 runs 6.8 s groups, 10 runs 75.7 s coverage, 37 runs 157.6 s mutation
+total: 77 runs of Behave in 345.5 s

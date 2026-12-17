@@ -1,0 +1,31 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+active_cucumber,features/active_cucumber/diff_all/converting_data.feature,10,lib/active_cucumber/creator.rb:34,yes,@attributes[key] = result if @attributes.key?(key),nil,yes,step 4,no (the line does not run),yes
+active_cucumber,features/active_cucumber/diff_all/converting_data.feature,10,lib/active_cucumber/creator.rb:28,yes,value = original_attributes[key],nil,yes,step 4,no (the line does not run),yes
+active_cucumber,features/active_cucumber/diff_all/converting_data.feature,10,lib/active_cucumber/creator.rb:33,yes,if result || value.nil?,if false,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/converting_data.feature,10,lib/active_cucumber/active_record_builder.rb:17,no,table.map { |row| create_record(row) },nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_all/converting_data.feature,10,lib/active_cucumber/cucumberator.rb:15,no,@object = object,nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_all/converting_data.feature,10,lib/active_cucumber.rb:36,no,validate_activerecord_class!(activerecord_class),nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,18,lib/active_cucumber/cucumparer.rb:21,yes,cucumberator.value_for header,nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,18,lib/active_cucumber/cucumberator.rb:15,yes,@object = object,nil,yes,step 4,no (the line does not run),yes
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,18,lib/active_cucumber.rb:106,yes,return if klass.is_a?(Class) && klass < ActiveRecord::Base,nil,yes,step 4,no (the line does not run),yes
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,18,lib/active_cucumber/cucumparer.rb:14,no,"raise ArgumentError, ""No headers provided in Cucumber table"" if @cucumber_table.headers.empty?",nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,18,lib/active_cucumber/cucumparer.rb:9,no,@context = context,nil,yes,step 4,no,yes
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,18,lib/active_cucumber/cucumparer.rb:7,no,@database_content = database_content,nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,26,lib/active_cucumber/active_record_builder.rb:24,yes,factory_name = @activerecord_class.name.underscore.to_sym,nil,yes,step 4,no (the line does not run),yes
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,26,lib/active_cucumber/cucumparer.rb:48,yes,"""#{object.class.name}Cucumberator""",nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,26,lib/active_cucumber/creator.rb:11,yes,@attributes = attributes,nil,yes,step 4,no (the line does not run),yes
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,26,lib/active_cucumber/cucumparer.rb:17,no,@database_content = @database_content.all if @database_content.respond_to? :all,nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,26,lib/active_cucumber/creator.rb:8,no,include FactoryBot::Syntax::Methods,nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,26,lib/active_cucumber.rb:114,no,return if value.is_a?(Class) && value < ActiveRecord::Base,nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,36,lib/active_cucumber.rb:106,yes,return if klass.is_a?(Class) && klass < ActiveRecord::Base,nil,yes,step 4,no (the line does not run),yes
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,36,lib/active_cucumber/cucumparer.rb:48,yes,"""#{object.class.name}Cucumberator""",nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,36,lib/active_cucumber.rb:37,yes,validate_context!(context),nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,36,lib/active_cucumber.rb:69,no,validate_context!(context),nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,36,lib/active_cucumber/cucumparer.rb:17,no,@database_content = @database_content.all if @database_content.respond_to? :all,nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_all/mismatching_data.feature,36,lib/active_cucumber/cucumparer.rb:7,no,@database_content = database_content,nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_one.feature,53,lib/active_cucumber/creator.rb:73,yes,"@attributes.respond_to?(method_name, include_private) || super",nil,no,step 4,,no
+active_cucumber,features/active_cucumber/diff_one.feature,53,lib/active_cucumber.rb:122,no,return if object.is_a?(ActiveRecord::Base),nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_one.feature,53,lib/active_cucumber/creator.rb:19,no,symbolize_attributes!,nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_one.feature,53,lib/active_cucumber/active_record_builder.rb:25,no,"create_with_factory(factory_name, factorybot_attributes, attributes)",nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_one.feature,53,lib/active_cucumber/creator.rb:69,no,value,nil,yes,step 4,yes,no
+active_cucumber,features/active_cucumber/diff_one.feature,53,lib/active_cucumber/creator.rb:67,no,return nil if value.respond_to?(:blank?) && value.blank?,nil,no,step 4,,no

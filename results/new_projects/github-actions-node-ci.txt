@@ -1,0 +1,211 @@
+Project:   C:\gh\cand_11_Dec\github-actions-node-ci
+Framework: cucumber-js (package.json has @cucumber/cucumber)
+Runner:    C:\Program Files\nodejs\node.EXE
+Features:  test/integration/features
+Coverage:  Node's own V8 coverage (NODE_V8_COVERAGE), node v22.14.0; only .js, .cjs and .mjs files
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+test/integration/features/lift/additional-branches.feature:3  No Additional Branches
+  line   4  not redundant  Given a CI workflow exists
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line   5  redundant      And no additional branches are defined
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   6  not redundant  When the project is lifted
+            without it, line 8 crashes: TypeError: Cannot read properties of undefined (reading 'badges')  [check crashes]
+  removable together: line 5
+  cost: 3 runs 155.0 s baseline, 3 runs 170.9 s alone, 4 runs 219.3 s groups, 2 runs 100.3 s coverage, 2 runs 41.2 s mutation
+
+test/integration/features/lift/additional-branches.feature:10  New Additional Branches
+  line  11  not redundant  Given a CI workflow exists
+            without it, line 14 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [check crashes]
+  line  12  not redundant  And additional branches are provided
+            without it, line 14 crashes: TypeError: this.additionalBranches is not iterable  [check crashes]
+  line  13  not redundant  When the project is lifted
+            without it, line 14 fails: AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 156.9 s baseline, 3 runs 133.5 s alone, 4 runs 187.6 s groups
+
+test/integration/features/lift/additional-branches.feature:17  Existing Additional Branches
+  line  18  not redundant  Given a CI workflow exists
+            without it, line 21 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [check crashes]
+  line  19  redundant      And existing branches are provided as additional branches
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  20  not redundant  When the project is lifted
+            without it, line 22 crashes: TypeError: Cannot read properties of undefined (reading 'badges')  [check crashes]
+  removable together: line 19
+  cost: 3 runs 138.8 s baseline, 3 runs 129.5 s alone, 4 runs 177.9 s groups, 2 runs 103.0 s coverage, 2 runs 34.3 s mutation
+
+test/integration/features/lift/additional-branches.feature:24  No Existing Config
+  line  25  redundant      When the project is lifted
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: line 25
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 135.5 s baseline, 1 runs 47.1 s alone, 0 runs 0.0 s groups, 2 runs 98.2 s coverage, 2 runs 36.5 s mutation
+
+test/integration/features/lift/engines-matrix.feature:3  No existing matrix, no engines defined
+  line   4  not redundant  Given a CI workflow exists
+            without it, line 6 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [check crashes]
+  line   5  redundant      When the project is lifted
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: line 5
+  cost: 3 runs 138.9 s baseline, 2 runs 92.8 s alone, 1 runs 49.2 s groups, 2 runs 101.0 s coverage, 2 runs 37.4 s mutation
+
+test/integration/features/lift/engines-matrix.feature:8  No existing matrix, engines range defined
+  line   9  not redundant  Given a CI workflow exists
+            without it, line 10 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [step breaks]
+  line  10  not redundant  And the nvmrc is referenced using the modern property "with" caching enabled
+            without it, line 13 fails: AssertionError  [check fails]
+  line  11  not redundant  And a greater-than-minimum node version range is defined
+            without it, line 13 fails: AssertionError  [check fails]
+  line  12  not redundant  When the project is lifted
+            without it, line 13 fails: AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 136.7 s baseline, 4 runs 194.9 s alone, 11 runs 513.2 s groups
+
+test/integration/features/lift/engines-matrix.feature:16  No existing matrix, engines range defined, custom runner
+  line  17  not redundant  Given a CI workflow exists
+            without it, line 19 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [step breaks]
+  line  18  not redundant  And the project prefers to use the "foo" runner
+            without it, line 23 fails: AssertionError  [check fails]
+  line  19  not redundant  And the nvmrc is referenced using the modern property "with" caching enabled
+            without it, line 22 fails: AssertionError  [check fails]
+  line  20  not redundant  And a greater-than-minimum node version range is defined
+            without it, line 22 fails: AssertionError  [check fails]
+  line  21  not redundant  When the project is lifted
+            without it, line 22 fails: AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 130.4 s baseline, 5 runs 233.8 s alone, 18 runs 955.8 s groups
+
+test/integration/features/lift/engines-matrix.feature:25  Existing matrix, greater-than-minimum engines range defined
+  line  26  not redundant  Given a CI workflow exists
+            without it, line 28 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [step breaks]
+  line  27  not redundant  And a greater-than-minimum node version range is defined
+            without it, line 30 crashes: TypeError: this.inRangeNodeLtsMajorVersions is not iterable  [check crashes]
+  line  28  not redundant  And the node version is based on a matrix "with" caching enabled
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  29  not redundant  When the project is lifted
+            without it, line 30 fails: AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 165.8 s baseline, 4 runs 215.1 s alone, 11 runs 608.9 s groups
+
+test/integration/features/lift/engines-matrix.feature:32  Existing matrix, multiple range engines definition
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/engines-matrix.feature:39  Existing matrix, no engines defined w/ caching
+  line  40  not redundant  Given a CI workflow exists
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  41  not redundant  And the node version is based on a matrix "with" caching enabled
+            without it, line 43 fails: AssertionError: expected undefined to deeply equal { Object (strategy, steps) }  [check fails]
+  line  42  redundant      When the project is lifted
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: line 42
+  cost: 3 runs 172.4 s baseline, 3 runs 165.1 s alone, 4 runs 176.8 s groups, 2 runs 97.0 s coverage, 2 runs 15.0 s mutation
+
+test/integration/features/lift/engines-matrix.feature:46  Existing matrix, no engines defined w/o caching
+  line  47  not redundant  Given a CI workflow exists
+            without it, line 48 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [step breaks]
+  line  48  not redundant  And the node version is based on a matrix "without" caching enabled
+            without it, line 50 crashes: TypeError: Cannot read properties of undefined (reading 'steps')  [check crashes]
+  line  49  not redundant  When the project is lifted
+            without it, line 50 fails: AssertionError: expected undefined to equal 'npm'  [check fails]
+  removable together: none
+  cost: 3 runs 125.6 s baseline, 3 runs 140.7 s alone, 4 runs 180.8 s groups
+
+test/integration/features/lift/install.feature:3  legacy action in use
+  line   4  not redundant  Given a CI workflow exists
+            without it, line 5 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [step breaks]
+  line   5  not redundant  And the legacy action is in use for installing dependencies
+            without it, line 8 crashes: TypeError: Cannot read properties of undefined (reading 'steps')  [check crashes]
+  line   6  redundant      And a reusable workflow is called
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   7  not redundant  When the project is lifted
+            without it, line 8 fails: AssertionError: expected [ …(3) ] to not deep include { uses: 'bahmutov/npm-install@v1' }  [check fails]
+  removable together: line 6
+  cost: 3 runs 131.8 s baseline, 4 runs 167.8 s alone, 11 runs 505.4 s groups, 2 runs 100.0 s coverage, 2 runs 17.5 s mutation
+
+test/integration/features/lift/node-version.feature:3  modern use of nvmrc file w/ caching
+  line   4  not redundant  Given a CI workflow exists
+            without it, line 5 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [step breaks]
+  line   5  not redundant  And the nvmrc is referenced using the modern property "with" caching enabled
+            without it, line 8 crashes: TypeError: Cannot read properties of undefined (reading 'steps')  [check crashes]
+  line   6  redundant      When the project is lifted
+            coverage: not measured, the scenario gives another result with coverage on
+  removable together: line 6
+  cost: 3 runs 129.6 s baseline, 3 runs 128.6 s alone, 4 runs 193.8 s groups, 2 runs 120.9 s coverage, 0 runs 0.0 s mutation
+
+test/integration/features/lift/node-version.feature:10  modern use of nvmrc file w/o caching
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/node-version.feature:16  legacy determination of version for nvmrc file
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/node-version.feature:22  node version based on matrix
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/node-version.feature:28  node version is defined as a static range
+  line  29  not redundant  Given a CI workflow exists
+            without it, line 30 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [step breaks]
+  line  30  not redundant  And the version is defined statically
+            without it, line 32 crashes: TypeError: Cannot read properties of undefined (reading 'steps')  [check crashes]
+  line  31  not redundant  When the project is lifted
+            without it, line 32 fails: AssertionError: expected undefined to equal '.nvmrc'  [check fails]
+  removable together: none
+  cost: 3 runs 150.6 s baseline, 3 runs 156.7 s alone, 4 runs 227.1 s groups
+
+test/integration/features/lift/result.feature:3  Existing result job
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/result.feature:10  Existing result job with existing matrix job
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/result.feature:18  No existing result job, existing verify
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/result.feature:26  custom runner
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/result.feature:34  No existing result job, existing verify and verify-matrix
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/scaffold/verify.feature:3  new project
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/scaffold/verify.feature:10  new project without github workflows
+  line  11  redundant      Given the workflows directory does not exist
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  12  redundant      When the project is scaffolded
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: lines 11 and 12
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 142.8 s baseline, 2 runs 92.6 s alone, 1 runs 47.6 s groups, 4 runs 212.5 s coverage, 4 runs 70.0 s mutation
+
+test/integration/features/scaffold/verify.feature:15  new project with specific runner preference
+  line  16  not redundant  Given the workflows directory exists
+            without it, line 19 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [check crashes]
+  line  17  not redundant  And the project prefers to use the "foo" runner
+            without it, line 20 fails: AssertionError  [check fails]
+  line  18  not redundant  When the project is scaffolded
+            without it, line 19 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_3iebxev6\project/.github/workflows/node-ci.yml'  [check crashes]
+  removable together: none
+  cost: 3 runs 131.7 s baseline, 3 runs 150.4 s alone, 4 runs 192.4 s groups
+
+=== 25 scenarios, 15 analysed, 10 left out
+46 steps checked, 9 redundant alone, 37 not redundant, 9 removable together
+why the needed steps are needed: 14 check fails, 13 check crashes, 7 step breaks, 3 time out
+group search: 14 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+2 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 9 redundant steps: 8 strong, 1 not measured; 1 groups: 1 strong
+mutation: 7 mutants, 7 found by the unchanged scenario; finds lost without a redundant step: 0 of 8, without the group: 0 of 1
+
+cost: 75 runs 3878.1 s baseline, 46 runs 2219.6 s alone, 85 runs 4235.8 s groups, 18 runs 932.8 s coverage, 16 runs 252.1 s mutation
+total: 240 runs of Cucumber.js in 11518.5 s

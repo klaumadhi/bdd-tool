@@ -1,0 +1,7 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+demo_shop,features/weak_checks.feature,3,step 6,weak,34,2,shop/cart.py:16 shop/cart.py:17
+demo_shop,features/weak_checks.feature,9,step 13,weak,40,4,shop/accounts.py:9 shop/accounts.py:11 shop/cart.py:18 shop/cart.py:19
+demo_shop,features/weak_checks.feature,9,group 12 13,weak,40,5,shop/accounts.py:6 shop/accounts.py:9 shop/accounts.py:11 shop/cart.py:18 shop/cart.py:19
+demo_shop,features/weak_checks.feature,18,step 21,strong,37,0,
+demo_shop,features/weak_checks.feature,18,step 23,weak,37,1,shop/cart.py:23
+demo_shop,features/weak_checks.feature,18,group 20 21 23,weak,37,5,shop/cart.py:23 shop/store.py:3 shop/store.py:4 shop/store.py:8 shop/store.py:9

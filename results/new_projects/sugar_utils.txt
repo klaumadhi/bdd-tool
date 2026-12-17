@@ -1,0 +1,183 @@
+Project:   C:\gh\cand_11_Dec\sugar_utils
+Framework: cucumber-ruby (Gemfile.lock has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/append_file.feature:3  Append a missing file
+  line   4  not redundant  When I run the following Ruby code:
+            without it, line 9 fails: expected "dir/test" to have file content: "foobar" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 66.4 s baseline, 1 runs 16.0 s alone, 0 runs 0.0 s groups
+
+features/append_file.feature:14  Append an existing file
+  line  15  not redundant  Given a file named "dir/test" with "foobar"
+            without it, line 21 fails: expected "deadbeef" to have file content: "foobardeadbeef" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  16  not redundant  When I run the following Ruby code:
+            without it, line 21 fails: expected "foobar" to have file content: "foobardeadbeef" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 74.8 s baseline, 2 runs 38.5 s alone, 1 runs 18.7 s groups
+
+features/append_file.feature:27  Append a file and reset its permissions
+  left out: does not pass when run alone ('failed',)
+
+features/atomic_write_file.feature:3  Write a file atomically
+  left out: does not pass when run alone ('failed',)
+
+features/atomic_write_file.feature:14  Overwrite a file atomically
+  left out: does not pass when run alone ('failed',)
+
+features/atomic_write_file.feature:27  Overwrite a file and reset its permissions atomically
+  left out: does not pass when run alone ('failed',)
+
+features/change_file_access.feature:6  All the values are skipped
+  line   7  redundant      Given a file named "test" with "foobar"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   8  redundant      When I run the following Ruby code:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 7
+  note: line 8 is redundant alone, but not together with the others
+  cost: 3 runs 64.7 s baseline, 2 runs 35.3 s alone, 1 runs 16.8 s groups, 1 runs 25.9 s coverage
+
+features/change_file_access.feature:17  All the values are set
+  left out: does not pass when run alone ('failed',)
+
+features/ensure_boolean.feature:4  nil is false
+  line   5  not redundant  When I run the following Ruby code:
+            without it, line 10 fails: expected "" to string includes: "false" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 61.8 s baseline, 1 runs 11.6 s alone, 0 runs 0.0 s groups
+
+features/ensure_boolean.feature:12  false is false
+  line  13  not redundant  When I run the following Ruby code:
+            without it, line 18 fails: expected "" to string includes: "false" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 48.5 s baseline, 1 runs 14.8 s alone, 0 runs 0.0 s groups
+
+features/ensure_boolean.feature:20  String of 'false' is false
+  line  21  not redundant  When I run the following Ruby code:
+            without it, line 26 fails: expected "" to string includes: "false" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 50.7 s baseline, 1 runs 11.6 s alone, 0 runs 0.0 s groups
+
+features/ensure_boolean.feature:28  Any other value is true
+  line  29  not redundant  When I run the following Ruby code:
+            without it, line 34 fails: expected "" to string includes: "true" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 54.7 s baseline, 1 runs 13.0 s alone, 0 runs 0.0 s groups
+
+features/ensure_integer.feature:3  Convert Floats to Integers
+  line   4  not redundant  When I run the following Ruby code:
+            without it, line 9 fails: expected "" to string includes: "123" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 55.8 s baseline, 1 runs 14.9 s alone, 0 runs 0.0 s groups
+
+features/ensure_integer.feature:11  Convert Strings of Integers to Integers
+  line  12  not redundant  When I run the following Ruby code:
+            without it, line 17 fails: expected "" to string includes: "123" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 49.6 s baseline, 1 runs 13.4 s alone, 0 runs 0.0 s groups
+
+features/lock_file.feature:4  Shared lock
+  line   5  not redundant  Given a file named "test" with "foobar"
+            without it, line 6 fails: Expected `C:/gh/tools/ruby34/bin/ruby -e "require 'sugar_utils'  [step breaks]
+  line   6  redundant      When I run the following Ruby code:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 6
+  cost: 3 runs 55.8 s baseline, 2 runs 31.3 s alone, 1 runs 12.9 s groups, 1 runs 15.9 s coverage
+
+features/lock_file.feature:16  Exclusive lock
+  line  17  not redundant  Given a file named "test" with "foobar"
+            without it, line 18 fails: Expected `C:/gh/tools/ruby34/bin/ruby -e "require 'sugar_utils'  [step breaks]
+  line  18  redundant      When I run the following Ruby code:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 18
+  cost: 3 runs 55.9 s baseline, 2 runs 31.2 s alone, 1 runs 14.3 s groups, 1 runs 21.5 s coverage
+
+features/read_file.feature:3  Read a missing file with a default value
+  line   4  not redundant  When I run the following Ruby code:
+            without it, line 11 fails: expected "" to string includes: "missing" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 51.7 s baseline, 1 runs 15.8 s alone, 0 runs 0.0 s groups
+
+features/read_file.feature:13  Read an existing file
+  line  14  not redundant  Given a file named "test" with "foobar"
+            without it, line 15 fails: Expected `C:/gh/tools/ruby34/bin/ruby -e "require 'sugar_utils'  [step breaks]
+  line  15  not redundant  When I run the following Ruby code:
+            without it, line 20 fails: expected "" to string includes: "foobar" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 57.3 s baseline, 2 runs 33.0 s alone, 1 runs 14.1 s groups
+
+features/read_file.feature:22  Read an existing file and scurb encoding errors
+  line  23  redundant      Given a file named "test" with "test"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  24  not redundant  When I run the following Ruby code:
+            without it, line 30 fails: expected "" to string includes: "foobar" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 23
+  cost: 3 runs 50.6 s baseline, 2 runs 34.8 s alone, 1 runs 13.9 s groups, 1 runs 19.2 s coverage
+
+features/read_json_file.feature:3  Read a missing file with a default value
+  left out: does not pass when run alone ('failed',)
+
+features/read_json_file.feature:13  Read an existing file
+  left out: does not pass when run alone ('failed',)
+
+features/read_json_file.feature:30  Read an existing file and scurb encoding errors
+  left out: does not pass when run alone ('failed',)
+
+features/scrub_encoding.feature:3  Pass through string without encoding errors
+  line   4  not redundant  When I run the following Ruby code:
+            without it, line 9 fails: expected "" to string includes: "foobar" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 47.8 s baseline, 1 runs 13.6 s alone, 0 runs 0.0 s groups
+
+features/scrub_encoding.feature:11  Erase encoding errors in the string
+  left out: does not pass when run alone ('failed',)
+
+features/scrub_encoding.feature:19  Replace encoding errors in the string
+  left out: does not pass when run alone ('failed',)
+
+features/touch_file.feature:3  Touch a file
+  line   4  not redundant  When I run the following Ruby code:
+            without it, line 9 fails: expected that file "dir/test" exists (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 54.1 s baseline, 1 runs 15.0 s alone, 0 runs 0.0 s groups
+
+features/touch_file.feature:12  Touch a file and reset its permissions and mtime
+  left out: does not pass when run alone ('failed',)
+
+features/write_file.feature:3  Write a file
+  line   4  not redundant  When I run the following Ruby code:
+            without it, line 9 fails: expected "dir/test" to have file content: "foobar" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 54.6 s baseline, 1 runs 15.5 s alone, 0 runs 0.0 s groups
+
+features/write_file.feature:14  Overwrite a file
+  line  15  redundant      Given a file named "dir/test" with "deadbeef"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  16  not redundant  When I run the following Ruby code:
+            without it, line 21 fails: expected "deadbeef" to have file content: "foobar" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 15
+  cost: 3 runs 54.0 s baseline, 2 runs 32.7 s alone, 1 runs 14.9 s groups, 1 runs 19.5 s coverage
+
+features/write_file.feature:27  Overwrite a file and reset its permissions
+  left out: does not pass when run alone ('failed',)
+
+features/write_json_file.feature:3  Write a file
+  left out: does not pass when run alone ('failed',)
+
+features/write_json_file.feature:16  Overwrite a file
+  left out: does not pass when run alone ('failed',)
+
+features/write_json_file.feature:31  Overwrite a file and reset its permissions
+  left out: does not pass when run alone ('failed',)
+
+=== 33 scenarios, 18 analysed, 15 left out
+25 steps checked, 6 redundant alone, 19 not redundant, 5 removable together
+why the needed steps are needed: 16 check fails, 3 step breaks
+group search: 18 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 6 redundant steps: 6 not measurable; 0 groups: -
+
+cost: 99 runs 1970.3 s baseline, 25 runs 391.8 s alone, 7 runs 105.6 s groups, 5 runs 102.1 s coverage
+total: 136 runs of Cucumber-Ruby in 2569.8 s

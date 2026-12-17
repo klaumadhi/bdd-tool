@@ -1,0 +1,441 @@
+Project:   C:\gh\cand_11_Dec\Sweet_mgt_sys
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  cases
+Maven compiled the copy once in 70.3 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+cases/login.feature:3  Beneficiary User can login
+  line   4  not redundant  Given : The email is <email>
+            without it, line 6 fails: java.lang.AssertionError  [check fails]
+  line   5  not redundant  And : The password is <password>
+            without it, line 6 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 2 runs 9.4 s alone, 1 runs 5.1 s groups
+
+cases/login.feature:11  Beneficiary User enter  false Email
+  line  12  redundant      Given : The email is <email>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:139, 140
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  13  redundant      And : The password is <password>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:147, 148
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 12 and 13
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/najah/edu/Registration.java:139, 140, 147, 148
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 13.4 s baseline, 2 runs 10.7 s alone, 1 runs 6.0 s groups, 4 runs 32.4 s coverage, 6 runs 61.6 s mutation
+
+cases/login.feature:19  Beneficiary User enter  false Password
+  line  20  redundant      Given : The email is <email>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:139, 140
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  21  redundant      And : The password is <password>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:147, 148
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 20 and 21
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/najah/edu/Registration.java:139, 140, 147, 148
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.1 s baseline, 2 runs 9.6 s alone, 1 runs 4.2 s groups, 4 runs 31.2 s coverage, 9 runs 103.6 s mutation
+
+cases/login.feature:27  Admin can login
+  line  28  not redundant  Given : The email is <email>
+            without it, line 30 fails: java.lang.AssertionError  [check fails]
+  line  29  not redundant  And : The password is <password>
+            without it, line 30 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 15.4 s baseline, 2 runs 11.8 s alone, 1 runs 4.8 s groups
+
+cases/login.feature:35  Admin enter wrong Email
+  line  36  redundant      Given : The email is <email>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:139, 140
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  37  redundant      And : The password is <password>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:147, 148
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 36 and 37
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/najah/edu/Registration.java:139, 140, 147, 148
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.0 s baseline, 2 runs 8.0 s alone, 1 runs 4.5 s groups, 4 runs 32.3 s coverage, 6 runs 72.0 s mutation
+
+cases/login.feature:43  Admin enter wrong Password
+  line  44  redundant      Given : The email is <email>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:139, 140
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  45  redundant      And : The password is <password>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:147, 148
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 44 and 45
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/najah/edu/Registration.java:139, 140, 147, 148
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.0 s baseline, 2 runs 12.5 s alone, 1 runs 5.3 s groups, 4 runs 32.8 s coverage, 9 runs 95.7 s mutation
+
+cases/login.feature:51  owner can login
+  line  52  not redundant  Given : The email is <email>
+            without it, line 54 fails: java.lang.AssertionError  [check fails]
+  line  53  not redundant  And : The password is <password>
+            without it, line 54 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 2 runs 10.8 s alone, 1 runs 6.1 s groups
+
+cases/login.feature:59  owner enter  false Email
+  line  60  redundant      Given : The email is <email>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:139, 140
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  61  redundant      And : The password is <password>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:147, 148
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 60 and 61
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/najah/edu/Registration.java:139, 140, 147, 148
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.5 s baseline, 2 runs 9.7 s alone, 1 runs 5.7 s groups, 4 runs 38.3 s coverage, 6 runs 78.7 s mutation
+
+cases/login.feature:67  owner enter  false Password
+  line  68  redundant      Given : The email is <email>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:139, 140
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  69  redundant      And : The password is <password>
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:147, 148
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 68 and 69
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/najah/edu/Registration.java:139, 140, 147, 148
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.1 s baseline, 2 runs 9.2 s alone, 1 runs 5.5 s groups, 4 runs 33.8 s coverage, 9 runs 83.2 s mutation
+
+cases/Notifications.feature:3  Notification to confirm The Customer Order
+  line   4  not redundant  Given Order status changed "shipped"
+            without it, line 5 fails: java.lang.AssertionError: Expected message about shipped order was not found.  [check fails]
+  removable together: none
+  cost: 3 runs 19.8 s baseline, 1 runs 4.0 s alone, 0 runs 0.0 s groups
+
+cases/Notifications.feature:7  Order status changed Notification For Customer to shipped
+  line   8  not redundant  Given Order status changed "delivered"
+            without it, line 9 fails: java.lang.AssertionError: Expected message about delivered order was not found.  [check fails]
+  removable together: none
+  cost: 3 runs 32.3 s baseline, 1 runs 11.9 s alone, 0 runs 0.0 s groups
+
+cases/Orders.feature:3  Admin views all orders
+  line   4  redundant      Given the admin is logged in
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Admin.java:76
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line   5  not redundant  When the admin views all orders
+            without it, line 6 fails: java.lang.AssertionError  [check fails]
+  removable together: line 4
+  cost: 3 runs 20.2 s baseline, 2 runs 10.1 s alone, 1 runs 5.9 s groups, 2 runs 17.1 s coverage, 6 runs 67.3 s mutation
+
+cases/Orders.feature:8  Customer creates a new order
+  line   9  redundant      Given the customer has selected products
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  10  redundant      And the products are available in stock
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  11  redundant      When the customer creates a new order
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 9, 10 and 11
+  together: coverage weak, 1 product line runs only because of the group: src/main/java/najah/edu/Order.java:544
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.1 s baseline, 3 runs 16.8 s alone, 1 runs 5.1 s groups, 5 runs 36.9 s coverage, 6 runs 92.4 s mutation
+
+cases/Orders.feature:14  Customer views their pending order
+  line  15  redundant      Given the customer has a pending order
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Order.java:139
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  16  redundant      When the customer views their orders
+            coverage: weak, 4 product lines run only because of it: src/main/java/najah/edu/Order.java:132, 136, 552, src/main/java/najah/edu/Registration.java:27
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 15 and 16
+  together: coverage weak, 5 product lines run only because of the group: src/main/java/najah/edu/Order.java:132, 136, 139, 552, src/main/java/najah/edu/Registration.java:27
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.4 s baseline, 2 runs 13.3 s alone, 1 runs 6.3 s groups, 4 runs 29.3 s coverage, 8 runs 97.6 s mutation
+
+cases/Orders.feature:19  Admin updates an order status
+  line  20  redundant      Given the admin is logged in
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Admin.java:76
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  21  redundant      And the order exists
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Order.java:194, 195
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  22  redundant      When the admin updates the order status to "shipped"
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Order.java:216, 217
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 20, 21 and 22
+  together: coverage weak, 5 product lines run only because of the group: src/main/java/najah/edu/Admin.java:76, src/main/java/najah/edu/Order.java:194, 195, 216, 217
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 11.7 s baseline, 3 runs 17.6 s alone, 1 runs 5.5 s groups, 5 runs 42.6 s coverage, 12 runs 106.7 s mutation
+
+cases/Orders.feature:25  Customer cancels their order
+  line  26  redundant      Given the customer has a pending order
+            coverage: weak, 3 product lines run only because of it: src/main/java/najah/edu/Order.java:139, 143, 144
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  27  redundant      When the customer cancels the order
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 26 and 27
+  together: coverage weak, 3 product lines run only because of the group: src/main/java/najah/edu/Order.java:139, 143, 144
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.9 s baseline, 2 runs 12.5 s alone, 1 runs 5.6 s groups, 4 runs 30.4 s coverage, 8 runs 81.6 s mutation
+
+cases/Product.feature:4  owner can add product
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+cases/Product.feature:13  owner enter id that already exist
+  line  14  redundant      Given the productId is "2"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  15  redundant      And the productName is "kunafa"
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Product.java:56
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  16  redundant      And the Description is "delisious"
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Product.java:64
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  17  redundant      And the price is "35د"
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Product.java:72
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  18  redundant      And the availability is "available"
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Product.java:88
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 14, 15, 16, 17 and 18
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/najah/edu/Product.java:56, 64, 72, 88
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.8 s baseline, 5 runs 29.9 s alone, 1 runs 6.3 s groups, 7 runs 64.3 s coverage, 12 runs 134.9 s mutation
+
+cases/Product.feature:23  owner can update product
+  line  24  redundant      Given the productId is "2"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: line 24
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.8 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups, 2 runs 16.6 s coverage, 9 runs 83.9 s mutation
+
+cases/Product.feature:27  owner enter id not exist to update product
+  line  28  redundant      Given the productId is "6000"
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Product.java:48
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 28
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.4 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups, 2 runs 17.5 s coverage, 6 runs 84.5 s mutation
+
+cases/Product.feature:32  owner can delete product
+  left out: does not pass when run alone ('failed',)
+
+cases/Product.feature:36  owner enter id not exist to delete
+  line  37  redundant      Given the productId is "333"
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Product.java:48
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 37
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.9 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups, 2 runs 13.5 s coverage, 7 runs 104.0 s mutation
+
+cases/Product.feature:41  owner show all product
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+cases/ProductSearch.feature:3  Search for a product by ID and found it
+  line   4  redundant      Given the user searches for a product with ID <id>
+            coverage: weak, 4 product lines run only because of it: src/main/java/najah/edu/Product.java:149, 150, 155, 156
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 4
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.1 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups, 2 runs 13.1 s coverage, 6 runs 89.5 s mutation
+
+cases/ProductSearch.feature:11  Search for a product by ID but not found
+  line  12  redundant      Given the user searches for a product with ID "0000"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 12
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.4 s baseline, 1 runs 4.1 s alone, 0 runs 0.0 s groups, 2 runs 16.7 s coverage, 6 runs 66.3 s mutation
+
+cases/ProductSearch.feature:15  Search for a product by name and found it
+  line  16  redundant      Given the user searches for a product with name "kunafa"
+            coverage: weak, 4 product lines run only because of it: src/main/java/najah/edu/Product.java:160, 161, 166, 167
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 16
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.6 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups, 2 runs 16.9 s coverage, 6 runs 96.2 s mutation
+
+cases/ProductSearch.feature:19  Search for a product by name but name not found
+  line  20  redundant      Given the user searches for a product with name "-"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 20
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.6 s baseline, 1 runs 5.6 s alone, 0 runs 0.0 s groups, 2 runs 13.0 s coverage, 7 runs 97.0 s mutation
+
+cases/ProductSearch.feature:23  Search for a product by description or part of it and found it
+  line  24  redundant      Given the user searches for a product with description "delicious"
+            coverage: weak, 4 product lines run only because of it: src/main/java/najah/edu/Product.java:171, 172, 177, 178
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 24
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.2 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups, 2 runs 18.3 s coverage, 6 runs 95.5 s mutation
+
+cases/ProductSearch.feature:27  Search for a product by description and not found
+  line  28  redundant      Given the user searches for a product with description "-"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 28
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 10.6 s baseline, 1 runs 4.7 s alone, 0 runs 0.0 s groups, 2 runs 9.4 s coverage, 6 runs 64.8 s mutation
+
+cases/ProductSearch.feature:31  Search for a product by availability
+  line  32  redundant      Given the user searches for a product with availability "available"
+            coverage: weak, 4 product lines run only because of it: src/main/java/najah/edu/Product.java:182, 183, 188, 189
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 32
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 9.6 s baseline, 1 runs 2.9 s alone, 0 runs 0.0 s groups, 2 runs 17.8 s coverage, 6 runs 81.6 s mutation
+
+cases/ProductSearch.feature:35  Search for a product by availability but not found
+  line  36  redundant      Given the user searches for a product with availability "-"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 36
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 13.7 s baseline, 1 runs 5.3 s alone, 0 runs 0.0 s groups, 2 runs 11.4 s coverage, 6 runs 47.4 s mutation
+
+cases/Roles.feature:3  The Admin can generate financial reports
+  line   4  redundant      Given The admin is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Admin.java:76
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: line 4
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 11.0 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups, 2 runs 18.8 s coverage, 7 runs 59.3 s mutation
+
+cases/Roles.feature:7  The Admin can manage contents
+  line   8  redundant      Given The admin is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Admin.java:76
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 8
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 11.6 s baseline, 1 runs 4.5 s alone, 0 runs 0.0 s groups, 2 runs 10.1 s coverage, 6 runs 52.1 s mutation
+
+cases/Roles.feature:11  The Admin can manage recipes
+  line  12  redundant      Given The admin is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Admin.java:76
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: line 12
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 10.8 s baseline, 1 runs 3.1 s alone, 0 runs 0.0 s groups, 2 runs 9.4 s coverage, 7 runs 65.9 s mutation
+
+cases/Roles.feature:15  The Admin can gather and display statistics on registered users by city
+  line  16  redundant      Given The admin is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Admin.java:76
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 16
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 11.5 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups, 2 runs 9.3 s coverage, 6 runs 56.4 s mutation
+
+cases/Roles.feature:19  The Admin enters a number not found
+  line  20  redundant      Given The admin is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/Admin.java:76
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 20
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 8.2 s baseline, 1 runs 11.4 s alone, 0 runs 0.0 s groups, 2 runs 11.0 s coverage, 6 runs 49.2 s mutation
+
+cases/Roles.feature:23  The Beneficiary User can browse sweets
+  line  24  redundant      Given The Beneficiary User is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/BeneficiaryUser.java:152
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 24
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 8.7 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups, 2 runs 8.5 s coverage, 6 runs 54.4 s mutation
+
+cases/Roles.feature:27  The Beneficiary User can manage personal account
+  line  28  redundant      Given The Beneficiary User is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/BeneficiaryUser.java:152
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 28
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.2 s baseline, 1 runs 2.6 s alone, 0 runs 0.0 s groups, 2 runs 9.8 s coverage, 6 runs 48.5 s mutation
+
+cases/Roles.feature:31  The Beneficiary User can make purchases
+  line  32  redundant      Given The Beneficiary User is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/BeneficiaryUser.java:152
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 32
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 9.0 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups, 2 runs 13.2 s coverage, 6 runs 43.6 s mutation
+
+cases/Roles.feature:37  The Beneficiary User enters a number not found
+  line  38  redundant      Given The Beneficiary User is logged into the system
+            coverage: weak, 1 product line runs only because of it: src/main/java/najah/edu/BeneficiaryUser.java:152
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 38
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.8 s baseline, 1 runs 2.5 s alone, 0 runs 0.0 s groups, 2 runs 10.3 s coverage, 7 runs 49.0 s mutation
+
+cases/Roles.feature:43  The Owner can send email notifications
+  line  44  redundant      Given The Owner is logged into the system
+            coverage: weak, 6 product lines run only because of it: src/main/java/najah/edu/Owner.java:89, 92, 93, 98, 99, 101
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  removable together: line 44
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 12.6 s baseline, 1 runs 4.5 s alone, 0 runs 0.0 s groups, 2 runs 8.5 s coverage, 7 runs 52.2 s mutation
+
+cases/Roles.feature:47  The Owner can identifiy best selling
+  line  48  redundant      Given The Owner is logged into the system
+            coverage: weak, 6 product lines run only because of it: src/main/java/najah/edu/Owner.java:89, 92, 93, 98, 99, 101
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  removable together: line 48
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.9 s baseline, 1 runs 2.7 s alone, 0 runs 0.0 s groups, 2 runs 10.1 s coverage, 6 runs 52.8 s mutation
+
+cases/Rsgistration.feature:2  Beneficiary Users can sign up
+  line   3  redundant      Given the name is "yasmine"
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:127, 128
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   4  redundant      And the email "yasminne12@gmail.com"
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:139, 140
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   5  not redundant  And the  password "1111"
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because "pass" is null  [check crashes]
+  line   6  not redundant  And the confirmPassword is "1111"
+            without it, line 8 fails: java.lang.AssertionError: expected:<true> but was:<false>  [check fails]
+  line   7  redundant      And the id is "12345678"
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:163, 164
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 3, 4 and 7
+  together: coverage weak, 6 product lines run only because of the group: src/main/java/najah/edu/Registration.java:127, 128, 139, 140, 163, 164
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 8.0 s baseline, 5 runs 14.5 s alone, 9 runs 26.5 s groups, 5 runs 23.1 s coverage, 10 runs 60.0 s mutation
+
+cases/Rsgistration.feature:10  Beneficiary Users Enter different password
+  line  11  not redundant  Given the  password "1111"
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "String.equals(Object)" because "pass" is null  [check crashes]
+  line  12  redundant      And the confirmPassword is "2222"
+            coverage: weak, 2 product lines run only because of it: src/main/java/najah/edu/Registration.java:155, 156
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 12
+  cost: 3 runs 7.6 s baseline, 2 runs 5.5 s alone, 1 runs 2.7 s groups, 2 runs 7.8 s coverage, 6 runs 46.6 s mutation
+
+cases/Rsgistration.feature:15  Beneficiary Users Entered an email that already exists
+  line  16  not redundant  Given the email "s12112317@stu.najah.edu"
+            without it, line 17 fails: java.lang.AssertionError: expected:<true> but was:<false>  [check fails]
+  removable together: none
+  cost: 3 runs 9.9 s baseline, 1 runs 2.8 s alone, 0 runs 0.0 s groups
+
+=== 45 scenarios, 43 analysed, 2 left out
+67 steps checked, 54 redundant alone, 13 not redundant, 54 removable together
+why the needed steps are needed: 11 check fails, 2 check crashes
+group search: 40 scenarios with the exact search (every set tried: the largest group), 2 with ddmin + pair check (more Given/When steps)
+33 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 54 redundant steps: 10 strong, 44 weak; 12 groups: 12 weak
+mutation: 216 mutants, 44 found by the unchanged scenario; finds lost without a redundant step: 30 of 61, without the group: 5 of 11
+
+cost: 135 runs 641.9 s baseline, 67 runs 330.6 s alone, 25 runs 110.9 s groups, 102 runs 735.6 s coverage, 254 runs 2676.3 s mutation
+total: 583 runs of Cucumber-JVM in 4495.3 s

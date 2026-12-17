@@ -1,0 +1,246 @@
+Project:   C:\gh\cand_4_Dec\gimme
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/basics.feature:17  
+  left out: does not pass when run alone ('failed',)
+
+features/basics.feature:64  using rspec
+  left out: does not pass when run alone ('failed',)
+
+features/class_methods.feature:3  stubbing and verifying behavior
+  line   4  not redundant  Given we have this production code:
+            without it, line 24 crashes: uninitialized constant CatRepository (NameError)  [check crashes]
+  line  16  not redundant  When we want to write some tests to help us write this method:
+            without it, line 24 crashes: uninitialized constant ScratchesCat (NameError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.8 s baseline, 2 runs 9.0 s alone, 1 runs 4.5 s groups
+
+features/matchers.feature:57  stubbing with argument matchers
+  line  21  not redundant  Given we have this production code:
+            without it, line 58 crashes: uninitialized constant Checklist (NameError)  [check crashes]
+  line  46  not redundant  When we want to write some tests to help us write this method:
+            without it, line 58 crashes: undefined method 'deliver' for an instance of DeliversMessages (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.1 s baseline, 2 runs 9.1 s alone, 1 runs 4.7 s groups
+
+features/matchers.feature:72  using some built-in matchers
+  line  21  not redundant  Given we have this production code:
+            without it, line 73 crashes: uninitialized constant Checklist (NameError)  [check crashes]
+  line  46  not redundant  When we want to write some tests to help us write this method:
+            without it, line 73 crashes: undefined method 'deliver' for an instance of DeliversMessages (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.8 s baseline, 2 runs 9.7 s alone, 1 runs 4.6 s groups
+
+features/matchers.feature:87  using an argument captor to grab what was passed
+  line  21  not redundant  Given we have this production code:
+            without it, line 88 crashes: uninitialized constant Checklist (NameError)  [check crashes]
+  line  46  not redundant  When we want to write some tests to help us write this method:
+            without it, line 88 crashes: undefined method 'deliver' for an instance of DeliversMessages (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.8 s baseline, 2 runs 9.2 s alone, 1 runs 4.9 s groups
+
+features/matchers.feature:100  writing a custom starts_with matcher
+  line  21  not redundant  Given we have this production code:
+            without it, line 101 crashes: uninitialized constant Checklist (NameError)  [check crashes]
+  line  46  not redundant  When we want to write some tests to help us write this method:
+            without it, line 101 crashes: undefined method 'deliver' for an instance of DeliversMessages (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.6 s baseline, 2 runs 10.1 s alone, 1 runs 4.8 s groups
+
+features/messages.feature:6  inspect/to_s for arguments
+  line   7  not redundant  Given we have this production code:
+            without it, line 27 fails: expected: /expected Person#sit_on to have been called with arguments \[?<#Gimme:1 Chair>\]?/  [check fails]
+  line  18  not redundant  When we write a test we expect to fail:
+            without it, line 27 crashes: expected a prior step to have raised error (RuntimeError)  [check crashes]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 2 runs 10.1 s alone, 1 runs 4.8 s groups
+
+features/messages.feature:36  naming mocks
+  line  37  not redundant  Given we have this production code:
+            without it, line 42 crashes: uninitialized constant Panda (NameError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.9 s baseline, 1 runs 4.7 s alone, 0 runs 0.0 s groups
+
+features/old/argument_captors.feature:7  capturing an argument
+  line   8  not redundant  Given a new Dog test double
+            without it, line 10 crashes: undefined method 'holler_at' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  And a new argument captor
+            without it, line 11 crashes: undefined method 'value=' for nil (NoMethodError)  [check crashes]
+  line  10  not redundant  When I invoke holler_at(:panda)
+            without it, line 11 crashes: expected Dog#holler_at to have been called with arguments [#<Gimme::Matchers::Capture:0x0000028f88b4c980 @captor=#<Gimme::Captor:0x0000028f88b4f3d8>>]  [check crashes]
+  removable together: none
+  cost: 3 runs 14.3 s baseline, 3 runs 14.9 s alone, 4 runs 18.9 s groups
+
+features/old/gimme_next.feature:7  
+  line   8  not redundant  Given I create a double via gimme_next(Turtle)
+            without it, line 10 crashes: undefined method 'swim' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  When my SUT tries creating a real Turtle.new(:shell)
+            without it, line 12 crashes: expected Turtle#initialize to have been called with arguments [:shell]  [check crashes]
+  line  10  not redundant  And I invoke swim
+            without it, line 13 crashes: expected Turtle#swim to have been called with arguments []  [check crashes]
+  removable together: none
+  cost: 3 runs 14.0 s baseline, 3 runs 14.3 s alone, 4 runs 18.4 s groups
+
+features/old/stub_basic.feature:7  stubbing
+  line   8  not redundant  Given a new Dog test double
+            without it, line 10 fails: expected: "something"  [check fails]
+  line   9  not redundant  When I stub <method> to return <gives>
+            without it, line 10 fails: expected: "something"  [check fails]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 2 runs 9.6 s alone, 1 runs 4.9 s groups
+
+features/old/stub_basic.feature:37  
+  line  38  not redundant  Given a new Dog test double
+            without it, line 39 crashes: undefined method 'cls' for nil (NoMethodError)  [step breaks]
+  line  39  not redundant  When I stub purebred? to raise StandardError
+            without it, line 40 fails: expected true  [check fails]
+  removable together: lines 38 and 39
+  together: coverage weak, 51 product lines run only because of the group: lib/gimme/compares_args.rb:5, 6, 10, 16, 20, lib/gimme/dsl.rb:7, 25, 28, lib/gimme/finds_stubbings.rb:4, 12 and 41 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.6 s baseline, 2 runs 9.1 s alone, 1 runs 4.7 s groups, 2 runs 9.8 s coverage, 8 runs 37.7 s mutation
+
+features/old/stub_class_methods.feature:8  stubbing class method
+  line   9  not redundant  Given the Possum class
+            without it, line 11 crashes: undefined method 'crawl_to' for nil (NoMethodError)  [check crashes]
+  line  10  not redundant  When I stub <method> to return <gives>
+            without it, line 11 fails: expected: "…"  [check fails]
+  line  13  not redundant  When I reset Gimme
+            without it, line 14 fails: expected not: == "…"  [check fails]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 3 runs 15.1 s alone, 4 runs 20.4 s groups
+
+features/old/stub_matchers.feature:7  stubbing
+  left out: does not pass when run alone ('passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'passed', 'failed', 'failed', 'failed', 'passed', 'passed', 'passed', 'passed')
+
+features/old/stub_sensible_defaults.feature:7  query? methods' default stubbing is false
+  line   8  not redundant  Given a new Dog test double
+            without it, line 9 crashes: undefined method 'purebred?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+features/old/unknown_methods.feature:10  on a classy double, stubbing an unknown method
+  line  11  redundant      Given a new Dog test double
+            coverage: weak, 39 product lines run only because of it: lib/gimme/dsl.rb:7, lib/gimme/finds_stubbings.rb:4, 12, 17, lib/gimme/invocation_store.rb:6, 11, lib/gimme/invokes_satisfied_stubbing.rb:4, 8, 10, 11 and 29 more
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line  12  not redundant  When I stub meow to return "Woof"
+            without it, line 13 fails: expected nil to be a kind of NoMethodError (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 11
+  cost: 3 runs 17.5 s baseline, 2 runs 10.6 s alone, 1 runs 5.3 s groups, 2 runs 9.5 s coverage, 7 runs 33.6 s mutation
+
+features/old/unknown_methods.feature:15  on a classy double, verifying an unknown method
+  line  16  not redundant  Given a new Dog test double
+            without it, line 17 crashes: undefined method 'gobbeldy_gook' for nil (NoMethodError)  [step breaks]
+  line  17  redundant      When I invoke gobbeldy_gook
+            coverage: weak, 1 product line runs only because of it: lib/gimme/invokes_satisfied_stubbing.rb:13
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 16 and 17
+  together: coverage weak, 40 product lines run only because of the group: lib/gimme/dsl.rb:7, lib/gimme/finds_stubbings.rb:4, 12, 17, lib/gimme/invocation_store.rb:6, 11, lib/gimme/invokes_satisfied_stubbing.rb:4, 8, 10, 11 and 30 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.2 s baseline, 2 runs 9.2 s alone, 1 runs 4.7 s groups, 3 runs 14.8 s coverage, 10 runs 48.6 s mutation
+
+features/old/unknown_methods.feature:20  on a classy double, stubbing a method with "give!"
+  line  21  not redundant  Given a new Dog test double
+            without it, line 23 crashes: undefined method 'meow' for nil (NoMethodError)  [check crashes]
+  line  22  not redundant  When I stub! meow to return :woof
+            without it, line 23 fails: expected: :woof  [check fails]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 2 runs 9.3 s alone, 1 runs 4.9 s groups
+
+features/old/unknown_methods.feature:25  on a classy double, verifying a method with "verify!"
+  line  26  not redundant  Given a new Dog test double
+            without it, line 27 crashes: undefined method 'meow' for nil (NoMethodError)  [step breaks]
+  line  27  not redundant  When I invoke meow
+            without it, line 28 crashes: expected Dog#meow to have been called with arguments []  [check crashes]
+  removable together: none
+  cost: 3 runs 13.8 s baseline, 2 runs 9.4 s alone, 1 runs 4.5 s groups
+
+features/old/unknown_methods.feature:30  on a generic double, stubbing an unknown method
+  line  31  not redundant  Given a new test double
+            without it, line 33 fails: expected nil  [check fails]
+  line  32  redundant      When I stub meow to return "Woof"
+            coverage: weak, 37 product lines run only because of it: lib/gimme/dsl.rb:25, 28, lib/gimme/finds_stubbings.rb:4, 12, 17, lib/gimme/gives.rb:6, 7, 11, 13, lib/gimme/invocation_store.rb:6 and 27 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  removable together: lines 31 and 32
+  together: coverage weak, 41 product lines run only because of the group: lib/gimme/dsl.rb:7, 25, 28, lib/gimme/finds_stubbings.rb:4, 12, 17, lib/gimme/gives.rb:6, 7, 11, 13 and 31 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 13.5 s baseline, 2 runs 10.3 s alone, 1 runs 4.5 s groups, 3 runs 14.6 s coverage, 8 runs 39.5 s mutation
+
+features/old/unknown_methods.feature:35  on a generic double, verifying an unknown method
+  line  36  not redundant  Given a new test double
+            without it, line 37 crashes: undefined method 'gobbeldy_gook' for nil (NoMethodError)  [step breaks]
+  line  37  not redundant  When I invoke gobbeldy_gook
+            without it, line 38 crashes: expected <#Gimme:1 >#gobbeldy_gook to have been called with arguments []  [check crashes]
+  removable together: none
+  cost: 3 runs 14.5 s baseline, 2 runs 10.0 s alone, 1 runs 5.0 s groups
+
+features/old/verify_matcher_anything.feature:7  a single-argument
+  line   8  not redundant  Given a new Dog test double
+            without it, line 9 crashes: undefined method 'cls' for nil (NoMethodError)  [check crashes]
+  line  10  not redundant  When I invoke holler_at(false)
+            without it, line 11 crashes: expected Dog#holler_at to have been called with arguments [#<Gimme::Matchers::Anything:0x000001f9c603f090>]  [check crashes]
+  line  12  not redundant  When I invoke holler_at(true)
+            without it, line 13 crashes: expected Dog#holler_at to have been called with arguments [#<Gimme::Matchers::Anything:0x000001ab1152c110>]  [check crashes]
+  removable together: none
+  cost: 3 runs 14.3 s baseline, 3 runs 14.6 s alone, 4 runs 18.6 s groups
+
+features/old/verify_matcher_anything.feature:15  two arguments
+  line  16  not redundant  Given a new Dog test double
+            without it, line 17 crashes: undefined method 'cls' for nil (NoMethodError)  [check crashes]
+  line  18  not redundant  When I invoke walk_to(12.34,943.1)
+            without it, line 19 crashes: expected Dog#walk_to to have been called with arguments [#<Gimme::Matchers::Anything:0x00000245e53ae1e8>, #<Gimme::Matchers::Anything:0x00000245e53ae1  [check crashes]
+  removable together: none
+  cost: 3 runs 14.5 s baseline, 2 runs 9.4 s alone, 1 runs 4.7 s groups
+
+features/old/verify_no_args.feature:7  
+  line   8  not redundant  Given a new test double
+            without it, line 10 crashes: undefined method 'cls' for nil (NoMethodError)  [check crashes]
+  line   9  redundant      But I do not invoke yawn
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  13  not redundant  When I invoke yawn
+            without it, line 14 crashes: expected <#Gimme:1 >#yawn to have been called with arguments []  [check crashes]
+  line  17  not redundant  When I invoke yawn
+            without it, line 18 crashes: expected <#Gimme:1 >#yawn to have been called with arguments []  [check crashes]
+  removable together: line 9
+  cost: 3 runs 14.1 s baseline, 4 runs 18.3 s alone, 11 runs 50.7 s groups, 2 runs 10.7 s coverage, 10 runs 47.0 s mutation
+
+features/old/verify_no_args.feature:20  class methods
+  line  21  not redundant  Given the ClassyPossum class
+            without it, line 23 crashes: undefined method 'cls' for nil (NoMethodError)  [check crashes]
+  line  22  not redundant  When I spy on ClassyPossum.yawn
+            without it, line 23 crashes: expected #<Class:ClassyPossum>#yawn to have been called with arguments []  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 2 runs 9.3 s alone, 1 runs 4.8 s groups
+
+features/old/verify_with_args.feature:7  
+  line   8  not redundant  Given a new test double
+            without it, line 10 crashes: undefined method 'cls' for nil (NoMethodError)  [check crashes]
+  line   9  redundant      But I do not invoke equal?(:pants)
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  13  not redundant  When I invoke equal?(:pants)
+            without it, line 14 crashes: expected <#Gimme:1 >#equal? to have been called with arguments [:pants]  [check crashes]
+  line  18  not redundant  When I invoke equal?(:pants)
+            without it, line 21 crashes: expected <#Gimme:1 >#equal? to have been called with arguments [:pants]  [check crashes]
+  line  19  not redundant  And I invoke equal?(:kaka)
+            without it, line 20 crashes: expected <#Gimme:1 >#equal? to have been called with arguments [:kaka]  [check crashes]
+  removable together: line 9
+  cost: 3 runs 13.7 s baseline, 5 runs 23.9 s alone, 17 runs 80.7 s groups, 2 runs 9.1 s coverage, 9 runs 46.1 s mutation
+
+=== 27 scenarios, 24 analysed, 3 left out
+55 steps checked, 5 redundant alone, 50 not redundant, 9 removable together
+why the needed steps are needed: 35 check crashes, 9 check fails, 6 step breaks
+group search: 23 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+3 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 5 redundant steps: 2 strong, 3 weak; 3 groups: 3 weak
+mutation: 36 mutants, 17 found by the unchanged scenario; finds lost without a redundant step: 5 of 15, without the group: 5 of 7
+
+cost: 81 runs 395.8 s baseline, 55 runs 265.0 s alone, 60 runs 283.9 s groups, 14 runs 68.5 s coverage, 52 runs 252.4 s mutation
+total: 262 runs of Cucumber-Ruby in 1265.7 s

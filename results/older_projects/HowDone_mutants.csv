@@ -1,0 +1,7 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+HowDone,test/bdd/features/paths.feature,22,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 27,yes,no
+HowDone,test/bdd/features/paths.feature,22,bin/howdone.cjs:17,no,"const [majorText, minorText] = process.versions.node.split(""."");",;,yes,step 27,yes,no
+HowDone,test/bdd/features/paths.feature,22,bin/howdone.cjs:37,no,const useNativeTypeScript = nodeVersion.major >= 23;,;,yes,step 27,yes,no
+HowDone,test/bdd/features/paths.feature,22,bin/howdone.cjs:11,no,const packageRoot = resolve(dirname(__dirname));,;,yes,step 27,yes,no
+HowDone,test/bdd/features/paths.feature,22,bin/howdone.cjs:29,no,const nodeVersion = parseNodeVersion();,;,yes,step 27,yes,no
+HowDone,test/bdd/features/paths.feature,22,bin/howdone.cjs:3,no,"""use strict"";",;,no,step 27,,no

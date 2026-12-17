@@ -1,0 +1,7 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/dry_run.feature,4,behavex/global_vars.py:33,no,self._progress_bar_instance = None,pass,no,step 5,,no
+behavex,tests/features/dry_run.feature,4,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 5,,no
+behavex,tests/features/dry_run.feature,4,behavex/utils.py:546,no,scenario_tags_set = set(scenario_tags),pass,no,step 5,,no
+behavex,tests/features/dry_run.feature,4,behavex/outputs/report_xml.py:161,no,"_export_feature_to_xml(feature, isobject)",pass,no,step 5,,no
+behavex,tests/features/dry_run.feature,4,behavex/global_vars.py:38,no,self._behave_version = None,pass,no,step 5,,no
+behavex,tests/features/dry_run.feature,4,behavex/global_vars.py:148,no,major = int(version_parts[0]),pass,no,step 5,,no

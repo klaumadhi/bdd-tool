@@ -1,0 +1,57 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects\demo_shop
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_ir\Scripts\python.exe
+Features:  features/weak_checks.feature
+Note:      --mutation is only for Cucumber-JVM: this run measures the coverage only
+Coverage:  coverage.py 7.16.2
+
+features/weak_checks.feature:3  A guest's coupon gives no discount
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  not redundant  When a guest puts "pen" in the cart
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line   6  redundant      And the guest tries the coupon "SAVE10"
+            coverage: weak, 2 product lines run only because of it: shop/cart.py:16, 17
+  removable together: line 6
+  cost: 3 runs 2.6 s baseline, 3 runs 2.0 s alone, 4 runs 2.9 s groups, 2 runs 4.3 s coverage
+
+features/weak_checks.feature:9  An unknown coupon is refused
+  line  10  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  11  not redundant  And the customer database is loaded
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line  12  not redundant  And a registered customer "Ann"
+            without it, line 13 crashes: KeyError: 'unknown customer Ann'  [step breaks]
+  line  13  redundant      And Ann is logged in
+            coverage: weak, 4 product lines run only because of it: shop/accounts.py:9, 11, shop/cart.py:18, 19
+  line  14  not redundant  When Ann adds "pen" to the cart
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  15  not redundant  And Ann tries the coupon "WINTER"
+            without it, line 16 fails: the coupon was not refused  [check fails]
+  removable together: lines 12 and 13
+  together: coverage weak, 5 product lines run only because of the group: shop/accounts.py:6, 9, 11, shop/cart.py:18, 19
+  cost: 3 runs 2.2 s baseline, 6 runs 5.3 s alone, 24 runs 18.7 s groups, 3 runs 6.8 s coverage
+
+features/weak_checks.feature:18  Checks written as Given and When steps
+  line  19  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  20  not redundant  And the shop is open
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'store'  [step breaks]
+  line  21  redundant      And the shop is open for business
+            coverage: strong, no product line runs only because of it
+  line  22  not redundant  When a guest puts "pen" in the cart
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  23  redundant      And the cart total is 10.00
+            coverage: weak, 1 product line runs only because of it: shop/cart.py:23
+  removable together: lines 20, 21 and 23
+  together: coverage weak, 5 product lines run only because of the group: shop/cart.py:23, shop/store.py:3, 4, 8, 9
+  cost: 3 runs 2.3 s baseline, 5 runs 4.9 s alone, 13 runs 10.3 s groups, 4 runs 8.8 s coverage
+
+=== 3 scenarios, 3 analysed, 0 left out
+14 steps checked, 4 redundant alone, 10 not redundant, 6 removable together
+why the needed steps are needed: 9 step breaks, 1 check fails
+group search: 1 scenarios with the exact search (every set tried: the largest group), 2 with ddmin + pair check (more Given/When steps)
+coverage: 4 redundant steps: 1 strong, 3 weak; 2 groups: 2 weak
+
+cost: 9 runs 7.2 s baseline, 14 runs 12.2 s alone, 41 runs 31.9 s groups, 9 runs 20.0 s coverage
+total: 73 runs of Behave in 71.3 s

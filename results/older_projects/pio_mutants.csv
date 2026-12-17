@@ -1,0 +1,37 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+pio,features/open_flow13/hello_failed.feature,6,lib/pio/open_flow/message.rb:51,yes,if snapshot.class == BinData::Struct::Snapshot,if false,no,step 11,,no
+pio,features/open_flow13/hello_failed.feature,6,lib/pio/open_flow/message.rb:54,yes,snapshot,nil,yes,step 11,no (the line does not run),yes
+pio,features/open_flow13/hello_failed.feature,6,lib/pio/open_flow13/error/error_type13.rb:30,yes,ERROR_TYPES.invert.fetch(error_type),nil,yes,step 11,no (the line does not run),yes
+pio,features/open_flow13/hello_failed.feature,6,lib/pio/open_flow/transaction_id.rb:23,no,xid,nil,no,step 11,,no
+pio,features/open_flow13/hello_failed.feature,6,lib/pio/open_flow/nicira_resubmit_table.rb:14,no,"string :padding, length: 3",nil,no,step 11,,no
+pio,features/open_flow13/hello_failed.feature,6,lib/pio/open_flow13/nicira_reg_load.rb:14,no,bit6 :_n_bits,nil,no,step 11,,no
+pio,features/open_flow13/hello_failed.feature,20,lib/pio/open_flow13/error/error_type13.rb:30,yes,ERROR_TYPES.invert.fetch(error_type),nil,yes,step 25,no (the line does not run),yes
+pio,features/open_flow13/hello_failed.feature,20,lib/pio/open_flow/message.rb:54,yes,snapshot,nil,yes,step 25,no (the line does not run),yes
+pio,features/open_flow13/hello_failed.feature,20,lib/pio/open_flow/message.rb:51,yes,if snapshot.class == BinData::Struct::Snapshot,if false,no,step 25,,no
+pio,features/open_flow13/hello_failed.feature,20,lib/pio/udp_header.rb:25,no,"uint16 :udp_checksum, initial_value: :calculate_udp_checksum",nil,no,step 25,,no
+pio,features/open_flow13/hello_failed.feature,20,lib/pio/open_flow13/packet_in.rb:38,no,oxm :match,nil,no,step 25,,no
+pio,features/open_flow13/hello_failed.feature,20,lib/pio/open_flow13/send_out_port.rb:16,no,uint48 :padding,nil,no,step 25,,no
+pio,features/open_flow13/hello_failed.feature,34,lib/pio/open_flow13/error/error_type13.rb:30,yes,ERROR_TYPES.invert.fetch(error_type),nil,yes,step 39,no (the line does not run),yes
+pio,features/open_flow13/hello_failed.feature,34,lib/pio/open_flow/message.rb:51,yes,if snapshot.class == BinData::Struct::Snapshot,if false,no,step 39,,no
+pio,features/open_flow13/hello_failed.feature,34,lib/pio/open_flow/message.rb:54,yes,snapshot,nil,yes,step 39,no (the line does not run),yes
+pio,features/open_flow13/hello_failed.feature,34,lib/pio/open_flow10/flow_stats/request.rb:15,no,"stats_type :stats_type, value: -> { :flow }",nil,no,step 39,,no
+pio,features/open_flow13/hello_failed.feature,34,lib/pio/dhcp/message.rb:35,no,"def_delegators :@frame, :hw_addr_type",nil,no,step 39,,no
+pio,features/open_flow13/hello_failed.feature,34,lib/pio/icmp/request.rb:9,no,"option :icmp_type, value: 8",nil,no,step 39,,no
+pio,features/open_flow_read.feature,2,lib/pio/open_flow10/enqueue.rb:16,no,uint32 :queue_id,nil,no,step 3,,no
+pio,features/open_flow_read.feature,2,lib/pio/open_flow13/match.rb:1004,no,masked_ipv6_source_address MaskedIpv6SourceAddress,nil,no,step 3,,no
+pio,features/open_flow_read.feature,2,lib/pio/open_flow13/echo/reply.rb:10,no,"open_flow_header version: 4, type: 3",nil,no,step 3,,no
+pio,features/open_flow_read.feature,2,lib/pio/open_flow13/match.rb:989,no,udp_destination_port UdpDestinationPort,nil,no,step 3,,no
+pio,features/open_flow_read.feature,2,lib/pio/dhcp/dhcp_tlv_options.rb:9,no,include CommonOptions,nil,no,step 3,,no
+pio,features/open_flow_read.feature,2,lib/pio/open_flow13/match.rb:272,no,endian :big,nil,yes,step 3,yes,no
+pio,features/open_flow_read.feature,28,lib/pio/open_flow.rb:39,no,private_class_method :find_all_class_by_version,nil,no,step 29,,no
+pio,features/open_flow_read.feature,28,lib/pio/lldp/options.rb:10,no,mandatory_option :port_number,nil,no,step 29,,no
+pio,features/open_flow_read.feature,28,lib/pio/ethernet_header.rb:61,no,ethernet_header,nil,no,step 29,,no
+pio,features/open_flow_read.feature,28,lib/pio/open_flow10/set_vlan_vid.rb:11,no,"string :padding, length: 2",nil,no,step 29,,no
+pio,features/open_flow_read.feature,28,lib/pio/open_flow13/set_metadata.rb:16,no,uint64 :metadata,nil,no,step 29,,no
+pio,features/open_flow_read.feature,28,lib/pio/open_flow13/set_arp_sender_protocol_address.rb:18,no,hide :padding,nil,no,step 29,,no
+pio,features/open_flow_version.feature,2,lib/pio/open_flow10/flow_stats/reply.rb:22,no,uint32 :duration_sec,nil,no,step 3,,no
+pio,features/open_flow_version.feature,2,lib/pio/dhcp/dhcp_field.rb:15,no,endian :big,nil,no,step 3,,no
+pio,features/open_flow_version.feature,2,lib/pio/open_flow13/goto_table.rb:16,no,"uint16 :instruction_length, value: 8",nil,no,step 3,,no
+pio,features/open_flow_version.feature,2,lib/pio/open_flow13/match.rb:1003,no,ipv6_source_address Ipv6SourceAddress,nil,no,step 3,,no
+pio,features/open_flow_version.feature,2,lib/pio/open_flow/message.rb:37,no,"const_set :Format, klass",nil,yes,step 3,yes,no
+pio,features/open_flow_version.feature,2,lib/pio/dhcp/frame.rb:13,no,include FieldUtil,nil,no,step 3,,no

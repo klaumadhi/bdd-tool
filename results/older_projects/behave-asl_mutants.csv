@@ -1,0 +1,595 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/execution.py:37,no,self._resource_expectations: ResourceMockMap = ResourceMockMap(),pass,no,step 11,,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/execution.py:37,yes,self._resource_expectations: ResourceMockMap = ResourceMockMap(),pass,no,group 10 11,,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/abstract_state.py:12,no,self._state_details = state_details,pass,yes,step 11,yes,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/abstract_state.py:12,yes,self._state_details = state_details,pass,yes,group 10 11,no (the line does not run),yes
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/state_models.py:57,no,"if ""Parameters"" in state_details:",if False:,no,step 11,,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/state_models.py:57,yes,"if ""Parameters"" in state_details:",if False:,no,group 10 11,,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/step_result.py:12,no,assigned_variables: object = None,pass,no,step 11,,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/step_result.py:12,no,assigned_variables: object = None,pass,no,group 10 11,,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/jsonpath.py:4,no,cache = {},pass,yes,step 11,yes,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/jsonpath.py:4,no,cache = {},pass,yes,group 10 11,no,yes
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/step_result.py:9,no,parameters: object = None,pass,no,step 11,,no
+behave-asl,features/assertions/assert_state.feature,9,behaveasl/models/step_result.py:9,no,parameters: object = None,pass,no,group 10 11,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/abstract_phase.py:13,no,if state is not None:,if False:,no,step 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/abstract_phase.py:13,yes,if state is not None:,if False:,no,group 14 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/state_phases.py:216,no,"super(AssignPhase, self).__init__(**kwargs)",pass,no,step 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/state_phases.py:216,yes,"super(AssignPhase, self).__init__(**kwargs)",pass,no,group 14 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/state_phases.py:48,no,self._path = result_path,pass,no,step 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/state_phases.py:48,yes,self._path = result_path,pass,no,group 14 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/step_result.py:9,no,parameters: object = None,pass,no,step 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/step_result.py:9,no,parameters: object = None,pass,no,group 14 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/step_result.py:18,no,waited_seconds: int = None,pass,no,step 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/models/step_result.py:18,no,waited_seconds: int = None,pass,no,group 14 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,step 15,,no
+behave-asl,features/assertions/assert_state.feature,13,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,group 14 15,,no
+behave-asl,features/execution/choice/basic_execution.feature,39,behaveasl/models/choice.py:241,yes,return True,pass,no,step 64,,no
+behave-asl,features/execution/choice/basic_execution.feature,39,behaveasl/models/state_phases.py:25,yes,return new_value,pass,no,step 64,,no
+behave-asl,features/execution/choice/basic_execution.feature,39,behaveasl/models/state_phases.py:23,yes,new_value = results[0].value,pass,yes,step 64,no (the line does not run),yes
+behave-asl,features/execution/choice/basic_execution.feature,39,behaveasl/models/step_result.py:12,no,assigned_variables: object = None,pass,no,step 64,,no
+behave-asl,features/execution/choice/basic_execution.feature,39,behaveasl/models/query_language.py:14,no,"return langs.get(name, QueryLanguage.JSONPATH)",pass,no,step 64,,no
+behave-asl,features/execution/choice/basic_execution.feature,39,behaveasl/models/execution.py:21,no,self._state_machine: StateMachineModel = state_machine,pass,yes,step 64,yes,no
+behave-asl,features/execution/choice/basic_execution.feature,121,behaveasl/models/state_phases.py:23,yes,new_value = results[0].value,pass,yes,step 145,no (the line does not run),yes
+behave-asl,features/execution/choice/basic_execution.feature,121,behaveasl/models/choice.py:381,yes,return actual_value == self._evaluation_value,pass,no,step 145,,no
+behave-asl,features/execution/choice/basic_execution.feature,121,behaveasl/models/state_phases.py:24,yes,"print(f""Matched '{self._path}' [from phase_input] with '{new_value}'"")",pass,no,step 145,,no
+behave-asl,features/execution/choice/basic_execution.feature,121,behaveasl/models/choice.py:130,no,self._evaluation_value = evaluation_value,pass,yes,step 145,no,yes
+behave-asl,features/execution/choice/basic_execution.feature,121,behaveasl/models/state_phases.py:49,no,self._expr = None if result_path is None else jsonpath.get_instance(result_path),pass,no,step 145,,no
+behave-asl,features/execution/choice/basic_execution.feature,121,behaveasl/models/abstract_phase.py:37,no,return self._query_language == QueryLanguage.JSONPATH,pass,no,step 145,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,3,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 35,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,3,behaveasl/models/state_phases.py:321,no,"elif ""OutputPath"" in self.state.state_details:",elif False:,no,step 35,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,3,behaveasl/models/state_models.py:733,no,max_concurrency: int = None,pass,no,step 35,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,3,behaveasl/models/state_phases.py:254,no,"elif isinstance(data, str):",elif False:,no,step 35,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,3,behaveasl/models/query_language.py:14,no,"return langs.get(name, QueryLanguage.JSONPATH)",pass,no,step 35,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,3,behaveasl/models/execution.py:46,no,self._current_state_obj = current_state_obj,pass,no,step 35,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,45,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 78,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,45,behaveasl/jsonata_eval.py:49,no,"expr.assign(""states"", state_data)",pass,no,step 78,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,45,behaveasl/models/choice.py:600,no,"elif ""Condition"" in fields:",elif False:,yes,step 78,yes,no
+behave-asl,features/execution/choice/jsonata/assign.feature,45,behaveasl/jsonata_eval.py:37,no,if not type(input) == str:,if False:,no,step 78,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,45,behaveasl/models/step_result.py:17,no,error: str = None,pass,no,step 78,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,45,behaveasl/models/abstract_state.py:13,no,self._query_language = QueryLanguage.JSONPATH,pass,no,step 78,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,89,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 122,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,89,behaveasl/models/state_phases.py:251,no,return ret,pass,yes,step 122,yes,no
+behave-asl,features/execution/choice/jsonata/assign.feature,89,behaveasl/models/state_phases.py:266,no,"super(OutputPhase, self).__init__(**kwargs)",pass,no,step 122,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,89,behaveasl/models/state_models.py:274,no,self._phases = [],pass,yes,step 122,yes,no
+behave-asl,features/execution/choice/jsonata/assign.feature,89,behaveasl/models/abstract_phase.py:12,no,self._retry_list = [],pass,no,step 122,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,89,behaveasl/models/state_phases.py:232,no,"for k, v in data.items():","for k, v in []:",yes,step 122,yes,no
+behave-asl,features/execution/choice/jsonata/assign.feature,134,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 170,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,134,behaveasl/models/step_result.py:11,no,result_data: object = None,pass,yes,step 170,yes,no
+behave-asl,features/execution/choice/jsonata/assign.feature,134,behaveasl/models/state_phases.py:230,no,"if isinstance(data, dict):",if False:,no,step 170,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,134,behaveasl/models/step_result.py:9,no,parameters: object = None,pass,no,step 170,,no
+behave-asl,features/execution/choice/jsonata/assign.feature,134,behaveasl/models/state_phases.py:232,no,"for k, v in data.items():","for k, v in []:",yes,step 170,yes,no
+behave-asl,features/execution/choice/jsonata/assign.feature,134,behaveasl/models/state_phases.py:334,no,self._path = input_path,pass,no,step 170,,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,3,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 32,,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,3,behaveasl/models/state_models.py:223,no,choice_next = choice_tuple[1],pass,yes,step 32,yes,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,3,behaveasl/models/abstract_state.py:23,no,return [],pass,yes,step 32,yes,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,3,behaveasl/models/abstract_state.py:11,no,self._state_name = state_name,pass,yes,step 32,yes,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,3,behaveasl/models/state_phases.py:231,no,ret = {},pass,yes,step 32,yes,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,3,behaveasl/models/step_result.py:16,no,cause: str = None,pass,no,step 32,,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,41,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 71,,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,41,behaveasl/models/state_models.py:290,no,current_data = copy.deepcopy(state_input),pass,yes,step 71,yes,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,41,behaveasl/models/state_models.py:30,no,"self._next_state = state_details.get(""Next"", None)",pass,no,step 71,,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,41,behaveasl/models/state_machine.py:24,no,self._states = self._populate_states_from_definition(),pass,yes,step 71,yes,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,41,behaveasl/models/state_phases.py:326,no,phase_output = phase_input,pass,yes,step 71,yes,no
+behave-asl,features/execution/choice/jsonata/basic_execution.feature,41,behaveasl/models/step_result.py:11,no,result_data: object = None,pass,yes,step 71,yes,no
+behave-asl,features/execution/choice/jsonpath/boolean_operators.feature,166,behaveasl/models/choice.py:241,yes,return True,pass,no,step 202,,no
+behave-asl,features/execution/choice/jsonpath/boolean_operators.feature,166,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 202,,no
+behave-asl,features/execution/choice/jsonpath/boolean_operators.feature,166,behaveasl/models/state_phases.py:24,yes,"print(f""Matched '{self._path}' [from phase_input] with '{new_value}'"")",pass,no,step 202,,no
+behave-asl,features/execution/choice/jsonpath/boolean_operators.feature,166,behaveasl/models/state_models.py:282,no,"self._phases.append(ChoiceSelectionPhase(state_details, state=self))",pass,yes,step 202,yes,no
+behave-asl,features/execution/choice/jsonpath/boolean_operators.feature,166,behaveasl/models/choice.py:238,no,if type(value_to_check) is not str:,if False:,no,step 202,,no
+behave-asl,features/execution/choice/jsonpath/boolean_operators.feature,166,behaveasl/models/state_phases.py:49,no,self._expr = None if result_path is None else jsonpath.get_instance(result_path),pass,no,step 202,,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/execution.py:184,yes,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,step 66,,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/execution.py:184,yes,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,group 58 66,,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/execution.py:196,no,self._current_state = name,pass,yes,step 66,no,yes
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/execution.py:196,yes,self._current_state = name,pass,yes,group 58 66,no (the line does not run),yes
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/execution.py:183,yes,"self._context_obj[""Execution""][""Input""] = copy.deepcopy(data)",pass,no,step 66,,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/execution.py:183,yes,"self._context_obj[""Execution""][""Input""] = copy.deepcopy(data)",pass,no,group 58 66,,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/abstract_phase.py:40,no,return self._query_language == QueryLanguage.JSONATA,pass,no,step 66,,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/abstract_phase.py:40,no,return self._query_language == QueryLanguage.JSONATA,pass,no,group 58 66,,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/state_machine.py:61,no,"state = type_to_class[state_type](self, state_name, state_details)",pass,yes,step 66,yes,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/state_machine.py:61,no,"state = type_to_class[state_type](self, state_name, state_details)",pass,yes,group 58 66,yes,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/abstract_state.py:37,no,return self._query_language == QueryLanguage.JSONATA,pass,no,step 66,,no
+behave-asl,features/execution/execution_input.feature,41,behaveasl/models/abstract_state.py:37,no,return self._query_language == QueryLanguage.JSONATA,pass,no,group 58 66,,no
+behave-asl,features/execution/execution_input.feature,82,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 107,,no
+behave-asl,features/execution/execution_input.feature,82,behaveasl/models/state_phases.py:338,no,sr.state_input = state_input,pass,no,step 107,,no
+behave-asl,features/execution/execution_input.feature,82,behaveasl/models/abstract_phase.py:14,no,self._state = state,pass,yes,step 107,yes,no
+behave-asl,features/execution/execution_input.feature,82,behaveasl/expr_eval.py:146,no,results = jpexpr.find(context),pass,yes,step 107,yes,no
+behave-asl,features/execution/execution_input.feature,82,behaveasl/models/execution.py:25,no,self._last_step_result: StepResult = StepResult(),pass,no,step 107,,no
+behave-asl,features/execution/execution_input.feature,82,behaveasl/models/state_phases.py:49,no,self._expr = None if result_path is None else jsonpath.get_instance(result_path),pass,no,step 107,,no
+behave-asl,features/execution/intrinsics/array.feature,124,behaveasl/intrinsics.py:155,yes,index = args.pop(0),pass,no,step 140,,no
+behave-asl,features/execution/intrinsics/array.feature,124,behaveasl/expr_eval.py:109,yes,"elif arg.startswith(""'"") and arg.endswith(""'""):",elif False:,no,step 140,,no
+behave-asl,features/execution/intrinsics/array.feature,124,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 140,,no
+behave-asl,features/execution/intrinsics/array.feature,124,behaveasl/models/step_result.py:8,no,state_input: object = None,pass,no,step 140,,no
+behave-asl,features/execution/intrinsics/array.feature,124,behaveasl/jsonpath.py:11,no,cache[expr] = jsonpath_ng.parse(expr),pass,yes,step 140,yes,no
+behave-asl,features/execution/intrinsics/array.feature,124,behaveasl/expr_eval.py:33,no,args_str = new_parts[1],pass,yes,step 140,yes,no
+behave-asl,features/execution/intrinsics/json_merge.feature,35,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 51,,no
+behave-asl,features/execution/intrinsics/json_merge.feature,35,behaveasl/expr_eval.py:113,yes,"elif (arg[0].isdigit() or arg[0] == ""-"") and ""."" in arg:",elif False:,no,step 51,,no
+behave-asl,features/execution/intrinsics/json_merge.feature,35,behaveasl/expr_eval.py:205,yes,traceback.print_exc(),pass,no,step 51,,no
+behave-asl,features/execution/intrinsics/json_merge.feature,35,behaveasl/models/state_phases.py:113,no,if phase_output is None:,if False:,no,step 51,,no
+behave-asl,features/execution/intrinsics/json_merge.feature,35,behaveasl/models/abstract_phase.py:15,no,self._state_name = state.state_name,pass,no,step 51,,no
+behave-asl,features/execution/intrinsics/json_merge.feature,35,behaveasl/expr_eval.py:91,no,return args,pass,yes,step 51,yes,no
+behave-asl,features/execution/intrinsics/math.feature,36,behaveasl/models/state_phases.py:356,yes,return phase_output,pass,no,step 52,,no
+behave-asl,features/execution/intrinsics/math.feature,36,behaveasl/expr_eval.py:198,yes,"args = _replace_jsonpath_expressions(args=args, input=input, context=context)",pass,no,step 52,,no
+behave-asl,features/execution/intrinsics/math.feature,36,behaveasl/expr_eval.py:43,yes,args_str = args_str[1:],pass,yes,step 52,no (the line does not run),yes
+behave-asl,features/execution/intrinsics/math.feature,36,behaveasl/models/state_phases.py:49,no,self._expr = None if result_path is None else jsonpath.get_instance(result_path),pass,no,step 52,,no
+behave-asl,features/execution/intrinsics/math.feature,36,behaveasl/models/abstract_state.py:57,no,self._query_language = value,pass,no,step 52,,no
+behave-asl,features/execution/intrinsics/math.feature,36,behaveasl/models/step_result.py:11,no,result_data: object = None,pass,no,step 52,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/task_mock.py:111,no,if resource_name not in self._map:,if False:,yes,step 37,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/task_mock.py:111,yes,if resource_name not in self._map:,if False:,yes,group 37 51,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/execution.py:220,no,return self._resource_response_mocks,pass,yes,step 37,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/execution.py:220,yes,return self._resource_response_mocks,pass,yes,group 37 51,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/execution.py:183,yes,"self._context_obj[""Execution""][""Input""] = copy.deepcopy(data)",pass,no,step 37,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/execution.py:183,yes,"self._context_obj[""Execution""][""Input""] = copy.deepcopy(data)",pass,no,group 37 51,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/execution.py:75,no,self._state_fields[k] = v,pass,no,step 37,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/execution.py:75,no,self._state_fields[k] = v,pass,no,group 37 51,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/state_machine.py:24,no,self._states = self._populate_states_from_definition(),pass,yes,step 37,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/state_machine.py:24,no,self._states = self._populate_states_from_definition(),pass,yes,group 37 51,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/state_machine.py:37,no,state_dictionary = {},pass,yes,step 37,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,7,behaveasl/models/state_machine.py:37,no,state_dictionary = {},pass,yes,group 37 51,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/execution.py:216,yes,return self._context_obj,pass,yes,step 81,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/execution.py:216,no,return self._context_obj,pass,yes,step 96,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/execution.py:216,yes,return self._context_obj,pass,yes,group 81 95 96,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/task_mock.py:111,no,if resource_name not in self._map:,if False:,yes,step 81,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/task_mock.py:111,no,if resource_name not in self._map:,if False:,yes,step 96,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/task_mock.py:111,yes,if resource_name not in self._map:,if False:,yes,group 81 95 96,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/state_models.py:704,yes,"shared_key = """"",pass,yes,step 81,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/state_models.py:704,no,"shared_key = """"",pass,yes,step 96,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/state_models.py:704,yes,"shared_key = """"",pass,yes,group 81 95 96,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/step_result.py:19,no,waited_until_timestamp: str = None,pass,no,step 81,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/step_result.py:19,no,waited_until_timestamp: str = None,pass,no,step 96,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/step_result.py:19,no,waited_until_timestamp: str = None,pass,no,group 81 95 96,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/state_machine.py:19,no,self._definition = definition,pass,yes,step 81,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/state_machine.py:19,no,self._definition = definition,pass,yes,step 96,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/models/state_machine.py:19,no,self._definition = definition,pass,yes,group 81 95 96,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/parser.py:18,no,return StateMachineModel(definition=input),pass,yes,step 81,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/parser.py:18,no,return StateMachineModel(definition=input),pass,yes,step 96,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,55,behaveasl/parser.py:18,no,return StateMachineModel(definition=input),pass,yes,group 81 95 96,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/task_mock.py:114,no,self._map[resource_name].add_mock(obj),pass,yes,step 216,no,yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/task_mock.py:114,no,self._map[resource_name].add_mock(obj),pass,yes,step 231,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/task_mock.py:114,yes,self._map[resource_name].add_mock(obj),pass,yes,group 216 230 231,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/execution.py:216,yes,return self._context_obj,pass,yes,step 216,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/execution.py:216,no,return self._context_obj,pass,yes,step 231,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/execution.py:216,yes,return self._context_obj,pass,yes,group 216 230 231,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/state_models.py:669,yes,"self._execution.context[""Map""][""Item""][""Index""] = input[0]",pass,no,step 216,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/state_models.py:669,no,"self._execution.context[""Map""][""Item""][""Index""] = input[0]",pass,no,step 231,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/state_models.py:669,yes,"self._execution.context[""Map""][""Item""][""Index""] = input[0]",pass,no,group 216 230 231,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/execution.py:25,no,self._last_step_result: StepResult = StepResult(),pass,no,step 216,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/execution.py:25,no,self._last_step_result: StepResult = StepResult(),pass,no,step 231,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/execution.py:25,no,self._last_step_result: StepResult = StepResult(),pass,no,group 216 230 231,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/abstract_state.py:49,no,return self._state_details,pass,yes,step 216,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/abstract_state.py:49,no,return self._state_details,pass,yes,step 231,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/abstract_state.py:49,no,return self._state_details,pass,yes,group 216 230 231,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/state_phases.py:321,no,"elif ""OutputPath"" in self.state.state_details:",elif False:,no,step 216,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/state_phases.py:321,no,"elif ""OutputPath"" in self.state.state_details:",elif False:,no,step 231,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/basic_execution.feature,189,behaveasl/models/state_phases.py:321,no,"elif ""OutputPath"" in self.state.state_details:",elif False:,no,group 216 230 231,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/item_selector.feature,3,behaveasl/models/state_models.py:669,no,"self._execution.context[""Map""][""Item""][""Index""] = input[0]",pass,no,step 72,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/item_selector.feature,3,behaveasl/jsonata_eval.py:26,no,new_value = expr.evaluate({}),pass,yes,step 72,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/item_selector.feature,3,behaveasl/models/step_result.py:11,no,result_data: object = None,pass,yes,step 72,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/item_selector.feature,3,behaveasl/models/state_phases.py:190,no,if self.is_using_jsonata():,if False:,yes,step 72,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/item_selector.feature,3,behaveasl/models/state_phases.py:218,no,"self._log = logging.getLogger(""behaveasl.AssignPhase"")",pass,no,step 72,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/item_selector.feature,3,behaveasl/models/execution.py:36,no,self._resource_response_mocks: ResourceMockMap = ResourceMockMap(),pass,yes,step 72,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,3,behaveasl/models/state_models.py:807,no,"current_data = phase.execute(state_input, current_data, sr, execution)",pass,yes,step 60,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,3,behaveasl/models/state_models.py:811,no,sr.next_state = self._next_state,pass,no,step 60,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,3,behaveasl/models/state_machine.py:38,no,"for state_name, state_details in self._definition[""States""].items():","for state_name, state_details in []:",yes,step 60,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,3,behaveasl/models/step_result.py:18,no,waited_seconds: int = None,pass,no,step 60,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,3,behaveasl/jsonata_eval.py:23,no,"expr.assign(""states"", state_data)",pass,yes,step 60,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,3,behaveasl/models/execution.py:62,no,self._state_fields = {},pass,yes,step 60,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,71,behaveasl/models/state_machine.py:37,no,state_dictionary = {},pass,yes,step 141,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,71,behaveasl/models/state_phases.py:232,no,"for k, v in data.items():","for k, v in []:",no,step 141,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,71,behaveasl/models/state_models.py:646,no,self._state_name = state_name,pass,no,step 141,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,71,behaveasl/models/state_models.py:62,no,"self._phases.append(AssignPhase(state_details.get(""Assign"", {}), state=self))",pass,no,step 141,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,71,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,step 141,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/items.feature,71,behaveasl/models/step_result.py:13,no,end_execution: bool = False,pass,no,step 141,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/execution.py:220,no,return self._resource_response_mocks,pass,yes,step 34,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/execution.py:220,yes,return self._resource_response_mocks,pass,yes,group 34 48,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/state_models.py:700,yes,"mock_value = json.dumps(iteration_value, sort_keys=True)",pass,no,step 34,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/state_models.py:700,yes,"mock_value = json.dumps(iteration_value, sort_keys=True)",pass,no,group 34 48,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/state_models.py:723,yes,"elif ""unknown"" in self._execution.resource_response_mocks._map.keys():",elif False:,yes,step 34,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/state_models.py:723,yes,"elif ""unknown"" in self._execution.resource_response_mocks._map.keys():",elif False:,yes,group 34 48,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,step 34,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,group 34 48,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/abstract_phase.py:37,no,return self._query_language == QueryLanguage.JSONPATH,pass,no,step 34,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/abstract_phase.py:37,no,return self._query_language == QueryLanguage.JSONPATH,pass,no,group 34 48,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/execution.py:39,no,"self._context_obj[""Map""] = {}",pass,yes,step 34,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/max-concurrency.feature,3,behaveasl/models/execution.py:39,no,"self._context_obj[""Map""] = {}",pass,yes,group 34 48,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/task_mock.py:20,no,self._response = response,pass,yes,step 36,no,yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/task_mock.py:20,yes,self._response = response,pass,yes,group 36 50,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/state_models.py:723,yes,"elif ""unknown"" in self._execution.resource_response_mocks._map.keys():",elif False:,yes,step 36,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/state_models.py:723,yes,"elif ""unknown"" in self._execution.resource_response_mocks._map.keys():",elif False:,yes,group 36 50,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/task_mock.py:23,yes,return self._response,pass,no,step 36,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/task_mock.py:23,yes,return self._response,pass,no,group 36 50,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,step 36,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,group 36 50,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/execution.py:46,no,self._current_state_obj = current_state_obj,pass,no,step 36,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/execution.py:46,no,self._current_state_obj = current_state_obj,pass,no,group 36 50,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/state_phases.py:218,no,"self._log = logging.getLogger(""behaveasl.AssignPhase"")",pass,no,step 36,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonata/output.feature,3,behaveasl/models/state_phases.py:218,no,"self._log = logging.getLogger(""behaveasl.AssignPhase"")",pass,no,group 36 50,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/models/task_mock.py:85,yes,if should_pop:,if False:,no,step 33,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/models/task_mock.py:85,yes,if should_pop:,if False:,no,group 33 47,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/models/state_models.py:671,yes,iteration_value = input[1],pass,yes,step 33,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/models/state_models.py:671,yes,iteration_value = input[1],pass,yes,group 33 47,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/models/task_mock.py:88,yes,m = self._list[0],pass,yes,step 33,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/models/task_mock.py:88,yes,m = self._list[0],pass,yes,group 33 47,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/models/execution.py:46,no,self._current_state_obj = current_state_obj,pass,no,step 33,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/models/execution.py:46,no,self._current_state_obj = current_state_obj,pass,no,group 33 47,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/jsonata_eval.py:7,no,"LOG = logging.getLogger(""behaveasl.jsonata_eval"")",pass,no,step 33,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/jsonata_eval.py:7,no,"LOG = logging.getLogger(""behaveasl.jsonata_eval"")",pass,no,group 33 47,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/jsonpath.py:11,no,cache[expr] = jsonpath_ng.parse(expr),pass,yes,step 33,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,7,behaveasl/jsonpath.py:11,no,cache[expr] = jsonpath_ng.parse(expr),pass,yes,group 33 47,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/state_models.py:719,yes,if shared_key:,if False:,no,step 73,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/state_models.py:719,no,if shared_key:,if False:,no,step 88,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/state_models.py:719,yes,if shared_key:,if False:,no,group 73 87 88,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/execution.py:224,yes,return self._resource_expectations,pass,yes,step 73,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/execution.py:224,no,return self._resource_expectations,pass,yes,step 88,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/execution.py:224,yes,return self._resource_expectations,pass,yes,group 73 87 88,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/task_mock.py:80,no,self._list = [],pass,yes,step 73,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/task_mock.py:80,no,self._list = [],pass,yes,step 88,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/task_mock.py:80,yes,self._list = [],pass,yes,group 73 87 88,no (the line does not run),yes
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/parser.py:11,no,return json.loads(input),pass,yes,step 73,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/parser.py:11,no,return json.loads(input),pass,yes,step 88,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/parser.py:11,no,return json.loads(input),pass,yes,group 73 87 88,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/abstract_phase.py:13,no,if state is not None:,if False:,yes,step 73,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/abstract_phase.py:13,no,if state is not None:,if False:,yes,step 88,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/abstract_phase.py:13,no,if state is not None:,if False:,yes,group 73 87 88,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/state_models.py:629,no,"self._items_path = state_details.get(""ItemsPath"", ""$"")",pass,yes,step 73,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/state_models.py:629,no,"self._items_path = state_details.get(""ItemsPath"", ""$"")",pass,yes,step 88,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,51,behaveasl/models/state_models.py:629,no,"self._items_path = state_details.get(""ItemsPath"", ""$"")",pass,yes,group 73 87 88,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:669,yes,"self._execution.context[""Map""][""Item""][""Index""] = input[0]",pass,no,step 200,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:669,no,"self._execution.context[""Map""][""Item""][""Index""] = input[0]",pass,no,step 215,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:669,yes,"self._execution.context[""Map""][""Item""][""Index""] = input[0]",pass,no,group 200 214 215,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/task_mock.py:85,yes,if should_pop:,if False:,no,step 200,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/task_mock.py:85,no,if should_pop:,if False:,no,step 215,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/task_mock.py:85,yes,if should_pop:,if False:,no,group 200 214 215,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:700,yes,"mock_value = json.dumps(iteration_value, sort_keys=True)",pass,no,step 200,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:700,no,"mock_value = json.dumps(iteration_value, sort_keys=True)",pass,no,step 215,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:700,yes,"mock_value = json.dumps(iteration_value, sort_keys=True)",pass,no,group 200 214 215,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_phases.py:284,no,phase_output = phase_input,pass,yes,step 200,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_phases.py:284,no,phase_output = phase_input,pass,yes,step 215,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_phases.py:284,no,phase_output = phase_input,pass,yes,group 200 214 215,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:781,no,"self._retry = state_details.get(""Retry"", None)",pass,yes,step 200,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:781,no,"self._retry = state_details.get(""Retry"", None)",pass,yes,step 215,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/state_models.py:781,no,"self._retry = state_details.get(""Retry"", None)",pass,yes,group 200 214 215,yes,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/step_result.py:17,no,error: str = None,pass,no,step 200,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/step_result.py:17,no,error: str = None,pass,no,step 215,,no
+behave-asl,features/execution/map/inline-itemprocessor-jsonpath/basic_execution.feature,177,behaveasl/models/step_result.py:17,no,error: str = None,pass,no,group 200 214 215,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/state_models.py:699,yes,"if isinstance(iteration_value, dict):",if False:,no,step 33,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/state_models.py:699,yes,"if isinstance(iteration_value, dict):",if False:,no,group 33 47,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/task_mock.py:84,yes,should_pop = False,pass,yes,step 33,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/task_mock.py:84,yes,should_pop = False,pass,yes,group 33 47,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/execution.py:224,yes,return self._resource_expectations,pass,yes,step 33,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/execution.py:224,yes,return self._resource_expectations,pass,yes,group 33 47,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/state_models.py:32,no,"self._result = state_details.get(""Result"", None)",pass,no,step 33,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/state_models.py:32,no,"self._result = state_details.get(""Result"", None)",pass,no,group 33 47,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/step_result.py:12,no,assigned_variables: object = None,pass,no,step 33,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/step_result.py:12,no,assigned_variables: object = None,pass,no,group 33 47,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/execution.py:75,no,self._state_fields[k] = v,pass,no,step 33,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,7,behaveasl/models/execution.py:75,no,self._state_fields[k] = v,pass,no,group 33 47,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/execution.py:220,no,return self._resource_response_mocks,pass,yes,step 73,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/execution.py:220,no,return self._resource_response_mocks,pass,yes,step 88,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/execution.py:220,yes,return self._resource_response_mocks,pass,yes,group 73 87 88,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/execution.py:184,yes,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,step 73,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/execution.py:184,no,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,step 88,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/execution.py:184,yes,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,group 73 87 88,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/state_models.py:670,yes,"self._execution.context[""Map""][""Item""][""Value""] = input[1]",pass,no,step 73,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/state_models.py:670,no,"self._execution.context[""Map""][""Item""][""Value""] = input[1]",pass,no,step 88,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/state_models.py:670,yes,"self._execution.context[""Map""][""Item""][""Value""] = input[1]",pass,no,group 73 87 88,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/jsonpath.py:10,no,if expr not in cache:,if False:,yes,step 73,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/jsonpath.py:10,no,if expr not in cache:,if False:,yes,step 88,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/jsonpath.py:10,no,if expr not in cache:,if False:,yes,group 73 87 88,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/abstract_state.py:26,no,"if ""QueryLanguage"" in self._state_details:",if False:,no,step 73,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/abstract_state.py:26,no,"if ""QueryLanguage"" in self._state_details:",if False:,no,step 88,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/abstract_state.py:26,no,"if ""QueryLanguage"" in self._state_details:",if False:,no,group 73 87 88,,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/state_models.py:742,no,"self._iterator = state_details.get(""ItemProcessor"", None)",pass,yes,step 73,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/state_models.py:742,no,"self._iterator = state_details.get(""ItemProcessor"", None)",pass,yes,step 88,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,51,behaveasl/models/state_models.py:742,no,"self._iterator = state_details.get(""ItemProcessor"", None)",pass,yes,group 73 87 88,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/execution.py:224,yes,return self._resource_expectations,pass,yes,step 200,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/execution.py:224,no,return self._resource_expectations,pass,yes,step 215,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/execution.py:224,yes,return self._resource_expectations,pass,yes,group 200 214 215,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_models.py:723,yes,"elif ""unknown"" in self._execution.resource_response_mocks._map.keys():",elif False:,yes,step 200,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_models.py:723,no,"elif ""unknown"" in self._execution.resource_response_mocks._map.keys():",elif False:,yes,step 215,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_models.py:723,yes,"elif ""unknown"" in self._execution.resource_response_mocks._map.keys():",elif False:,yes,group 200 214 215,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/task_mock.py:80,no,self._list = [],pass,yes,step 200,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/task_mock.py:80,no,self._list = [],pass,yes,step 215,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/task_mock.py:80,yes,self._list = [],pass,yes,group 200 214 215,no (the line does not run),yes
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_phases.py:307,no,self._path = output_path,pass,yes,step 200,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_phases.py:307,no,self._path = output_path,pass,yes,step 215,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_phases.py:307,no,self._path = output_path,pass,yes,group 200 214 215,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/step_result.py:10,no,next_state: str = None,pass,yes,step 200,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/step_result.py:10,no,next_state: str = None,pass,yes,step 215,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/step_result.py:10,no,next_state: str = None,pass,yes,group 200 214 215,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_machine.py:61,no,"state = type_to_class[state_type](self, state_name, state_details)",pass,yes,step 200,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_machine.py:61,no,"state = type_to_class[state_type](self, state_name, state_details)",pass,yes,step 215,yes,no
+behave-asl,features/execution/map/inline-iterator/basic_execution.feature,177,behaveasl/models/state_machine.py:61,no,"state = type_to_class[state_type](self, state_name, state_details)",pass,yes,group 200 214 215,yes,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:710,no,"sorted = json.dumps(json.loads(exec_result), sort_keys=True)",pass,no,step 154,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:710,no,"sorted = json.dumps(json.loads(exec_result), sort_keys=True)",pass,no,step 162,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:710,no,"sorted = json.dumps(json.loads(exec_result), sort_keys=True)",pass,no,step 170,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:710,yes,"sorted = json.dumps(json.loads(exec_result), sort_keys=True)",pass,no,group 154 158 162 166 170 174,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:713,no,break,pass,no,step 154,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:713,no,break,pass,no,step 162,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:713,no,break,pass,no,step 170,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:713,yes,break,pass,no,group 154 158 162 166 170 174,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:712,no,shared_key = k,pass,no,step 154,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:712,no,shared_key = k,pass,no,step 162,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:712,no,shared_key = k,pass,no,step 170,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:712,yes,shared_key = k,pass,no,group 154 158 162 166 170 174,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_phases.py:366,no,phase_output = {},pass,no,step 154,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_phases.py:366,no,phase_output = {},pass,no,step 162,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_phases.py:366,no,phase_output = {},pass,no,step 170,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_phases.py:366,no,phase_output = {},pass,no,group 154 158 162 166 170 174,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/execution.py:25,no,self._last_step_result: StepResult = StepResult(),pass,no,step 154,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/execution.py:25,no,self._last_step_result: StepResult = StepResult(),pass,no,step 162,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/execution.py:25,no,self._last_step_result: StepResult = StepResult(),pass,no,step 170,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/execution.py:25,no,self._last_step_result: StepResult = StepResult(),pass,no,group 154 158 162 166 170 174,,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:777,no,"self._is_end = state_details.get(""End"", False)",pass,yes,step 154,yes,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:777,no,"self._is_end = state_details.get(""End"", False)",pass,yes,step 162,yes,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:777,no,"self._is_end = state_details.get(""End"", False)",pass,yes,step 170,yes,no
+behave-asl,features/execution/map/inline-iterator/result_selector.feature,105,behaveasl/models/state_models.py:777,no,"self._is_end = state_details.get(""End"", False)",pass,yes,group 154 158 162 166 170 174,yes,no
+behave-asl,features/execution/parallel/basic_execution.feature,72,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 110,,no
+behave-asl,features/execution/parallel/basic_execution.feature,72,behaveasl/models/state_phases.py:311,no,if self.is_using_jsonpath():,if False:,no,step 110,,no
+behave-asl,features/execution/parallel/basic_execution.feature,72,behaveasl/models/execution.py:63,no,"for k, v in current_state_obj.state_details.items():","for k, v in []:",no,step 110,,no
+behave-asl,features/execution/parallel/basic_execution.feature,72,behaveasl/models/step_result.py:8,no,state_input: object = None,pass,no,step 110,,no
+behave-asl,features/execution/parallel/basic_execution.feature,72,behaveasl/models/step_result.py:18,no,waited_seconds: int = None,pass,no,step 110,,no
+behave-asl,features/execution/parallel/basic_execution.feature,72,behaveasl/models/state_models.py:563,no,self._phases = [],pass,yes,step 110,yes,no
+behave-asl,features/execution/pass/input_path.feature,111,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 130,,no
+behave-asl,features/execution/pass/input_path.feature,111,behaveasl/models/execution.py:37,no,self._resource_expectations: ResourceMockMap = ResourceMockMap(),pass,no,step 130,,no
+behave-asl,features/execution/pass/input_path.feature,111,behaveasl/models/exceptions.py:6,no,self._cause = cause,pass,yes,step 130,yes,no
+behave-asl,features/execution/pass/input_path.feature,111,behaveasl/models/state_models.py:33,no,"self._comment = state_details.get(""Comment"", None)",pass,no,step 130,,no
+behave-asl,features/execution/pass/input_path.feature,111,behaveasl/models/step_result.py:14,no,failed: bool = False,pass,no,step 130,,no
+behave-asl,features/execution/pass/input_path.feature,111,behaveasl/models/abstract_state.py:45,no,return self._state_name,pass,no,step 130,,no
+behave-asl,features/execution/pass/input_path.feature,143,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 167,,no
+behave-asl,features/execution/pass/input_path.feature,143,behaveasl/models/abstract_phase.py:13,no,if state is not None:,if False:,yes,step 167,yes,no
+behave-asl,features/execution/pass/input_path.feature,143,behaveasl/models/state_phases.py:340,no,if self.is_using_jsonpath():,if False:,no,step 167,,no
+behave-asl,features/execution/pass/input_path.feature,143,behaveasl/models/state_machine.py:44,no,state_dictionary[state_name] = new_state,pass,yes,step 167,yes,no
+behave-asl,features/execution/pass/input_path.feature,143,behaveasl/models/state_phases.py:76,no,"super(ParametersPhase, self).__init__(**kwargs)",pass,no,step 167,,no
+behave-asl,features/execution/pass/input_path.feature,143,behaveasl/models/abstract_phase.py:12,no,self._retry_list = [],pass,no,step 167,,no
+behave-asl,features/execution/pass/output.feature,67,behaveasl/models/execution.py:184,yes,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,step 87,,no
+behave-asl,features/execution/pass/output.feature,67,behaveasl/models/execution.py:183,yes,"self._context_obj[""Execution""][""Input""] = copy.deepcopy(data)",pass,no,step 87,,no
+behave-asl,features/execution/pass/output.feature,67,behaveasl/models/execution.py:185,yes,self._current_state_data = copy.deepcopy(data),pass,no,step 87,,no
+behave-asl,features/execution/pass/output.feature,67,behaveasl/models/state_phases.py:217,no,self._input = assign_input or {},pass,yes,step 87,yes,no
+behave-asl,features/execution/pass/output.feature,67,behaveasl/models/state_phases.py:232,no,"for k, v in data.items():","for k, v in []:",no,step 87,,no
+behave-asl,features/execution/pass/output.feature,67,behaveasl/models/execution.py:93,no,self._last_step_result.compiled = False,pass,yes,step 87,yes,no
+behave-asl,features/execution/pass/output_path.feature,42,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 66,,no
+behave-asl,features/execution/pass/output_path.feature,42,behaveasl/models/execution.py:63,no,"for k, v in current_state_obj.state_details.items():","for k, v in []:",no,step 66,,no
+behave-asl,features/execution/pass/output_path.feature,42,behaveasl/models/state_models.py:78,no,return sr,pass,yes,step 66,yes,no
+behave-asl,features/execution/pass/output_path.feature,42,behaveasl/expr_eval.py:189,no,"LOG.debug(f""Replacing '{expr}' [from Input] with '{new_value}'"")",pass,no,step 66,,no
+behave-asl,features/execution/pass/output_path.feature,42,behaveasl/models/state_machine.py:28,no,"return self._definition.get(""StartAt"", None)",pass,yes,step 66,yes,no
+behave-asl,features/execution/pass/output_path.feature,42,behaveasl/models/execution.py:24,no,self._current_variables: dict = {},pass,yes,step 66,yes,no
+behave-asl,features/execution/pass/output_path.feature,115,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 140,,no
+behave-asl,features/execution/pass/output_path.feature,115,behaveasl/models/abstract_phase.py:40,no,return self._query_language == QueryLanguage.JSONATA,pass,no,step 140,,no
+behave-asl,features/execution/pass/output_path.feature,115,behaveasl/models/state_models.py:31,no,"self._is_end = state_details.get(""End"", False)",pass,yes,step 140,yes,no
+behave-asl,features/execution/pass/output_path.feature,115,behaveasl/models/state_machine.py:37,no,state_dictionary = {},pass,yes,step 140,yes,no
+behave-asl,features/execution/pass/output_path.feature,115,behaveasl/models/state_models.py:29,no,"super(PassResultPhase, self).__init__(**kwargs)",pass,yes,step 140,yes,no
+behave-asl,features/execution/pass/output_path.feature,115,behaveasl/models/state_models.py:38,no,sr.end_execution = self._is_end,pass,no,step 140,,no
+behave-asl,features/execution/pass/parameters.feature,73,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 95,,no
+behave-asl,features/execution/pass/parameters.feature,73,behaveasl/expr_eval.py:186,no,results = jpexpr.find(input),pass,yes,step 95,yes,no
+behave-asl,features/execution/pass/parameters.feature,73,behaveasl/models/state_phases.py:114,no,phase_output = {},pass,no,step 95,,no
+behave-asl,features/execution/pass/parameters.feature,73,behaveasl/models/state_models.py:29,no,"super(PassResultPhase, self).__init__(**kwargs)",pass,no,step 95,,no
+behave-asl,features/execution/pass/parameters.feature,73,behaveasl/models/state_phases.py:217,no,self._input = assign_input or {},pass,no,step 95,,no
+behave-asl,features/execution/pass/parameters.feature,73,behaveasl/models/abstract_state.py:49,no,return self._state_details,pass,yes,step 95,yes,no
+behave-asl,features/execution/pass/parameters.feature,239,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 262,,no
+behave-asl,features/execution/pass/parameters.feature,239,behaveasl/models/state_machine.py:32,no,return self._states[name],pass,yes,step 262,yes,no
+behave-asl,features/execution/pass/parameters.feature,239,behaveasl/models/abstract_state.py:31,no,self.query_language = self._state_machine.query_language,pass,yes,step 262,yes,no
+behave-asl,features/execution/pass/parameters.feature,239,behaveasl/models/state_phases.py:49,no,self._expr = None if result_path is None else jsonpath.get_instance(result_path),pass,no,step 262,,no
+behave-asl,features/execution/pass/parameters.feature,239,behaveasl/models/query_language.py:14,no,"return langs.get(name, QueryLanguage.JSONPATH)",pass,no,step 262,,no
+behave-asl,features/execution/pass/parameters.feature,239,behaveasl/models/state_machine.py:66,no,return self._query_language,pass,no,step 262,,no
+behave-asl,features/execution/pass/result_data.feature,51,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 70,,no
+behave-asl,features/execution/pass/result_data.feature,51,behaveasl/models/state_phases.py:340,no,if self.is_using_jsonpath():,if False:,no,step 70,,no
+behave-asl,features/execution/pass/result_data.feature,51,behaveasl/models/state_phases.py:338,no,sr.state_input = state_input,pass,no,step 70,,no
+behave-asl,features/execution/pass/result_data.feature,51,behaveasl/models/state_models.py:77,no,sr.result_data = current_data,pass,yes,step 70,yes,no
+behave-asl,features/execution/pass/result_data.feature,51,behaveasl/models/execution.py:216,no,return self._context_obj,pass,no,step 70,,no
+behave-asl,features/execution/pass/result_data.feature,51,behaveasl/models/state_machine.py:37,no,state_dictionary = {},pass,yes,step 70,yes,no
+behave-asl,features/execution/pass/result_data.feature,81,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 103,,no
+behave-asl,features/execution/pass/result_data.feature,81,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,step 103,,no
+behave-asl,features/execution/pass/result_data.feature,81,behaveasl/models/state_phases.py:270,no,"if ""Output"" in self.state.state_details:",if False:,no,step 103,,no
+behave-asl,features/execution/pass/result_data.feature,81,behaveasl/models/state_phases.py:49,no,self._expr = None if result_path is None else jsonpath.get_instance(result_path),pass,no,step 103,,no
+behave-asl,features/execution/pass/result_data.feature,81,behaveasl/expr_eval.py:9,no,"LOG = logging.getLogger(""behaveasl.expression_evaluation"")",pass,yes,step 103,yes,no
+behave-asl,features/execution/pass/result_data.feature,81,behaveasl/models/abstract_phase.py:12,no,self._retry_list = [],pass,no,step 103,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 142,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:189,no,self._current_state_data = data,pass,no,step 149,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,group 142 149,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:184,no,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,step 142,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:184,yes,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,step 149,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:184,yes,if self._current_state == self._state_machine.get_initial_state_name():,if False:,no,group 142 149,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:183,no,"self._context_obj[""Execution""][""Input""] = copy.deepcopy(data)",pass,no,step 142,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:183,yes,"self._context_obj[""Execution""][""Input""] = copy.deepcopy(data)",pass,no,step 149,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/execution.py:183,yes,"self._context_obj[""Execution""][""Input""] = copy.deepcopy(data)",pass,no,group 142 149,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/expr_eval.py:186,no,results = jpexpr.find(input),pass,yes,step 142,yes,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/expr_eval.py:186,no,results = jpexpr.find(input),pass,yes,step 149,yes,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/expr_eval.py:186,no,results = jpexpr.find(input),pass,yes,group 142 149,yes,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/state_phases.py:216,no,"super(AssignPhase, self).__init__(**kwargs)",pass,yes,step 142,yes,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/state_phases.py:216,no,"super(AssignPhase, self).__init__(**kwargs)",pass,yes,step 149,yes,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/models/state_phases.py:216,no,"super(AssignPhase, self).__init__(**kwargs)",pass,yes,group 142 149,yes,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/expr_eval.py:189,no,"LOG.debug(f""Replacing '{expr}' [from Input] with '{new_value}'"")",pass,no,step 142,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/expr_eval.py:189,no,"LOG.debug(f""Replacing '{expr}' [from Input] with '{new_value}'"")",pass,no,step 149,,no
+behave-asl,features/execution/pass/result_data.feature,117,behaveasl/expr_eval.py:189,no,"LOG.debug(f""Replacing '{expr}' [from Input] with '{new_value}'"")",pass,no,group 142 149,,no
+behave-asl,features/execution/pass/result_data.feature,164,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 187,,no
+behave-asl,features/execution/pass/result_data.feature,164,behaveasl/models/state_models.py:53,no,self._phases = [],pass,yes,step 187,yes,no
+behave-asl,features/execution/pass/result_data.feature,164,behaveasl/models/abstract_phase.py:15,no,self._state_name = state.state_name,pass,no,step 187,,no
+behave-asl,features/execution/pass/result_data.feature,164,behaveasl/jsonpath.py:10,no,if expr not in cache:,if False:,yes,step 187,yes,no
+behave-asl,features/execution/pass/result_data.feature,164,behaveasl/models/query_language.py:6,no,JSONATA = 2,pass,yes,step 187,yes,no
+behave-asl,features/execution/pass/result_data.feature,164,behaveasl/models/state_phases.py:48,no,self._path = result_path,pass,no,step 187,,no
+behave-asl,features/execution/pass/result_path.feature,46,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 67,,no
+behave-asl,features/execution/pass/result_path.feature,46,behaveasl/models/state_models.py:31,no,"self._is_end = state_details.get(""End"", False)",pass,no,step 67,,no
+behave-asl,features/execution/pass/result_path.feature,46,behaveasl/models/execution.py:47,no,"self._context_obj[""State""][""Name""] = self._current_state",pass,no,step 67,,no
+behave-asl,features/execution/pass/result_path.feature,46,behaveasl/models/task_mock.py:102,no,self._map = {},pass,no,step 67,,no
+behave-asl,features/execution/pass/result_path.feature,46,behaveasl/models/execution.py:46,no,self._current_state_obj = current_state_obj,pass,no,step 67,,no
+behave-asl,features/execution/pass/result_path.feature,46,behaveasl/models/execution.py:36,no,self._resource_response_mocks: ResourceMockMap = ResourceMockMap(),pass,no,step 67,,no
+behave-asl,features/execution/pass/variable.feature,124,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 146,,no
+behave-asl,features/execution/pass/variable.feature,124,behaveasl/models/step_result.py:14,no,failed: bool = False,pass,no,step 146,,no
+behave-asl,features/execution/pass/variable.feature,124,behaveasl/models/state_models.py:75,no,for phase in self._phases:,for phase in []:,yes,step 146,yes,no
+behave-asl,features/execution/pass/variable.feature,124,behaveasl/models/state_phases.py:221,no,if self.is_using_jsonata():,if False:,no,step 146,,no
+behave-asl,features/execution/pass/variable.feature,124,behaveasl/models/state_phases.py:270,no,"if ""Output"" in self.state.state_details:",if False:,yes,step 146,yes,no
+behave-asl,features/execution/pass/variable.feature,124,behaveasl/models/abstract_state.py:26,no,"if ""QueryLanguage"" in self._state_details:",if False:,no,step 146,,no
+behave-asl,features/execution/pass/variable.feature,162,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 183,,no
+behave-asl,features/execution/pass/variable.feature,162,behaveasl/models/step_result.py:20,no,branch_input: object = None,pass,no,step 183,,no
+behave-asl,features/execution/pass/variable.feature,162,behaveasl/models/state_phases.py:130,no,"if k.endswith("".$""):",if False:,yes,step 183,yes,no
+behave-asl,features/execution/pass/variable.feature,162,behaveasl/models/state_phases.py:90,no,sr.parameters = copy.deepcopy(phase_output),pass,no,step 183,,no
+behave-asl,features/execution/pass/variable.feature,162,behaveasl/models/state_phases.py:340,no,if self.is_using_jsonpath():,if False:,no,step 183,,no
+behave-asl,features/execution/pass/variable.feature,162,behaveasl/models/state_phases.py:53,no,"if ""ResultPath"" in self.state.state_details and not self.is_using_jsonpath():",if False:,no,step 183,,no
+behave-asl,features/execution/pass/variable.feature,199,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 220,,no
+behave-asl,features/execution/pass/variable.feature,199,behaveasl/expr_eval.py:187,no,if len(results) == 1:,if False:,yes,step 220,yes,no
+behave-asl,features/execution/pass/variable.feature,199,behaveasl/models/step_result.py:16,no,cause: str = None,pass,no,step 220,,no
+behave-asl,features/execution/pass/variable.feature,199,behaveasl/models/abstract_state.py:37,no,return self._query_language == QueryLanguage.JSONATA,pass,no,step 220,,no
+behave-asl,features/execution/pass/variable.feature,199,behaveasl/expr_eval.py:162,no,"if expr == f""$${var_name}"":",if False:,no,step 220,,no
+behave-asl,features/execution/pass/variable.feature,199,behaveasl/models/abstract_state.py:26,no,"if ""QueryLanguage"" in self._state_details:",if False:,no,step 220,,no
+behave-asl,features/execution/pass/variable.feature,238,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 259,,no
+behave-asl,features/execution/pass/variable.feature,238,behaveasl/models/state_phases.py:47,no,"super(ResultPathPhase, self).__init__(**kwargs)",pass,yes,step 259,yes,no
+behave-asl,features/execution/pass/variable.feature,238,behaveasl/parser.py:18,no,return StateMachineModel(definition=input),pass,yes,step 259,yes,no
+behave-asl,features/execution/pass/variable.feature,238,behaveasl/models/task_mock.py:102,no,self._map = {},pass,no,step 259,,no
+behave-asl,features/execution/pass/variable.feature,238,behaveasl/models/abstract_phase.py:13,no,if state is not None:,if False:,yes,step 259,yes,no
+behave-asl,features/execution/pass/variable.feature,238,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,step 259,,no
+behave-asl,features/execution/succeed/output.feature,3,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 19,,no
+behave-asl,features/execution/succeed/output.feature,3,behaveasl/models/abstract_state.py:45,no,return self._state_name,pass,no,step 19,,no
+behave-asl,features/execution/succeed/output.feature,3,behaveasl/models/state_phases.py:271,no,if self.is_using_jsonata():,if False:,yes,step 19,yes,no
+behave-asl,features/execution/succeed/output.feature,3,behaveasl/models/step_result.py:17,no,error: str = None,pass,no,step 19,,no
+behave-asl,features/execution/succeed/output.feature,3,behaveasl/models/state_models.py:427,no,self._phases = [],pass,yes,step 19,yes,no
+behave-asl,features/execution/succeed/output.feature,3,behaveasl/models/state_models.py:444,no,return sr,pass,yes,step 19,yes,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/execution.py:220,no,return self._resource_response_mocks,pass,yes,step 82,yes,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/execution.py:220,no,return self._resource_response_mocks,pass,yes,step 87,yes,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/step_result.py:20,no,branch_input: object = None,pass,no,step 82,,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/step_result.py:20,no,branch_input: object = None,pass,no,step 87,,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/execution.py:59,no,self._current_state_data = self._last_step_result.result_data,pass,no,step 82,,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/execution.py:59,no,self._current_state_data = self._last_step_result.result_data,pass,no,step 87,,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/state_models.py:152,no,"self._next_state = state_details.get(""Next"", None)",pass,yes,step 82,yes,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/state_models.py:152,no,"self._next_state = state_details.get(""Next"", None)",pass,yes,step 87,yes,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/state_machine.py:66,no,return self._query_language,pass,no,step 82,,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/models/state_machine.py:66,no,return self._query_language,pass,no,step 87,,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/jsonpath.py:10,no,if expr not in cache:,if False:,yes,step 82,yes,no
+behave-asl,features/execution/task/basic_execution.feature,63,behaveasl/jsonpath.py:10,no,if expr not in cache:,if False:,yes,step 87,yes,no
+behave-asl,features/execution/task/catch.feature,146,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 176,,no
+behave-asl,features/execution/task/catch.feature,146,behaveasl/models/execution.py:156,no,for r in retry_list:,for r in []:,no,step 176,,no
+behave-asl,features/execution/task/catch.feature,146,behaveasl/models/state_phases.py:58,no,elif self._path is None:,elif False:,no,step 176,,no
+behave-asl,features/execution/task/catch.feature,146,behaveasl/models/state_models.py:57,no,"if ""Parameters"" in state_details:",if False:,no,step 176,,no
+behave-asl,features/execution/task/catch.feature,146,behaveasl/models/step_result.py:18,no,waited_seconds: int = None,pass,no,step 176,,no
+behave-asl,features/execution/task/catch.feature,146,behaveasl/models/state_models.py:87,no,self._state_details = state_details,pass,yes,step 176,yes,no
+behave-asl,features/execution/task/catch.feature,186,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 219,,no
+behave-asl,features/execution/task/catch.feature,186,behaveasl/parser.py:11,no,return json.loads(input),pass,yes,step 219,yes,no
+behave-asl,features/execution/task/catch.feature,186,behaveasl/models/task_mock.py:95,no,self._list.append(obj),pass,yes,step 219,yes,no
+behave-asl,features/execution/task/catch.feature,186,behaveasl/models/state_phases.py:53,no,"if ""ResultPath"" in self.state.state_details and not self.is_using_jsonpath():",if False:,no,step 219,,no
+behave-asl,features/execution/task/catch.feature,186,behaveasl/models/execution.py:166,no,return None,pass,no,step 219,,no
+behave-asl,features/execution/task/catch.feature,186,behaveasl/models/abstract_phase.py:20,no,"self._state_name = ""unknown""",pass,no,step 219,,no
+behave-asl,features/execution/task/jsonata/arguments.feature,3,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 26,,no
+behave-asl,features/execution/task/jsonata/arguments.feature,3,behaveasl/models/execution.py:220,no,return self._resource_response_mocks,pass,yes,step 26,yes,no
+behave-asl,features/execution/task/jsonata/arguments.feature,3,behaveasl/models/query_language.py:5,no,JSONPATH = 1,pass,yes,step 26,yes,no
+behave-asl,features/execution/task/jsonata/arguments.feature,3,behaveasl/models/execution.py:47,no,"self._context_obj[""State""][""Name""] = self._current_state",pass,no,step 26,,no
+behave-asl,features/execution/task/jsonata/arguments.feature,3,behaveasl/models/state_models.py:129,no,"self._phases.append(InputPathPhase(state_details.get(""InputPath"", ""$"")))",pass,no,step 26,,no
+behave-asl,features/execution/task/jsonata/arguments.feature,3,behaveasl/models/abstract_phase.py:15,no,self._state_name = state.state_name,pass,no,step 26,,no
+behave-asl,features/execution/task/jsonata/arguments.feature,100,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 126,,no
+behave-asl,features/execution/task/jsonata/arguments.feature,100,behaveasl/models/state_models.py:138,no,"if ""ResultSelector"" in state_details:",if False:,no,step 126,,no
+behave-asl,features/execution/task/jsonata/arguments.feature,100,behaveasl/models/abstract_state.py:15,no,self._determine_query_language(),pass,yes,step 126,yes,no
+behave-asl,features/execution/task/jsonata/arguments.feature,100,behaveasl/models/state_models.py:182,no,if self._catch:,if False:,no,step 126,,no
+behave-asl,features/execution/task/jsonata/arguments.feature,100,behaveasl/models/execution.py:62,no,self._state_fields = {},pass,yes,step 126,yes,no
+behave-asl,features/execution/task/jsonata/arguments.feature,100,behaveasl/models/execution.py:57,no,if self._last_step_result.next_state is not None:,if False:,no,step 126,,no
+behave-asl,features/execution/task/jsonpath/result_selector.feature,100,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 135,,no
+behave-asl,features/execution/task/jsonpath/result_selector.feature,100,behaveasl/expr_eval.py:144,no,context_expr = expr[1:],pass,yes,step 135,yes,no
+behave-asl,features/execution/task/jsonpath/result_selector.feature,100,behaveasl/expr_eval.py:145,no,jpexpr = jsonpath.get_instance(context_expr),pass,yes,step 135,yes,no
+behave-asl,features/execution/task/jsonpath/result_selector.feature,100,behaveasl/expr_eval.py:189,no,"LOG.debug(f""Replacing '{expr}' [from Input] with '{new_value}'"")",pass,no,step 135,,no
+behave-asl,features/execution/task/jsonpath/result_selector.feature,100,behaveasl/models/state_machine.py:44,no,state_dictionary[state_name] = new_state,pass,yes,step 135,yes,no
+behave-asl,features/execution/task/jsonpath/result_selector.feature,100,behaveasl/models/abstract_phase.py:17,no,self._query_language = state.query_language,pass,yes,step 135,yes,no
+behave-asl,features/execution/task/retry.feature,94,behaveasl/models/execution.py:205,yes,"self._context_obj[""State""][""RetryCount""] = count",pass,no,step 124,,no
+behave-asl,features/execution/task/retry.feature,94,behaveasl/models/state_models.py:163,no,if self._resource is None:,if False:,no,step 124,,no
+behave-asl,features/execution/task/retry.feature,94,behaveasl/models/execution.py:212,no,return self._last_step_result,pass,yes,step 124,yes,no
+behave-asl,features/execution/task/retry.feature,94,behaveasl/expr_eval.py:189,no,"LOG.debug(f""Replacing '{expr}' [from Input] with '{new_value}'"")",pass,no,step 124,,no
+behave-asl,features/execution/task/retry.feature,94,behaveasl/models/abstract_state.py:57,no,self._query_language = value,pass,no,step 124,,no
+behave-asl,features/execution/task/retry.feature,94,behaveasl/models/abstract_state.py:15,no,self._determine_query_language(),pass,no,step 124,,no
+behave-asl,features/execution/task/semantic_validation.feature,6,behaveasl/models/abstract_phase.py:19,yes,self._state = None,pass,no,step 7,,no
+behave-asl,features/execution/task/semantic_validation.feature,6,behaveasl/models/state_models.py:161,yes,"self._heartbeat_seconds_path = state_details.get(""HeartbeatSecondsPath"", None)",pass,no,step 7,,no
+behave-asl,features/execution/task/semantic_validation.feature,6,behaveasl/models/state_phases.py:334,yes,self._path = input_path,pass,no,step 7,,no
+behave-asl,features/execution/task/semantic_validation.feature,6,behaveasl/jsonata_eval.py:7,no,"LOG = logging.getLogger(""behaveasl.jsonata_eval"")",pass,no,step 7,,no
+behave-asl,features/execution/task/semantic_validation.feature,6,behaveasl/models/step_result.py:11,no,result_data: object = None,pass,no,step 7,,no
+behave-asl,features/execution/task/semantic_validation.feature,6,behaveasl/expr_eval.py:9,no,"LOG = logging.getLogger(""behaveasl.expression_evaluation"")",pass,no,step 7,,no
+behave-asl,features/execution/task/semantic_validation.feature,30,behaveasl/models/state_phases.py:308,yes,"self._log = logging.getLogger(""behaveasl.OutputPathPhase"")",pass,no,step 31,,no
+behave-asl,features/execution/task/semantic_validation.feature,30,behaveasl/models/state_models.py:152,yes,"self._next_state = state_details.get(""Next"", None)",pass,no,step 31,,no
+behave-asl,features/execution/task/semantic_validation.feature,30,behaveasl/models/abstract_phase.py:14,yes,self._state = state,pass,no,step 31,,no
+behave-asl,features/execution/task/semantic_validation.feature,30,behaveasl/jsonpath.py:4,no,cache = {},pass,no,step 31,,no
+behave-asl,features/execution/task/semantic_validation.feature,30,behaveasl/models/step_result.py:15,no,compiled: bool = True,pass,no,step 31,,no
+behave-asl,features/execution/task/semantic_validation.feature,30,behaveasl/jsonata_eval.py:7,no,"LOG = logging.getLogger(""behaveasl.jsonata_eval"")",pass,no,step 31,,no
+behave-asl,features/execution/task/semantic_validation.feature,54,behaveasl/models/abstract_state.py:45,yes,return self._state_name,pass,no,step 55,,no
+behave-asl,features/execution/task/semantic_validation.feature,54,behaveasl/models/state_models.py:84,yes,"self._resource = state_details[""Resource""]",pass,no,step 55,,no
+behave-asl,features/execution/task/semantic_validation.feature,54,behaveasl/models/abstract_state.py:31,yes,self.query_language = self._state_machine.query_language,pass,no,step 55,,no
+behave-asl,features/execution/task/semantic_validation.feature,54,behaveasl/models/state_models.py:733,no,max_concurrency: int = None,pass,no,step 55,,no
+behave-asl,features/execution/task/semantic_validation.feature,54,behaveasl/models/step_result.py:15,no,compiled: bool = True,pass,no,step 55,,no
+behave-asl,features/execution/task/semantic_validation.feature,54,behaveasl/models/step_result.py:16,no,cause: str = None,pass,no,step 55,,no
+behave-asl,features/execution/wait/validation.feature,3,behaveasl/models/execution.py:189,yes,self._current_state_data = data,pass,no,step 18,,no
+behave-asl,features/execution/wait/validation.feature,3,behaveasl/models/execution.py:93,no,self._last_step_result.compiled = False,pass,yes,step 18,yes,no
+behave-asl,features/execution/wait/validation.feature,3,behaveasl/models/state_phases.py:334,no,self._path = input_path,pass,no,step 18,,no
+behave-asl,features/execution/wait/validation.feature,3,behaveasl/models/state_models.py:369,no,"self._phases.append(AssignPhase(state_details.get(""Assign"", {}), state=self))",pass,no,step 18,,no
+behave-asl,features/execution/wait/validation.feature,3,behaveasl/models/state_phases.py:308,no,"self._log = logging.getLogger(""behaveasl.OutputPathPhase"")",pass,no,step 18,,no
+behave-asl,features/execution/wait/validation.feature,3,behaveasl/models/execution.py:23,no,self._current_state_data: dict = {},pass,no,step 18,,no
+behave-asl,features/parser/json.feature,6,behaveasl/models/abstract_state.py:13,no,self._query_language = QueryLanguage.JSONPATH,pass,no,step 24,,no
+behave-asl,features/parser/json.feature,6,behaveasl/models/abstract_state.py:13,yes,self._query_language = QueryLanguage.JSONPATH,pass,no,group 7 24,,no
+behave-asl,features/parser/json.feature,6,behaveasl/models/state_machine.py:32,no,return self._states[name],pass,yes,step 24,no,yes
+behave-asl,features/parser/json.feature,6,behaveasl/models/state_machine.py:32,yes,return self._states[name],pass,yes,group 7 24,no (the line does not run),yes
+behave-asl,features/parser/json.feature,6,behaveasl/models/state_models.py:74,yes,current_data = copy.deepcopy(state_input),pass,yes,step 24,no (the line does not run),yes
+behave-asl,features/parser/json.feature,6,behaveasl/models/state_models.py:74,yes,current_data = copy.deepcopy(state_input),pass,yes,group 7 24,no (the line does not run),yes
+behave-asl,features/parser/json.feature,6,behaveasl/models/step_result.py:10,no,next_state: str = None,pass,no,step 24,,no
+behave-asl,features/parser/json.feature,6,behaveasl/models/step_result.py:10,no,next_state: str = None,pass,no,group 7 24,,no
+behave-asl,features/parser/json.feature,6,behaveasl/models/step_result.py:11,no,result_data: object = None,pass,no,step 24,,no
+behave-asl,features/parser/json.feature,6,behaveasl/models/step_result.py:11,no,result_data: object = None,pass,no,group 7 24,,no
+behave-asl,features/parser/json.feature,6,behaveasl/models/step_result.py:18,no,waited_seconds: int = None,pass,no,step 24,,no
+behave-asl,features/parser/json.feature,6,behaveasl/models/step_result.py:18,no,waited_seconds: int = None,pass,no,group 7 24,,no
+behave-asl,features/parser/json.feature,26,behaveasl/parser.py:13,yes,return yaml.safe_load(input),pass,no,step 27,,no
+behave-asl,features/parser/json.feature,26,behaveasl/parser.py:11,yes,return json.loads(input),pass,no,step 27,,no
+behave-asl,features/parser/json.feature,26,behaveasl/jsonata_eval.py:7,no,"LOG = logging.getLogger(""behaveasl.jsonata_eval"")",pass,no,step 27,,no
+behave-asl,features/parser/json.feature,26,behaveasl/assertions.py:7,no,"LOG = logging.getLogger(""behave.assertions"")",pass,no,step 27,,no
+behave-asl,features/parser/json.feature,26,behaveasl/models/query_language.py:5,no,JSONPATH = 1,pass,no,step 27,,no
+behave-asl,features/parser/json.feature,26,behaveasl/models/step_result.py:10,no,next_state: str = None,pass,no,step 27,,no
+behave-asl,features/parser/state_types.feature,7,behaveasl/models/state_machine.py:61,no,"state = type_to_class[state_type](self, state_name, state_details)",pass,yes,step 25,yes,no
+behave-asl,features/parser/state_types.feature,7,behaveasl/models/state_phases.py:50,no,"self._log = logging.getLogger(""behaveasl.ResultPathPhase"")",pass,no,step 25,,no
+behave-asl,features/parser/state_types.feature,7,behaveasl/models/step_result.py:8,no,state_input: object = None,pass,no,step 25,,no
+behave-asl,features/parser/state_types.feature,7,behaveasl/models/step_result.py:14,no,failed: bool = False,pass,no,step 25,,no
+behave-asl,features/parser/state_types.feature,7,behaveasl/expr_eval.py:9,no,"LOG = logging.getLogger(""behaveasl.expression_evaluation"")",pass,no,step 25,,no
+behave-asl,features/parser/state_types.feature,7,behaveasl/models/state_machine.py:44,no,state_dictionary[state_name] = new_state,pass,yes,step 25,yes,no
+behave-asl,features/parser/state_types.feature,29,behaveasl/models/state_models.py:159,no,"self._timeout_seconds_path = state_details.get(""TimeoutSecondsPath"", None)",pass,no,step 48,,no
+behave-asl,features/parser/state_types.feature,29,behaveasl/models/state_models.py:733,no,max_concurrency: int = None,pass,no,step 48,,no
+behave-asl,features/parser/state_types.feature,29,behaveasl/models/state_machine.py:24,no,self._states = self._populate_states_from_definition(),pass,yes,step 48,yes,no
+behave-asl,features/parser/state_types.feature,29,behaveasl/models/step_result.py:19,no,waited_until_timestamp: str = None,pass,no,step 48,,no
+behave-asl,features/parser/state_types.feature,29,behaveasl/models/abstract_state.py:45,no,return self._state_name,pass,no,step 48,,no
+behave-asl,features/parser/state_types.feature,29,behaveasl/models/abstract_state.py:12,no,self._state_details = state_details,pass,yes,step 48,yes,no
+behave-asl,features/parser/state_types.feature,52,behaveasl/models/state_machine.py:66,no,return self._query_language,pass,no,step 76,,no
+behave-asl,features/parser/state_types.feature,52,behaveasl/models/step_result.py:15,no,compiled: bool = True,pass,no,step 76,,no
+behave-asl,features/parser/state_types.feature,52,behaveasl/models/state_models.py:274,no,self._phases = [],pass,yes,step 76,yes,no
+behave-asl,features/parser/state_types.feature,52,behaveasl/models/state_models.py:206,no,"self._default_next_state = state_details.get(""Default"", None)",pass,no,step 76,,no
+behave-asl,features/parser/state_types.feature,52,behaveasl/models/step_result.py:8,no,state_input: object = None,pass,no,step 76,,no
+behave-asl,features/parser/state_types.feature,52,behaveasl/expr_eval.py:9,no,"LOG = logging.getLogger(""behaveasl.expression_evaluation"")",pass,no,step 76,,no
+behave-asl,features/parser/state_types.feature,80,behaveasl/models/state_machine.py:19,no,self._definition = definition,pass,yes,step 107,yes,no
+behave-asl,features/parser/state_types.feature,80,behaveasl/models/abstract_state.py:15,no,self._determine_query_language(),pass,no,step 107,,no
+behave-asl,features/parser/state_types.feature,80,behaveasl/models/step_result.py:17,no,error: str = None,pass,no,step 107,,no
+behave-asl,features/parser/state_types.feature,80,behaveasl/models/abstract_state.py:53,no,return self._query_language,pass,no,step 107,,no
+behave-asl,features/parser/state_types.feature,80,behaveasl/models/state_models.py:57,no,"if ""Parameters"" in state_details:",if False:,no,step 107,,no
+behave-asl,features/parser/state_types.feature,80,behaveasl/models/state_phases.py:218,no,"self._log = logging.getLogger(""behaveasl.AssignPhase"")",pass,no,step 107,,no
+behave-asl,features/parser/state_types.feature,111,behaveasl/models/abstract_state.py:26,no,"if ""QueryLanguage"" in self._state_details:",if False:,no,step 130,,no
+behave-asl,features/parser/state_types.feature,111,behaveasl/models/state_phases.py:335,no,"self._log = logging.getLogger(""behaveasl.InputPathPhase"")",pass,no,step 130,,no
+behave-asl,features/parser/state_types.feature,111,behaveasl/models/state_machine.py:28,no,"return self._definition.get(""StartAt"", None)",pass,yes,step 130,yes,no
+behave-asl,features/parser/state_types.feature,111,behaveasl/models/state_machine.py:37,no,state_dictionary = {},pass,yes,step 130,yes,no
+behave-asl,features/parser/state_types.feature,111,behaveasl/models/abstract_state.py:12,no,self._state_details = state_details,pass,yes,step 130,yes,no
+behave-asl,features/parser/state_types.feature,111,behaveasl/models/step_result.py:13,no,end_execution: bool = False,pass,no,step 130,,no
+behave-asl,features/parser/state_types.feature,134,behaveasl/models/step_result.py:20,no,branch_input: object = None,pass,no,step 146,,no
+behave-asl,features/parser/state_types.feature,134,behaveasl/models/state_machine.py:61,no,"state = type_to_class[state_type](self, state_name, state_details)",pass,yes,step 146,yes,no
+behave-asl,features/parser/state_types.feature,134,behaveasl/models/step_result.py:15,no,compiled: bool = True,pass,no,step 146,,no
+behave-asl,features/parser/state_types.feature,134,behaveasl/models/step_result.py:12,no,assigned_variables: object = None,pass,no,step 146,,no
+behave-asl,features/parser/state_types.feature,134,behaveasl/models/state_machine.py:44,no,state_dictionary[state_name] = new_state,pass,yes,step 146,yes,no
+behave-asl,features/parser/state_types.feature,134,behaveasl/models/state_machine.py:66,no,return self._query_language,pass,no,step 146,,no
+behave-asl,features/parser/state_types.feature,150,behaveasl/models/step_result.py:8,no,state_input: object = None,pass,no,step 167,,no
+behave-asl,features/parser/state_types.feature,150,behaveasl/jsonpath.py:11,no,cache[expr] = jsonpath_ng.parse(expr),pass,yes,step 167,yes,no
+behave-asl,features/parser/state_types.feature,150,behaveasl/models/state_machine.py:45,no,return state_dictionary,pass,yes,step 167,yes,no
+behave-asl,features/parser/state_types.feature,150,behaveasl/jsonata_eval.py:7,no,"LOG = logging.getLogger(""behaveasl.jsonata_eval"")",pass,no,step 167,,no
+behave-asl,features/parser/state_types.feature,150,behaveasl/models/state_models.py:31,no,"self._is_end = state_details.get(""End"", False)",pass,no,step 167,,no
+behave-asl,features/parser/state_types.feature,150,behaveasl/models/state_machine.py:28,no,"return self._definition.get(""StartAt"", None)",pass,yes,step 167,yes,no
+behave-asl,features/parser/state_types.feature,171,behaveasl/models/state_phases.py:266,no,"super(OutputPhase, self).__init__(**kwargs)",pass,no,step 204,,no
+behave-asl,features/parser/state_types.feature,171,behaveasl/models/step_result.py:14,no,failed: bool = False,pass,no,step 204,,no
+behave-asl,features/parser/state_types.feature,171,behaveasl/models/state_models.py:539,no,"self._log = logging.getLogger(""behaveasl.ParallelMockPhase"")",pass,no,step 204,,no
+behave-asl,features/parser/state_types.feature,171,behaveasl/models/step_result.py:18,no,waited_seconds: int = None,pass,no,step 204,,no
+behave-asl,features/parser/state_types.feature,171,behaveasl/models/execution.py:24,no,self._current_variables: dict = {},pass,no,step 204,,no
+behave-asl,features/parser/state_types.feature,171,behaveasl/models/state_models.py:568,no,"if ""Parameters"" in state_details:",if False:,no,step 204,,no
+behave-asl,features/parser/yaml.feature,6,behaveasl/models/state_models.py:33,yes,"self._comment = state_details.get(""Comment"", None)",pass,no,step 7,,no
+behave-asl,features/parser/yaml.feature,6,behaveasl/models/query_language.py:14,yes,"return langs.get(name, QueryLanguage.JSONPATH)",pass,no,step 7,,no
+behave-asl,features/parser/yaml.feature,6,behaveasl/models/state_machine.py:24,yes,self._states = self._populate_states_from_definition(),pass,yes,step 7,no (the line does not run),yes
+behave-asl,features/parser/yaml.feature,6,behaveasl/models/query_language.py:6,no,JSONATA = 2,pass,yes,step 7,no,yes
+behave-asl,features/parser/yaml.feature,6,behaveasl/models/step_result.py:15,no,compiled: bool = True,pass,no,step 7,,no
+behave-asl,features/parser/yaml.feature,6,behaveasl/models/step_result.py:13,no,end_execution: bool = False,pass,no,step 7,,no
+behave-asl,features/parser/yaml.feature,20,behaveasl/parser.py:11,yes,return json.loads(input),pass,no,step 21,,no
+behave-asl,features/parser/yaml.feature,20,behaveasl/parser.py:13,yes,return yaml.safe_load(input),pass,no,step 21,,no
+behave-asl,features/parser/yaml.feature,20,behaveasl/jsonata_eval.py:7,no,"LOG = logging.getLogger(""behaveasl.jsonata_eval"")",pass,no,step 21,,no
+behave-asl,features/parser/yaml.feature,20,behaveasl/models/step_result.py:20,no,branch_input: object = None,pass,no,step 21,,no
+behave-asl,features/parser/yaml.feature,20,behaveasl/models/step_result.py:13,no,end_execution: bool = False,pass,no,step 21,,no
+behave-asl,features/parser/yaml.feature,20,behaveasl/expr_eval.py:9,no,"LOG = logging.getLogger(""behaveasl.expression_evaluation"")",pass,no,step 21,,no

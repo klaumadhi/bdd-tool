@@ -1,0 +1,254 @@
+Project:   C:\gh\cand_11_Dec\citeproc-ruby
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/bibliography.feature:6  Rendering APA style bibliographies as text
+  left out: does not pass when run alone ('failed',)
+
+features/bibliography.feature:16  Rendering APA style bibliographies as HTML
+  left out: does not pass when run alone ('failed',)
+
+features/choose.feature:7  Inherited delimiter
+  line   8  not redundant  Given the following style node:
+            without it, line 20 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  20  not redundant  When I render the following citation item as "html":
+            without it, line 25 fails: expected: "Nature, William Collins, Glasgow"  [check fails]
+  removable together: none
+  cost: 3 runs 49.0 s baseline, 2 runs 36.9 s alone, 1 runs 16.1 s groups
+
+features/choose.feature:27  No date
+  line  28  not redundant  Given the following style node:
+            without it, line 43 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  43  not redundant  When I render the following citation item as "text":
+            without it, line 46 fails: expected: "1990"  [check fails]
+  line  47  not redundant  When I render the following citation item as "text":
+            without it, line 49 fails: expected: #<Encoding:UTF-8> "n.d."  [check fails]
+  removable together: none
+  cost: 3 runs 57.0 s baseline, 3 runs 53.3 s alone, 4 runs 63.1 s groups
+
+features/choose.feature:51  Match locators
+  line  52  not redundant  Given the following style node:
+            without it, line 66 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  66  not redundant  When I render the following citation item as "text":
+            without it, line 69 fails: expected: "1990"  [check fails]
+  line  70  not redundant  When I render the following citation item as "text":
+            without it, line 74 fails: expected: "p.23"  [check fails]
+  line  75  redundant      When I render the following citation item as "text":
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: line 75
+  cost: 3 runs 54.5 s baseline, 4 runs 68.9 s alone, 11 runs 179.0 s groups, 2 runs 36.8 s coverage, 9 runs 168.1 s mutation
+
+features/date_ranges.feature:7  Range delimiters are drawn from the largest differing date part
+  line   8  not redundant  Given the following style node:
+            without it, line 16 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  16  not redundant  When I render the following citation items as "text":
+            without it, line 21 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 60.3 s baseline, 2 runs 32.9 s alone, 1 runs 15.6 s groups
+
+features/date_ranges.feature:27  Season terms take the place of the month term
+  line  28  not redundant  Given the following style node:
+            without it, line 35 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  35  not redundant  When I render the following citation items as "text":
+            without it, line 43 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 54.0 s baseline, 2 runs 35.6 s alone, 1 runs 17.6 s groups
+
+features/date_ranges.feature:52  Season ranges
+  line  53  not redundant  Given the following style node:
+            without it, line 60 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  60  not redundant  When I render the following citation items as "text":
+            without it, line 64 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 53.0 s baseline, 2 runs 34.8 s alone, 1 runs 15.9 s groups
+
+features/locale_overrides.feature:7  Page range delimiter override
+  line   8  not redundant  Given the following style:
+            without it, line 28 fails: expected: "23"  [check fails]
+  line  23  not redundant  When I cite the following items as "text":
+            without it, line 28 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 55.7 s baseline, 2 runs 35.1 s alone, 1 runs 14.3 s groups
+
+features/name_options.feature:6  Name options from bibliography node
+  line   7  not redundant  Given the following style node:
+            without it, line 17 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  17  not redundant  When I render the following citation items as "html":
+            without it, line 20 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line  23  redundant      Given the following style node:
+            coverage: weak, 1 product line runs only because of it: lib/citeproc/ruby/renderer/names.rb:327
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  32  redundant      When I render the following citation items as "html":
+            coverage: weak, 1 product line runs only because of it: lib/citeproc/ruby/renderer/names.rb:327
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: lines 23 and 32
+  together: coverage weak, 1 product line runs only because of the group: lib/citeproc/ruby/renderer/names.rb:327
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 52.5 s baseline, 4 runs 74.0 s alone, 11 runs 186.7 s groups, 4 runs 76.3 s coverage, 6 runs 112.4 s mutation
+
+features/names.feature:6  Names Rendering
+  line   7  not redundant  Given the following style node:
+            without it, line 14 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  14  not redundant  When I render the following citation items as "text":
+            without it, line 17 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 52.8 s baseline, 2 runs 43.9 s alone, 1 runs 17.1 s groups
+
+features/names.feature:21  Initials
+  line  22  not redundant  Given the following style node:
+            without it, line 29 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  29  not redundant  When I render the following citation items as "text":
+            without it, line 32 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 59.5 s baseline, 2 runs 31.4 s alone, 1 runs 18.5 s groups
+
+features/names.feature:35  Initials when given part is uppercased
+  line  36  not redundant  Given the following style node:
+            without it, line 47 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  47  not redundant  When I render the following citation items as "html":
+            without it, line 50 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 57.4 s baseline, 2 runs 39.7 s alone, 1 runs 15.8 s groups
+
+features/names.feature:54  Name as sort order
+  line  55  not redundant  Given the following style node:
+            without it, line 61 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  61  not redundant  When I render the following citation items as "html":
+            without it, line 65 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 54.4 s baseline, 2 runs 33.1 s alone, 1 runs 16.4 s groups
+
+features/names.feature:70  Substitutions
+  line  71  not redundant  Given the following style node:
+            without it, line 81 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  81  not redundant  When I render the following citation items as "html":
+            without it, line 86 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 56.0 s baseline, 2 runs 32.7 s alone, 1 runs 15.1 s groups
+
+features/names.feature:92  Suppression after substitutions
+  line  93  not redundant  Given the following style node:
+            without it, line 112 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line 112  not redundant  When I render the following citation items as "html":
+            without it, line 118 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 53.2 s baseline, 2 runs 46.1 s alone, 1 runs 17.4 s groups
+
+features/names.feature:124  Subsequent author substitutes complete-all with different roles
+  line 125  not redundant  Given the following style node:
+            without it, line 144 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line 144  not redundant  When I render the following citation items as "text":
+            without it, line 152 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 65.5 s baseline, 2 runs 71.7 s alone, 1 runs 26.4 s groups
+
+features/names.feature:160  Subsequent author substitutes replace substituted text for all rules
+  line 161  not redundant  Given the following style node:
+            without it, line 174 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line 174  not redundant  When I render the following citation items as "text":
+            without it, line 178 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 81.3 s baseline, 2 runs 57.2 s alone, 1 runs 38.9 s groups
+
+features/names.feature:182  Name / Label Order
+  line 183  not redundant  Given the following style node:
+            without it, line 196 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line 196  not redundant  When I render the following citation items as "text":
+            without it, line 200 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 80.6 s baseline, 2 runs 51.8 s alone, 1 runs 25.8 s groups
+
+features/names.feature:204  EtAlUseFirst options
+  line 205  not redundant  Given the following style node:
+            without it, line 216 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line 216  not redundant  When I render the following citation item as "text":
+            without it, line 218 fails: expected: "John Doe et al."  [check fails]
+  removable together: none
+  cost: 3 runs 82.2 s baseline, 2 runs 48.7 s alone, 1 runs 25.8 s groups
+
+features/renderer.feature:6  Simple Date Rendering
+  left out: does not pass when run alone ('failed',)
+
+features/renderer.feature:23  Date Group Rendering
+  left out: does not pass when run alone ('failed',)
+
+features/renderer.feature:44  Formatted Groups
+  line  45  not redundant  Given the following style node:
+            without it, line 55 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  55  not redundant  When I render the following citation item as "html":
+            without it, line 58 fails: expected: "<b>5,</b> <b>23</b>,"  [check fails]
+  removable together: none
+  cost: 3 runs 73.1 s baseline, 2 runs 50.1 s alone, 1 runs 25.4 s groups
+
+features/renderer.feature:60  Page labels
+  line  61  not redundant  Given the following style node:
+            without it, line 65 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  65  not redundant  When I render the following citation items as "text":
+            without it, line 70 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 71.6 s baseline, 2 runs 47.7 s alone, 1 runs 19.5 s groups
+
+features/renderer.feature:76  Substitute in Groups
+  line  77  not redundant  Given the following style node:
+            without it, line 88 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line  88  not redundant  When I render the following citation items as "text":
+            without it, line 92 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 73.8 s baseline, 2 runs 48.0 s alone, 1 runs 20.3 s groups
+
+features/renderer.feature:96  HTML input
+  line  97  not redundant  Given the following style node:
+            without it, line 103 crashes: no CSL node: nil (ArgumentError)  [step breaks]
+  line 103  not redundant  When I render the following citation items as "html":
+            without it, line 106 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 75.9 s baseline, 2 runs 41.1 s alone, 1 runs 23.6 s groups
+
+features/sort.feature:6  Name sorting
+  line   7  not redundant  Given the following sort keys:
+            without it, line 13 crashes: undefined method 'children' for nil (NoMethodError)  [step breaks]
+  line  13  not redundant  When I sort the following items:
+            without it, line 18 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 70.7 s baseline, 2 runs 44.8 s alone, 1 runs 20.8 s groups
+
+features/sort.feature:23  Name sorting macros
+  line  24  not redundant  Given the following sort keys:
+            without it, line 44 crashes: undefined method 'each_child' for nil (NoMethodError)  [step breaks]
+  line  30  not redundant  And the following macro:
+            without it, line 44 crashes: cannot resolve macro: not associated with style (RuntimeError)  [step breaks]
+  line  44  not redundant  When I sort the following items:
+            without it, line 48 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 55.4 s baseline, 3 runs 56.0 s alone, 4 runs 73.8 s groups
+
+features/sort.feature:52  Name sorting with diacritics
+  line  53  not redundant  Given the following sort keys:
+            without it, line 59 crashes: undefined method 'children' for nil (NoMethodError)  [step breaks]
+  line  59  not redundant  When I sort the following items:
+            without it, line 66 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 53.3 s baseline, 2 runs 45.6 s alone, 1 runs 18.7 s groups
+
+features/style_immanent_locale_terms.feature:6  Rendering APA style bibliographies as text in English
+  left out: does not pass when run alone ('failed',)
+
+features/style_immanent_locale_terms.feature:14  Rendering APA style bibliographies as text in French
+  left out: does not pass when run alone ('failed',)
+
+features/style_immanent_locale_terms.feature:23  Rendering APA style bibliographies as text in German (a language where the style has no explicit terms for)
+  left out: does not pass when run alone ('failed',)
+
+=== 32 scenarios, 25 analysed, 7 left out
+56 steps checked, 3 redundant alone, 53 not redundant, 3 removable together
+why the needed steps are needed: 25 step breaks, 20 check crashes, 8 check fails
+group search: 25 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 3 redundant steps: 1 strong, 2 weak; 1 groups: 1 weak
+mutation: 12 mutants, 4 found by the unchanged scenario; finds lost without a redundant step: 2 of 5, without the group: 1 of 1
+
+cost: 96 runs 1980.6 s baseline, 56 runs 1160.9 s alone, 51 runs 927.6 s groups, 6 runs 113.2 s coverage, 15 runs 280.4 s mutation
+total: 224 runs of Cucumber-Ruby in 4462.8 s

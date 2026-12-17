@@ -1,0 +1,244 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\parcoursup
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_app_parcoursup\Scripts\python.exe
+Features:  tests
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/example.feature:3  Run a simple test
+  line   4  redundant      Given we have behave installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   5  not redundant  When we implement 5 tests
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'tests_count'  [check crashes]
+  removable together: line 4
+  cost: 3 runs 3.1 s baseline, 2 runs 1.4 s alone, 1 runs 0.8 s groups, 2 runs 4.9 s coverage, 6 runs 5.9 s mutation
+
+tests/ordreappel-4-1.feature:28  Cas dégénéré d'une liste d'un-e seul-e candidat-e
+  line  29  not redundant  Given les candidat-e-s sont <liste_candidats>
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'liste_candidats'  [step breaks]
+  line  30  redundant      And le taux minimum de boursier-ère-s est <qb>
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  31  not redundant  When l'appel est calculé
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'ordreAppel'  [check crashes]
+  removable together: line 30
+  cost: 3 runs 2.5 s baseline, 3 runs 2.4 s alone, 4 runs 3.1 s groups, 2 runs 5.3 s coverage, 7 runs 6.8 s mutation
+
+tests/ordreappel-4-1.feature:41  Choix du ou de la premier-ère candidat-e
+  line  42  not redundant  Given les candidat-e-s sont <liste_candidats>
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'liste_candidats'  [step breaks]
+  line  43  not redundant  And le taux minimum de boursier-ère-s est <qb>
+            without it, line 45 fails  [check fails]
+  line  44  not redundant  When l'appel est calculé
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'ordreAppel'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.7 s baseline, 3 runs 2.4 s alone, 4 runs 3.4 s groups
+
+tests/ordreappel-4-2.feature:35  Vérification de l'ordre d'appel
+  line  36  not redundant  Given les candidat-e-s sont <liste_candidats>
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'liste_candidats'  [step breaks]
+  line  37  redundant      And le taux minimum de boursier-ère-s est 0
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  38  redundant      And le taux minimum de résident-e-s est 0
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  39  not redundant  When l'appel est calculé
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'ordreAppel'  [check crashes]
+  removable together: lines 37 and 38
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 4.5 s baseline, 4 runs 5.7 s alone, 9 runs 11.5 s groups, 4 runs 14.1 s coverage, 9 runs 13.0 s mutation
+
+tests/ordreappel-4-2.feature:128  Choix du ou de la premier-ère candidat-e
+  line 129  not redundant  Given les candidat-e-s sont <liste_candidats>
+            without it, line 132 crashes: AttributeError: 'Context' object has no attribute 'liste_candidats'  [step breaks]
+  line 130  not redundant  And le taux minimum de boursier-ère-s est 1
+            without it, line 133 fails  [check fails]
+  line 131  redundant      And le taux minimum de résident-e-s est 0
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 132  not redundant  When l'appel est calculé
+            without it, line 133 crashes: AttributeError: 'Context' object has no attribute 'ordreAppel'  [check crashes]
+  removable together: line 131
+  cost: 3 runs 4.6 s baseline, 4 runs 5.6 s alone, 11 runs 14.0 s groups, 2 runs 7.5 s coverage, 8 runs 12.5 s mutation
+
+tests/ordreappel-4-2.feature:220  Choix du ou de la premier-ère candidat-e
+  line 221  not redundant  Given les candidat-e-s sont <liste_candidats>
+            without it, line 224 crashes: AttributeError: 'Context' object has no attribute 'liste_candidats'  [step breaks]
+  line 222  redundant      And le taux minimum de boursier-ère-s est 0
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 223  not redundant  And le taux minimum de résident-e-s est 1
+            without it, line 225 fails  [check fails]
+  line 224  not redundant  When l'appel est calculé
+            without it, line 225 crashes: AttributeError: 'Context' object has no attribute 'ordreAppel'  [check crashes]
+  removable together: line 222
+  cost: 3 runs 4.5 s baseline, 4 runs 5.3 s alone, 11 runs 15.7 s groups, 2 runs 7.6 s coverage, 8 runs 12.3 s mutation
+
+tests/ordreappel-4-2.feature:313  Choix du premier-ère candidat-e
+  line 314  not redundant  Given les candidat-e-s sont <liste_candidats>
+            without it, line 317 crashes: AttributeError: 'Context' object has no attribute 'liste_candidats'  [step breaks]
+  line 315  not redundant  And le taux minimum de boursier-ère-s est 1
+            without it, line 318 fails  [check fails]
+  line 316  not redundant  And le taux minimum de résident-e-s est 1
+            without it, line 318 fails  [check fails]
+  line 317  not redundant  When l'appel est calculé
+            without it, line 318 crashes: AttributeError: 'Context' object has no attribute 'ordreAppel'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.2 s baseline, 4 runs 5.4 s alone, 11 runs 13.8 s groups
+
+tests/propositions-5-1-bmax.feature:19  Calcul de Bmax
+  line  20  not redundant  Given un internat disposant de 300 places
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'L'  [step breaks]
+  line  21  not redundant  And une liste de 1500 candidat-e-s
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'M'  [step breaks]
+  line  22  not redundant  And un taux d'ouverture de 100
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'ouverture'  [step breaks]
+  line  23  not redundant  When l'appel est lancé le jour <jour>
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'bmax'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.7 s baseline, 4 runs 3.5 s alone, 11 runs 10.3 s groups
+
+tests/propositions-5-1-bmax.feature:37  Calcul de Bmax
+  line  38  not redundant  Given un internat disposant de 300 places
+            without it, line 41 crashes: AttributeError: 'Context' object has no attribute 'L'  [step breaks]
+  line  39  not redundant  And une liste de 1500 candidat-e-s
+            without it, line 41 crashes: AttributeError: 'Context' object has no attribute 'M'  [step breaks]
+  line  40  not redundant  And un taux d'ouverture de 70
+            without it, line 41 crashes: AttributeError: 'Context' object has no attribute 'ouverture'  [step breaks]
+  line  41  not redundant  When l'appel est lancé le jour <jour>
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'bmax'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.7 s baseline, 4 runs 4.0 s alone, 11 runs 10.2 s groups
+
+tests/propositions-5-1-bmax.feature:56  Calcul de Bmax
+  line  57  not redundant  Given un internat disposant de 300 places
+            without it, line 60 crashes: AttributeError: 'Context' object has no attribute 'L'  [step breaks]
+  line  58  not redundant  And une liste de 300 candidat-e-s
+            without it, line 60 crashes: AttributeError: 'Context' object has no attribute 'M'  [step breaks]
+  line  59  not redundant  And un taux d'ouverture de 100
+            without it, line 60 crashes: AttributeError: 'Context' object has no attribute 'ouverture'  [step breaks]
+  line  60  not redundant  When l'appel est lancé le jour <jour>
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'bmax'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 4 runs 3.7 s alone, 11 runs 10.3 s groups
+
+tests/propositions-5-1-bmax.feature:75  Calcul de Bmax
+  line  76  not redundant  Given un internat disposant de 300 places
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'L'  [step breaks]
+  line  77  not redundant  And une liste de 300 candidat-e-s
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'M'  [step breaks]
+  line  78  not redundant  And un taux d'ouverture de 70
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'ouverture'  [step breaks]
+  line  79  not redundant  When l'appel est lancé le jour <jour>
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'bmax'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 4 runs 3.5 s alone, 11 runs 9.9 s groups
+
+tests/propositions-5-1-bmax.feature:93  Calcul de Bmax
+  line  94  not redundant  Given un internat disposant de 300 places
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'L'  [step breaks]
+  line  95  not redundant  And une liste de 40 candidat-e-s
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'M'  [step breaks]
+  line  96  not redundant  And un taux d'ouverture de 100
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'ouverture'  [step breaks]
+  line  97  not redundant  When l'appel est lancé le jour <jour>
+            without it, line 98 crashes: AttributeError: 'Context' object has no attribute 'bmax'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.5 s baseline, 4 runs 3.7 s alone, 11 runs 9.9 s groups
+
+tests/propositions-5-1-bmax.feature:112  Calcul de Bmax
+  line 113  not redundant  Given un internat disposant de 300 places
+            without it, line 116 crashes: AttributeError: 'Context' object has no attribute 'L'  [step breaks]
+  line 114  not redundant  And une liste de 40 candidat-e-s
+            without it, line 116 crashes: AttributeError: 'Context' object has no attribute 'M'  [step breaks]
+  line 115  not redundant  And un taux d'ouverture de 70
+            without it, line 116 crashes: AttributeError: 'Context' object has no attribute 'ouverture'  [step breaks]
+  line 116  not redundant  When l'appel est lancé le jour <jour>
+            without it, line 117 crashes: AttributeError: 'Context' object has no attribute 'bmax'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.6 s baseline, 4 runs 3.5 s alone, 11 runs 10.3 s groups
+
+tests/propositions-5-1-bmax.feature:130  Calcul de Bmax
+  line 131  not redundant  Given un internat disposant de 300 places
+            without it, line 134 crashes: AttributeError: 'Context' object has no attribute 'L'  [step breaks]
+  line 132  not redundant  And une liste de 299 candidat-e-s
+            without it, line 134 crashes: AttributeError: 'Context' object has no attribute 'M'  [step breaks]
+  line 133  not redundant  And un taux d'ouverture de 100
+            without it, line 134 crashes: AttributeError: 'Context' object has no attribute 'ouverture'  [step breaks]
+  line 134  not redundant  When l'appel est lancé le jour <jour>
+            without it, line 135 crashes: AttributeError: 'Context' object has no attribute 'bmax'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.5 s baseline, 4 runs 3.6 s alone, 11 runs 9.8 s groups
+
+tests/propositions-5-1-bmax.feature:149  Calcul de Bmax
+  line 150  not redundant  Given un internat disposant de 300 places
+            without it, line 153 crashes: AttributeError: 'Context' object has no attribute 'L'  [step breaks]
+  line 151  not redundant  And une liste de 299 candidat-e-s
+            without it, line 153 crashes: AttributeError: 'Context' object has no attribute 'M'  [step breaks]
+  line 152  not redundant  And un taux d'ouverture de 70
+            without it, line 153 crashes: AttributeError: 'Context' object has no attribute 'ouverture'  [step breaks]
+  line 153  not redundant  When l'appel est lancé le jour <jour>
+            without it, line 154 crashes: AttributeError: 'Context' object has no attribute 'bmax'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 4 runs 3.7 s alone, 11 runs 9.8 s groups
+
+tests/propositions-5-1-internat-1.feature:31  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:52  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:73  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:92  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:111  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:132  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:153  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:172  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:191  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:212  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:233  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:252  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:271  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:292  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:314  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+tests/propositions-5-1-internat-1.feature:333  Gestion des internats à capacité d'accueil suffisante
+  left out: does not pass when run alone ('failed', 'failed', 'failed')
+
+=== 31 scenarios, 15 analysed, 16 left out
+56 steps checked, 6 redundant alone, 50 not redundant, 6 removable together
+why the needed steps are needed: 30 step breaks, 15 check crashes, 5 check fails
+group search: 15 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 6 redundant steps: 6 strong; 1 groups: 1 strong
+mutation: 30 mutants, 6 found by the unchanged scenario; finds lost without a redundant step: 0 of 7, without the group: 0 of 1
+
+cost: 93 runs 94.5 s baseline, 56 runs 57.3 s alone, 139 runs 142.8 s groups, 12 runs 39.4 s coverage, 38 runs 50.4 s mutation
+total: 338 runs of Behave in 384.5 s

@@ -1,0 +1,816 @@
+Project:   C:\gh\cand_11_Dec\javascript
+Framework: cucumber-js (package.json has @cucumber/cucumber)
+Runner:    C:\Program Files\nodejs\node.EXE
+Features:  test/integration/features
+Coverage:  Node's own V8 coverage (NODE_V8_COVERAGE), node v22.14.0; only .js, .cjs and .mjs files
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+test/integration/features/lift/ban-sensitive.feature:4  project with legacy ban-sensitive-files configuration
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/cli.feature:3  not yet linting package details
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/coverage.feature:3  Switch from `nyc` to `c8`
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/coverage.feature:12  Project already configured to use `c8`
+  line  13  not redundant  Given existing c8 config is present
+            without it, line 17 fails: AssertionError  [check fails]
+  line  14  redundant      And an "npm" lockfile exists
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  15  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  16  redundant      When the scaffolder results are processed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: lines 14, 15 and 16
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 45.0 s baseline, 4 runs 64.5 s alone, 5 runs 91.8 s groups, 5 runs 79.5 s coverage, 5 runs 14.3 s mutation
+
+test/integration/features/lift/dependencies.feature:3  prod dependency installation failure
+  line   4  redundant      When the scaffolder results are processed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: line 4
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 45.8 s baseline, 1 runs 14.7 s alone, 0 runs 0.0 s groups, 2 runs 42.1 s coverage, 2 runs 5.9 s mutation
+
+test/integration/features/lift/dependencies.feature:6  npm lockfile exists
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/dependencies.feature:12  npm passed as packageManager in results
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/dependencies.feature:18  npm pinned in the package.json
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/dependencies.feature:24  yarn lockfile exists
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/dependencies.feature:30  yarn passed as packageManager in results
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/dependencies.feature:36  yarn pinned in the package.json
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/engines.feature:3  Engines defined for node
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/eslint-configs.feature:3  No existing config
+  line   4  redundant      Given no existing eslint config file is present
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   5  redundant      And an "npm" lockfile exists
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   6  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   7  redundant      When the scaffolder results are processed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: lines 4, 5, 6 and 7
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 52.4 s baseline, 4 runs 70.7 s alone, 1 runs 14.6 s groups, 6 runs 123.0 s coverage, 6 runs 16.6 s mutation
+
+test/integration/features/lift/eslint-configs.feature:10  existing yaml config
+  line  11  not redundant  Given an existing eslint config file is present
+            without it, line 15 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintrc.yml'  [check crashes]
+  line  12  redundant      And an "npm" lockfile exists
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  13  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  14  redundant      When the scaffolder results are processed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: lines 12, 13 and 14
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 57.7 s baseline, 4 runs 67.3 s alone, 5 runs 65.2 s groups, 5 runs 68.9 s coverage, 5 runs 13.5 s mutation
+
+test/integration/features/lift/eslint-configs.feature:17  existing yaml config and shareable configs to add
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/eslint-configs.feature:26  existing yaml config and complex shareable configs to add
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/husky.feature:3  Husky v5 installed, v4 config
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/husky.feature:11  Husky v5 installed, v4 config
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/husky.feature:19  Husky v5 installed, v4 config
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/husky.feature:27  Husky v5 installed, v4 config
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/husky.feature:35  Husky v5 installed, v5 config
+  line  36  redundant      Given husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  37  not redundant  And an "npm" lockfile exists
+            without it, line 40 crashes: TypeError: Cannot destructure property 'nextSteps' of 'this.results' as it is undefined.  [check crashes]
+  line  38  redundant      And husky config is in v5 format
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  39  not redundant  When the scaffolder results are processed
+            without it, line 40 crashes: TypeError: Cannot destructure property 'nextSteps' of 'this.results' as it is undefined.  [check crashes]
+  removable together: lines 36 and 38
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 46.6 s baseline, 4 runs 56.8 s alone, 7 runs 85.9 s groups, 4 runs 67.2 s coverage, 4 runs 10.6 s mutation
+
+test/integration/features/lift/husky.feature:42  Husky v4 installed, v4 config
+  line  43  redundant      Given husky v4 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  44  not redundant  And an "npm" lockfile exists
+            without it, line 47 crashes: TypeError: Cannot destructure property 'nextSteps' of 'this.results' as it is undefined.  [check crashes]
+  line  45  redundant      And husky config is in v4 format
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  46  not redundant  When the scaffolder results are processed
+            without it, line 47 crashes: TypeError: Cannot destructure property 'nextSteps' of 'this.results' as it is undefined.  [check crashes]
+  removable together: lines 43 and 45
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 43.5 s baseline, 4 runs 60.0 s alone, 7 runs 97.7 s groups, 4 runs 69.9 s coverage, 4 runs 10.2 s mutation
+
+test/integration/features/lift/non-javascript.feature:3  project is not javascript
+  line   4  not redundant  When the scaffolder results are processed
+            without it, line 6 fails: AssertionError: expected undefined to be false  [check fails]
+  removable together: none
+  cost: 3 runs 36.4 s baseline, 1 runs 12.4 s alone, 0 runs 0.0 s groups
+
+test/integration/features/lift/package-properties.feature:3  Tags results when no existing keywords
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/package-properties.feature:11  Tags results when some keywords exist
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/package-properties.feature:20  properties in random order
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/package.feature:3  not yet linting package details
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/package.feature:11  not yet linting package details
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/package.feature:19  not yet publishing with provenance
+  line  20  not redundant  Given an "npm" lockfile exists
+            without it, line 26 fails: AssertionError: expected undefined to be true  [check fails]
+  line  21  redundant      And the project is versioned on GitHub
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  22  not redundant  And the project is of type "Package" but without exports defined
+            without it, line 24 crashes: TypeError: Cannot set properties of undefined (setting 'access')  [step breaks]
+  line  23  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  24  not redundant  And the package is published publicly
+            without it, line 26 fails: AssertionError: expected undefined to be true  [check fails]
+  line  25  not redundant  When the scaffolder results are processed
+            without it, line 26 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  removable together: lines 21 and 23
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 38.2 s baseline, 6 runs 76.1 s alone, 23 runs 311.4 s groups, 4 runs 64.2 s coverage, 4 runs 9.3 s mutation
+
+test/integration/features/lift/package.feature:28  missing repository details
+  line  29  not redundant  Given an "npm" lockfile exists
+            without it, line 34 fails: AssertionError: expected null to equal 'midamwo/muporriw'  [check fails]
+  line  30  not redundant  And the project is versioned on GitHub
+            without it, line 34 fails: AssertionError: expected null to equal 'cisinci/wonejwon'  [check fails]
+  line  31  redundant      And the project is of type "Package" but without repository details defined
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  32  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  33  not redundant  When the scaffolder results are processed
+            without it, line 34 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  removable together: lines 31 and 32
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 39.7 s baseline, 5 runs 67.7 s alone, 14 runs 211.5 s groups, 4 runs 62.2 s coverage, 4 runs 10.8 s mutation
+
+test/integration/features/lift/provenance.feature:3  Public Package with provenance
+  line   4  not redundant  Given an "npm" lockfile exists
+            without it, line 11 crashes: TypeError: Cannot destructure property 'badges' of 'this.results' as it is undefined.  [check crashes]
+  line   5  not redundant  And the project is of type "Publishable"
+            without it, line 6 crashes: TypeError: Cannot set properties of undefined (setting 'access')  [step breaks]
+  line   6  redundant      And the package is published publicly
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   7  redundant      And the package is published with provenance
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   8  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   9  not redundant  When the scaffolder results are processed
+            without it, line 10 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  removable together: lines 6, 7 and 8
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 40.9 s baseline, 6 runs 78.3 s alone, 21 runs 283.8 s groups, 5 runs 81.1 s coverage, 5 runs 13.5 s mutation
+
+test/integration/features/lift/provenance.feature:13  Public Package without provenance
+  line  14  not redundant  Given an "npm" lockfile exists
+            without it, line 20 fails: AssertionError: expected undefined to be true  [step breaks]
+  line  15  not redundant  And the project is of type "Publishable"
+            without it, line 16 crashes: TypeError: Cannot set properties of undefined (setting 'access')  [step breaks]
+  line  16  redundant      And the package is published publicly
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  17  redundant      And the package is published without provenance
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  18  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  19  not redundant  When the scaffolder results are processed
+            without it, line 20 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [step breaks]
+  line  20  redundant      And provenance is enabled for publishing
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: lines 16, 17, 18 and 20
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 40.1 s baseline, 7 runs 117.4 s alone, 23 runs 359.0 s groups, 6 runs 93.6 s coverage, 6 runs 13.8 s mutation
+
+test/integration/features/lift/provenance.feature:23  Public Package on registry that does not support provenance
+  line  24  not redundant  Given an "npm" lockfile exists
+            without it, line 32 crashes: TypeError: Cannot destructure property 'badges' of 'this.results' as it is undefined.  [step breaks]
+  line  25  not redundant  And the project is of type "Publishable"
+            without it, line 26 crashes: TypeError: Cannot set properties of undefined (setting 'access')  [step breaks]
+  line  26  redundant      And the package is published publicly
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  27  redundant      And the package is published without provenance
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  28  not redundant  And an alternative registry is defined for publishing
+            without it, line 31 fails: AssertionError: expected true to equal undefined  [step breaks]
+  line  29  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  30  not redundant  When the scaffolder results are processed
+            without it, line 31 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [step breaks]
+  line  31  redundant      And provenance is not enabled for publishing
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  32  redundant      And no SLSA badge is added
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: lines 24, 25, 26, 27, 28, 29, 30, 31 and 32
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 44.8 s baseline, 9 runs 137.1 s alone, 1 runs 13.2 s groups, 7 runs 115.7 s coverage, 7 runs 17.3 s mutation
+
+test/integration/features/lift/provenance.feature:34  Restricted Package
+  line  35  not redundant  Given an "npm" lockfile exists
+            without it, line 41 crashes: TypeError: Cannot destructure property 'badges' of 'this.results' as it is undefined.  [check crashes]
+  line  36  not redundant  And the project is of type "Publishable"
+            without it, line 37 crashes: TypeError: Cannot set properties of undefined (setting 'access')  [step breaks]
+  line  37  not redundant  And the package access is restricted
+            without it, line 40 fails: AssertionError: expected true to equal undefined  [check fails]
+  line  38  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  39  not redundant  When the scaffolder results are processed
+            without it, line 40 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  removable together: lines 36, 37 and 38
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 48.5 s baseline, 5 runs 71.5 s alone, 17 runs 244.4 s groups, 3 runs 57.9 s coverage, 3 runs 9.5 s mutation
+
+test/integration/features/lift/provenance.feature:43  Non-Package
+  line  44  not redundant  Given an "npm" lockfile exists
+            without it, line 49 crashes: TypeError: Cannot destructure property 'badges' of 'this.results' as it is undefined.  [check crashes]
+  line  45  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  46  redundant      And the project is of type "Application"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  47  not redundant  When the scaffolder results are processed
+            without it, line 48 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  removable together: lines 45 and 46
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 54.8 s baseline, 4 runs 56.2 s alone, 9 runs 125.3 s groups, 4 runs 63.9 s coverage, 4 runs 10.9 s mutation
+
+test/integration/features/lift/registries.feature:3  npmrc exists, no registry defined, no registries provided
+  line   4  redundant      Given the npmrc does not define registry
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line   5  not redundant  And an "npm" lockfile exists
+            without it, line 9 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  line   6  redundant      And lockfile-lint is configured
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line   7  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line   8  not redundant  When the scaffolder results are processed
+            without it, line 9 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  removable together: lines 4, 6 and 7
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 40.6 s baseline, 5 runs 78.8 s alone, 11 runs 170.1 s groups, 5 runs 81.3 s coverage, 16 runs 161.2 s mutation
+
+test/integration/features/lift/registries.feature:12  npmrc exists, no registry defined, custom registry provided
+  line  13  redundant      Given the npmrc does not define registry
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  14  not redundant  And an "npm" lockfile exists
+            without it, line 20 fails: AssertionError: expected undefined to equal 'http://jelha.in/ju'  [check fails]
+  line  15  not redundant  And the project is of type "CLI"
+            without it, line 22 crashes: TypeError: Cannot destructure property 'consumer' of 'this.results.badges' as it is undefined.  [check crashes]
+  line  16  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  17  redundant      And lockfile-lint is configured
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  18  not redundant  And an override is defined for the official registry
+            without it, line 20 fails: AssertionError: expected 'https://registry.npmjs.org' to equal undefined  [check fails]
+  line  19  not redundant  When the scaffolder results are processed
+            without it, line 20 fails: AssertionError: expected undefined to equal 'http://racibuso.jm/wav'  [check fails]
+  removable together: lines 13, 16 and 17
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 43.8 s baseline, 7 runs 98.6 s alone, 20 runs 273.1 s groups, 5 runs 86.9 s coverage, 16 runs 162.7 s mutation
+
+test/integration/features/lift/registries.feature:24  npmrc exists, no registry defined, custom scoped registry provided
+  line  25  redundant      Given the npmrc does not define registry
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  26  not redundant  And an "npm" lockfile exists
+            without it, line 31 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  line  27  redundant      And lockfile-lint is configured
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  28  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  29  redundant      And registries are defined for scopes
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  30  not redundant  When the scaffolder results are processed
+            without it, line 31 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  removable together: lines 25, 27, 28 and 29
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 39.6 s baseline, 6 runs 78.4 s alone, 14 runs 191.7 s groups, 6 runs 94.7 s coverage, 19 runs 186.8 s mutation
+
+test/integration/features/lift/registries.feature:35  npmrc exists, no registry defined, alternative publish registry provided
+  line  36  redundant      Given the npmrc does not define registry
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  37  not redundant  And an "npm" lockfile exists
+            without it, line 43 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  line  38  redundant      And lockfile-lint is configured
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  39  not redundant  And the project is of type "Package"
+            without it, line 46 crashes: TypeError: Cannot destructure property 'consumer' of 'this.results.badges' as it is undefined.  [check crashes]
+  line  40  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  41  redundant      And an alternative registry is defined for publishing
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  42  not redundant  When the scaffolder results are processed
+            without it, line 43 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  removable together: lines 36, 38, 40 and 41
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 39.9 s baseline, 7 runs 93.8 s alone, 25 runs 333.4 s groups, 6 runs 84.1 s coverage, 19 runs 192.9 s mutation
+
+test/integration/features/lift/registries.feature:48  npmrc exists, no registry defined, registry defined for the package's scope
+  line  49  redundant      Given the npmrc does not define registry
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  50  not redundant  And an "npm" lockfile exists
+            without it, line 56 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  line  51  redundant      And lockfile-lint is configured
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  52  not redundant  And the project is of type "Package"
+            without it, line 58 crashes: TypeError: Cannot destructure property 'consumer' of 'this.results.badges' as it is undefined.  [check crashes]
+  line  53  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  54  redundant      And a registry is defined for the package's scope
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  55  not redundant  When the scaffolder results are processed
+            without it, line 56 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  removable together: lines 49, 51, 53 and 54
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 40.8 s baseline, 7 runs 92.3 s alone, 25 runs 328.3 s groups, 6 runs 86.2 s coverage, 19 runs 181.4 s mutation
+
+test/integration/features/lift/registries.feature:60  scoped package falls back to main registry override when no scope registry is defined
+  line  61  redundant      Given the npmrc does not define registry
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  62  not redundant  And an "npm" lockfile exists
+            without it, line 69 fails: AssertionError: expected undefined to equal 'http://ivocci.bo/zita'  [check fails]
+  line  63  redundant      And lockfile-lint is configured
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  64  not redundant  And the project is of type "Package"
+            without it, line 71 crashes: TypeError: Cannot destructure property 'consumer' of 'this.results.badges' as it is undefined.  [check crashes]
+  line  65  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  66  redundant      And the package is published under a scope
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  67  not redundant  And an override is defined for the official registry
+            without it, line 69 fails: AssertionError: expected 'https://registry.npmjs.org' to equal undefined  [check fails]
+  line  68  not redundant  When the scaffolder results are processed
+            without it, line 69 fails: AssertionError: expected undefined to equal 'http://le.at/hil'  [check fails]
+  removable together: lines 61, 63, 65 and 66
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 38.5 s baseline, 8 runs 106.9 s alone, 29 runs 389.8 s groups, 6 runs 87.1 s coverage, 19 runs 189.2 s mutation
+
+test/integration/features/lift/registries.feature:73  scoped registry takes priority over main registry override
+  line  74  redundant      Given the npmrc does not define registry
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  75  not redundant  And an "npm" lockfile exists
+            without it, line 82 fails: AssertionError: expected undefined to equal 'http://fiwibo.il/suwi'  [check fails]
+  line  76  redundant      And lockfile-lint is configured
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  77  not redundant  And the project is of type "Package"
+            without it, line 84 crashes: TypeError: Cannot destructure property 'consumer' of 'this.results.badges' as it is undefined.  [check crashes]
+  line  78  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  79  redundant      And a registry is defined for the package's scope
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  80  not redundant  And an override is defined for the official registry
+            without it, line 82 fails: AssertionError: expected 'https://registry.npmjs.org' to equal undefined  [check fails]
+  line  81  not redundant  When the scaffolder results are processed
+            without it, line 82 fails: AssertionError: expected undefined to equal 'http://opizuzvig.pm/pu'  [check fails]
+  removable together: lines 74, 76, 78 and 79
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 40.1 s baseline, 8 runs 107.6 s alone, 29 runs 386.2 s groups, 6 runs 93.5 s coverage, 19 runs 195.5 s mutation
+
+test/integration/features/lift/registries.feature:86  no npmrc or lockfile-lint config exists
+  line  87  not redundant  Given an "npm" lockfile exists
+            without it, line 91 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  line  88  redundant      And lockfile-lint is not configured
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  89  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  90  not redundant  When the scaffolder results are processed
+            without it, line 91 fails: AssertionError: expected undefined to equal 'https://registry.npmjs.org'  [check fails]
+  removable together: lines 88 and 89
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 48.8 s baseline, 4 runs 55.8 s alone, 9 runs 117.6 s groups, 4 runs 57.8 s coverage, 13 runs 133.6 s mutation
+
+test/integration/features/lift/remark.feature:4  convert .cjs to .json
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/runkit.feature:4  package with legacy runkit details
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/script-ordering.feature:3  ensure scripts are ordered correctly
+  line   4  not redundant  Given an "npm" lockfile exists
+            without it, line 9 fails: AssertionError  [check fails]
+  line   5  redundant      And the project is versioned on GitHub
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   6  not redundant  And the project is of type "Package"
+            without it, line 9 fails: AssertionError  [check fails]
+  line   7  redundant      And husky v5 is installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   8  not redundant  When the scaffolder results are processed
+            without it, line 9 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  removable together: lines 5 and 7
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 40.1 s baseline, 5 runs 59.5 s alone, 14 runs 181.0 s groups, 4 runs 58.0 s coverage, 4 runs 9.5 s mutation
+
+test/integration/features/lift/scripts.feature:3  No Additional Scripts from Results
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/scripts.feature:12  Additional Scripts Are Present in Results
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/scripts.feature:21  Duplicate Scripts Are Present in Results
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/scripts.feature:29  existing test script with build, lint, and tests
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/application.feature:3  Minimal Options for an Application
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/application.feature:20  Application with application-type plugin applied
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/cli.feature:3  Minimal Options for a CLI
+  line   4  not redundant  Given the project will be a "CLI"
+            without it, line 12 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   5  not redundant  And the project will use the "babel" dialect
+            without it, line 12 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   6  not redundant  And the project will be versioned on GitHub
+            without it, line 13 fails: AssertionError: expected undefined to equal 'ojazujoc/vobahade'  [check fails]
+  line   7  not redundant  And the default answers are chosen
+            without it, line 12 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   8  redundant      And the project will have "Public" visibility
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   9  not redundant  And the npm cli is logged in
+            without it, line 13 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  line  10  not redundant  And nvm is properly configured
+            without it, line 13 fails: AssertionError: expected undefined to equal 'alamimguj/fujica'  [check fails]
+  line  11  not redundant  And a babel preset is provided
+            without it, line 13 fails: AssertionError: expected undefined to equal 'icusjag/macotic'  [check fails]
+  line  12  not redundant  When the project is scaffolded
+            without it, line 13 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 41.7 s baseline, 9 runs 144.0 s alone, 56 runs 914.4 s groups, 2 runs 30.3 s coverage, 2 runs 7.0 s mutation
+
+test/integration/features/scaffold/dialect.feature:3  Babel
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/dialect.feature:24  Common JS
+  line  25  not redundant  Given the project will be an "any"
+            without it, line 31 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  26  not redundant  And the project will use the "common-js" dialect
+            without it, line 31 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  27  not redundant  And the npm cli is logged in
+            without it, line 32 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\javascript\node_modules\color-convert'  [check crashes]
+  line  28  not redundant  And the project will not be tested
+            without it, line 31 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  29  not redundant  And nvm is properly configured
+            without it, line 32 crashes: TypeError: Cannot destructure property 'stdout' of '(intermediate value)' as it is undefined.  [check crashes]
+  line  30  redundant      And a babel preset is provided
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  31  not redundant  When the project is scaffolded
+            without it, line 33 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintrc.yml'  [check crashes]
+  removable together: line 30
+  cost: 3 runs 41.6 s baseline, 7 runs 120.8 s alone, 36 runs 1001.1 s groups, 2 runs 70.4 s coverage, 2 runs 11.3 s mutation
+
+test/integration/features/scaffold/dialect.feature:35  EcmaScript Module
+  line  36  not redundant  Given the project will be an "any"
+            without it, line 42 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  37  not redundant  And the project will use the "esm" dialect
+            without it, line 42 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  38  not redundant  And the npm cli is logged in
+            without it, line 43 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\javascript\node_modules\color-convert'  [check crashes]
+  line  39  not redundant  And the project will not be tested
+            without it, line 42 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  40  not redundant  And nvm is properly configured
+            without it, line 43 crashes: TypeError: Cannot destructure property 'stdout' of '(intermediate value)' as it is undefined.  [check crashes]
+  line  41  redundant      And a babel preset is provided
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  42  not redundant  When the project is scaffolded
+            without it, line 44 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintrc.yml'  [check crashes]
+  removable together: line 41
+  cost: 3 runs 115.8 s baseline, 7 runs 257.3 s alone, 36 runs 1290.3 s groups, 2 runs 67.8 s coverage, 2 runs 9.5 s mutation
+
+test/integration/features/scaffold/dialect.feature:46  TypeScript
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/dialect.feature:58  TypeScript with unit tests
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/dialect.feature:69  TypeScript package
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/eslint.feature:3  Base Config only
+  line   4  not redundant  Given the project will be an "any"
+            without it, line 10 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   5  not redundant  And the project will use the "babel" dialect
+            without it, line 10 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   6  not redundant  And a babel preset is provided
+            without it, line 11 crashes: Error: No babel preset provided. Cannot configure babel transpilation  [check crashes]
+  line   7  not redundant  And the npm cli is logged in
+            without it, line 11 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\javascript\node_modules\color-convert'  [check crashes]
+  line   8  not redundant  And the project will not be tested
+            without it, line 10 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   9  not redundant  And nvm is properly configured
+            without it, line 11 crashes: TypeError: Cannot destructure property 'stdout' of '(intermediate value)' as it is undefined.  [check crashes]
+  line  10  not redundant  When the project is scaffolded
+            without it, line 12 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintrc.yml'  [check crashes]
+  removable together: none
+  cost: 3 runs 100.9 s baseline, 7 runs 262.8 s alone, 34 runs 1224.3 s groups
+
+test/integration/features/scaffold/eslint.feature:14  Base Config with Additional Config
+  line  15  not redundant  Given the project will be an "any"
+            without it, line 22 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  16  not redundant  And the project will use the "babel" dialect
+            without it, line 22 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  17  not redundant  And a babel preset is provided
+            without it, line 23 fails: AssertionError  [check fails]
+  line  18  not redundant  And the npm cli is logged in
+            without it, line 23 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintrc.yml'  [check crashes]
+  line  19  not redundant  And the project will not be tested
+            without it, line 22 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  20  not redundant  And nvm is properly configured
+            without it, line 23 fails: AssertionError  [check fails]
+  line  21  not redundant  And the chosen unit-test framework defines simple ESLint configs
+            without it, line 24 fails: AssertionError: expected '@vohzigew' to deeply equal [ '@vohzigew', …(14) ]  [check fails]
+  line  22  not redundant  When the project is scaffolded
+            without it, line 23 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintrc.yml'  [check crashes]
+  removable together: none
+  cost: 3 runs 108.1 s baseline, 8 runs 301.2 s alone, 43 runs 2090.5 s groups
+
+test/integration/features/scaffold/eslint.feature:26  Base Config with Override Config
+  line  27  not redundant  Given the project will be an "Application"
+            without it, line 34 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  28  not redundant  And the project will use the "babel" dialect
+            without it, line 34 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  29  not redundant  And a babel preset is provided
+            without it, line 36 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintignore'  [check crashes]
+  line  30  not redundant  And the npm cli is logged in
+            without it, line 35 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintrc.yml'  [check crashes]
+  line  31  not redundant  And the project will not be tested
+            without it, line 34 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  32  not redundant  And nvm is properly configured
+            without it, line 36 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintignore'  [check crashes]
+  line  33  not redundant  And the chosen application plugin defines override ESLint configs
+            without it, line 36 crashes: TypeError: Cannot read properties of undefined (reading 'map')  [check crashes]
+  line  34  not redundant  When the project is scaffolded
+            without it, line 35 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintrc.yml'  [check crashes]
+  removable together: none
+  cost: 3 runs 146.2 s baseline, 8 runs 405.6 s alone, 43 runs 2149.9 s groups
+
+test/integration/features/scaffold/monorepo.feature:3  Add package to existing monorepo
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/monorepo.feature:19  Create new monorepo
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+test/integration/features/scaffold/other-project.feature:3  Scaffold "Other" project-type
+  line   4  not redundant  Given the project will be a "Other"
+            without it, line 9 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   5  not redundant  And the project will use the "common-js" dialect
+            without it, line 9 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   6  not redundant  And the npm cli is logged in
+            without it, line 10 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\javascript\node_modules\color-convert'  [check crashes]
+  line   7  not redundant  And nvm is properly configured
+            without it, line 10 crashes: TypeError: Cannot destructure property 'stdout' of '(intermediate value)' as it is undefined.  [check crashes]
+  line   8  not redundant  And the project will not be tested
+            without it, line 9 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line   9  redundant      When the project is scaffolded
+            coverage: not measured, the scenario gives another result with coverage on
+  removable together: lines 4, 5, 6, 7, 8 and 9
+  together: coverage not measured, the scenario gives another result with coverage on
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 145.4 s baseline, 6 runs 315.3 s alone, 1 runs 49.2 s groups, 1 runs 47.6 s coverage
+
+test/integration/features/scaffold/package-manager.feature:3  npm
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/package-manager.feature:15  yarn
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/package-manager.feature:27  yarn package
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/package.feature:3  Minimal Options w/o Version Control
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/package.feature:19  Minimal Options w/ Version Control
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/package.feature:36  Typescript Package
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/package.feature:49  ESM-only Package
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/package.feature:63  Simple Common JS package
+  line  64  not redundant  Given the project will be a "Package"
+            without it, line 73 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  65  not redundant  And the project will use the "common-js" dialect
+            without it, line 73 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  66  not redundant  And the project will be versioned on GitHub
+            without it, line 75 fails: AssertionError: expected undefined to equal 'ulupzo/rideje'  [check fails]
+  line  67  not redundant  And the npm cli is logged in
+            without it, line 74 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\javascript\node_modules\color-convert'  [check crashes]
+  line  68  not redundant  And nvm is properly configured
+            without it, line 74 crashes: TypeError: Cannot destructure property 'stdout' of '(intermediate value)' as it is undefined.  [check crashes]
+  line  69  not redundant  And the project will not be tested
+            without it, line 73 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  70  not redundant  And the package-type plugin modifies the lint-peer script
+            without it, line 79 fails: AssertionError: expected 'npm ls >/dev/null' to equal undefined  [check fails]
+  line  71  redundant      And a babel preset is provided
+            coverage: not measured, the scenario gives another result with coverage on
+  line  72  not redundant  But the project will not be transpiled or linted
+            without it, line 77 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.eslintignore'  [check crashes]
+  line  73  not redundant  When the project is scaffolded
+            without it, line 75 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/package.json'  [check crashes]
+  removable together: line 71
+  cost: 3 runs 146.2 s baseline, 10 runs 488.8 s alone, 68 runs 3537.3 s groups, 1 runs 60.1 s coverage
+
+test/integration/features/scaffold/package.feature:81  Common JS config package
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/package.feature:99  Modern-JS package w/o an example
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/scaffold/registries.feature:3  registries defined for scopes
+  left out: flaky, the 3 runs gave ('failed',), ('passed',), ('passed',)
+
+test/integration/features/scaffold/registries.feature:15  registry override
+  line  16  not redundant  Given the project will be an "any"
+            without it, line 23 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  17  not redundant  And the project will use the "babel" dialect
+            without it, line 15 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  18  not redundant  And a babel preset is provided
+            without it, line 24 crashes: Error: No babel preset provided. Cannot configure babel transpilation  [check crashes]
+  line  19  not redundant  And the npm cli is logged in
+            without it, line 24 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\javascript\node_modules\color-convert'  [check crashes]
+  line  20  not redundant  And the project will not be tested
+            without it, line 15 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  21  not redundant  And nvm is properly configured
+            without it, line 24 crashes: TypeError: Cannot destructure property 'stdout' of '(intermediate value)' as it is undefined.  [check crashes]
+  line  22  not redundant  And an override is defined for the official registry
+            without it, line 15 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  23  not redundant  When the project is scaffolded
+            without it, line 25 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.lockfile-lintrc.json'  [check crashes]
+  removable together: none
+  cost: 3 runs 167.2 s baseline, 8 runs 446.4 s alone, 43 runs 2430.2 s groups
+
+test/integration/features/scaffold/registries.feature:27  alternate registry for publishing packages
+  line  28  not redundant  Given the project will be a "Package"
+            without it, line 27 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  29  not redundant  And the project will use the "babel" dialect
+            without it, line 35 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  30  not redundant  And a babel preset is provided
+            without it, line 27 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  31  not redundant  And the npm cli is logged in
+            without it, line 27 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  32  not redundant  And the project will not be tested
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  33  not redundant  And nvm is properly configured
+            without it, line 36 crashes: TypeError: Cannot destructure property 'stdout' of '(intermediate value)' as it is undefined.  [check crashes]
+  line  34  redundant      And an alternative registry is defined for publishing
+            coverage: not measured, the scenario gives another result with coverage on
+  line  35  not redundant  When the project is scaffolded
+            without it, line 37 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_zie9jow5\project/.lockfile-lintrc.json'  [check crashes]
+  removable together: line 34
+  cost: 3 runs 160.4 s baseline, 8 runs 431.4 s alone, 46 runs 2458.4 s groups, 1 runs 56.3 s coverage
+
+test/integration/features/scaffold/registries.feature:40  alternate registry for publishing CLI packages
+  line  41  not redundant  Given the project will be a "CLI"
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  42  not redundant  And the project will use the "babel" dialect
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  43  not redundant  And a babel preset is provided
+            without it, line 40 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  44  not redundant  And the npm cli is logged in
+            without it, line 49 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\javascript\node_modules\color-convert'  [check crashes]
+  line  45  not redundant  And the project will not be tested
+            without it, the run hangs and was stopped after 60 s  [time out]
+  line  46  not redundant  And nvm is properly configured
+            without it, line 49 crashes: TypeError: Cannot destructure property 'stdout' of '(intermediate value)' as it is undefined.  [check crashes]
+  line  47  not redundant  And an alternative registry is defined for publishing
+            without it, line 40 crashes: Error: function timed out, ensure the promise resolves within 5000 milliseconds  [step breaks]
+  line  48  not redundant  When the project is scaffolded
+            without it, the run hangs and was stopped after 60 s  [time out]
+  removable together: none
+  cost: 3 runs 172.6 s baseline, 8 runs 466.0 s alone, 43 runs 2477.4 s groups
+
+=== 79 scenarios, 34 analysed, 45 left out
+207 steps checked, 70 redundant alone, 137 not redundant, 81 removable together
+why the needed steps are needed: 52 check crashes, 44 step breaks, 36 check fails, 5 time out
+group search: 9 scenarios with the exact search (every set tried: the largest group), 25 with ddmin + pair check (more Given/When steps)
+4 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 70 redundant steps: 67 strong, 3 not measured; 22 groups: 21 strong, 1 not measured
+mutation: 49 mutants, 41 found by the unchanged scenario; finds lost without a redundant step: 0 of 123, without the group: 0 of 37
+
+cost: 237 runs 5892.4 s baseline, 207 runs 5361.9 s alone, 758 runs 23897.8 s groups, 116 runs 2051.3 s coverage, 209 runs 1596.7 s mutation
+total: 1527 runs of Cucumber.js in 38800.1 s

@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/allure_tags.feature,7,step 8,strong,558,0,
+behavex,tests/features/allure_tags.feature,20,step 21,strong,558,0,
+behavex,tests/features/allure_tags.feature,32,step 33,strong,558,0,
+behavex,tests/features/allure_tags.feature,44,step 45,strong,558,0,

@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/passing_scenarios.feature,4,step 5,strong,558,0,
+behavex,tests/features/passing_scenarios.feature,18,step 19,strong,558,0,
+behavex,tests/features/passing_scenarios.feature,32,step 33,strong,558,0,
+behavex,tests/features/passing_scenarios.feature,42,step 43,strong,558,0,

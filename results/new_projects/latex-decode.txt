@@ -1,0 +1,340 @@
+Project:   C:\gh\cand_11_Dec\latex-decode
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/brackets.feature:5  Single character in curly brackets
+  line   6  not redundant  When I decode the string '{a}'
+            without it, line 7 fails: expected: "a"  [check fails]
+  removable together: none
+  cost: 3 runs 43.7 s baseline, 1 runs 14.3 s alone, 0 runs 0.0 s groups
+
+features/brackets.feature:9  German umlauts in curly brackets
+  line  10  not redundant  When I decode the string '{\"A}{\"o}{\"u}'
+            without it, line 11 fails: expected: "Äöü"  [check fails]
+  removable together: none
+  cost: 3 runs 40.6 s baseline, 1 runs 17.0 s alone, 0 runs 0.0 s groups
+
+features/diacritics.feature:5  LaTeX to Unicode transformation
+  line   6  not redundant  When I decode the string '<latex>'
+            without it, line 7 fails: expected: "ò"  [check fails]
+  removable together: none
+  cost: 3 runs 38.2 s baseline, 1 runs 16.4 s alone, 0 runs 0.0 s groups
+
+features/greek.feature:5  LaTeX to Unicode transformation
+  line   6  not redundant  When I decode the string '<latex>'
+            without it, line 7 fails: expected: "α"  [check fails]
+  removable together: none
+  cost: 3 runs 44.1 s baseline, 1 runs 14.3 s alone, 0 runs 0.0 s groups
+
+features/greek.feature:17  Capital Delta is the Greek letter, not the increment sign
+  line  18  not redundant  When I decode the string '\Delta'
+            without it, line 19 fails: expected: "Δ"  [check fails]
+  removable together: none
+  cost: 3 runs 40.3 s baseline, 1 runs 14.3 s alone, 0 runs 0.0 s groups
+
+features/math.feature:6  Inline math is preserved
+  line   7  not redundant  When I decode the string '$\alpha$-decay' keeping math as TeX
+            without it, line 8 fails: expected: "$\\alpha$-decay"  [check fails]
+  removable together: none
+  cost: 3 runs 43.5 s baseline, 1 runs 16.5 s alone, 0 runs 0.0 s groups
+
+features/math.feature:10  Commands and braces inside math are preserved
+  line  11  not redundant  When I decode the string '$\mathcal{O}(n \log n)$' keeping math as TeX
+            without it, line 12 fails: expected: "$\\mathcal{O}(n \\log n)$"  [check fails]
+  line  13  not redundant  When I decode the string '$\frac{1}{2}$' keeping math as TeX
+            without it, line 14 fails: expected: "$\\frac{1}{2}$"  [check fails]
+  line  15  not redundant  When I decode the string '$\sqrt{x}$' keeping math as TeX
+            without it, line 16 fails: expected: "$\\sqrt{x}$"  [check fails]
+  removable together: none
+  cost: 3 runs 48.5 s baseline, 3 runs 45.2 s alone, 4 runs 61.3 s groups
+
+features/math.feature:18  Text rules do not apply inside math
+  line  19  not redundant  When I decode the string '$a -- b$' keeping math as TeX
+            without it, line 20 fails: expected: "$a -- b$"  [check fails]
+  line  21  not redundant  When I decode the string '$a~b$' keeping math as TeX
+            without it, line 22 fails: expected: "$a~b$"  [check fails]
+  line  23  not redundant  When I decode the string "$f''(x)$" keeping math as TeX
+            without it, line 24 fails: expected: "$f''(x)$"  [check fails]
+  removable together: none
+  cost: 3 runs 43.4 s baseline, 3 runs 44.4 s alone, 4 runs 56.3 s groups
+
+features/math.feature:26  Text around math is still decoded
+  line  27  not redundant  When I decode the string 'na\"ive $\alpha$ \c{c}a' keeping math as TeX
+            without it, line 28 fails: expected: "naïve $\\alpha$ ça"  [check fails]
+  removable together: none
+  cost: 3 runs 45.9 s baseline, 1 runs 16.0 s alone, 0 runs 0.0 s groups
+
+features/math.feature:30  Multiple math spans
+  line  31  not redundant  When I decode the string '$x$ \textendash{} $\beta$' keeping math as TeX
+            without it, line 32 fails: expected: "$x$ – $\\beta$"  [check fails]
+  removable together: none
+  cost: 3 runs 43.4 s baseline, 1 runs 13.7 s alone, 0 runs 0.0 s groups
+
+features/math.feature:34  Math inside braces
+  line  35  not redundant  When I decode the string '{$\alpha$}-decay' keeping math as TeX
+            without it, line 36 fails: expected: "$\\alpha$-decay"  [check fails]
+  removable together: none
+  cost: 3 runs 41.9 s baseline, 1 runs 15.1 s alone, 0 runs 0.0 s groups
+
+features/math.feature:38  Display math is preserved
+  line  39  not redundant  When I decode the string '$$\sum_{i} x_{i}$$' keeping math as TeX
+            without it, line 40 fails: expected: "$$\\sum_{i} x_{i}$$"  [check fails]
+  removable together: none
+  cost: 3 runs 38.0 s baseline, 1 runs 13.8 s alone, 0 runs 0.0 s groups
+
+features/math.feature:42  Parenthesis and bracket delimiters are preserved
+  line  43  not redundant  When I decode the string '\(\alpha\) and \[\frac{1}{2}\]' keeping math as TeX
+            without it, line 44 fails: expected: "\\(\\alpha\\) and \\[\\frac{1}{2}\\]"  [check fails]
+  removable together: none
+  cost: 3 runs 46.5 s baseline, 1 runs 16.6 s alone, 0 runs 0.0 s groups
+
+features/math.feature:46  Escaped dollar signs are not math
+  line  47  not redundant  When I decode the string 'costs \$5 or \$10' keeping math as TeX
+            without it, line 48 fails: expected: "costs $5 or $10"  [check fails]
+  removable together: none
+  cost: 3 runs 37.0 s baseline, 1 runs 13.3 s alone, 0 runs 0.0 s groups
+
+features/math.feature:50  Escaped dollar signs inside math are preserved
+  line  51  not redundant  When I decode the string '$\$5$' keeping math as TeX
+            without it, line 52 fails: expected: "$\\$5$"  [check fails]
+  removable together: none
+  cost: 3 runs 44.6 s baseline, 1 runs 12.2 s alone, 0 runs 0.0 s groups
+
+features/math.feature:54  An escaped backslash does not escape a following dollar sign
+  line  55  not redundant  When I decode the string 'a\\$x$' keeping math as TeX
+            without it, line 56 fails: expected: "a\\\\$x$"  [check fails]
+  removable together: none
+  cost: 3 runs 34.1 s baseline, 1 runs 10.9 s alone, 0 runs 0.0 s groups
+
+features/math.feature:58  Unmatched dollar signs are text
+  line  59  not redundant  When I decode the string 'a $ b' keeping math as TeX
+            without it, line 60 fails: expected: "a $ b"  [check fails]
+  removable together: none
+  cost: 3 runs 37.9 s baseline, 1 runs 16.8 s alone, 0 runs 0.0 s groups
+
+features/math.feature:62  Unmatched math delimiters are text
+  line  63  not redundant  When I decode the string 'a \( 1' keeping math as TeX
+            without it, line 64 fails: expected: "a \\( 1"  [check fails]
+  removable together: none
+  cost: 3 runs 52.0 s baseline, 1 runs 10.5 s alone, 0 runs 0.0 s groups
+
+features/math.feature:66  Adjacent math spans
+  line  67  not redundant  When I decode the string '$a$$b$' keeping math as TeX
+            without it, line 68 fails: expected: "$a$$b$"  [check fails]
+  removable together: none
+  cost: 3 runs 42.4 s baseline, 1 runs 14.0 s alone, 0 runs 0.0 s groups
+
+features/math.feature:70  Line breaks with spacing are not display math
+  line  71  not redundant  When I decode the string 'a\\[2pt] b' keeping math as TeX
+            without it, line 72 fails: expected: "a\\\\[2pt] b"  [check fails]
+  removable together: none
+  cost: 3 runs 46.7 s baseline, 1 runs 18.3 s alone, 0 runs 0.0 s groups
+
+features/math.feature:74  Math spanning multiple lines
+  line  75  not redundant  When I decode the following string keeping math as TeX:
+            without it, line 80 fails: expected: "$a +\n\\alpha$"  [check fails]
+  removable together: none
+  cost: 3 runs 49.2 s baseline, 1 runs 13.2 s alone, 0 runs 0.0 s groups
+
+features/math.feature:86  Many unmatched delimiters are handled in linear time
+  line  87  not redundant  When I decode 10000 repetitions of '\( 1 ' within 2 seconds
+            without it, the result is ()  [other]
+  removable together: none
+  cost: 3 runs 53.0 s baseline, 1 runs 16.0 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:6  Symbols, operators and function names
+  line   7  not redundant  When I decode the string '<latex>'
+            without it, line 8 fails: expected: "α-decay"  [check fails]
+  removable together: none
+  cost: 3 runs 57.9 s baseline, 1 runs 19.1 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:34  Superscripts and subscripts
+  line  35  not redundant  When I decode the string '<latex>'
+            without it, line 36 fails: expected: "H₂O"  [check fails]
+  removable together: none
+  cost: 3 runs 50.6 s baseline, 1 runs 20.6 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:59  Superscripts and subscripts without a Unicode equivalent
+  line  60  not redundant  When I decode the string '<latex>'
+            without it, line 61 fails: expected: "$T_c$"  [check fails]
+  removable together: none
+  cost: 3 runs 59.4 s baseline, 1 runs 15.3 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:70  Font commands
+  line  71  not redundant  When I decode the string '<latex>'
+            without it, line 72 fails: expected: "ℝⁿ"  [check fails]
+  removable together: none
+  cost: 3 runs 60.2 s baseline, 1 runs 15.3 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:101  Text inside math is decoded as text
+  line 102  not redundant  When I decode the string '<latex>'
+            without it, line 103 fails: expected: "s"  [check fails]
+  removable together: none
+  cost: 3 runs 53.0 s baseline, 1 runs 19.8 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:113  Old-style font switches
+  line 114  not redundant  When I decode the string '<latex>'
+            without it, line 115 fails: expected: "𝐏"  [check fails]
+  removable together: none
+  cost: 3 runs 46.3 s baseline, 1 runs 16.1 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:127  Font commands without a Unicode equivalent
+  line 128  not redundant  When I decode the string '<latex>'
+            without it, line 129 fails: expected: "$\\mathbb{\\alpha}$"  [check fails]
+  removable together: none
+  cost: 3 runs 51.2 s baseline, 1 runs 13.9 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:138  Fractions and roots
+  line 139  not redundant  When I decode the string '<latex>'
+            without it, line 140 fails: expected: "½"  [check fails]
+  removable together: none
+  cost: 3 runs 47.4 s baseline, 1 runs 14.3 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:162  Delimiters
+  line 163  not redundant  When I decode the string '<latex>'
+            without it, line 164 fails: expected: "(a/b)"  [check fails]
+  removable together: none
+  cost: 3 runs 49.2 s baseline, 1 runs 18.3 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:174  Spacing commands
+  line 175  not redundant  When I decode the string '$13\,\mathrm{TeV}$'
+            without it, line 176 fails: expected: "13 TeV"  [check fails]
+  line 177  not redundant  When I decode the string '$a \quad b$'
+            without it, line 178 fails: expected: "a b"  [check fails]
+  line 179  not redundant  When I decode the string '$a\!b$'
+            without it, line 180 fails: expected: "ab"  [check fails]
+  removable together: none
+  cost: 3 runs 51.3 s baseline, 3 runs 51.5 s alone, 4 runs 75.6 s groups
+
+features/math_unicode.feature:182  Fractions and roots without a Unicode equivalent
+  line 183  not redundant  When I decode the string '<latex>'
+            without it, line 184 fails: expected: "$\\sqrt[q]{x}$"  [check fails]
+  removable together: none
+  cost: 3 runs 56.1 s baseline, 1 runs 18.4 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:191  Accents on a single symbol
+  line 192  not redundant  When I decode the string '$\bar{x}$'
+            without it, line 193 fails: expected: "x̄"  [check fails]
+  line 194  not redundant  When I decode the string '$\hat p$'
+            without it, line 195 fails: expected: "p̂"  [check fails]
+  line 196  not redundant  When I decode the string '$\tilde{A}$'
+            without it, line 197 fails: expected: "Ã"  [check fails]
+  line 198  not redundant  When I decode the string '$\dot{x}$'
+            without it, line 199 fails: expected: "ẋ"  [check fails]
+  line 200  not redundant  When I decode the string '$\vec{v}$'
+            without it, line 201 fails: expected: "v⃗"  [check fails]
+  line 202  not redundant  When I decode the string '$\barΨ Ψ$'
+            without it, line 203 fails: expected: "Ψ̄ Ψ"  [check fails]
+  removable together: none
+  cost: 3 runs 47.2 s baseline, 6 runs 95.2 s alone, 26 runs 450.5 s groups
+
+features/math_unicode.feature:205  Over- and underlines mark every symbol
+  line 206  not redundant  When I decode the string '$\overline{AB}$'
+            without it, line 207 crashes: undefined method 'codepoints' for nil (NoMethodError)  [check crashes]
+  line 208  not redundant  When I decode the string '$\underline{x}$'
+            without it, line 209 fails: expected: "x̲"  [check fails]
+  removable together: none
+  cost: 3 runs 51.7 s baseline, 2 runs 37.0 s alone, 1 runs 17.2 s groups
+
+features/math_unicode.feature:211  Accents without a Unicode equivalent
+  line 212  not redundant  When I decode the string '<latex>'
+            without it, line 213 fails: expected: "$\\hat{SO}(5)$"  [check fails]
+  removable together: none
+  cost: 3 runs 55.1 s baseline, 1 runs 17.0 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:221  Text around math is decoded too
+  line 222  not redundant  When I decode the string 'na\"ive $\alpha$ \c{c}a'
+            without it, line 223 fails: expected: "naïve α ça"  [check fails]
+  removable together: none
+  cost: 3 runs 58.4 s baseline, 1 runs 16.6 s alone, 0 runs 0.0 s groups
+
+features/math_unicode.feature:225  Unsupported math is kept as it is
+  line 226  not redundant  When I decode the string '<latex>'
+            without it, line 227 fails: expected: "$\\foo{x}$"  [check fails]
+  removable together: none
+  cost: 3 runs 50.3 s baseline, 1 runs 16.9 s alone, 0 runs 0.0 s groups
+
+features/non-latex.feature:5  Standalone escape characters
+  line   6  not redundant  When I decode the string '\\'
+            without it, line 7 fails: expected: "\\\\"  [check fails]
+  removable together: none
+  cost: 3 runs 57.6 s baseline, 1 runs 17.4 s alone, 0 runs 0.0 s groups
+
+features/non-latex.feature:9  Common markup in Regular Expressions
+  line  10  not redundant  When I decode the string '.*'
+            without it, line 11 fails: expected: ".*"  [check fails]
+  line  12  not redundant  When I decode the string '^x$'
+            without it, line 13 fails: expected: "^x$"  [check fails]
+  line  14  not redundant  When I decode the string '\\\\2'
+            without it, line 15 fails: expected: "\\\\\\\\2"  [check fails]
+  removable together: none
+  cost: 3 runs 53.9 s baseline, 3 runs 56.9 s alone, 4 runs 55.9 s groups
+
+features/options.feature:5  Keep braces
+  line   6  not redundant  When I decode the string '{a} -- b' without strip_braces
+            without it, line 7 fails: expected: "{a} – b"  [check fails]
+  line   8  not redundant  When I decode the string '{\"a} -- b' without strip_braces
+            without it, line 9 fails: expected: "{ä} – b"  [check fails]
+  removable together: none
+  cost: 3 runs 55.9 s baseline, 2 runs 38.0 s alone, 1 runs 21.0 s groups
+
+features/options.feature:11  Keep punctuation
+  line  12  not redundant  When I decode the string '{a} -- b' without punctuation
+            without it, line 13 fails: expected: "a -- b"  [check fails]
+  line  14  not redundant  When I decode the string '\"a -- b' without punctuation
+            without it, line 15 fails: expected: "ä -- b"  [check fails]
+  removable together: none
+  cost: 3 runs 46.3 s baseline, 2 runs 28.2 s alone, 1 runs 14.5 s groups
+
+features/punctuation.feature:5  LaTeX to Unicode transformation
+  line   6  not redundant  When I decode the string '<latex>'
+            without it, line 7 fails: expected: "–"  [check fails]
+  removable together: none
+  cost: 3 runs 47.4 s baseline, 1 runs 17.3 s alone, 0 runs 0.0 s groups
+
+features/special_characters.feature:5  LaTeX to Unicode transformation
+  line   6  not redundant  When I decode the string '<latex>'
+            without it, line 7 fails: expected: "&"  [check fails]
+  removable together: none
+  cost: 3 runs 41.0 s baseline, 1 runs 15.5 s alone, 0 runs 0.0 s groups
+
+features/symbols.feature:5  LaTeX to Unicode transformation
+  line   6  not redundant  When I decode the string '<latex>'
+            without it, line 7 fails: expected: "←"  [check fails]
+  removable together: none
+  cost: 3 runs 45.9 s baseline, 1 runs 15.7 s alone, 0 runs 0.0 s groups
+
+features/symbols.feature:16  \set is not the empty set
+  line  17  not redundant  When I decode the string '\set'
+            without it, line 18 fails: expected: "\\set"  [check fails]
+  removable together: none
+  cost: 3 runs 43.3 s baseline, 1 runs 13.1 s alone, 0 runs 0.0 s groups
+
+features/umlauts.feature:5  Lowercase german umlauts
+  line   6  not redundant  When I decode the string '\"a\"o\"u'
+            without it, line 7 fails: expected: "äöü"  [check fails]
+  removable together: none
+  cost: 3 runs 43.0 s baseline, 1 runs 15.4 s alone, 0 runs 0.0 s groups
+
+features/umlauts.feature:9  Uppercase german umlauts
+  line  10  not redundant  When I decode the string '\"A\"O\"U'
+            without it, line 11 fails: expected: "ÄÖÜ"  [check fails]
+  removable together: none
+  cost: 3 runs 44.5 s baseline, 1 runs 12.0 s alone, 0 runs 0.0 s groups
+
+features/whitespace.feature:5  LaTeX to Unicode transformation
+  line   6  not redundant  When I decode the string '<latex>'
+            without it, line 7 fails: expected: "x x"  [check fails]
+  removable together: none
+  cost: 3 runs 41.2 s baseline, 1 runs 15.2 s alone, 0 runs 0.0 s groups
+
+=== 49 scenarios, 49 analysed, 0 left out
+65 steps checked, 0 redundant alone, 65 not redundant, 0 removable together
+why the needed steps are needed: 63 check fails, 1 other, 1 check crashes
+group search: 48 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+
+cost: 147 runs 2319.9 s baseline, 65 runs 1032.8 s alone, 45 runs 752.4 s groups
+total: 257 runs of Cucumber-Ruby in 4105.1 s

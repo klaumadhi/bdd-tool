@@ -1,0 +1,4 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/stack_trace_report.feature,8,step 9,strong,558,0,
+behavex,tests/features/stack_trace_report.feature,19,step 20,strong,558,0,
+behavex,tests/features/stack_trace_report.feature,29,step 30,strong,558,0,

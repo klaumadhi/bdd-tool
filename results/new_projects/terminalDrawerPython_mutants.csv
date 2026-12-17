@@ -1,0 +1,25 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+terminalDrawerPython,features/color_filling.feature,3,objects.py:33,yes,"self.b = point(a.x, c.y, a.z)",pass,no,step 6,,no
+terminalDrawerPython,features/color_filling.feature,3,objects.py:35,yes,self.color = color,pass,no,step 6,,no
+terminalDrawerPython,features/color_filling.feature,3,objects.py:152,yes,self.objects.append(obj),pass,no,step 6,,no
+terminalDrawerPython,features/color_filling.feature,3,draw.py:11,no,"if op == ""C"":",if False:,yes,step 6,yes,no
+terminalDrawerPython,features/color_filling.feature,3,objects.py:48,no,self.height = height,pass,no,step 6,,no
+terminalDrawerPython,features/color_filling.feature,3,objects.py:170,no,self.canvas = [[' ' for _ in range(self.width)] for _ in range(self.height)],pass,no,step 6,,no
+terminalDrawerPython,features/color_filling.feature,29,objects.py:143,yes,return,pass,no,step 33,,no
+terminalDrawerPython,features/color_filling.feature,29,objects.py:68,yes,"max_x = max(obj.a.x, obj.c.x)",pass,no,step 33,,no
+terminalDrawerPython,features/color_filling.feature,29,objects.py:70,yes,"max_y = max(obj.a.y, obj.c.y)",pass,no,step 33,,no
+terminalDrawerPython,features/color_filling.feature,29,draw.py:24,no,canvas.drawObject(parts),pass,yes,step 33,yes,no
+terminalDrawerPython,features/color_filling.feature,29,objects.py:111,no,if not self._checkColor(color):,if False:,no,step 33,,no
+terminalDrawerPython,features/color_filling.feature,29,objects.py:155,no,"if isinstance(obj, rectangle):",if False:,no,step 33,,no
+terminalDrawerPython,features/color_filling.feature,45,objects.py:142,yes,if target_z == MAX_DEPTH:,if False:,no,step 49,,no
+terminalDrawerPython,features/color_filling.feature,45,objects.py:82,yes,if obj_candidates:,if False:,no,step 49,,no
+terminalDrawerPython,features/color_filling.feature,45,objects.py:139,yes,"target_z, obj = self._findTopZ(x, y)",pass,yes,step 49,no (the line does not run),yes
+terminalDrawerPython,features/color_filling.feature,45,draw.py:15,no,"return canvasBoard(w, h)",pass,yes,step 49,yes,no
+terminalDrawerPython,features/color_filling.feature,45,objects.py:201,no,elif obj.filled and self.depth_map[y][x] < rect_z:,elif False:,no,step 49,,no
+terminalDrawerPython,features/color_filling.feature,45,objects.py:31,no,self.a = a,pass,yes,step 49,yes,no
+terminalDrawerPython,features/color_filling_overlap.feature,4,objects.py:133,yes,"x, y = int(params[1]), int(params[2])",pass,yes,step 9,no (the line does not run),yes
+terminalDrawerPython,features/color_filling_overlap.feature,4,objects.py:68,yes,"max_x = max(obj.a.x, obj.c.x)",pass,no,step 9,,no
+terminalDrawerPython,features/color_filling_overlap.feature,4,objects.py:61,yes,"if not self._checkPoint(x, y):",if False:,no,step 9,,no
+terminalDrawerPython,features/color_filling_overlap.feature,4,constants.py:1,no,MAX_DEPTH = 0,pass,yes,step 9,yes,no
+terminalDrawerPython,features/color_filling_overlap.feature,4,objects.py:150,no,"if not isinstance(obj, (line, rectangle)):",if False:,no,step 9,,no
+terminalDrawerPython,features/color_filling_overlap.feature,4,objects.py:87,no,op = params[0],pass,yes,step 9,yes,no

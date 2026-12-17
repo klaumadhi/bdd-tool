@@ -1,0 +1,1631 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\snap
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_app_snap\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/il-ea.feature:7  Eligible 1-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line   8  not redundant  Given a 1-person household
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line   9  not redundant  And the household does not include an elderly or disabled member
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  10  not redundant  And the household has earned income of $0 monthly
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  11  not redundant  And the household has other income of $0 monthly
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  12  not redundant  And the household has assets of $0
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  13  not redundant  When we run the benefit estimator...
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 3.3 s baseline, 8 runs 7.0 s alone, 46 runs 36.1 s groups, 2 runs 4.8 s coverage, 7 runs 7.0 s mutation
+
+features/il-ea.feature:17  Eligible 2-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  18  not redundant  Given a 2-person household
+            without it, line 23 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  19  not redundant  And the household does not include an elderly or disabled member
+            without it, line 23 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  20  not redundant  And the household has earned income of $0 monthly
+            without it, line 23 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  21  not redundant  And the household has other income of $0 monthly
+            without it, line 23 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  22  not redundant  And the household has assets of $0
+            without it, line 23 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  23  not redundant  When we run the benefit estimator...
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.1 s baseline, 8 runs 6.3 s alone, 46 runs 34.1 s groups, 2 runs 4.7 s coverage, 9 runs 8.4 s mutation
+
+features/il-ea.feature:27  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 6 it finds (6 made)
+  line  28  not redundant  Given a 3-person household
+            without it, line 33 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  29  not redundant  And the household does not include an elderly or disabled member
+            without it, line 33 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  30  not redundant  And the household has earned income of $0 monthly
+            without it, line 33 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  31  not redundant  And the household has other income of $0 monthly
+            without it, line 33 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  32  not redundant  And the household has assets of $0
+            without it, line 33 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  33  not redundant  When we run the benefit estimator...
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.2 s baseline, 8 runs 6.7 s alone, 46 runs 34.3 s groups, 2 runs 4.8 s coverage, 11 runs 10.3 s mutation
+
+features/il-ea.feature:37  
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  38  not redundant  Given a 1-person household
+            without it, line 43 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  39  not redundant  And the household does not include an elderly or disabled member
+            without it, line 43 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  40  not redundant  And the household has earned income of $0 monthly
+            without it, line 43 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  41  not redundant  And the household has other income of $2000 monthly
+            without it, line 43 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  42  not redundant  And the household has assets of $0
+            without it, line 43 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  43  not redundant  When we run the benefit estimator...
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.2 s baseline, 8 runs 7.3 s alone, 46 runs 32.0 s groups, 2 runs 5.2 s coverage, 9 runs 10.1 s mutation
+
+features/il-ea.feature:47  Household (just barely) fails the Gross Income test for IL (165% FPL),
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  49  not redundant  Given a 3-person household
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  50  not redundant  And the household does not include an elderly or disabled member
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  51  not redundant  And the household has earned income of $3000 monthly
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  52  not redundant  And the household has other income of $0 monthly
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  53  not redundant  And the household has assets of $0
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  54  redundant      And the household has dependent care costs of $300 monthly
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  55  redundant      And the household has rent or mortgage costs of $2000 monthly
+            coverage: weak, 19 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151, 152 and 9 more
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line  56  not redundant  When we run the benefit estimator...
+            without it, line 57 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5, 54 and 55
+  together: coverage weak, 22 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151 and 12 more
+  together: mutants: without the group the scenario misses 2 of the 4 it finds
+  cost: 3 runs 2.2 s baseline, 10 runs 7.0 s alone, 65 runs 49.5 s groups, 5 runs 13.1 s coverage, 18 runs 16.8 s mutation
+
+features/il-ea.feature:60  Eligible 1-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  61  not redundant  Given a 1-person household
+            without it, line 66 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  62  not redundant  And the household does not include an elderly or disabled member
+            without it, line 66 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  63  not redundant  And the household has earned income of $0 monthly
+            without it, line 66 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  64  not redundant  And the household has other income of $1040 monthly
+            without it, line 66 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  65  not redundant  And the household has assets of $0
+            without it, line 66 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  66  not redundant  When we run the benefit estimator...
+            without it, line 67 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.1 s baseline, 8 runs 8.0 s alone, 46 runs 34.2 s groups, 2 runs 5.2 s coverage, 9 runs 10.3 s mutation
+
+features/il-ea.feature:70  Minimum allotment does not apply to larger household
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  71  not redundant  Given a 4-person household
+            without it, line 76 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  72  not redundant  And the household does not include an elderly or disabled member
+            without it, line 76 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  73  not redundant  And the household has earned income of $0 monthly
+            without it, line 76 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  74  not redundant  And the household has other income of $2323 monthly
+            without it, line 76 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  75  not redundant  And the household has assets of $0
+            without it, line 76 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  76  not redundant  When we run the benefit estimator...
+            without it, line 77 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.2 s baseline, 8 runs 5.7 s alone, 46 runs 34.9 s groups, 2 runs 5.9 s coverage, 9 runs 7.7 s mutation
+
+features/il-ea.feature:80  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 6 it finds (6 made)
+  line  81  not redundant  Given a 3-person household
+            without it, line 86 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  82  not redundant  And the household does not include an elderly or disabled member
+            without it, line 86 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  83  not redundant  And the household has earned income of $1000 monthly
+            without it, line 86 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  84  not redundant  And the household has other income of $0 monthly
+            without it, line 86 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  85  not redundant  And the household has assets of $0
+            without it, line 86 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  86  not redundant  When we run the benefit estimator...
+            without it, line 87 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.0 s baseline, 8 runs 5.7 s alone, 46 runs 35.4 s groups, 2 runs 5.6 s coverage, 11 runs 9.6 s mutation
+
+features/il-ea.feature:90  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line  91  not redundant  Given a 3-person household
+            without it, line 96 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  92  not redundant  And the household does not include an elderly or disabled member
+            without it, line 96 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  93  not redundant  And the household has earned income of $500 monthly
+            without it, line 96 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  94  not redundant  And the household has other income of $500 monthly
+            without it, line 96 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  95  not redundant  And the household has assets of $0
+            without it, line 96 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  96  not redundant  When we run the benefit estimator...
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.3 s baseline, 8 runs 6.0 s alone, 46 runs 34.4 s groups, 2 runs 4.9 s coverage, 10 runs 8.9 s mutation
+
+features/il-ea.feature:100  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 101  not redundant  Given a 3-person household
+            without it, line 107 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 102  not redundant  And the household does not include an elderly or disabled member
+            without it, line 107 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 103  not redundant  And the household has earned income of $500 monthly
+            without it, line 107 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 104  not redundant  And the household has other income of $500 monthly
+            without it, line 107 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 105  not redundant  And the household has assets of $0
+            without it, line 107 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 106  redundant      And the household has dependent care costs of $100 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 107  not redundant  When we run the benefit estimator...
+            without it, line 108 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 106
+  together: coverage weak, 3 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/input_data/parse_input_data.py:150, 151
+  together: mutants: without the group the scenario misses 2 of the 5 it finds
+  cost: 3 runs 2.1 s baseline, 9 runs 7.8 s alone, 55 runs 40.1 s groups, 4 runs 11.1 s coverage, 17 runs 15.5 s mutation
+
+features/il-ea.feature:111  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 112  not redundant  Given a 3-person household
+            without it, line 118 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 113  not redundant  And the household does include an elderly or disabled member
+            without it, line 118 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 114  not redundant  And the household has earned income of $400 monthly
+            without it, line 118 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 115  not redundant  And the household has other income of $400 monthly
+            without it, line 118 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 116  not redundant  And the household has assets of $0
+            without it, line 118 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 117  redundant      And the household has medical expenses for elderly or disabled members of $0 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 153
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 118  not redundant  When we run the benefit estimator...
+            without it, line 119 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 117
+  together: coverage weak, 3 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/input_data/parse_input_data.py:150, 153
+  together: mutants: without the group the scenario misses 2 of the 4 it finds
+  cost: 3 runs 2.0 s baseline, 9 runs 6.2 s alone, 55 runs 40.7 s groups, 4 runs 9.9 s coverage, 14 runs 15.1 s mutation
+
+features/il-ea.feature:122  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 123  not redundant  Given a 3-person household
+            without it, line 129 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 124  not redundant  And the household does include an elderly or disabled member
+            without it, line 129 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 125  not redundant  And the household has earned income of $400 monthly
+            without it, line 129 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 126  not redundant  And the household has other income of $400 monthly
+            without it, line 129 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 127  not redundant  And the household has assets of $0
+            without it, line 129 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 128  redundant      And the household has medical expenses for elderly or disabled members of $35 monthly
+            coverage: weak, 5 product lines run only because of it: snap_financial_factors/deductions/medical_expenses_deduction.py:46, 47, 51, snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 129  not redundant  When we run the benefit estimator...
+            without it, line 130 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 128
+  together: coverage weak, 6 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/medical_expenses_deduction.py:46, 47, 51, snap_financial_factors/input_data/parse_input_data.py:150, 151
+  together: mutants: without the group the scenario misses 2 of the 5 it finds
+  cost: 3 runs 2.1 s baseline, 9 runs 6.5 s alone, 55 runs 44.7 s groups, 4 runs 11.3 s coverage, 17 runs 15.3 s mutation
+
+features/il-ea.feature:133  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 134  not redundant  Given a 3-person household
+            without it, line 140 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 135  not redundant  And the household does include an elderly or disabled member
+            without it, line 140 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 136  not redundant  And the household has earned income of $400 monthly
+            without it, line 140 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 137  not redundant  And the household has other income of $400 monthly
+            without it, line 140 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 138  not redundant  And the household has assets of $0
+            without it, line 140 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 139  redundant      And the household has medical expenses for elderly or disabled members of $135 monthly
+            coverage: weak, 10 product lines run only because of it: snap_financial_factors/deductions/medical_expenses_deduction.py:46, 56, 57, 58, 60, 62, 75, 79, snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 140  not redundant  When we run the benefit estimator...
+            without it, line 141 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 139
+  together: coverage weak, 11 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/medical_expenses_deduction.py:46, 56, 57, 58, 60, 62, 75, 79, snap_financial_factors/input_data/parse_input_data.py:150 and 1 more
+  together: mutants: without the group the scenario misses 1 of the 4 it finds
+  cost: 3 runs 2.3 s baseline, 9 runs 5.8 s alone, 55 runs 39.0 s groups, 4 runs 9.0 s coverage, 16 runs 13.1 s mutation
+
+features/il-ea.feature:144  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 145  not redundant  Given a 3-person household
+            without it, line 151 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 146  not redundant  And the household does not include an elderly or disabled member
+            without it, line 151 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 147  not redundant  And the household has earned income of $400 monthly
+            without it, line 151 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 148  not redundant  And the household has other income of $400 monthly
+            without it, line 151 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 149  not redundant  And the household has assets of $0
+            without it, line 151 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 150  redundant      And the household has medical expenses for elderly or disabled members of $135 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 151  not redundant  When we run the benefit estimator...
+            without it, line 152 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 150
+  together: coverage weak, 3 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/input_data/parse_input_data.py:150, 151
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 3.0 s baseline, 9 runs 6.8 s alone, 55 runs 42.7 s groups, 4 runs 10.6 s coverage, 13 runs 11.8 s mutation
+
+features/il-ea.feature:155  Household passes net income test but not gross income test
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 156  not redundant  Given a 3-person household
+            without it, line 162 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 157  not redundant  And the household does not include an elderly or disabled member
+            without it, line 162 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 158  not redundant  And the household has earned income of $1000 monthly
+            without it, line 162 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 159  not redundant  And the household has other income of $2000 monthly
+            without it, line 162 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 160  not redundant  And the household has assets of $1000
+            without it, line 162 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 161  redundant      And the household has dependent care costs of $1000 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 162  not redundant  When we run the benefit estimator...
+            without it, line 163 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 161
+  together: coverage weak, 3 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/input_data/parse_input_data.py:150, 151
+  together: mutants: without the group the scenario misses 2 of the 5 it finds
+  cost: 3 runs 2.8 s baseline, 9 runs 7.8 s alone, 55 runs 41.4 s groups, 4 runs 11.4 s coverage, 17 runs 14.9 s mutation
+
+features/il-ea.feature:166  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 167  not redundant  Given a 3-person household
+            without it, line 174 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 168  not redundant  And the household does not include an elderly or disabled member
+            without it, line 174 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 169  not redundant  And the household has earned income of $1000 monthly
+            without it, line 174 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 170  not redundant  And the household has other income of $2000 monthly
+            without it, line 174 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 171  not redundant  And the household has assets of $1000
+            without it, line 174 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 172  not redundant  And the household has dependent care costs of $1000 monthly
+            without it, line 175 fails  [check fails]
+  line 173  not redundant  And the household has court-ordered child support payments of $100 monthly
+            without it, line 175 fails  [check fails]
+  line 174  not redundant  When we run the benefit estimator...
+            without it, line 175 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.2 s baseline, 10 runs 7.4 s alone, 68 runs 54.6 s groups, 2 runs 5.3 s coverage, 8 runs 8.0 s mutation
+
+features/il-ea.feature:178  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 179  not redundant  Given a 3-person household
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 180  not redundant  And the household does not include an elderly or disabled member
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 181  not redundant  And the household has earned income of $1000 monthly
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 182  not redundant  And the household has other income of $2000 monthly
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 183  not redundant  And the household has assets of $1000
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 184  not redundant  And the household has dependent care costs of $1000 monthly
+            without it, line 187 fails  [check fails]
+  line 185  not redundant  And the household has court-ordered child support payments of $400 monthly
+            without it, line 187 fails  [check fails]
+  line 186  not redundant  When we run the benefit estimator...
+            without it, line 187 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 3.0 s baseline, 10 runs 7.6 s alone, 68 runs 54.4 s groups, 2 runs 5.1 s coverage, 9 runs 8.1 s mutation
+
+features/il-ea.feature:190  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 191  not redundant  Given a 3-person household
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 192  not redundant  And the household does not include an elderly or disabled member
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 193  not redundant  And the household has earned income of $500 monthly
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 194  not redundant  And the household has other income of $500 monthly
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 195  not redundant  And the household has assets of $0
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 196  redundant      And the household has rent or mortgage costs of $300 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 197  not redundant  When we run the benefit estimator...
+            without it, line 198 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 196
+  together: coverage weak, 3 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/input_data/parse_input_data.py:150, 151
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 2.3 s baseline, 9 runs 6.9 s alone, 55 runs 43.7 s groups, 4 runs 10.3 s coverage, 11 runs 10.9 s mutation
+
+features/il-ea.feature:201  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 202  not redundant  Given a 3-person household
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 203  not redundant  And the household does not include an elderly or disabled member
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 204  not redundant  And the household has earned income of $500 monthly
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 205  not redundant  And the household has other income of $500 monthly
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 206  not redundant  And the household has assets of $0
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 207  redundant      And the household has rent or mortgage costs of $467 monthly
+            coverage: weak, 21 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151, 165 and 11 more
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 208  not redundant  When we run the benefit estimator...
+            without it, line 209 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 207
+  together: coverage weak, 22 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151 and 12 more
+  together: mutants: without the group the scenario misses 1 of the 4 it finds
+  cost: 3 runs 2.8 s baseline, 9 runs 6.9 s alone, 55 runs 44.1 s groups, 4 runs 10.6 s coverage, 16 runs 13.7 s mutation
+
+features/il-ea.feature:212  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 6 it finds (6 made)
+  line 213  not redundant  Given a 3-person household
+            without it, line 219 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 214  not redundant  And the household does include an elderly or disabled member
+            without it, line 219 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 215  not redundant  And the household has earned income of $500 monthly
+            without it, line 219 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 216  not redundant  And the household has other income of $500 monthly
+            without it, line 219 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 217  not redundant  And the household has assets of $0
+            without it, line 219 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 218  redundant      And the household has rent or mortgage costs of $467 monthly
+            coverage: weak, 11 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 131, 132, 138, snap_financial_factors/input_data/parse_input_data.py:150 and 1 more
+            mutants: without it the scenario misses 2 of the 6 it finds (6 made)
+  line 219  not redundant  When we run the benefit estimator...
+            without it, line 220 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 218
+  together: coverage weak, 12 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 131, 132, 138 and 2 more
+  together: mutants: without the group the scenario misses 3 of the 6 it finds
+  cost: 3 runs 4.2 s baseline, 9 runs 6.9 s alone, 55 runs 43.2 s groups, 4 runs 12.2 s coverage, 18 runs 15.5 s mutation
+
+features/il-ea.feature:223  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 0 of the 6 it finds (6 made)
+  line 224  not redundant  Given a 3-person household
+            without it, line 230 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 225  not redundant  And the household does not include an elderly or disabled member
+            without it, line 230 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 226  not redundant  And the household has earned income of $500 monthly
+            without it, line 230 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 227  not redundant  And the household has other income of $500 monthly
+            without it, line 230 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 228  not redundant  And the household has assets of $0
+            without it, line 230 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 229  redundant      And the household has rent or mortgage costs of $567 monthly
+            coverage: weak, 21 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151, 165 and 11 more
+            mutants: without it the scenario misses 3 of the 6 it finds (6 made)
+  line 230  not redundant  When we run the benefit estimator...
+            without it, line 231 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 229
+  together: coverage weak, 22 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151 and 12 more
+  together: mutants: without the group the scenario misses 3 of the 6 it finds
+  cost: 3 runs 2.3 s baseline, 9 runs 6.8 s alone, 55 runs 42.0 s groups, 4 runs 10.5 s coverage, 18 runs 15.7 s mutation
+
+features/il-ea.feature:234  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 235  not redundant  Given a 3-person household
+            without it, line 241 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 236  not redundant  And the household does include an elderly or disabled member
+            without it, line 241 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 237  not redundant  And the household has earned income of $500 monthly
+            without it, line 241 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 238  not redundant  And the household has other income of $500 monthly
+            without it, line 241 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 239  not redundant  And the household has assets of $0
+            without it, line 241 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 240  redundant      And the household has rent or mortgage costs of $1067 monthly
+            coverage: weak, 11 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 131, 132, 138, snap_financial_factors/input_data/parse_input_data.py:150 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 241  not redundant  When we run the benefit estimator...
+            without it, line 242 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 240
+  together: coverage weak, 12 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 131, 132, 138 and 2 more
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 4.1 s baseline, 9 runs 6.8 s alone, 55 runs 43.8 s groups, 4 runs 10.4 s coverage, 13 runs 11.5 s mutation
+
+features/il-ea.feature:245  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 246  not redundant  Given a 3-person household
+            without it, line 252 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 247  not redundant  And the household does not include an elderly or disabled member
+            without it, line 252 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 248  not redundant  And the household has earned income of $500 monthly
+            without it, line 252 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 249  not redundant  And the household has other income of $500 monthly
+            without it, line 252 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 250  not redundant  And the household has assets of $0
+            without it, line 252 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 251  redundant      And the household has rent or mortgage costs of $1067 monthly
+            coverage: weak, 21 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151, 152 and 11 more
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 252  not redundant  When we run the benefit estimator...
+            without it, line 253 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 251
+  together: coverage weak, 22 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151 and 12 more
+  together: mutants: without the group the scenario misses 2 of the 4 it finds
+  cost: 3 runs 2.6 s baseline, 9 runs 6.6 s alone, 55 runs 42.8 s groups, 4 runs 10.2 s coverage, 14 runs 14.2 s mutation
+
+features/il-ea.feature:256  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 257  not redundant  Given a 3-person household
+            without it, line 263 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 258  not redundant  And the household does include an elderly or disabled member
+            without it, line 263 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 259  not redundant  And the household has earned income of $3000 monthly
+            without it, line 263 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 260  not redundant  And the household has other income of $0 monthly
+            without it, line 263 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 261  not redundant  And the household has assets of $0
+            without it, line 263 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 262  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 264 fails  [check fails]
+  line 263  not redundant  When we run the benefit estimator...
+            without it, line 264 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.4 s baseline, 9 runs 6.6 s alone, 56 runs 43.4 s groups, 2 runs 5.1 s coverage, 10 runs 9.1 s mutation
+
+features/il-ea.feature:267  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 268  not redundant  Given a 3-person household
+            without it, line 275 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 269  not redundant  And the household does include an elderly or disabled member
+            without it, line 275 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 270  not redundant  And the household has earned income of $3000 monthly
+            without it, line 275 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 271  not redundant  And the household has other income of $0 monthly
+            without it, line 275 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 272  not redundant  And the household has assets of $0
+            without it, line 275 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 273  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 276 fails  [check fails]
+  line 274  redundant      And the household pays for AC or heat (or otherwise qualifies for AC/heat utility allowance)
+            coverage: weak, 6 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:89, 90, 91, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 275  not redundant  When we run the benefit estimator...
+            without it, line 276 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 274
+  together: coverage weak, 7 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:89, 90, 91, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 2.3 s baseline, 10 runs 8.0 s alone, 68 runs 51.7 s groups, 4 runs 10.1 s coverage, 11 runs 11.7 s mutation
+
+features/il-ea.feature:279  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 280  not redundant  Given a 3-person household
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 281  not redundant  And the household does include an elderly or disabled member
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 282  not redundant  And the household has earned income of $3000 monthly
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 283  not redundant  And the household has other income of $0 monthly
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 284  not redundant  And the household has assets of $0
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 285  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 288 fails  [check fails]
+  line 286  redundant      And the household pays for water and trash collection (or otherwise qualifies for limited utility allowance)
+            coverage: weak, 6 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:89, 90, 91, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line 287  not redundant  When we run the benefit estimator...
+            without it, line 288 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 286
+  together: coverage weak, 7 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:89, 90, 91, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+  together: mutants: without the group the scenario misses 2 of the 4 it finds
+  cost: 3 runs 2.2 s baseline, 10 runs 7.2 s alone, 68 runs 55.3 s groups, 4 runs 10.5 s coverage, 14 runs 13.8 s mutation
+
+features/il-ea.feature:291  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 292  not redundant  Given a 3-person household
+            without it, line 299 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 293  not redundant  And the household does include an elderly or disabled member
+            without it, line 299 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 294  not redundant  And the household has earned income of $3000 monthly
+            without it, line 299 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 295  not redundant  And the household has other income of $0 monthly
+            without it, line 299 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 296  not redundant  And the household has assets of $0
+            without it, line 299 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 297  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 300 fails  [check fails]
+  line 298  redundant      And the household pays for a single utility besides AC, heat, and phone
+            coverage: weak, 6 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:89, 90, 91, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+            mutants: without it the scenario misses 2 of the 5 it finds (6 made)
+  line 299  not redundant  When we run the benefit estimator...
+            without it, line 300 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 298
+  together: coverage weak, 7 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:89, 90, 91, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  cost: 3 runs 2.2 s baseline, 10 runs 7.5 s alone, 68 runs 55.6 s groups, 4 runs 11.9 s coverage, 15 runs 14.0 s mutation
+
+features/il-ea.feature:303  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 304  not redundant  Given a 3-person household
+            without it, line 311 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 305  not redundant  And the household does include an elderly or disabled member
+            without it, line 311 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 306  not redundant  And the household has earned income of $3000 monthly
+            without it, line 311 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 307  not redundant  And the household has other income of $0 monthly
+            without it, line 311 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 308  not redundant  And the household has assets of $0
+            without it, line 311 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 309  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 312 fails  [check fails]
+  line 310  redundant      And the household pays phone bills only
+            coverage: weak, 6 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:89, 90, 91, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+            mutants: without it the scenario misses 2 of the 5 it finds (6 made)
+  line 311  not redundant  When we run the benefit estimator...
+            without it, line 312 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 310
+  together: coverage weak, 7 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:89, 90, 91, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  cost: 3 runs 2.1 s baseline, 10 runs 7.7 s alone, 68 runs 53.7 s groups, 4 runs 9.9 s coverage, 15 runs 15.2 s mutation
+
+features/il-ea.feature:315  Eligible 3-person household receives the max benefit for household size
+  line   4  not redundant  Given the household is in IL
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 316  not redundant  Given a 3-person household
+            without it, line 323 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 317  not redundant  And the household does include an elderly or disabled member
+            without it, line 323 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 318  not redundant  And the household has earned income of $3000 monthly
+            without it, line 323 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 319  not redundant  And the household has other income of $0 monthly
+            without it, line 323 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 320  not redundant  And the household has assets of $0
+            without it, line 323 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 321  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 324 fails  [check fails]
+  line 322  redundant      And the household is not billed separately for any utilities
+            coverage: weak, 3 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line 323  not redundant  When we run the benefit estimator...
+            without it, line 324 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 322
+  together: coverage weak, 4 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+  together: mutants: without the group the scenario misses 2 of the 5 it finds
+  cost: 3 runs 2.2 s baseline, 10 runs 7.6 s alone, 68 runs 53.2 s groups, 4 runs 10.7 s coverage, 17 runs 14.3 s mutation
+
+features/il.feature:20  
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  redundant      Given no emergency allotment waiver
+            coverage: weak, 32 product lines run only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/calculations/benefit_amount_estimate.py:35, 64, 69, 71, 75, 76, 80, 82, 85 and 22 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  21  not redundant  Given a 1-person household
+            without it, line 26 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  22  not redundant  And the household does not include an elderly or disabled member
+            without it, line 26 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  23  not redundant  And the household has earned income of $0 monthly
+            without it, line 26 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  24  not redundant  And the household has other income of $0 monthly
+            without it, line 26 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  25  not redundant  And the household has assets of $0
+            without it, line 26 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  26  not redundant  When we run the benefit estimator...
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 18
+  cost: 3 runs 3.7 s baseline, 8 runs 5.9 s alone, 46 runs 33.8 s groups, 2 runs 5.2 s coverage, 6 runs 7.8 s mutation
+
+features/il.feature:30  
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  redundant      Given no emergency allotment waiver
+            coverage: weak, 32 product lines run only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/calculations/benefit_amount_estimate.py:35, 64, 69, 71, 75, 76, 80, 82, 85 and 22 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  31  not redundant  Given a 2-person household
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  32  not redundant  And the household does not include an elderly or disabled member
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  33  not redundant  And the household has earned income of $0 monthly
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  34  not redundant  And the household has other income of $0 monthly
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  35  not redundant  And the household has assets of $0
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  36  not redundant  When we run the benefit estimator...
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 18
+  cost: 3 runs 2.3 s baseline, 8 runs 5.8 s alone, 46 runs 35.9 s groups, 2 runs 6.5 s coverage, 7 runs 6.9 s mutation
+
+features/il.feature:40  
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  redundant      Given no emergency allotment waiver
+            coverage: weak, 29 product lines run only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/calculations/benefit_amount_estimate.py:35, 64, 69, 71, 75, 76, 80, 82, 85 and 19 more
+            mutants: without it the scenario misses 2 of the 5 it finds (6 made)
+  line  41  not redundant  Given a 3-person household
+            without it, line 46 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  42  not redundant  And the household does not include an elderly or disabled member
+            without it, line 46 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  43  not redundant  And the household has earned income of $0 monthly
+            without it, line 46 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  44  not redundant  And the household has other income of $0 monthly
+            without it, line 46 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  45  not redundant  And the household has assets of $0
+            without it, line 46 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  46  not redundant  When we run the benefit estimator...
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 18
+  cost: 3 runs 2.4 s baseline, 8 runs 6.1 s alone, 46 runs 35.8 s groups, 2 runs 5.3 s coverage, 9 runs 10.1 s mutation
+
+features/il.feature:50  
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  redundant      Given no emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  51  not redundant  Given a 1-person household
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  52  not redundant  And the household does not include an elderly or disabled member
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  53  not redundant  And the household has earned income of $0 monthly
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  54  not redundant  And the household has other income of $2000 monthly
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  55  not redundant  And the household has assets of $0
+            without it, line 56 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  56  not redundant  When we run the benefit estimator...
+            without it, line 57 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 18
+  cost: 3 runs 2.9 s baseline, 8 runs 7.0 s alone, 46 runs 35.8 s groups, 2 runs 5.2 s coverage, 9 runs 8.5 s mutation
+
+features/il.feature:60  Household (just barely) fails the Gross Income test for IL (165% FPL),
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  redundant      Given no emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  62  not redundant  Given a 3-person household
+            without it, line 69 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  63  not redundant  And the household does not include an elderly or disabled member
+            without it, line 69 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  64  not redundant  And the household has earned income of $3000 monthly
+            without it, line 69 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  65  not redundant  And the household has other income of $0 monthly
+            without it, line 69 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  66  not redundant  And the household has assets of $0
+            without it, line 69 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  67  redundant      And the household has dependent care costs of $300 monthly
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  68  redundant      And the household has rent or mortgage costs of $2000 monthly
+            coverage: weak, 19 product lines run only because of it: snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151, 152 and 9 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  69  not redundant  When we run the benefit estimator...
+            without it, line 70 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 18, 67 and 68
+  together: coverage weak, 22 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/excess_shelter_deduction.py:113, 115, 119, 121, 126, 130, 142, 149, 151 and 12 more
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 2.3 s baseline, 10 runs 8.2 s alone, 65 runs 53.5 s groups, 5 runs 12.7 s coverage, 16 runs 15.5 s mutation
+
+features/il.feature:73  Minimum allotment
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 81 fails  [check fails]
+  line  74  not redundant  Given a 1-person household
+            without it, line 79 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  75  not redundant  And the household does not include an elderly or disabled member
+            without it, line 79 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  76  not redundant  And the household has earned income of $0 monthly
+            without it, line 79 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  77  not redundant  And the household has other income of $1040 monthly
+            without it, line 79 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  78  not redundant  And the household has assets of $0
+            without it, line 79 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  79  not redundant  When we run the benefit estimator...
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.6 s baseline, 8 runs 6.4 s alone, 43 runs 33.3 s groups
+
+features/il.feature:83  Minimum allotment does not apply to larger household
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  redundant      Given no emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  84  not redundant  Given a 4-person household
+            without it, line 89 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  85  not redundant  And the household does not include an elderly or disabled member
+            without it, line 89 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  86  not redundant  And the household has earned income of $0 monthly
+            without it, line 89 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  87  not redundant  And the household has other income of $2323 monthly
+            without it, line 89 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  88  not redundant  And the household has assets of $0
+            without it, line 89 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  89  not redundant  When we run the benefit estimator...
+            without it, line 90 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 18
+  cost: 3 runs 2.2 s baseline, 8 runs 6.2 s alone, 46 runs 35.6 s groups, 2 runs 5.2 s coverage, 8 runs 7.9 s mutation
+
+features/il.feature:93  Earned income
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 101 fails  [check fails]
+  line  94  not redundant  Given a 3-person household
+            without it, line 99 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  95  not redundant  And the household does not include an elderly or disabled member
+            without it, line 99 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  96  not redundant  And the household has earned income of $1000 monthly
+            without it, line 99 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  97  not redundant  And the household has other income of $0 monthly
+            without it, line 99 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  98  not redundant  And the household has assets of $0
+            without it, line 99 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  99  not redundant  When we run the benefit estimator...
+            without it, line 100 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.4 s baseline, 8 runs 6.3 s alone, 43 runs 33.2 s groups
+
+features/il.feature:103  Both earned income and other income
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 111 fails  [check fails]
+  line 104  not redundant  Given a 3-person household
+            without it, line 109 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 105  not redundant  And the household does not include an elderly or disabled member
+            without it, line 109 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 106  not redundant  And the household has earned income of $500 monthly
+            without it, line 109 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 107  not redundant  And the household has other income of $500 monthly
+            without it, line 109 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 108  not redundant  And the household has assets of $0
+            without it, line 109 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 109  not redundant  When we run the benefit estimator...
+            without it, line 110 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.3 s baseline, 8 runs 6.1 s alone, 43 runs 33.2 s groups
+
+features/il.feature:113  Dependent care deduction
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 122 fails  [check fails]
+  line 114  not redundant  Given a 3-person household
+            without it, line 120 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 115  not redundant  And the household does not include an elderly or disabled member
+            without it, line 120 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 116  not redundant  And the household has earned income of $500 monthly
+            without it, line 120 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 117  not redundant  And the household has other income of $500 monthly
+            without it, line 120 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 118  not redundant  And the household has assets of $0
+            without it, line 120 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 119  not redundant  And the household has dependent care costs of $100 monthly
+            without it, line 122 fails  [check fails]
+  line 120  not redundant  When we run the benefit estimator...
+            without it, line 121 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.3 s baseline, 9 runs 6.6 s alone, 54 runs 46.0 s groups
+
+features/il.feature:124  Medical expenses of $0 do not affect benefit amount
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 133 fails  [check fails]
+  line 125  not redundant  Given a 3-person household
+            without it, line 131 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 126  not redundant  And the household does include an elderly or disabled member
+            without it, line 131 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 127  not redundant  And the household has earned income of $400 monthly
+            without it, line 131 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 128  not redundant  And the household has other income of $400 monthly
+            without it, line 131 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 129  not redundant  And the household has assets of $0
+            without it, line 131 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 130  redundant      And the household has medical expenses for elderly or disabled members of $0 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 153
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 131  not redundant  When we run the benefit estimator...
+            without it, line 132 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 130
+  cost: 3 runs 2.3 s baseline, 9 runs 6.7 s alone, 56 runs 42.8 s groups, 2 runs 5.9 s coverage, 8 runs 9.0 s mutation
+
+features/il.feature:135  Medical expenses of $35 do not affect benefit amount
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 144 fails  [check fails]
+  line 136  not redundant  Given a 3-person household
+            without it, line 142 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 137  not redundant  And the household does include an elderly or disabled member
+            without it, line 142 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 138  not redundant  And the household has earned income of $400 monthly
+            without it, line 142 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 139  not redundant  And the household has other income of $400 monthly
+            without it, line 142 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 140  not redundant  And the household has assets of $0
+            without it, line 142 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 141  redundant      And the household has medical expenses for elderly or disabled members of $35 monthly
+            coverage: weak, 5 product lines run only because of it: snap_financial_factors/deductions/medical_expenses_deduction.py:46, 47, 51, snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 142  not redundant  When we run the benefit estimator...
+            without it, line 143 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 141
+  cost: 3 runs 3.0 s baseline, 9 runs 8.1 s alone, 56 runs 43.9 s groups, 2 runs 6.0 s coverage, 7 runs 8.4 s mutation
+
+features/il.feature:146  Medical expenses of $36 increase deduction by $165, benefit by $50
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 155 fails  [check fails]
+  line 147  not redundant  Given a 3-person household
+            without it, line 153 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 148  not redundant  And the household does include an elderly or disabled member
+            without it, line 153 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 149  not redundant  And the household has earned income of $400 monthly
+            without it, line 153 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 150  not redundant  And the household has other income of $400 monthly
+            without it, line 153 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 151  not redundant  And the household has assets of $0
+            without it, line 153 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 152  not redundant  And the household has medical expenses for elderly or disabled members of $36 monthly
+            without it, line 155 fails  [check fails]
+  line 153  not redundant  When we run the benefit estimator...
+            without it, line 154 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.2 s baseline, 9 runs 6.5 s alone, 54 runs 41.0 s groups
+
+features/il.feature:157  Medical expenses of $135 increase deduction by $165, benefit by $50
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 166 fails  [check fails]
+  line 158  not redundant  Given a 3-person household
+            without it, line 164 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 159  not redundant  And the household does include an elderly or disabled member
+            without it, line 164 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 160  not redundant  And the household has earned income of $400 monthly
+            without it, line 164 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 161  not redundant  And the household has other income of $400 monthly
+            without it, line 164 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 162  not redundant  And the household has assets of $0
+            without it, line 164 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 163  not redundant  And the household has medical expenses for elderly or disabled members of $135 monthly
+            without it, line 166 fails  [check fails]
+  line 164  not redundant  When we run the benefit estimator...
+            without it, line 165 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.2 s baseline, 9 runs 6.3 s alone, 54 runs 39.0 s groups
+
+features/il.feature:168  Medical expenses of $210 increase deduction by $175, benefit by $53
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 177 fails  [check fails]
+  line 169  not redundant  Given a 3-person household
+            without it, line 175 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 170  not redundant  And the household does include an elderly or disabled member
+            without it, line 175 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 171  not redundant  And the household has earned income of $400 monthly
+            without it, line 175 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 172  not redundant  And the household has other income of $400 monthly
+            without it, line 175 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 173  not redundant  And the household has assets of $0
+            without it, line 175 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 174  not redundant  And the household has medical expenses for elderly or disabled members of $210 monthly
+            without it, line 177 fails  [check fails]
+  line 175  not redundant  When we run the benefit estimator...
+            without it, line 176 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.7 s baseline, 9 runs 7.9 s alone, 54 runs 41.3 s groups
+
+features/il.feature:179  Medical expenses of $235 increase deduction by $200, benefit by $60
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 188 fails  [check fails]
+  line 180  not redundant  Given a 3-person household
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 181  not redundant  And the household does include an elderly or disabled member
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 182  not redundant  And the household has earned income of $400 monthly
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 183  not redundant  And the household has other income of $400 monthly
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 184  not redundant  And the household has assets of $0
+            without it, line 186 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 185  not redundant  And the household has medical expenses for elderly or disabled members of $235 monthly
+            without it, line 188 fails  [check fails]
+  line 186  not redundant  When we run the benefit estimator...
+            without it, line 187 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.0 s baseline, 9 runs 6.7 s alone, 54 runs 35.7 s groups
+
+features/il.feature:190  Medical expenses do not affect benefit if household does not include an elderly or disabled member
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 199 fails  [check fails]
+  line 191  not redundant  Given a 3-person household
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 192  not redundant  And the household does not include an elderly or disabled member
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 193  not redundant  And the household has earned income of $400 monthly
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 194  not redundant  And the household has other income of $400 monthly
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 195  not redundant  And the household has assets of $0
+            without it, line 197 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 196  redundant      And the household has medical expenses for elderly or disabled members of $135 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 197  not redundant  When we run the benefit estimator...
+            without it, line 198 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 196
+  cost: 3 runs 2.1 s baseline, 9 runs 5.7 s alone, 56 runs 36.8 s groups, 2 runs 4.6 s coverage, 9 runs 7.0 s mutation
+
+features/il.feature:201  Household passes net income test but not gross income test
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  redundant      Given no emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 202  not redundant  Given a 3-person household
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 203  not redundant  And the household does not include an elderly or disabled member
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 204  not redundant  And the household has earned income of $1000 monthly
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 205  not redundant  And the household has other income of $2000 monthly
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 206  not redundant  And the household has assets of $1000
+            without it, line 208 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 207  redundant      And the household has dependent care costs of $1000 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 208  not redundant  When we run the benefit estimator...
+            without it, line 209 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 18 and 207
+  together: coverage weak, 3 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/input_data/parse_input_data.py:150, 151
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 2.1 s baseline, 9 runs 5.8 s alone, 55 runs 36.2 s groups, 4 runs 9.7 s coverage, 11 runs 8.9 s mutation
+
+features/il.feature:212  Child support payments exclusion pushes household into eligibility
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 222 fails  [check fails]
+  line 213  not redundant  Given a 3-person household
+            without it, line 220 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 214  not redundant  And the household does not include an elderly or disabled member
+            without it, line 220 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 215  not redundant  And the household has earned income of $1000 monthly
+            without it, line 220 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 216  not redundant  And the household has other income of $2000 monthly
+            without it, line 220 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 217  not redundant  And the household has assets of $1000
+            without it, line 220 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 218  not redundant  And the household has dependent care costs of $1000 monthly
+            without it, line 221 fails  [check fails]
+  line 219  not redundant  And the household has court-ordered child support payments of $100 monthly
+            without it, line 221 fails  [check fails]
+  line 220  not redundant  When we run the benefit estimator...
+            without it, line 221 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.1 s baseline, 10 runs 6.4 s alone, 66 runs 42.2 s groups
+
+features/il.feature:224  More child support payments increase estimated benefit
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 234 fails  [check fails]
+  line 225  not redundant  Given a 3-person household
+            without it, line 232 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 226  not redundant  And the household does not include an elderly or disabled member
+            without it, line 232 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 227  not redundant  And the household has earned income of $1000 monthly
+            without it, line 232 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 228  not redundant  And the household has other income of $2000 monthly
+            without it, line 232 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 229  not redundant  And the household has assets of $1000
+            without it, line 232 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 230  not redundant  And the household has dependent care costs of $1000 monthly
+            without it, line 233 fails  [check fails]
+  line 231  not redundant  And the household has court-ordered child support payments of $400 monthly
+            without it, line 233 fails  [check fails]
+  line 232  not redundant  When we run the benefit estimator...
+            without it, line 233 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.1 s baseline, 10 runs 6.2 s alone, 66 runs 41.0 s groups
+
+features/il.feature:236  Household where shelter costs do not exceed half of adjusted income
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 245 fails  [check fails]
+  line 237  not redundant  Given a 3-person household
+            without it, line 243 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 238  not redundant  And the household does not include an elderly or disabled member
+            without it, line 243 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 239  not redundant  And the household has earned income of $500 monthly
+            without it, line 243 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 240  not redundant  And the household has other income of $500 monthly
+            without it, line 243 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 241  not redundant  And the household has assets of $0
+            without it, line 243 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 242  redundant      And the household has rent or mortgage costs of $300 monthly
+            coverage: weak, 2 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 243  not redundant  When we run the benefit estimator...
+            without it, line 244 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 242
+  cost: 3 runs 2.0 s baseline, 9 runs 5.6 s alone, 56 runs 35.4 s groups, 2 runs 4.4 s coverage, 9 runs 7.5 s mutation
+
+features/il.feature:247  Household where shelter costs exceed half of adjusted income by ~$100
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 256 fails  [check fails]
+  line 248  not redundant  Given a 3-person household
+            without it, line 254 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 249  not redundant  And the household does not include an elderly or disabled member
+            without it, line 254 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 250  not redundant  And the household has earned income of $500 monthly
+            without it, line 254 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 251  not redundant  And the household has other income of $500 monthly
+            without it, line 254 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 252  not redundant  And the household has assets of $0
+            without it, line 254 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 253  not redundant  And the household has rent or mortgage costs of $467 monthly
+            without it, line 256 fails  [check fails]
+  line 254  not redundant  When we run the benefit estimator...
+            without it, line 255 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 1.9 s baseline, 9 runs 5.7 s alone, 54 runs 33.0 s groups
+
+features/il.feature:258  Household where shelter costs exceed half of adjusted income by ~$100 and the household includes an elderly or disabled household member
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 267 fails  [check fails]
+  line 259  not redundant  Given a 3-person household
+            without it, line 265 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 260  not redundant  And the household does include an elderly or disabled member
+            without it, line 265 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 261  not redundant  And the household has earned income of $500 monthly
+            without it, line 265 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 262  not redundant  And the household has other income of $500 monthly
+            without it, line 265 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 263  not redundant  And the household has assets of $0
+            without it, line 265 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 264  not redundant  And the household has rent or mortgage costs of $467 monthly
+            without it, line 267 fails  [check fails]
+  line 265  not redundant  When we run the benefit estimator...
+            without it, line 266 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.0 s baseline, 9 runs 5.6 s alone, 54 runs 33.3 s groups
+
+features/il.feature:269  Household where shelter costs exceed half of adjusted income by ~$200
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 278 fails  [check fails]
+  line 270  not redundant  Given a 3-person household
+            without it, line 276 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 271  not redundant  And the household does not include an elderly or disabled member
+            without it, line 276 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 272  not redundant  And the household has earned income of $500 monthly
+            without it, line 276 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 273  not redundant  And the household has other income of $500 monthly
+            without it, line 276 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 274  not redundant  And the household has assets of $0
+            without it, line 276 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 275  not redundant  And the household has rent or mortgage costs of $567 monthly
+            without it, line 278 fails  [check fails]
+  line 276  not redundant  When we run the benefit estimator...
+            without it, line 277 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.0 s baseline, 9 runs 5.7 s alone, 54 runs 33.2 s groups
+
+features/il.feature:280  Household with excess shelter costs that exceed the IL 2020 max ($569) that includes an elderly or disabled household member
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 289 fails  [check fails]
+  line 281  not redundant  Given a 3-person household
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 282  not redundant  And the household does include an elderly or disabled member
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 283  not redundant  And the household has earned income of $500 monthly
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 284  not redundant  And the household has other income of $500 monthly
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 285  not redundant  And the household has assets of $0
+            without it, line 287 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 286  not redundant  And the household has rent or mortgage costs of $1067 monthly
+            without it, line 289 fails  [check fails]
+  line 287  not redundant  When we run the benefit estimator...
+            without it, line 288 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 1.9 s baseline, 9 runs 6.0 s alone, 54 runs 33.2 s groups
+
+features/il.feature:291  Household with excess shelter costs that exceed the IL 2020 max ($569) that does not include an elderly or disabled household member
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 300 fails  [check fails]
+  line 292  not redundant  Given a 3-person household
+            without it, line 298 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 293  not redundant  And the household does not include an elderly or disabled member
+            without it, line 298 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 294  not redundant  And the household has earned income of $500 monthly
+            without it, line 298 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 295  not redundant  And the household has other income of $500 monthly
+            without it, line 298 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 296  not redundant  And the household has assets of $0
+            without it, line 298 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 297  not redundant  And the household has rent or mortgage costs of $1067 monthly
+            without it, line 300 fails  [check fails]
+  line 298  not redundant  When we run the benefit estimator...
+            without it, line 299 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 1.8 s baseline, 9 runs 5.7 s alone, 54 runs 33.2 s groups
+
+features/il.feature:302  Household would have a low benefit amount without taking utilities into account
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 311 fails  [check fails]
+  line 303  not redundant  Given a 3-person household
+            without it, line 309 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 304  not redundant  And the household does include an elderly or disabled member
+            without it, line 309 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 305  not redundant  And the household has earned income of $3000 monthly
+            without it, line 309 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 306  not redundant  And the household has other income of $0 monthly
+            without it, line 309 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 307  not redundant  And the household has assets of $0
+            without it, line 309 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 308  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 310 fails  [check fails]
+  line 309  not redundant  When we run the benefit estimator...
+            without it, line 310 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 1.9 s baseline, 9 runs 5.6 s alone, 54 runs 33.2 s groups
+
+features/il.feature:313  Household pays for AC or heat separately
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 323 fails  [check fails]
+  line 314  not redundant  Given a 3-person household
+            without it, line 321 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 315  not redundant  And the household does include an elderly or disabled member
+            without it, line 321 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 316  not redundant  And the household has earned income of $3000 monthly
+            without it, line 321 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 317  not redundant  And the household has other income of $0 monthly
+            without it, line 321 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 318  not redundant  And the household has assets of $0
+            without it, line 321 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 319  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 322 fails  [check fails]
+  line 320  not redundant  And the household pays for AC or heat (or otherwise qualifies for AC/heat utility allowance)
+            without it, line 323 fails  [check fails]
+  line 321  not redundant  When we run the benefit estimator...
+            without it, line 322 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.2 s baseline, 10 runs 6.6 s alone, 66 runs 40.5 s groups
+
+features/il.feature:325  Household pays for two utilities besides AC and heat
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 335 fails  [check fails]
+  line 326  not redundant  Given a 3-person household
+            without it, line 333 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 327  not redundant  And the household does include an elderly or disabled member
+            without it, line 333 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 328  not redundant  And the household has earned income of $3000 monthly
+            without it, line 333 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 329  not redundant  And the household has other income of $0 monthly
+            without it, line 333 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 330  not redundant  And the household has assets of $0
+            without it, line 333 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 331  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 334 fails  [check fails]
+  line 332  not redundant  And the household pays for water and trash collection (or otherwise qualifies for limited utility allowance)
+            without it, line 335 fails  [check fails]
+  line 333  not redundant  When we run the benefit estimator...
+            without it, line 334 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 1.9 s baseline, 10 runs 6.3 s alone, 66 runs 40.6 s groups
+
+features/il.feature:337  Household pays a single utility besides AC, heat, and phone
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 347 fails  [check fails]
+  line 338  not redundant  Given a 3-person household
+            without it, line 345 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 339  not redundant  And the household does include an elderly or disabled member
+            without it, line 345 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 340  not redundant  And the household has earned income of $3000 monthly
+            without it, line 345 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 341  not redundant  And the household has other income of $0 monthly
+            without it, line 345 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 342  not redundant  And the household has assets of $0
+            without it, line 345 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 343  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 346 fails  [check fails]
+  line 344  not redundant  And the household pays for a single utility besides AC, heat, and phone
+            without it, line 347 fails  [check fails]
+  line 345  not redundant  When we run the benefit estimator...
+            without it, line 346 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 1.8 s baseline, 10 runs 6.4 s alone, 66 runs 40.8 s groups
+
+features/il.feature:349  Household pays for telephone only
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 359 fails  [check fails]
+  line 350  not redundant  Given a 3-person household
+            without it, line 357 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 351  not redundant  And the household does include an elderly or disabled member
+            without it, line 357 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 352  not redundant  And the household has earned income of $3000 monthly
+            without it, line 357 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 353  not redundant  And the household has other income of $0 monthly
+            without it, line 357 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 354  not redundant  And the household has assets of $0
+            without it, line 357 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 355  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 358 fails  [check fails]
+  line 356  not redundant  And the household pays phone bills only
+            without it, line 359 fails  [check fails]
+  line 357  not redundant  When we run the benefit estimator...
+            without it, line 358 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 1.9 s baseline, 10 runs 6.4 s alone, 66 runs 40.6 s groups
+
+features/il.feature:361  Household not billed separately for any utilities (client explicitly tells API as opposed to leaving field blank)
+  line  17  not redundant  Given the household is in IL
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line  18  not redundant  Given no emergency allotment waiver
+            without it, line 371 fails  [check fails]
+  line 362  not redundant  Given a 3-person household
+            without it, line 369 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 363  not redundant  And the household does include an elderly or disabled member
+            without it, line 369 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 364  not redundant  And the household has earned income of $3000 monthly
+            without it, line 369 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 365  not redundant  And the household has other income of $0 monthly
+            without it, line 369 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 366  not redundant  And the household has assets of $0
+            without it, line 369 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line 367  not redundant  And the household has rent or mortgage costs of $1800 monthly
+            without it, line 370 fails  [check fails]
+  line 368  redundant      And the household is not billed separately for any utilities
+            coverage: weak, 3 product lines run only because of it: snap_financial_factors/input_data/parse_input_data.py:124, 138, 139
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line 369  not redundant  When we run the benefit estimator...
+            without it, line 370 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 368
+  cost: 3 runs 1.8 s baseline, 10 runs 6.3 s alone, 68 runs 42.1 s groups, 2 runs 4.3 s coverage, 9 runs 7.2 s mutation
+
+features/ut.feature:7  
+  line   4  not redundant  Given the household is in UT
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given no emergency allotment waiver
+            coverage: weak, 32 product lines run only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/calculations/benefit_amount_estimate.py:35, 64, 69, 71, 75, 76, 80, 82, 85 and 22 more
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line   8  not redundant  Given a 1-person household
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line   9  not redundant  And the household does not include an elderly or disabled member
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  10  not redundant  And the household has earned income of $0 monthly
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  11  not redundant  And the household has other income of $0 monthly
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  12  not redundant  And the household has assets of $0
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  13  not redundant  When we run the benefit estimator...
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 1.8 s baseline, 8 runs 4.8 s alone, 46 runs 27.2 s groups, 2 runs 4.0 s coverage, 8 runs 5.9 s mutation
+
+features/ut.feature:17  Household passes net income test but not gross income test
+  line   4  not redundant  Given the household is in UT
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given no emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  18  not redundant  Given a 3-person household
+            without it, line 24 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  19  not redundant  And the household does not include an elderly or disabled member
+            without it, line 24 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  20  not redundant  And the household has earned income of $0 monthly
+            without it, line 24 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  21  not redundant  And the household has other income of $2400 monthly
+            without it, line 24 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  22  not redundant  And the household has assets of $1000
+            without it, line 24 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  23  redundant      And the household has dependent care costs of $1000 monthly
+            coverage: weak, 3 product lines run only because of it: snap_financial_factors/income/net_income.py:148, snap_financial_factors/input_data/parse_input_data.py:150, 151
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  24  not redundant  When we run the benefit estimator...
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 23
+  together: coverage weak, 4 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/income/net_income.py:148, snap_financial_factors/input_data/parse_input_data.py:150, 151
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 1.9 s baseline, 9 runs 5.2 s alone, 55 runs 33.1 s groups, 4 runs 8.4 s coverage, 11 runs 7.9 s mutation
+
+features/ut.feature:28  Child support payments deduction does not push household into eligibility
+  line   4  not redundant  Given the household is in UT
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given no emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  29  not redundant  Given a 3-person household
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  30  not redundant  And the household does not include an elderly or disabled member
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  31  not redundant  And the household has earned income of $0 monthly
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  32  not redundant  And the household has other income of $2400 monthly
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  33  not redundant  And the household has assets of $1000
+            without it, line 36 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  34  redundant      And the household has dependent care costs of $1000 monthly
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  35  redundant      And the household has court-ordered child support payments of $100 monthly
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/deductions/child_support_payments_deduction.py:34
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  36  not redundant  When we run the benefit estimator...
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5, 34 and 35
+  together: coverage weak, 5 product lines run only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/deductions/child_support_payments_deduction.py:34, snap_financial_factors/income/net_income.py:148, snap_financial_factors/input_data/parse_input_data.py:150, 151
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 1.7 s baseline, 10 runs 6.0 s alone, 65 runs 37.9 s groups, 5 runs 11.0 s coverage, 13 runs 8.9 s mutation
+
+features/vt-ea.feature:7  
+  line   4  not redundant  Given the household is in VT
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line   8  not redundant  Given a 1-person household
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line   9  not redundant  And the household does not include an elderly or disabled member
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  10  not redundant  And the household has earned income of $0 monthly
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  11  not redundant  And the household has other income of $0 monthly
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  12  not redundant  And the household has assets of $0
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  13  not redundant  When we run the benefit estimator...
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 1.7 s baseline, 8 runs 4.7 s alone, 46 runs 27.0 s groups, 2 runs 4.1 s coverage, 9 runs 6.5 s mutation
+
+features/vt-ea.feature:17  Household that would (just barely) fail the Gross Income test if
+  line   4  not redundant  Given the household is in VT
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given an emergency allotment waiver
+            coverage: weak, 1 product line runs only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  21  not redundant  Given a 3-person household
+            without it, line 28 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  22  not redundant  And the household does not include an elderly or disabled member
+            without it, line 28 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  23  not redundant  And the household has earned income of $3000 monthly
+            without it, line 28 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  24  not redundant  And the household has other income of $0 monthly
+            without it, line 28 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  25  not redundant  And the household has assets of $0
+            without it, line 28 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  26  redundant      And the household has dependent care costs of $300 monthly
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  27  not redundant  And the household has rent or mortgage costs of $2000 monthly
+            without it, line 29 fails  [check fails]
+  line  28  not redundant  When we run the benefit estimator...
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: lines 5 and 26
+  together: coverage weak, 1 product line runs only because of the group: snap_financial_factors/benefit_estimate/benefit_estimate.py:219
+  together: mutants: without the group the scenario misses 1 of the 4 it finds
+  cost: 3 runs 2.0 s baseline, 10 runs 6.0 s alone, 65 runs 38.2 s groups, 4 runs 8.3 s coverage, 16 runs 11.0 s mutation
+
+features/vt.feature:7  
+  line   4  not redundant  Given the household is in VT
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  redundant      Given no emergency allotment waiver
+            coverage: weak, 32 product lines run only because of it: snap_financial_factors/benefit_estimate/benefit_estimate.py:219, snap_financial_factors/calculations/benefit_amount_estimate.py:35, 64, 69, 71, 75, 76, 80, 82, 85 and 22 more
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line   8  not redundant  Given a 1-person household
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line   9  not redundant  And the household does not include an elderly or disabled member
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  10  not redundant  And the household has earned income of $0 monthly
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  11  not redundant  And the household has other income of $0 monthly
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  12  not redundant  And the household has assets of $0
+            without it, line 13 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  13  not redundant  When we run the benefit estimator...
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.3 s baseline, 8 runs 4.7 s alone, 46 runs 26.6 s groups, 2 runs 4.2 s coverage, 8 runs 5.9 s mutation
+
+features/vt.feature:17  Household that would (just barely) fail the Gross Income test if
+  line   4  not redundant  Given the household is in VT
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'input_data'  [step breaks]
+  line   5  not redundant  Given no emergency allotment waiver
+            without it, line 29 fails  [check fails]
+  line  20  not redundant  Given a 3-person household
+            without it, line 27 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  21  not redundant  And the household does not include an elderly or disabled member
+            without it, line 27 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  22  not redundant  And the household has earned income of $3000 monthly
+            without it, line 27 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  23  not redundant  And the household has other income of $0 monthly
+            without it, line 27 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  24  not redundant  And the household has assets of $0
+            without it, line 27 crashes: AttributeError: 'NoneType' object has no attribute 'state_or_territory'  [step breaks]
+  line  25  not redundant  And the household has dependent care costs of $300 monthly
+            without it, line 29 fails  [check fails]
+  line  26  not redundant  And the household has rent or mortgage costs of $2000 monthly
+            without it, line 28 fails  [check fails]
+  line  27  not redundant  When we run the benefit estimator...
+            without it, line 28 crashes: AttributeError: 'Context' object has no attribute 'api_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 1.8 s baseline, 10 runs 5.9 s alone, 66 runs 38.7 s groups
+
+=== 68 scenarios, 68 analysed, 0 left out
+612 steps checked, 73 redundant alone, 539 not redundant, 73 removable together
+why the needed steps are needed: 408 step breaks, 68 check crashes, 63 check fails
+group search: 0 scenarios with the exact search (every set tried: the largest group), 68 with ddmin + pair check (more Given/When steps)
+coverage: 73 redundant steps: 4 strong, 69 weak; 23 groups: 23 weak
+mutation: 282 mutants, 187 found by the unchanged scenario; finds lost without a redundant step: 73 of 291, without the group: 45 of 94
+
+cost: 204 runs 156.7 s baseline, 612 runs 441.3 s alone, 3775 runs 2699.0 s groups, 143 runs 365.4 s coverage, 549 runs 501.2 s mutation
+total: 5283 runs of Behave in 4163.6 s

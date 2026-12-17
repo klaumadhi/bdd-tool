@@ -1,0 +1,6 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/sys_path_resolution.feature,16,step 8,strong,558,0,
+behavex,tests/features/sys_path_resolution.feature,22,step 8,strong,558,0,
+behavex,tests/features/sys_path_resolution.feature,30,step 8,strong,558,0,
+behavex,tests/features/sys_path_resolution.feature,36,step 8,strong,558,0,
+behavex,tests/features/sys_path_resolution.feature,44,step 8,strong,558,0,

@@ -1,0 +1,473 @@
+Project:   C:\gh\cand_4_Dec\cuke_cataloger
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  testing/cucumber/features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+testing/cucumber/features/cataloging_tasks.feature:10  Cataloging test cases
+  line   7  not redundant  * the Rake tasks provided by the gem have been loaded
+            without it, line 19 fails: expected `[{object: #<CukeModeler::Scenario:1816 @name: "Test 1">, problem: :missing_tag, test: "C:/gh/night_15...ight_15_Dec/tool/temp/run_t5p3ec1d/p  [check fails]
+  line  14  redundant      Given there are test cases in the "." directory that have not been cataloged with "@test_case_"
+            coverage: weak, 3 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:509, 510, 512
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line  15  not redundant  When the following task is invoked:
+            without it, line 19 fails: expected `[{object: #<CukeModeler::Scenario:1824 @name: "Test 1">, problem: :missing_tag, test: "C:/gh/night_15...ight_15_Dec/tool/temp/run_t5p3ec1d/p  [check fails]
+  removable together: line 14
+  cost: 3 runs 23.3 s baseline, 3 runs 16.1 s alone, 4 runs 14.3 s groups, 2 runs 12.7 s coverage, 6 runs 26.9 s mutation
+
+testing/cucumber/features/cataloging_tasks.feature:21  Specifying cataloging options
+  line   7  not redundant  * the Rake tasks provided by the gem have been loaded
+            without it, line 26 crashes: Don't know how to build task 'tag_tests' (See the list of available tasks with `rake --tasks`) (RuntimeError)  [step breaks]
+  line  25  redundant      Given there are test cases in the "tests" directory that have not been cataloged with "@foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  26  not redundant  When the following code is run:
+            without it, line 30 fails: expected `[{object: #<CukeModeler::Scenario:1824 @name: "Test 1">, problem: :missing_tag, test: "C:/gh/night_15.../night_15_Dec/tool/temp/run_t5p3ec1d  [check fails]
+  removable together: line 25
+  cost: 3 runs 8.0 s baseline, 3 runs 9.4 s alone, 4 runs 13.7 s groups, 2 runs 6.2 s coverage, 10 runs 34.8 s mutation
+
+testing/cucumber/features/cataloging_tasks.feature:33  Validating test cases
+  line   7  not redundant  * the Rake tasks provided by the gem have been loaded
+            without it, line 41 fails: expected "Coverage report generated for cucumber_tests, cuke_cataloger-fixtures-0228e21c-d1c5-4f03-8b9b-6a3222...473426a22afa to C:/gh/night_15_Dec/to  [check fails]
+  line  37  not redundant  When the following task is invoked:
+            without it, line 41 fails: expected nil to include "Validating tests in '.' with tag '@test_case_'", but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMe  [check fails]
+  removable together: none
+  cost: 3 runs 20.0 s baseline, 2 runs 10.9 s alone, 1 runs 3.2 s groups
+
+testing/cucumber/features/cataloging_tasks.feature:43  Specifying validation options
+  line   7  not redundant  * the Rake tasks provided by the gem have been loaded
+            without it, line 48 fails: expected "Coverage report generated for cucumber_tests, cuke_cataloger-fixtures-0228e21c-d1c5-4f03-8b9b-6a3222...a4d640f528b7 to C:/gh/night_15_Dec/to  [check fails]
+  line  44  not redundant  When the following task is invoked:
+            without it, line 48 fails: expected nil to include "Validating tests in 'C:/gh/night_15_Dec/tool/temp/run_t5p3ec1d/project/environments/../testing/fixtures/tests' with tag '@foo  [check fails]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 2 runs 9.6 s alone, 1 runs 3.0 s groups
+
+testing/cucumber/features/executable.feature:6  Cataloging test cases
+  line  10  not redundant  Given the cuke_cataloger executable is available
+            without it, line 16 fails: expected `[{object: #<CukeModeler::Scenario:1840 @name: "Test 1">, problem: :missing_tag, test: "C:/gh/night_15...ight_15_Dec/tool/temp/run_t5p3ec1d/p  [check fails]
+  line  11  redundant      And there are test cases in the "." directory that have not been cataloged with "@test_case_"
+            coverage: weak, 3 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:509, 510, 512
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line  12  not redundant  When the following command is executed:
+            without it, line 16 fails: expected `[{object: #<CukeModeler::Scenario:1840 @name: "Test 1">, problem: :missing_tag, test: "C:/gh/night_15...ight_15_Dec/tool/temp/run_t5p3ec1d/p  [check fails]
+  removable together: line 11
+  cost: 3 runs 19.5 s baseline, 3 runs 13.7 s alone, 4 runs 13.6 s groups, 2 runs 14.4 s coverage, 6 runs 29.4 s mutation
+
+testing/cucumber/features/executable.feature:18  Specifying cataloging options
+  line  19  not redundant  Given the cuke_cataloger executable is available
+            without it, line 25 fails: expected `[{object: #<CukeModeler::Scenario:1840 @name: "Test 1">, problem: :missing_tag, test: "C:/gh/night_15.../night_15_Dec/tool/temp/run_t5p3ec1d  [check fails]
+  line  20  redundant      And there are test cases in the "tests" directory that have not been cataloged with "@foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  21  not redundant  When the following command is executed:
+            without it, line 25 fails: expected `[{object: #<CukeModeler::Scenario:1840 @name: "Test 1">, problem: :missing_tag, test: "C:/gh/night_15.../night_15_Dec/tool/temp/run_t5p3ec1d  [check fails]
+  removable together: line 20
+  cost: 3 runs 18.2 s baseline, 3 runs 14.2 s alone, 4 runs 14.8 s groups, 2 runs 12.9 s coverage, 10 runs 62.7 s mutation
+
+testing/cucumber/features/executable.feature:28  Validating test cases
+  line  32  not redundant  Given the cuke_cataloger executable is available
+            without it, line 37 fails: expected "" to include "Validating tests in '.' with tag '@test_case_'" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  33  not redundant  When the following command is executed:
+            without it, line 37 fails: expected nil to include "Validating tests in '.' with tag '@test_case_'", but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMe  [check fails]
+  removable together: none
+  cost: 3 runs 18.0 s baseline, 2 runs 8.0 s alone, 1 runs 3.2 s groups
+
+testing/cucumber/features/executable.feature:39  Specifying validation options
+  line  40  not redundant  Given the cuke_cataloger executable is available
+            without it, line 45 fails: expected "" to include "Validating tests in 'C:/gh/night_15_Dec/tool/temp/run_t5p3ec1d/project/environments/../testing/fixtures/tests' with tag '@foo'  [check fails]
+  line  41  not redundant  When the following command is executed:
+            without it, line 45 fails: expected nil to include "Validating tests in 'C:/gh/night_15_Dec/tool/temp/run_t5p3ec1d/project/environments/../testing/fixtures/tests' with tag '@foo  [check fails]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 2 runs 8.5 s alone, 1 runs 4.0 s groups
+
+testing/cucumber/features/formatting.feature:7  Test level tags have the same indentation as the test itself
+  line   8  not redundant  Given the following feature file:
+            without it, line 22 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line  21  not redundant  When the files are processed
+            without it, line 22 fails: expected: "Feature:\n\n@test_case_1\nScenario:\n  * a step\n\n  @test_case_2\n  Scenario:\n  * a step\n\n    @test_case_3\n    Scenario:\n    * a step  [check fails]
+  removable together: none
+  cost: 3 runs 9.8 s baseline, 2 runs 6.1 s alone, 1 runs 5.2 s groups
+
+testing/cucumber/features/formatting.feature:39  The column for sub-ids is appropriately whitespace buffered
+  line  40  not redundant  Given the following feature file:
+            without it, line 59 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line  58  not redundant  When the files are processed
+            without it, line 59 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario Outline:\n    * a step\n  Examples: column name is longer tha...s longer than column name\n    | par  [check fails]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 2 runs 6.3 s alone, 1 runs 3.3 s groups
+
+testing/cucumber/features/formatting.feature:78  The column for sub-ids is last
+  line  79  not redundant  Given a feature file
+            without it, line 81 crashes: undefined method 'first' for nil (NoMethodError)  [check crashes]
+  line  80  not redundant  When the file is processed
+            without it, line 81 fails: expected: "test_case_id"  [check fails]
+  removable together: none
+  cost: 3 runs 11.5 s baseline, 2 runs 7.0 s alone, 1 runs 3.1 s groups
+
+testing/cucumber/features/formatting.feature:83  Test tags can be added above existing tags
+  line  84  not redundant  Given the following feature file:
+            without it, line 97 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line  95  not redundant  And the tag should be at the "top"
+            without it, line 97 fails: expected: "Feature:\n\n  @test_case_1\n  @tag_1\n  @tag_2 @tag_3\n\n  Scenario: Test with tags\n\n  @test_case_2\n  Scenario: Test without tags"  [check fails]
+  line  96  not redundant  When the files are processed
+            without it, line 97 fails: expected: "Feature:\n\n  @test_case_1\n  @tag_1\n  @tag_2 @tag_3\n\n  Scenario: Test with tags\n\n  @test_case_2\n  Scenario: Test without tags"  [check fails]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 3 runs 10.5 s alone, 4 runs 12.7 s groups
+
+testing/cucumber/features/formatting.feature:111  Test tags can be added below existing tags
+  line 112  not redundant  Given the following feature file:
+            without it, line 125 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 123  not redundant  And the tag should be at the "bottom"
+            without it, line 125 fails: expected: "Feature:\n\n  @tag_1\n  @tag_2 @tag_3\n  @test_case_1\n\n  Scenario: Test with tags\n\n  @test_case_2\n  Scenario: Test without tags"  [check fails]
+  line 124  not redundant  When the files are processed
+            without it, line 125 fails: expected: "Feature:\n\n  @tag_1\n  @tag_2 @tag_3\n  @test_case_1\n\n  Scenario: Test with tags\n\n  @test_case_2\n  Scenario: Test without tags"  [check fails]
+  removable together: none
+  cost: 3 runs 10.3 s baseline, 3 runs 10.7 s alone, 4 runs 13.1 s groups
+
+testing/cucumber/features/formatting.feature:139  Test tags can be added adjacent to the test
+  line 140  not redundant  Given the following feature file:
+            without it, line 153 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 151  redundant      And the tag should be at the "side"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 152  not redundant  When the files are processed
+            without it, line 153 fails: expected: "Feature:\n\n  @tag_1\n  @tag_2 @tag_3\n\n  @test_case_1\n  Scenario: Test with tags\n\n  @test_case_2\n  Scenario: Test without tags"  [check fails]
+  removable together: line 151
+  cost: 3 runs 10.1 s baseline, 3 runs 9.9 s alone, 4 runs 12.8 s groups, 2 runs 6.5 s coverage, 10 runs 33.4 s mutation
+
+testing/cucumber/features/formatting.feature:167  Test tagging location defaults to adjacent
+  line 168  not redundant  Given the following feature file:
+            without it, line 179 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 177  redundant      And the tag location is unspecified
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 178  not redundant  When the files are processed
+            without it, line 179 fails: expected: "Feature:\n\n  @tag_1\n  @tag_2 @tag_3\n\n  @test_case_1\n  Scenario:"  [check fails]
+  removable together: line 177
+  cost: 3 runs 9.4 s baseline, 3 runs 9.8 s alone, 4 runs 12.6 s groups, 2 runs 6.9 s coverage, 10 runs 35.5 s mutation
+
+testing/cucumber/features/tag_indexing.feature:15  Used indexes can be determined
+  line  16  not redundant  Given the following feature file "file1.feature":
+            without it, line 62 fails: expected collection contained:  ["1", "5", "7", "7-1", "7-2", "8-1"]  [check fails]
+  line  53  not redundant  And the following feature file "file2.feature":
+            without it, line 62 fails: expected collection contained:  ["1", "5", "7", "7-1", "7-2", "8-1"]  [check fails]
+  line  61  not redundant  When the existing ids are determined
+            without it, line 62 fails: expected a collection that can be converted to an array with `#to_ary` or `#to_a`, but got nil (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 10.0 s alone, 4 runs 12.7 s groups
+
+testing/cucumber/features/tag_indexing.feature:71  No existing tags
+  line  72  not redundant  Given the following feature file:
+            without it, line 80 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line  79  not redundant  When the file is processed
+            without it, line 80 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario:\n    * a step"  [check fails]
+  removable together: none
+  cost: 3 runs 9.6 s baseline, 2 runs 6.6 s alone, 1 runs 3.0 s groups
+
+testing/cucumber/features/tag_indexing.feature:89  Existing tags
+  line  90  not redundant  Given the following feature file:
+            without it, line 110 fails: expected: "Feature:\n\n  @test_case_6\n  Scenario:\n    * a step\n\n  @test_case_1\n  Scenario:\n    * a step"  [check fails]
+  line 101  not redundant  And the following feature file:
+            without it, line 110 fails: expected: "Feature:\n\n  @test_case_6\n  Scenario:\n    * a step\n\n  @test_case_1\n  Scenario:\n    * a step"  [check fails]
+  line 109  not redundant  When the file is processed
+            without it, line 110 fails: expected: "Feature:\n\n  @test_case_6\n  Scenario:\n    * a step\n\n  @test_case_1\n  Scenario:\n    * a step"  [check fails]
+  removable together: none
+  cost: 3 runs 10.1 s baseline, 3 runs 9.9 s alone, 4 runs 12.5 s groups
+
+testing/cucumber/features/tag_indexing.feature:131  Explicit starting index
+  line 136  not redundant  Given the following feature file:
+            without it, line 152 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 150  not redundant  And a start index of "1"
+            without it, line 152 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario:\n    * a step\n\n  @test_case_1\n  Scenario:\n    * a step\n\n  @test_case_2\n  Scenario:\n    * a   [check fails]
+  line 151  not redundant  When the file is processed
+            without it, line 152 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario:\n    * a step\n\n  @test_case_1\n  Scenario:\n    * a step\n\n  @test_case_2\n  Scenario:\n    * a   [check fails]
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 3 runs 9.5 s alone, 4 runs 14.2 s groups
+
+testing/cucumber/features/tag_indexing.feature:170  Outline, no existing sub-ids
+  line 171  not redundant  Given the following feature file:
+            without it, line 182 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 181  not redundant  When the file is processed
+            without it, line 182 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario Outline:\n    * a <param>\n  Examples:\n    | param | test_case_id |\n    | value | 1-1          |"  [check fails]
+  removable together: none
+  cost: 3 runs 9.6 s baseline, 2 runs 6.2 s alone, 1 runs 3.3 s groups
+
+testing/cucumber/features/tag_indexing.feature:194  Outline, existing sub-ids
+  line 199  not redundant  Given the following feature file:
+            without it, line 230 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 229  not redundant  When the file is processed
+            without it, line 230 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario Outline:\n    * a <param>\n  Examples:\n    | param  | test_c...against\n    * a <param>\n  Examples  [check fails]
+  removable together: none
+  cost: 3 runs 9.7 s baseline, 2 runs 6.1 s alone, 1 runs 3.2 s groups
+
+testing/cucumber/features/tag_indexing.feature:262  Outline, explicit starting index
+  line 269  not redundant  Given the following feature file:
+            without it, line 294 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 290  redundant      And a start index of "2"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 291  not redundant  And a start index of "1" for testcase "1"
+            without it, line 294 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario Outline:\n    * a <param>\n  Examples:\n    | param  | test_c...e_id |\n    | value1 | 2-1            [check fails]
+  line 292  not redundant  And a start index of "1" for testcase "2"
+            without it, line 294 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario Outline:\n    * a <param>\n  Examples:\n    | param  | test_c...e_id |\n    | value1 | 2-1            [check fails]
+  line 293  not redundant  When the file is processed
+            without it, line 294 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario Outline:\n    * a <param>\n  Examples:\n    | param  | test_c...e_id |\n    | value1 | 2-1            [check fails]
+  removable together: line 290
+  cost: 3 runs 11.0 s baseline, 5 runs 16.1 s alone, 17 runs 56.1 s groups, 2 runs 6.8 s coverage, 9 runs 29.6 s mutation
+
+testing/cucumber/features/tag_indexing.feature:317  Default indexing still applies to non-explicit indexes
+  line 318  not redundant  Given the following feature file:
+            without it, line 341 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 339  not redundant  And a start index of "1" for testcase "2"
+            without it, line 341 fails: expected: "Feature:\n\n  @test_case_3\n  Scenario Outline: Letting the default set the primary index\n    * a <...e_id |\n    | value1 | 2-1            [check fails]
+  line 340  not redundant  When the file is processed
+            without it, line 341 fails: expected: "Feature:\n\n  @test_case_3\n  Scenario Outline: Letting the default set the primary index\n    * a <...e_id |\n    | value1 | 2-1            [check fails]
+  removable together: none
+  cost: 3 runs 9.2 s baseline, 3 runs 11.3 s alone, 4 runs 12.7 s groups
+
+testing/cucumber/features/test_case_scanning.feature:6  Finds all tagged tests
+  line   7  not redundant  Given the following feature file "file1.feature":
+            without it, line 52 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-26348-4ak1a4/file1.feature:11", "C:/gh/night_15_Dec...a4/file1.featu  [check fails]
+  line  42  not redundant  And the following feature file "file2.feature":
+            without it, line 52 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-9476-reragb/file1.feature:11", "C:/gh/night_15_Dec/...agb/file1.feat  [check fails]
+  line  50  redundant      And a tag prefix of "@test_case_"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  51  not redundant  When the files are scanned
+            without it, line 52 crashes: undefined method 'collect' for nil (NoMethodError)  [check crashes]
+  removable together: line 50
+  cost: 3 runs 9.8 s baseline, 4 runs 13.5 s alone, 11 runs 35.5 s groups, 2 runs 6.7 s coverage, 8 runs 28.1 s mutation
+
+testing/cucumber/features/test_case_scanning_payload.feature:5  Scanned scenario
+  line   6  not redundant  Given the following feature file "file1.feature":
+            without it, line 14 crashes: wrong number of arguments (given 0, expected 1..3) (ArgumentError)  [step breaks]
+  line  14  not redundant  When the files are scanned
+            without it, line 15 crashes: undefined method 'first' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 2 runs 7.4 s alone, 1 runs 4.2 s groups
+
+testing/cucumber/features/test_case_scanning_payload.feature:17  Scanned outline
+  line  18  not redundant  Given the following feature file "test_file.feature":
+            without it, line 29 crashes: wrong number of arguments (given 0, expected 1..3) (ArgumentError)  [step breaks]
+  line  29  not redundant  When the files are scanned
+            without it, line 30 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.9 s baseline, 2 runs 7.3 s alone, 1 runs 3.6 s groups
+
+testing/cucumber/features/test_case_tagging.feature:10  Tagging tests that don't have id tags
+  line  14  not redundant  Given the following feature file:
+            without it, line 30 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line  29  not redundant  When the file is processed
+            without it, line 30 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario:\n    * a step\n\n  @test_case_2\n  Scenario Outline:\n    * ...case_id |\n    | value 1 | 2-1        [check fails]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 2 runs 5.9 s alone, 1 runs 3.5 s groups
+
+testing/cucumber/features/test_case_tagging.feature:48  Tagging tests that already have id tags
+  line  52  not redundant  Given the following feature file:
+            without it, line 70 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line  69  redundant      When the file is processed
+            coverage: weak, 110 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:20, 21, 26, 28, 30, 31, 33, 37, 40, 42 and 100 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 69
+  cost: 3 runs 10.4 s baseline, 2 runs 7.6 s alone, 1 runs 3.3 s groups, 2 runs 6.5 s coverage, 7 runs 24.0 s mutation
+
+testing/cucumber/features/test_case_tagging.feature:89  Tagging outlines that are partially 'filled in'
+  line  93  not redundant  Given the following feature file:
+            without it, line 119 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line 118  not redundant  When the file is processed
+            without it, line 119 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario Outline: Has an id tag, but no sub-ids\n    * a step\n  Examp...n  Examples: Doesn't have id column\  [check fails]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 2 runs 6.7 s alone, 1 runs 3.2 s groups
+
+testing/cucumber/features/test_case_tagging.feature:146  Tagging a multi-file test suite
+  line 147  not redundant  Given the following feature file:
+            without it, line 170 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario:\n    * a step"  [check fails]
+  line 154  not redundant  And the following feature file:
+            without it, line 178 crashes: no implicit conversion of nil into String (TypeError)  [check crashes]
+  line 169  not redundant  When the files are processed
+            without it, line 170 fails: expected: "Feature:\n\n  @test_case_1\n  Scenario:\n    * a step"  [check fails]
+  removable together: none
+  cost: 3 runs 10.0 s baseline, 3 runs 9.5 s alone, 4 runs 13.7 s groups
+
+testing/cucumber/features/test_case_validation.feature:11  Detection of missing test ids when not present
+  line  12  not redundant  Given the following feature file "has_untagged_tests.feature":
+            without it, line 20 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-16812-wfvy7x/has_untagged_tests.feature:3"]  [check fails]
+  line  19  not redundant  When the ids in the test suite are validated
+            without it, line 20 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 2 runs 6.9 s alone, 1 runs 3.5 s groups
+
+testing/cucumber/features/test_case_validation.feature:23  Detection of missing test ids when present
+  line  24  redundant      Given the following feature file:
+            coverage: weak, 45 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 169, 173, 174 and 35 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  32  not redundant  When the ids in the test suite are validated
+            without it, line 33 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 24
+  cost: 3 runs 10.1 s baseline, 2 runs 6.2 s alone, 1 runs 3.6 s groups, 2 runs 6.4 s coverage, 6 runs 19.6 s mutation
+
+testing/cucumber/features/test_case_validation.feature:35  Detection of missing sub-id in an outline row when present
+  line  36  not redundant  Given the following feature file "has_untagged_rows.feature":
+            without it, line 49 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-20828-1gjnjm/has_untagged_rows.feature:8"]  [check fails]
+  line  48  not redundant  When the ids in the test suite are validated
+            without it, line 49 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.2 s baseline, 2 runs 6.1 s alone, 1 runs 3.0 s groups
+
+testing/cucumber/features/test_case_validation.feature:52  Detection of missing sub-id in an outline row when not present
+  line  53  redundant      Given the following feature file:
+            coverage: weak, 95 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 161, 162, 163 and 85 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  65  not redundant  When the ids in the test suite are validated
+            without it, line 66 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 53
+  cost: 3 runs 9.8 s baseline, 2 runs 6.3 s alone, 1 runs 3.0 s groups, 2 runs 6.9 s coverage, 6 runs 20.0 s mutation
+
+testing/cucumber/features/test_case_validation.feature:68  Detection of missing sub-id parameter column in an outline example when present
+  line  69  not redundant  Given the following feature file "has_missing_id_param.feature":
+            without it, line 81 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-5024-s9xjx2/has_missing_id_param.feature:6"]  [check fails]
+  line  80  not redundant  When the ids in the test suite are validated
+            without it, line 81 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.6 s baseline, 2 runs 7.8 s alone, 1 runs 3.2 s groups
+
+testing/cucumber/features/test_case_validation.feature:84  Detection of missing sub-id parameter column in an outline example when not present
+  line  85  redundant      Given the following feature file:
+            coverage: weak, 95 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 161, 162, 163 and 85 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  96  not redundant  When the ids in the test suite are validated
+            without it, line 97 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 85
+  cost: 3 runs 9.2 s baseline, 2 runs 6.6 s alone, 1 runs 5.1 s groups, 2 runs 6.8 s coverage, 6 runs 20.1 s mutation
+
+testing/cucumber/features/test_case_validation.feature:99  Detection of duplicate ids when present
+  line 100  not redundant  Given the following feature file "has_duplicated_tag.feature":
+            without it, line 113 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-30292-wp4r31/has_duplicated_tag.feature:4", "C:/gh/night_15_Dec/tmp/  [check fails]
+  line 112  not redundant  When the ids in the test suite are validated
+            without it, line 113 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 2 runs 6.3 s alone, 1 runs 3.0 s groups
+
+testing/cucumber/features/test_case_validation.feature:117  Detection of duplicate ids when not present
+  line 118  redundant      Given the following feature file:
+            coverage: weak, 50 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 131, 133, 135, 137, 138, 147, 151, 155, 156 and 40 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 130  not redundant  When the ids in the test suite are validated
+            without it, line 131 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 118
+  cost: 3 runs 10.0 s baseline, 2 runs 7.2 s alone, 1 runs 4.4 s groups, 2 runs 7.7 s coverage, 7 runs 23.3 s mutation
+
+testing/cucumber/features/test_case_validation.feature:133  Detection of duplicate sub-ids when present
+  line 134  not redundant  Given the following feature file "has_duplicated_id.feature":
+            without it, line 151 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-31000-ide5rh/has_duplicated_id.feature:12", "C:/gh/...ure:13", "C:/g  [check fails]
+  line 150  not redundant  When the ids in the test suite are validated
+            without it, line 151 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.8 s baseline, 2 runs 6.6 s alone, 1 runs 3.0 s groups
+
+testing/cucumber/features/test_case_validation.feature:156  Detection of duplicate sub-ids when not present
+  line 157  redundant      Given the following feature file:
+            coverage: weak, 95 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 161, 162, 163 and 85 more
+            mutants: without it the scenario misses 4 of the 5 it finds (6 made)
+  line 173  not redundant  When the ids in the test suite are validated
+            without it, line 174 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 157
+  cost: 3 runs 9.8 s baseline, 2 runs 6.6 s alone, 1 runs 3.6 s groups, 2 runs 7.6 s coverage, 8 runs 27.4 s mutation
+
+testing/cucumber/features/test_case_validation.feature:176  Row sub id does not match test id when present
+  line 179  not redundant  Given the following feature file "has_mismatched_id.feature":
+            without it, line 210 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-25508-3do7rp/has_mismatched_id.feature:14", "C:/gh/night_15_Dec/tmp/  [check fails]
+  line 209  not redundant  When the ids in the test suite are validated
+            without it, line 210 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.8 s baseline, 2 runs 8.1 s alone, 1 runs 3.2 s groups
+
+testing/cucumber/features/test_case_validation.feature:214  Row sub id does not match test id when not present
+  line 215  redundant      Given the following feature file:
+            coverage: weak, 95 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 161, 162, 163 and 85 more
+            mutants: without it the scenario misses 4 of the 4 it finds (6 made)
+  line 226  not redundant  When the ids in the test suite are validated
+            without it, line 227 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 215
+  cost: 3 runs 9.3 s baseline, 2 runs 6.7 s alone, 1 runs 3.4 s groups, 2 runs 7.6 s coverage, 7 runs 23.6 s mutation
+
+testing/cucumber/features/test_case_validation.feature:229  More than one id tag when present
+  line 230  not redundant  Given the following feature file "has_multiple_test_ids.feature":
+            without it, line 240 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-28248-praibk/has_multiple_test_ids.feature:5"]  [check fails]
+  line 239  not redundant  When the ids in the test suite are validated
+            without it, line 240 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.8 s baseline, 2 runs 6.2 s alone, 1 runs 3.1 s groups
+
+testing/cucumber/features/test_case_validation.feature:243  More than one id tag when not present
+  line 244  redundant      Given the following feature file:
+            coverage: weak, 45 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 169, 173, 174 and 35 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line 252  not redundant  When the ids in the test suite are validated
+            without it, line 253 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 244
+  cost: 3 runs 9.7 s baseline, 2 runs 6.5 s alone, 1 runs 3.2 s groups, 2 runs 6.3 s coverage, 6 runs 21.2 s mutation
+
+testing/cucumber/features/test_case_validation.feature:255  Sub id is malformed when present
+  line 256  not redundant  Given the following feature file "has_mismatched_id.feature":
+            without it, line 270 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-12864-if07eq/has_mismatched_id.feature:10", "C:/gh/night_15_Dec/tmp/  [check fails]
+  line 269  not redundant  When the ids in the test suite are validated
+            without it, line 270 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.2 s baseline, 2 runs 6.5 s alone, 1 runs 3.0 s groups
+
+testing/cucumber/features/test_case_validation.feature:274  Sub id is malformed when not present
+  line 275  redundant      Given the following feature file:
+            coverage: weak, 95 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 161, 162, 163 and 85 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 286  not redundant  When the ids in the test suite are validated
+            without it, line 287 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 275
+  cost: 3 runs 9.5 s baseline, 2 runs 6.1 s alone, 1 runs 3.3 s groups, 2 runs 6.5 s coverage, 7 runs 22.6 s mutation
+
+testing/cucumber/features/test_case_validation.feature:289  Features cannot have test case id tags, present
+  line 294  not redundant  Given the following feature file "has_a_feature_level_test_tag.feature":
+            without it, line 304 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-26944-avbmxa/has_a_feature_level_test_tag.feature:2"]  [check fails]
+  line 303  not redundant  When the ids in the test suite are validated
+            without it, line 304 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.7 s baseline, 2 runs 6.1 s alone, 1 runs 3.5 s groups
+
+testing/cucumber/features/test_case_validation.feature:307  Features cannot have test case id tags, not present
+  line 308  redundant      Given the following feature file "has_no_feature_level_test_tag.feature":
+            coverage: weak, 45 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 169, 173, 174 and 35 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line 316  not redundant  When the ids in the test suite are validated
+            without it, line 317 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 308
+  cost: 3 runs 10.5 s baseline, 2 runs 6.3 s alone, 1 runs 3.0 s groups, 2 runs 6.5 s coverage, 6 runs 21.0 s mutation
+
+testing/cucumber/features/test_case_validation.feature:319  Detection of missing test ids when present
+  line 320  redundant      Given the following feature file:
+            coverage: weak, 45 product lines run only because of it: lib/cuke_cataloger/unique_test_case_tagger.rb:127, 147, 151, 155, 156, 157, 159, 169, 173, 174 and 35 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 328  not redundant  When the ids in the test suite are validated
+            without it, line 329 fails: expected nil to respond to `empty?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 320
+  cost: 3 runs 10.1 s baseline, 2 runs 7.3 s alone, 1 runs 3.2 s groups, 2 runs 6.4 s coverage, 7 runs 23.6 s mutation
+
+testing/cucumber/features/test_case_validation.feature:331  Validation covers entire test suite
+  line 332  not redundant  Given the following feature file "has_untagged_tests.feature":
+            without it, line 349 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-9228-uaqwsv/has_even_more_untagged_tests.feature:3", "C:/gh/night_15  [check fails]
+  line 339  not redundant  And the following feature file "has_even_more_untagged_tests.feature":
+            without it, line 349 fails: expected collection contained:  ["C:/gh/night_15_Dec/tmp/cuke_cataloger/d20261216-9244-nn42gl/has_even_more_untagged_tests.feature:3", "C:/gh/night_15  [check fails]
+  line 348  not redundant  When the ids in the test suite are validated
+            without it, line 349 crashes: private method 'select' called for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 3 runs 9.4 s alone, 4 runs 14.7 s groups
+
+=== 50 scenarios, 50 analysed, 0 left out
+119 steps checked, 19 redundant alone, 100 not redundant, 19 removable together
+why the needed steps are needed: 67 check fails, 30 check crashes, 3 step breaks
+group search: 49 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+coverage: 19 redundant steps: 6 strong, 13 weak; 0 groups: -
+mutation: 114 mutants, 53 found by the unchanged scenario; finds lost without a redundant step: 27 of 53, without the group: 0 of 0
+
+cost: 150 runs 560.9 s baseline, 119 runs 420.0 s alone, 118 runs 396.4 s groups, 38 runs 148.2 s coverage, 142 runs 526.7 s mutation
+total: 567 runs of Cucumber-Ruby in 2052.3 s

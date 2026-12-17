@@ -1,0 +1,19 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/stack_trace_report.feature,8,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,step 9,yes,no
+behavex,tests/features/stack_trace_report.feature,8,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,step 9,,no
+behavex,tests/features/stack_trace_report.feature,8,behavex/utils.py:561,no,return all_scenarios,pass,no,step 9,,no
+behavex,tests/features/stack_trace_report.feature,8,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 9,yes,no
+behavex,tests/features/stack_trace_report.feature,8,behavex/global_vars.py:35,no,self._execution_end_time = None,pass,no,step 9,,no
+behavex,tests/features/stack_trace_report.feature,8,behavex/utils.py:361,no,"_BEHAVEX_CONFIG_SECTIONS = frozenset({'params', 'output', 'test_run', 'progress_bar'})",pass,no,step 9,,no
+behavex,tests/features/stack_trace_report.feature,19,behavex/global_vars.py:209,no,global_vars = GlobalVars(),pass,yes,step 20,yes,no
+behavex,tests/features/stack_trace_report.feature,19,behavex/global_vars.py:35,no,self._execution_end_time = None,pass,no,step 20,,no
+behavex,tests/features/stack_trace_report.feature,19,behavex/global_vars.py:30,no,self._retried_scenarios = {},pass,no,step 20,,no
+behavex,tests/features/stack_trace_report.feature,19,behavex/conf_mgr.py:85,no,"CONFIG = ConfigObj(CONFIG_PATH, configspec=spec)",pass,yes,step 20,yes,no
+behavex,tests/features/stack_trace_report.feature,19,behavex/execution_singleton.py:6,no,if cls not in cls._instances:,if False:,yes,step 20,yes,no
+behavex,tests/features/stack_trace_report.feature,19,behavex/conf_mgr.py:129,no,return result,pass,no,step 20,,no
+behavex,tests/features/stack_trace_report.feature,29,behavex/utils.py:710,no,"result = re.search(pattern, tag, re.IGNORECASE)",pass,no,step 30,,no
+behavex,tests/features/stack_trace_report.feature,29,behavex/utils.py:542,no,scenario_tags = list(scenario_tags),pass,no,step 30,,no
+behavex,tests/features/stack_trace_report.feature,29,behavex/global_vars.py:132,no,if self._tag_expression_version is None:,if False:,no,step 30,,no
+behavex,tests/features/stack_trace_report.feature,29,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 30,,no
+behavex,tests/features/stack_trace_report.feature,29,behavex/conf_mgr.py:93,no,self.config = get_config(),pass,yes,step 30,yes,no
+behavex,tests/features/stack_trace_report.feature,29,behavex/global_vars.py:19,no,"self._behave_tags_file = os.path.join('behave', 'behave.tags')",pass,no,step 30,,no

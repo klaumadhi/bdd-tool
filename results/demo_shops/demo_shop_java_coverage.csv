@@ -1,0 +1,37 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+demo_shop_java,src/test/resources/features/cache.feature,3,step 4,weak,4,2,src/main/java/shop/PageCache.java:12 src/main/java/shop/PageCache.java:13
+demo_shop_java,src/test/resources/features/cache.feature,3,step 5,weak,4,1,src/main/java/shop/PageCache.java:16
+demo_shop_java,src/test/resources/features/cache.feature,3,group 4 5,weak,4,4,src/main/java/shop/PageCache.java:6 src/main/java/shop/PageCache.java:12 src/main/java/shop/PageCache.java:13 src/main/java/shop/PageCache.java:16
+demo_shop_java,src/test/resources/features/cart.feature,3,step 5,weak,23,2,src/main/java/shop/Accounts.java:6 src/main/java/shop/Accounts.java:7
+demo_shop_java,src/test/resources/features/coupon_codes.feature,3,step 8,weak,37,6,src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11
+demo_shop_java,src/test/resources/features/coupons.feature,8,step 5,weak,37,6,src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11
+demo_shop_java,src/test/resources/features/coupons.feature,8,step 11,strong,37,0,
+demo_shop_java,src/test/resources/features/coupons.feature,8,group 5 11,weak,37,6,src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11
+demo_shop_java,src/test/resources/features/coupons.feature,16,step 5,weak,29,6,src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11
+demo_shop_java,src/test/resources/features/coupons.feature,16,step 6,weak,29,2,src/main/java/shop/Accounts.java:6 src/main/java/shop/Accounts.java:7
+demo_shop_java,src/test/resources/features/coupons.feature,16,group 5 6,weak,29,8,src/main/java/shop/Accounts.java:6 src/main/java/shop/Accounts.java:7 src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11
+demo_shop_java,src/test/resources/features/coupons.feature,20,step 5,weak,37,6,src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11
+demo_shop_java,src/test/resources/features/coupons.feature,20,step 22,strong,37,0,
+demo_shop_java,src/test/resources/features/coupons.feature,20,step 23,strong,37,0,
+demo_shop_java,src/test/resources/features/coupons.feature,20,group 5 22,weak,37,6,src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11
+demo_shop_java,src/test/resources/features/delivery.feature,8,step 6,weak,23,2,src/main/java/shop/Accounts.java:10 src/main/java/shop/Accounts.java:11
+demo_shop_java,src/test/resources/features/delivery.feature,8,step 9,strong,23,0,
+demo_shop_java,src/test/resources/features/delivery.feature,8,group 5 6 9,weak,23,4,src/main/java/shop/Accounts.java:6 src/main/java/shop/Accounts.java:7 src/main/java/shop/Accounts.java:10 src/main/java/shop/Accounts.java:11
+demo_shop_java,src/test/resources/features/delivery.feature,16,step 17,weak,26,3,src/main/java/shop/Accounts.java:14 src/main/java/shop/Accounts.java:17 src/main/java/shop/Accounts.java:18
+demo_shop_java,src/test/resources/features/delivery.feature,16,step 19,strong,26,0,
+demo_shop_java,src/test/resources/features/delivery.feature,16,group 5 6 17 19,weak,26,7,src/main/java/shop/Accounts.java:6 src/main/java/shop/Accounts.java:7 src/main/java/shop/Accounts.java:10 src/main/java/shop/Accounts.java:11 src/main/java/shop/Accounts.java:14 src/main/java/shop/Accounts.java:17 src/main/java/shop/Accounts.java:18
+demo_shop_java,src/test/resources/features/delivery.feature,23,step 6,weak,25,2,src/main/java/shop/Accounts.java:10 src/main/java/shop/Accounts.java:11
+demo_shop_java,src/test/resources/features/delivery.feature,23,group 5 6 26 27,weak,25,6,src/main/java/shop/Accounts.java:6 src/main/java/shop/Accounts.java:7 src/main/java/shop/Accounts.java:10 src/main/java/shop/Accounts.java:11 src/main/java/shop/Cart.java:32 src/main/java/shop/Cart.java:35
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,step 7,strong,31,0,
+demo_shop_java,src/test/resources/features/more_kinds.feature,3,step 8,strong,31,0,
+demo_shop_java,src/test/resources/features/more_kinds.feature,13,step 14,strong,21,0,
+demo_shop_java,src/test/resources/features/more_kinds.feature,20,step 22,strong,31,0,
+demo_shop_java,src/test/resources/features/shop_info.feature,3,step 8,strong,21,0,
+demo_shop_java,src/test/resources/features/shop_info.feature,15,step 17,strong,21,0,
+demo_shop_java,src/test/resources/features/shop_info.feature,24,step 25,weak,6,6,src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,step 6,weak,19,4,src/main/java/shop/Cart.java:38 src/main/java/shop/Cart.java:39 src/main/java/shop/Errors.java:33 src/main/java/shop/Errors.java:34
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,step 13,weak,26,7,src/main/java/shop/Accounts.java:14 src/main/java/shop/Accounts.java:17 src/main/java/shop/Accounts.java:18 src/main/java/shop/Cart.java:41 src/main/java/shop/Cart.java:42 src/main/java/shop/Errors.java:26 src/main/java/shop/Errors.java:27
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,group 12 13,weak,26,9,src/main/java/shop/Accounts.java:10 src/main/java/shop/Accounts.java:11 src/main/java/shop/Accounts.java:14 src/main/java/shop/Accounts.java:17 src/main/java/shop/Accounts.java:18 src/main/java/shop/Cart.java:41 src/main/java/shop/Cart.java:42 src/main/java/shop/Errors.java:26 src/main/java/shop/Errors.java:27
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,step 21,strong,27,0,
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,step 23,weak,27,6,src/main/java/shop/Cart.java:23 src/main/java/shop/Cart.java:48 src/main/java/shop/Cart.java:49 src/main/java/shop/Cart.java:50 src/main/java/shop/Cart.java:51 src/main/java/shop/Cart.java:52
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,group 20 21 23,weak,27,12,src/main/java/shop/Cart.java:23 src/main/java/shop/Cart.java:48 src/main/java/shop/Cart.java:49 src/main/java/shop/Cart.java:50 src/main/java/shop/Cart.java:51 src/main/java/shop/Cart.java:52 src/main/java/shop/Store.java:3 src/main/java/shop/Store.java:4 src/main/java/shop/Store.java:5 src/main/java/shop/Store.java:9 src/main/java/shop/Store.java:10 src/main/java/shop/Store.java:11

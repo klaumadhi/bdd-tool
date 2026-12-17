@@ -1,0 +1,49 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+gimme,features/old/stub_basic.feature,37,lib/gimme/store.rb:8,yes,@store.clear,nil,no,group 38 39,,no
+gimme,features/old/stub_basic.feature,37,lib/gimme/resolves_methods.rb:17,yes,elsif !@cls.instance_methods.include?(named(@sym)),elsif false,no,group 38 39,,no
+gimme,features/old/stub_basic.feature,37,lib/gimme/gives.rb:7,yes,@raises_no_method_error = true,nil,no,group 38 39,,no
+gimme,features/old/stub_basic.feature,37,lib/gimme/reset.rb:9,no,@@stuff_to_do_on_every_reset << blk,nil,no,group 38 39,,no
+gimme,features/old/stub_basic.feature,37,lib/gimme/resolves_methods.rb:29,no,"if RUBY_VERSION >= ""1.9.2""",if false,yes,group 38 39,no,yes
+gimme,features/old/stub_basic.feature,37,lib/gimme/reset.rb:2,no,@@stuff_to_do_on_reset = [],nil,yes,group 38 39,yes,no
+gimme,features/old/unknown_methods.feature,10,lib/gimme/resolves_methods.rb:7,yes,@args = args,nil,no,step 11,,no
+gimme,features/old/unknown_methods.feature,10,lib/gimme/store.rb:17,yes,id = double.__id__,nil,yes,step 11,no (the line does not run),yes
+gimme,features/old/unknown_methods.feature,10,lib/gimme/store.rb:18,yes,@store[id] ||= {},nil,yes,step 11,no (the line does not run),yes
+gimme,features/old/unknown_methods.feature,10,lib/gimme/reset.rb:6,no,if situation == :once,if false,no,step 11,,no
+gimme,features/old/unknown_methods.feature,10,lib/gimme/test_double.rb:12,no,@@gimme_count = 0,nil,yes,step 11,no,yes
+gimme,features/old/unknown_methods.feature,10,lib/gimme/test_double.rb:5,no,instance_methods.each { |m| undef_method m unless m =~ /^__/ },nil,no,step 11,,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/invokes_satisfied_stubbing.rb:8,no,"if blk = @finder.find(method, args)",if false,no,step 17,,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/invokes_satisfied_stubbing.rb:8,yes,"if blk = @finder.find(method, args)",if false,no,group 16 17,,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/invokes_satisfied_stubbing.rb:11,no,false,nil,no,step 17,,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/invokes_satisfied_stubbing.rb:11,yes,false,nil,no,group 16 17,,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/resolves_methods.rb:7,no,@args = args,nil,no,step 17,,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/resolves_methods.rb:7,yes,@args = args,nil,no,group 16 17,,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/test_double.rb:12,no,@@gimme_count = 0,nil,yes,step 17,yes,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/test_double.rb:12,no,@@gimme_count = 0,nil,yes,group 16 17,no,yes
+gimme,features/old/unknown_methods.feature,15,lib/gimme/verifies.rb:8,no,@raises_no_method_error = true,nil,yes,step 17,yes,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/verifies.rb:8,no,@raises_no_method_error = true,nil,yes,group 16 17,no,yes
+gimme,features/old/unknown_methods.feature,15,lib/gimme/test_double.rb:13,no,Gimme.on_reset(:every) { @@gimme_count = 0 },nil,no,step 17,,no
+gimme,features/old/unknown_methods.feature,15,lib/gimme/test_double.rb:13,no,Gimme.on_reset(:every) { @@gimme_count = 0 },nil,no,group 16 17,,no
+gimme,features/old/unknown_methods.feature,30,lib/gimme/store.rb:18,yes,@store[id] ||= {},nil,yes,step 32,no (the line does not run),yes
+gimme,features/old/unknown_methods.feature,30,lib/gimme/store.rb:18,yes,@store[id] ||= {},nil,yes,group 31 32,no (the line does not run),yes
+gimme,features/old/unknown_methods.feature,30,lib/gimme/resolves_methods.rb:7,yes,@args = args,nil,no,step 32,,no
+gimme,features/old/unknown_methods.feature,30,lib/gimme/resolves_methods.rb:7,yes,@args = args,nil,no,group 31 32,,no
+gimme,features/old/unknown_methods.feature,30,lib/gimme/stubbing_store.rb:14,yes,@@stubbings ||= StubbingStore.new,nil,yes,step 32,no (the line does not run),yes
+gimme,features/old/unknown_methods.feature,30,lib/gimme/stubbing_store.rb:14,yes,@@stubbings ||= StubbingStore.new,nil,yes,group 31 32,no (the line does not run),yes
+gimme,features/old/unknown_methods.feature,30,lib/gimme/test_double.rb:6,no,$VERBOSE = warning_level,nil,no,step 32,,no
+gimme,features/old/unknown_methods.feature,30,lib/gimme/test_double.rb:6,no,$VERBOSE = warning_level,nil,no,group 31 32,,no
+gimme,features/old/unknown_methods.feature,30,lib/gimme/reset.rb:2,no,@@stuff_to_do_on_reset = [],nil,yes,step 32,yes,no
+gimme,features/old/unknown_methods.feature,30,lib/gimme/reset.rb:2,no,@@stuff_to_do_on_reset = [],nil,yes,group 31 32,yes,no
+gimme,features/old/unknown_methods.feature,30,lib/gimme/store.rb:3,no,@store = {},nil,no,step 32,,no
+gimme,features/old/unknown_methods.feature,30,lib/gimme/store.rb:3,no,@store = {},nil,no,group 31 32,,no
+gimme,features/old/verify_no_args.feature,7,lib/gimme/test_double.rb:17,no,@cls = cls_or_name if cls_or_name.kind_of?(Class),nil,no,step 9,,no
+gimme,features/old/verify_no_args.feature,7,lib/gimme/compares_args.rb:6,no,@expected = expected,nil,yes,step 9,yes,no
+gimme,features/old/verify_no_args.feature,7,lib/gimme/reset.rb:15,no,@@stuff_to_do_on_every_reset.each { |stuff| stuff.call },nil,no,step 9,,no
+gimme,features/old/verify_no_args.feature,7,lib/gimme/resolves_methods.rb:24,no,@sym,nil,yes,step 9,yes,no
+gimme,features/old/verify_no_args.feature,7,lib/gimme/store.rb:20,no,@store[id][method][args] = content,nil,yes,step 9,yes,no
+gimme,features/old/verify_no_args.feature,7,lib/gimme/invocation_store.rb:11,no,@@invocations ||= InvocationStore.new,nil,yes,step 9,yes,no
+gimme,features/old/verify_with_args.feature,7,lib/gimme/compares_args.rb:26,no,matcher.respond_to?(:matches?) && matcher.matches?(arg),nil,no,step 9,,no
+gimme,features/old/verify_with_args.feature,7,lib/gimme/stubbing_store.rb:14,no,@@stubbings ||= StubbingStore.new,nil,yes,step 9,yes,no
+gimme,features/old/verify_with_args.feature,7,lib/gimme/store.rb:27,no,elsif @store[id] && !args,elsif false,yes,step 9,yes,no
+gimme,features/old/verify_with_args.feature,7,lib/gimme/invokes_satisfied_stubbing.rb:11,no,false,nil,no,step 9,,no
+gimme,features/old/verify_with_args.feature,7,lib/gimme/invokes_satisfied_stubbing.rb:4,no,@finder = FindsStubbings.new(stubbed_thing),nil,yes,step 9,yes,no
+gimme,features/old/verify_with_args.feature,7,lib/gimme/finds_stubbings.rb:12,no,"stubbings_for(method, args).last",nil,no,step 9,,no

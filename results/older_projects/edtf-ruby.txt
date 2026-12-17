@@ -1,0 +1,224 @@
+Project:   C:\gh\cand_4_Dec\edtf-ruby
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/parser/date_times.feature:5  Date-times without a time zone
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 crashes: undefined method 'strftime' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.5 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/parser/date_times.feature:26  Date-times with a time zone
+  line  27  not redundant  When I parse "<string>"
+            without it, line 28 crashes: undefined method 'strftime' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.2 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+features/parser/date_times.feature:53  Times to the hour or minute
+  line  54  not redundant  When I parse "<string>"
+            without it, line 55 crashes: undefined method 'edtf' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.8 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+features/parser/dates.feature:5  Dates
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.2 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/parser/dates.feature:70  Significant digits
+  line  71  not redundant  When I parse "<string>"
+            without it, line 72 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.7 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+features/parser/dates.feature:85  Years before 1 without year zero
+  line  86  not redundant  Given the year zero option is off
+            without it, line 88 fails: expected: [0]  [check fails]
+  line  87  not redundant  When I parse "<string>"
+            without it, line 88 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.7 s baseline, 2 runs 9.9 s alone, 1 runs 4.7 s groups
+
+features/parser/dates.feature:100  Calendars
+  line 101  not redundant  Given the calendar option is "<calendar>"
+            without it, line 102 crashes: invalid date 1500-02-29 in the gregorian calendar (ArgumentError)  [step breaks]
+  line 102  not redundant  When I parse "<string>"
+            without it, line 103 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.2 s baseline, 2 runs 9.7 s alone, 1 runs 4.8 s groups
+
+features/parser/dates.feature:116  Calendar names
+  line 117  not redundant  When I parse "<string>"
+            without it, line 118 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.8 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/parser/intervals.feature:5  Intervals
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 fails: expected nil to respond to `cover?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 14.8 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/parser/intervals.feature:20  Interval ends
+  line  21  not redundant  When I parse "<string>"
+            without it, line 22 crashes: undefined method 'from' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.8 s baseline, 1 runs 5.1 s alone, 0 runs 0.0 s groups
+
+features/parser/intervals.feature:93  Midnight at the end of an interval
+  line  94  not redundant  When I parse "<string>"
+            without it, line 95 crashes: undefined method 'to' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.5 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/parser/masked_precision.feature:5  Decades and centuries
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 fails: expected nil to be an instance of EDTF::Century (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 14.7 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+features/parser/qualification.feature:5  Uncertain or approximate dates
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 1 runs 6.5 s alone, 0 runs 0.0 s groups
+
+features/parser/rejected.feature:5  Invalid dates
+  removable together: none
+  cost: 3 runs 15.1 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/parser/rejected.feature:24  Invalid leap days
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/parser/rejected.feature:30  Days skipped by a calendar reform
+  line  31  not redundant  Given the calendar option is "italy"
+            without it, line 32 fails: expected ArgumentError but nothing was raised (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.4 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/parser/rejected.feature:36  Year 0 without year zero
+  line  37  not redundant  Given the year zero option is off
+            without it, line 38 fails: expected ArgumentError but nothing was raised (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.1 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/parser/rejected.feature:43  Unknown calendars
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/parser/rejected.feature:47  Invalid date-times
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/parser/rejected.feature:54  Invalid intervals
+  removable together: none
+  cost: 3 runs 16.2 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/parser/rejected.feature:61  Invalid sets
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/parser/seasons.feature:5  Seasons
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 16.7 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups
+
+features/parser/seasons.feature:48  Qualified parts of seasons
+  line  49  not redundant  When I parse "<string>"
+            without it, line 50 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.8 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+features/parser/seasons.feature:64  Seasons with unspecified year digits
+  line  65  not redundant  When I parse "<string>"
+            without it, line 66 crashes: undefined method 'begin' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.4 s baseline, 1 runs 5.1 s alone, 0 runs 0.0 s groups
+
+features/parser/seasons.feature:76  Season intervals
+  line  77  not redundant  Given the extensions are on
+            without it, line 78 crashes: extension season_intervals is turned off (ArgumentError)  [step breaks]
+  line  78  not redundant  When I parse "<string>"
+            without it, line 79 crashes: undefined method 'begin' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 18.7 s baseline, 2 runs 11.4 s alone, 1 runs 5.2 s groups
+
+features/parser/seasons.feature:90  Season bounds
+  line  91  not redundant  When I parse "<string>"
+            without it, line 92 crashes: undefined method 'begin' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.8 s baseline, 1 runs 5.2 s alone, 0 runs 0.0 s groups
+
+features/parser/seasons.feature:122  Season qualifiers
+  line 123  not redundant  When I parse "<string>"
+            without it, line 124 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.7 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+features/parser/sets.feature:5  Sets
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 fails: expected nil to be a kind of EDTF::List (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 15.8 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/parser/unspecified.feature:8  Unspecified digits
+  line   6  not redundant  Given the century option is off
+            without it, line 10 fails: expected: [1990]  [check fails]
+  line   9  not redundant  When I parse "<string>"
+            without it, line 10 crashes: undefined method 'values' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 16.8 s baseline, 2 runs 10.8 s alone, 1 runs 5.4 s groups
+
+features/print/level_0_edtf.feature:5  Dates
+  line   6  not redundant  Given the date "<date>"
+            without it, line 7 crashes: undefined method 'edtf' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+features/print/level_0_edtf.feature:15  Dates with reduced precision
+  line  16  not redundant  Given the date "<date>" with <precision> precision
+            without it, line 17 crashes: undefined method 'edtf' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.4 s baseline, 1 runs 5.0 s alone, 0 runs 0.0 s groups
+
+features/print/level_0_edtf.feature:26  Round trips
+  line  27  not redundant  When I parse "<string>"
+            without it, line 28 crashes: undefined method 'edtf' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.3 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/print/level_1_edtf.feature:5  Round trips
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 crashes: undefined method 'edtf' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 1 runs 5.4 s alone, 0 runs 0.0 s groups
+
+features/print/level_2_edtf.feature:5  Round trips
+  line   6  not redundant  When I parse "<string>"
+            without it, line 7 crashes: undefined method 'edtf' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.7 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+features/print/uncertain_or_approximate.feature:5  Uncertain or approximate dates
+  line   6  not redundant  Given the date "<date>"
+            without it, line 7 crashes: undefined method 'with' for nil (NoMethodError)  [step breaks]
+  line   7  not redundant  When the uncertain parts are "<uncertain>"
+            without it, line 9 fails: expected: "2004-06-01%"  [check fails]
+  line   8  not redundant  And the approximate parts are "<approximate>"
+            without it, line 9 fails: expected: "2004-06-01%"  [check fails]
+  removable together: none
+  cost: 3 runs 17.0 s baseline, 3 runs 17.0 s alone, 4 runs 22.5 s groups
+
+=== 35 scenarios, 35 analysed, 0 left out
+35 steps checked, 0 redundant alone, 35 not redundant, 0 removable together
+why the needed steps are needed: 23 check crashes, 9 check fails, 3 step breaks
+group search: 29 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 105 runs 552.6 s baseline, 35 runs 180.4 s alone, 8 runs 42.6 s groups
+total: 148 runs of Cucumber-Ruby in 775.6 s

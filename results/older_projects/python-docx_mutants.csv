@@ -1,0 +1,49 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+python-docx,features/api-open-document.feature,7,src/docx/oxml/__init__.py:221,no,"register_element_cls(""w:sz"", CT_HpsMeasure)",pass,no,step 8,,no
+python-docx,features/api-open-document.feature,7,src/docx/enum/style.py:419,no,"TOC_9 = (-28, ""TOC 9."")",pass,no,step 8,,no
+python-docx,features/api-open-document.feature,7,src/docx/oxml/__init__.py:73,no,"register_element_cls(""w:cr"", CT_Cr)",pass,no,step 8,,no
+python-docx,features/api-open-document.feature,7,src/docx/shared.py:152,no,"T = TypeVar(""T"")",pass,yes,step 8,yes,no
+python-docx,features/api-open-document.feature,7,src/docx/opc/constants.py:11,no,"DML_CHART = ""application/vnd.openxmlformats-officedocument.drawingml.chart+xml""",pass,no,step 8,,no
+python-docx,features/api-open-document.feature,7,src/docx/opc/constants.py:289,no,"TAGS = ""http://schemas.openxmlformats.org/officeDocument/2006/relationships/tags""",pass,no,step 8,,no
+python-docx,features/api-open-document.feature,13,src/docx/opc/constants.py:33,no,"OPC_CORE_PROPERTIES = ""application/vnd.openxmlformats-package.core-properties+xml""",pass,yes,step 14,yes,no
+python-docx,features/api-open-document.feature,13,src/docx/oxml/xmlchemy.py:523,no,"delattr(element_cls, prop_name)",pass,no,step 14,,no
+python-docx,features/api-open-document.feature,13,src/docx/oxml/xmlchemy.py:548,no,self._add_inserter(),pass,no,step 14,,no
+python-docx,features/api-open-document.feature,13,src/docx/enum/text.py:326,no,"THICK = (6, ""thick"", ""A single thick line."")",pass,no,step 14,,no
+python-docx,features/api-open-document.feature,13,src/docx/oxml/text/font.py:147,no,del _tag_seq,pass,no,step 14,,no
+python-docx,features/api-open-document.feature,13,src/docx/opc/oxml.py:243,no,"ct_namespace[""Types""] = CT_Types",pass,yes,step 14,yes,no
+python-docx,features/doc-add-paragraph.feature,7,src/docx/oxml/ns.py:41,yes,"return ""{%s}%s"" % (self._ns_uri, self._local_part)",pass,yes,step 9,no (the line does not run),yes
+python-docx,features/doc-add-paragraph.feature,7,src/docx/oxml/xmlchemy.py:320,yes,"obj.insert_element_before(child, *self._successors)",pass,no,step 9,,no
+python-docx,features/doc-add-paragraph.feature,7,src/docx/oxml/xmlchemy.py:658,yes,for tagname in tagnames:,for tagname in []:,no,step 9,,no
+python-docx,features/doc-add-paragraph.feature,7,src/docx/opc/constants.py:190,no,"COMMENTS = ""http://schemas.openxmlformats.org/officeDocument/2006/relationships/comments""",pass,no,step 9,,no
+python-docx,features/doc-add-paragraph.feature,7,src/docx/enum/style.py:344,no,"TABLE_LIGHT_LIST_ACCENT_1 = (-174, ""Light List Accent 1."")",pass,no,step 9,,no
+python-docx,features/doc-add-paragraph.feature,7,src/docx/oxml/text/parfmt.py:105,no,"keepNext = ZeroOrOne(""w:keepNext"", successors=_tag_seq[2:])",pass,no,step 9,,no
+python-docx,features/doc-coreprops.feature,19,src/docx/opc/shared.py:20,no,"return super(CaseInsensitiveDict, self).__contains__(key.lower())",pass,yes,step 21,yes,no
+python-docx,features/doc-coreprops.feature,19,src/docx/enum/style.py:29,no,"BODY_TEXT = (-67, ""Body Text."")",pass,no,step 21,,no
+python-docx,features/doc-coreprops.feature,19,src/docx/oxml/__init__.py:205,no,"register_element_cls(""w:highlight"", CT_Highlight)",pass,no,step 21,,no
+python-docx,features/doc-coreprops.feature,19,src/docx/oxml/comments.py:28,no,comment_lst: list[CT_Comment],pass,no,step 21,,no
+python-docx,features/doc-coreprops.feature,19,src/docx/oxml/text/font.py:67,no,"get_or_add_sz: Callable[[], CT_HpsMeasure]",pass,no,step 21,,no
+python-docx,features/doc-coreprops.feature,19,src/docx/opc/oxml.py:103,no,"return self.get(""Extension"")",pass,yes,step 21,yes,no
+python-docx,features/hdr-header-footer.feature,43,src/docx/image/png.py:157,yes,while True:,while False:,yes,step 45,no (the line does not run),yes
+python-docx,features/hdr-header-footer.feature,43,src/docx/image/png.py:157,yes,while True:,while False:,yes,group 44 45,no (the line does not run),yes
+python-docx,features/hdr-header-footer.feature,43,src/docx/opc/rel.py:145,no,"return cast(""Part"", self._target)",pass,yes,step 45,yes,no
+python-docx,features/hdr-header-footer.feature,43,src/docx/opc/rel.py:145,yes,"return cast(""Part"", self._target)",pass,yes,group 44 45,no (the line does not run),yes
+python-docx,features/hdr-header-footer.feature,43,src/docx/api.py:31,no,return document_part.document,pass,yes,step 45,yes,no
+python-docx,features/hdr-header-footer.feature,43,src/docx/api.py:31,yes,return document_part.document,pass,yes,group 44 45,no (the line does not run),yes
+python-docx,features/hdr-header-footer.feature,43,src/docx/oxml/text/hyperlink.py:32,no,"r = ZeroOrMore(""w:r"")",pass,no,step 45,,no
+python-docx,features/hdr-header-footer.feature,43,src/docx/oxml/text/hyperlink.py:32,no,"r = ZeroOrMore(""w:r"")",pass,no,group 44 45,,no
+python-docx,features/hdr-header-footer.feature,43,src/docx/oxml/text/font.py:52,no,"val: WD_COLOR_INDEX = RequiredAttribute(""w:val"", WD_COLOR_INDEX)",pass,no,step 45,,no
+python-docx,features/hdr-header-footer.feature,43,src/docx/oxml/text/font.py:52,no,"val: WD_COLOR_INDEX = RequiredAttribute(""w:val"", WD_COLOR_INDEX)",pass,no,group 44 45,,no
+python-docx,features/hdr-header-footer.feature,43,src/docx/oxml/__init__.py:245,no,"register_element_cls(""w:pageBreakBefore"", CT_OnOff)",pass,no,step 45,,no
+python-docx,features/hdr-header-footer.feature,43,src/docx/oxml/__init__.py:245,no,"register_element_cls(""w:pageBreakBefore"", CT_OnOff)",pass,no,group 44 45,,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/opc/oxml.py:237,no,"return self.findall(qn(""ct:Override""))",pass,yes,step 87,yes,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/opc/oxml.py:237,yes,"return self.findall(qn(""ct:Override""))",pass,yes,group 86 87,no (the line does not run),yes
+python-docx,features/hdr-header-footer.feature,85,src/docx/opc/part.py:143,no,return self.rels.related_parts,pass,yes,step 87,yes,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/opc/part.py:143,yes,return self.rels.related_parts,pass,yes,group 86 87,no (the line does not run),yes
+python-docx,features/hdr-header-footer.feature,85,src/docx/image/png.py:119,yes,return self._find_first(match),pass,no,step 87,,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/image/png.py:119,yes,return self._find_first(match),pass,no,group 86 87,,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/enum/style.py:32,no,"BODY_TEXT_2 = (-81, ""Body Text 2."")",pass,no,step 87,,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/enum/style.py:32,no,"BODY_TEXT_2 = (-81, ""Body Text 2."")",pass,no,group 86 87,,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/enum/style.py:329,no,"TABLE_COLORFUL_SHADING = (-170, ""Colorful Shading."")",pass,no,step 87,,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/enum/style.py:329,no,"TABLE_COLORFUL_SHADING = (-170, ""Colorful Shading."")",pass,no,group 86 87,,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/oxml/text/run.py:177,no,"clear: str | None = OptionalAttribute(""w:clear"", ST_BrClear)  # pyright: ignore",pass,no,step 87,,no
+python-docx,features/hdr-header-footer.feature,85,src/docx/oxml/text/run.py:177,no,"clear: str | None = OptionalAttribute(""w:clear"", ST_BrClear)  # pyright: ignore",pass,no,group 86 87,,no

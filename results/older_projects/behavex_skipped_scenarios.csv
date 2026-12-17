@@ -1,0 +1,3 @@
+﻿project,feature,scenario_line,scenario,line,keyword,text,verdict,in_group,kind,reason,search,all_hidden_passes,coverage,lost_lines,mutants_found,mutants_lost,code,theme,note
+behavex,tests/features/skipped_scenarios.feature,4,Skipped tests should be reported,5,Given,I have installed behavex,redundant,yes,same,,exact,no,strong,0,1,0,,,
+behavex,tests/features/skipped_scenarios.feature,4,Skipped tests should be reported,6,When,I run the behavex command with a skipped test,not redundant,no,check crashes,line 7 crashes: AttributeError: 'Context' object has no attribute 'result',exact,no,,,,,,,

@@ -1,0 +1,6 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/execution_summary.feature,7,step 14,strong,558,0,
+behavex,tests/features/execution_summary.feature,49,step 56,strong,558,0,
+behavex,tests/features/execution_summary.feature,63,step 66,strong,558,0,
+behavex,tests/features/execution_summary.feature,69,step 72,strong,558,0,
+behavex,tests/features/execution_summary.feature,79,step 86,strong,558,0,

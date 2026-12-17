@@ -1,0 +1,19 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/parallel_executions.feature,4,behavex/global_vars.py:176,no,return 'v1'  # Default to v1 if no tags,pass,no,step 5,,no
+behavex,tests/features/parallel_executions.feature,4,behavex/global_vars.py:134,no,return self._tag_expression_version,pass,no,step 5,,no
+behavex,tests/features/parallel_executions.feature,4,behavex/conf_mgr.py:120,no,keys = ['params'] + keys,pass,no,step 5,,no
+behavex,tests/features/parallel_executions.feature,4,behavex/conf_mgr.py:93,no,self.config = get_config(),pass,yes,step 5,yes,no
+behavex,tests/features/parallel_executions.feature,4,behavex/conf_mgr.py:133,no,if not arg:,if False:,yes,step 5,yes,no
+behavex,tests/features/parallel_executions.feature,4,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 5,,no
+behavex,tests/features/parallel_executions.feature,21,behavex/conf_mgr.py:149,no,return config_value,pass,no,step 22,,no
+behavex,tests/features/parallel_executions.feature,21,behavex/conf_mgr.py:22,no,CONFIG = None,pass,yes,step 22,yes,no
+behavex,tests/features/parallel_executions.feature,21,behavex/utils.py:531,no,if type(scenario) is dict:,if False:,yes,step 22,yes,no
+behavex,tests/features/parallel_executions.feature,21,behavex/global_vars.py:11,no,if 'BEHAVEX_PATH' not in os.environ:,if False:,no,step 22,,no
+behavex,tests/features/parallel_executions.feature,21,behavex/global_vars.py:118,no,if self._behave_version is None:,if False:,yes,step 22,yes,no
+behavex,tests/features/parallel_executions.feature,21,behavex/global_vars.py:148,no,major = int(version_parts[0]),pass,yes,step 22,yes,no
+behavex,tests/features/parallel_executions.feature,44,behavex/outputs/report_utils.py:327,no,tag_version = global_vars.tag_expression_version,pass,no,step 47,,no
+behavex,tests/features/parallel_executions.feature,44,behavex/runner.py:85,no,match_include = None,pass,no,step 47,,no
+behavex,tests/features/parallel_executions.feature,44,behavex/utils.py:40,no,"LOGGING_CFG = ConfigObj(os.path.join(global_vars.execution_path, 'conf_logging.cfg'))",pass,yes,step 47,yes,no
+behavex,tests/features/parallel_executions.feature,44,behavex/global_vars.py:148,no,major = int(version_parts[0]),pass,yes,step 47,no,yes
+behavex,tests/features/parallel_executions.feature,44,behavex/outputs/report_utils.py:330,no,tags_filter = get_test_execution_tags(),pass,yes,step 47,no,yes
+behavex,tests/features/parallel_executions.feature,44,behavex/global_vars.py:119,no,self._behave_version = _detect_behave_version(),pass,yes,step 47,no,yes

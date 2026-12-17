@@ -1,0 +1,97 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+loveletter,features/baron.feature,16,love_letter/models/cards.py:172,yes,elif card_holder < chosen_player:,elif False:,no,step 19,,no
+loveletter,features/baron.feature,16,love_letter/models/__init__.py:387,yes,if len(self.cards) == 1 and len(other.cards) == 1:,if False:,no,step 19,,no
+loveletter,features/baron.feature,16,love_letter/models/__init__.py:371,yes,if len(self.cards) != 1:,if False:,no,step 19,,no
+loveletter,features/baron.feature,16,love_letter/models/cards.py:50,no,_card_data = _load_card_data(),pass,no,step 19,,no
+loveletter,features/baron.feature,16,love_letter/models/__init__.py:32,no,chosen_player: str,pass,no,step 19,,no
+loveletter,features/baron.feature,16,love_letter/models/cards.py:47,no,value: int = -1,pass,no,step 19,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:360,no,self.drop_card(discarded_card),pass,no,step 25,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:360,yes,self.drop_card(discarded_card),pass,no,step 27,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:360,yes,self.drop_card(discarded_card),pass,no,group 24 25 27,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:401,no,if card.name == discarded_card.name:,if False:,no,step 25,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:401,yes,if card.name == discarded_card.name:,if False:,no,step 27,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:401,yes,if card.name == discarded_card.name:,if False:,no,group 24 25 27,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:403,no,break,pass,no,step 25,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:403,yes,break,pass,no,step 27,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:403,yes,break,pass,no,group 24 25 27,,no
+loveletter,features/baron.feature,23,love_letter/models/cards.py:18,no,return json.loads(fh.read()),pass,no,step 25,,no
+loveletter,features/baron.feature,23,love_letter/models/cards.py:18,no,return json.loads(fh.read()),pass,no,step 27,,no
+loveletter,features/baron.feature,23,love_letter/models/cards.py:18,no,return json.loads(fh.read()),pass,no,group 24 25 27,,no
+loveletter,features/baron.feature,23,love_letter/models/cards.py:308,no,quantity = 1,pass,no,step 25,,no
+loveletter,features/baron.feature,23,love_letter/models/cards.py:308,no,quantity = 1,pass,no,step 27,,no
+loveletter,features/baron.feature,23,love_letter/models/cards.py:308,no,quantity = 1,pass,no,group 24 25 27,,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:340,no,self.am_i_out: bool = False,pass,yes,step 25,yes,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:340,no,self.am_i_out: bool = False,pass,yes,step 27,yes,no
+loveletter,features/baron.feature,23,love_letter/models/__init__.py:340,no,self.am_i_out: bool = False,pass,yes,group 24 25 27,yes,no
+loveletter,features/guard.feature,9,love_letter/models/cards.py:117,yes,if with_card == card:,if False:,no,step 12,,no
+loveletter,features/guard.feature,9,love_letter/models/cards.py:117,yes,if with_card == card:,if False:,no,group 10 12,,no
+loveletter,features/guard.feature,9,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,no,step 12,,no
+loveletter,features/guard.feature,9,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,no,group 10 12,,no
+loveletter,features/guard.feature,9,love_letter/models/cards.py:97,yes,return self.name == other.name,pass,no,step 12,,no
+loveletter,features/guard.feature,9,love_letter/models/cards.py:97,yes,return self.name == other.name,pass,no,group 10 12,,no
+loveletter,features/guard.feature,9,love_letter/models/event.py:16,no,message: str,pass,no,step 12,,no
+loveletter,features/guard.feature,9,love_letter/models/event.py:16,no,message: str,pass,no,group 10 12,,no
+loveletter,features/guard.feature,9,love_letter/models/__init__.py:37,no,chosen_player: str,pass,no,step 12,,no
+loveletter,features/guard.feature,9,love_letter/models/__init__.py:37,no,chosen_player: str,pass,no,group 10 12,,no
+loveletter,features/guard.feature,9,love_letter/models/cards.py:308,no,quantity = 1,pass,no,step 12,,no
+loveletter,features/guard.feature,9,love_letter/models/cards.py:308,no,quantity = 1,pass,no,group 10 12,,no
+loveletter,features/guard.feature,15,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,no,step 18,,no
+loveletter,features/guard.feature,15,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,no,group 16 18,,no
+loveletter,features/guard.feature,15,love_letter/models/__init__.py:401,yes,if card.name == discarded_card.name:,if False:,no,step 18,,no
+loveletter,features/guard.feature,15,love_letter/models/__init__.py:401,yes,if card.name == discarded_card.name:,if False:,no,group 16 18,,no
+loveletter,features/guard.feature,15,love_letter/models/__init__.py:357,yes,if not any([True for c in self.cards if c.name == discarded_card.name]):,if False:,no,step 18,,no
+loveletter,features/guard.feature,15,love_letter/models/__init__.py:357,yes,if not any([True for c in self.cards if c.name == discarded_card.name]):,if False:,no,group 16 18,,no
+loveletter,features/guard.feature,15,love_letter/models/cards.py:48,no,quantity: int = 0,pass,no,step 18,,no
+loveletter,features/guard.feature,15,love_letter/models/cards.py:48,no,quantity: int = 0,pass,no,group 16 18,,no
+loveletter,features/guard.feature,15,love_letter/models/event.py:39,no,url: str,pass,no,step 18,,no
+loveletter,features/guard.feature,15,love_letter/models/event.py:39,no,url: str,pass,no,group 16 18,,no
+loveletter,features/guard.feature,15,love_letter/models/cards.py:136,no,quantity = 2,pass,no,step 18,,no
+loveletter,features/guard.feature,15,love_letter/models/cards.py:136,no,quantity = 2,pass,no,group 16 18,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:360,yes,self.drop_card(discarded_card),pass,no,step 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:360,yes,self.drop_card(discarded_card),pass,no,group 14 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:401,yes,if card.name == discarded_card.name:,if False:,no,step 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:401,yes,if card.name == discarded_card.name:,if False:,no,group 14 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:366,yes,elif (chosen_player and chosen_player.protected) and trigger_event is None:,elif False:,no,step 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:366,yes,elif (chosen_player and chosen_player.protected) and trigger_event is None:,elif False:,no,group 14 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:24,no,"num_of_player_with_tokens_to_win = {2: 7, 3: 5, 4: 4}",pass,no,step 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:24,no,"num_of_player_with_tokens_to_win = {2: 7, 3: 5, 4: 4}",pass,no,group 14 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:32,no,chosen_player: str,pass,no,step 15,,no
+loveletter,features/king.feature,11,love_letter/models/__init__.py:32,no,chosen_player: str,pass,no,group 14 15,,no
+loveletter,features/king.feature,11,love_letter/models/cards.py:282,no,value = 7,pass,no,step 15,,no
+loveletter,features/king.feature,11,love_letter/models/cards.py:282,no,value = 7,pass,no,group 14 15,,no
+loveletter,features/prince.feature,4,love_letter/models/__init__.py:354,yes,"return dict(took=False, event=None)",pass,no,step 7,,no
+loveletter,features/prince.feature,4,love_letter/models/__init__.py:354,yes,"return dict(took=False, event=None)",pass,no,group 5 7,,no
+loveletter,features/prince.feature,4,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,no,step 7,,no
+loveletter,features/prince.feature,4,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,no,group 5 7,,no
+loveletter,features/prince.feature,4,love_letter/models/cards.py:160,no,quantity = 2,pass,no,step 7,,no
+loveletter,features/prince.feature,4,love_letter/models/cards.py:160,no,quantity = 2,pass,no,group 5 7,,no
+loveletter,features/prince.feature,4,love_letter/models/event.py:10,no,game_id: str,pass,no,step 7,,no
+loveletter,features/prince.feature,4,love_letter/models/event.py:10,no,game_id: str,pass,no,group 5 7,,no
+loveletter,features/prince.feature,4,love_letter/models/cards.py:246,no,quantity = 1,pass,no,step 7,,no
+loveletter,features/prince.feature,4,love_letter/models/cards.py:246,no,quantity = 1,pass,no,group 5 7,,no
+loveletter,features/prince.feature,4,love_letter/models/__init__.py:339,no,self.cards: List[Card] = [],pass,no,step 7,,no
+loveletter,features/prince.feature,4,love_letter/models/__init__.py:339,no,self.cards: List[Card] = [],pass,no,group 5 7,,no
+loveletter,features/prince.feature,10,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,yes,step 12,no (the line does not run),yes
+loveletter,features/prince.feature,10,love_letter/models/__init__.py:354,yes,"return dict(took=False, event=None)",pass,yes,step 12,no (the line does not run),yes
+loveletter,features/prince.feature,10,love_letter/models/cards.py:245,no,value = 6,pass,no,step 12,,no
+loveletter,features/prince.feature,10,love_letter/models/__init__.py:402,no,self.cards.pop(index),pass,yes,step 12,yes,no
+loveletter,features/prince.feature,10,love_letter/models/cards.py:246,no,quantity = 1,pass,no,step 12,,no
+loveletter,features/prince.feature,10,love_letter/models/__init__.py:342,no,self.total_value_of_card: int = 0,pass,no,step 12,,no
+loveletter,features/prince.feature,15,love_letter/models/__init__.py:354,no,"return dict(took=False, event=None)",pass,no,step 18,,no
+loveletter,features/prince.feature,15,love_letter/models/__init__.py:354,yes,"return dict(took=False, event=None)",pass,no,step 19,,no
+loveletter,features/prince.feature,15,love_letter/models/__init__.py:354,yes,"return dict(took=False, event=None)",pass,no,group 16 18 19,,no
+loveletter,features/prince.feature,15,love_letter/models/__init__.py:353,no,if len(self.cards) != 2:,if False:,no,step 18,,no
+loveletter,features/prince.feature,15,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,no,step 19,,no
+loveletter,features/prince.feature,15,love_letter/models/__init__.py:353,yes,if len(self.cards) != 2:,if False:,no,group 16 18 19,,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:97,no,return self.name == other.name,pass,yes,step 18,yes,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:97,no,return self.name == other.name,pass,yes,step 19,yes,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:97,no,return self.name == other.name,pass,yes,group 16 18 19,yes,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:281,no,"name = ""伯爵夫人""",pass,no,step 18,,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:281,no,"name = ""伯爵夫人""",pass,no,step 19,,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:281,no,"name = ""伯爵夫人""",pass,no,group 16 18 19,,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:321,no,if card.name == name:,if False:,yes,step 18,yes,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:321,no,if card.name == name:,if False:,yes,step 19,yes,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:321,no,if card.name == name:,if False:,yes,group 16 18 19,yes,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:306,no,"name = ""公主""",pass,no,step 18,,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:306,no,"name = ""公主""",pass,no,step 19,,no
+loveletter,features/prince.feature,15,love_letter/models/cards.py:306,no,"name = ""公主""",pass,no,group 16 18 19,,no

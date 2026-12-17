@@ -1,0 +1,4 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+odm_sl,features/clmrcd.feature,32,step 51,not measurable,0,0,
+odm_sl,features/clmrcd.feature,32,step 58,not measurable,0,0,
+odm_sl,features/clmrcd.feature,32,group 51 58,not measurable,0,0,

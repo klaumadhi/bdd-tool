@@ -1,0 +1,682 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\quantarhei
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_quantarhei\Scripts\python.exe
+Features:  tests/behave/features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/behave/features/aggregate_pdeph.feature:4  Aggregate can return empty PureDephasing object
+  line   5  not redundant  Given that I have an aggregate of three molecules with no dephasing set
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'agg'  [step breaks]
+  line   6  not redundant  When I ask the aggregate to return PureDephasing object
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'pd'  [check crashes]
+  removable together: none
+  cost: 3 runs 31.0 s baseline, 2 runs 7.9 s alone, 1 runs 4.1 s groups
+
+tests/behave/features/aggregate_pdeph.feature:10  Aggregate can return PureDephasing object with pure dephasing rates
+  line  11  not redundant  Given that I have an aggregate of three molecules with dephasing rates set
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'agg'  [step breaks]
+  line  12  not redundant  When I ask the aggregate to return PureDephasing object
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'pd'  [check crashes]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 2 runs 8.6 s alone, 1 runs 4.3 s groups
+
+tests/behave/features/aggregate_pdeph.feature:15  Homo-dimer has electronic PureDephasing equal to zero
+  line  16  not redundant  Given that I have an aggregate of two identical molecules with dephasing rates set
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'agg'  [step breaks]
+  line  17  not redundant  When I ask the aggregate to return PureDephasing object
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'pd'  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 2 runs 8.5 s alone, 1 runs 4.3 s groups
+
+tests/behave/features/aggregate_pdeph.feature:20  Dimer aggregate with nuclear mode can return PureDephasing object with pure dephasing rates
+  line  21  not redundant  Given that I have an aggregate of two molecules with nuclear mode each and with electronic dephasing rates set
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'agg'  [step breaks]
+  line  22  not redundant  When I ask the aggregate to return PureDephasing object
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'pd'  [check crashes]
+  removable together: none
+  cost: 3 runs 14.7 s baseline, 2 runs 9.0 s alone, 1 runs 4.1 s groups
+
+tests/behave/features/evolsuperoperator_basis.feature:9  Application of an evolution superoperator in different basis leads to the same result
+  line  10  not redundant  Given I have a general evolution superoperator U, initial density matrix R and a Hamiltonian H
+            without it, line 11 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  11  not redundant  When I apply U to R in in time <t_prop> to get density matrix Rt
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'time'  [step breaks]
+  line  12  not redundant  And I transform U and R to the eigenbasis of H to get U_ and R_, respectively
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'U_'  [step breaks]
+  line  13  not redundant  And I apply U_ to R_ to get operator Rt_trans
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'Rt_trans'  [check crashes]
+  line  14  not redundant  And I transform Rt into eigenbasis of H to get Rt_
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'Rt_'  [check crashes]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 5 runs 45.8 s alone, 18 runs 92.5 s groups
+
+tests/behave/features/evolsuperoperator_basis.feature:25  Evolution superoperator is calculated correctly in site basis
+  line  26  not redundant  Given I have a Hamiltonian H, Lidblad form L and initial density matrix R
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'time2'  [step breaks]
+  line  27  not redundant  When I calculate evolution superoperator using H and L in sitebasis
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  28  not redundant  And I calculate dynamics of R using H and L to get R1
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'R1'  [check crashes]
+  line  29  not redundant  And I apply the evolution superoperator to R to get R2 at times <t_prop>
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'R2'  [check crashes]
+  removable together: none
+  cost: 3 runs 20.7 s baseline, 4 runs 23.8 s alone, 11 runs 53.7 s groups
+
+tests/behave/features/evolsuperoperator_basis.feature:41  Evolution superoperator is calculated correctly in exciton basis
+  line  42  not redundant  Given I have a Hamiltonian H, Lidblad form L and initial density matrix R
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'time2'  [step breaks]
+  line  43  not redundant  When I calculate evolution superoperator using H and L in exciton basis
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  44  not redundant  And I calculate dynamics of R using H and L to get R1
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'R1'  [check crashes]
+  line  45  not redundant  And I apply the evolution superoperator to R to get R2 at times <t_prop>
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'R2'  [check crashes]
+  removable together: none
+  cost: 3 runs 14.5 s baseline, 4 runs 22.1 s alone, 11 runs 46.4 s groups
+
+tests/behave/features/evolsuperoperator_basis.feature:57  Evolution superoperator is calculated correctly in combination of bases
+  line  58  not redundant  Given I have a Hamiltonian H, Lidblad form L and initial density matrix R
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'time2'  [step breaks]
+  line  59  not redundant  When I calculate evolution superoperator in site basis using H and L in exciton basis
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  60  not redundant  And I calculate dynamics of R using H and L to get R1
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'R1'  [check crashes]
+  line  61  not redundant  And I apply the evolution superoperator to R to get R2 at times <t_prop>
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'R2'  [check crashes]
+  removable together: none
+  cost: 3 runs 18.3 s baseline, 4 runs 22.8 s alone, 11 runs 54.5 s groups
+
+tests/behave/features/evolsuperoperator_basis.feature:73  Evolution superoperator is calculated correctly with "jit" method
+  line  74  not redundant  Given I have a Hamiltonian H, Lidblad form L and initial density matrix R
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'time2'  [step breaks]
+  line  75  not redundant  When I calculate evolution superoperator using H and L with "jit" settings in exciton basis
+            without it, line 77 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  76  not redundant  And I calculate dynamics of R using H and L to get R1
+            without it, line 78 crashes: AttributeError: 'Context' object has no attribute 'R1'  [check crashes]
+  line  77  not redundant  And I apply the evolution superoperator to R to get R2 at times <t_prop>
+            without it, line 78 crashes: AttributeError: 'Context' object has no attribute 'R2'  [check crashes]
+  removable together: none
+  cost: 3 runs 17.2 s baseline, 4 runs 20.9 s alone, 11 runs 55.0 s groups
+
+tests/behave/features/evolsuperoperator_basis.feature:89  Evolution superoperator is calculated correctly with "no save jit" method
+  line  90  not redundant  Given I have a Hamiltonian H, Lidblad form L and initial density matrix R
+            without it, line 91 crashes: AttributeError: 'Context' object has no attribute 'time2'  [step breaks]
+  line  91  not redundant  When I calculate evolution superoperator using H and L with "no save jit" settings in exciton basis
+            without it, line 93 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  92  not redundant  And I calculate dynamics of R using H and L to get R1
+            without it, line 94 crashes: AttributeError: 'Context' object has no attribute 'R1'  [check crashes]
+  line  93  not redundant  And I apply the evolution superoperator to R to get R2 at times <t_prop>
+            without it, line 94 crashes: AttributeError: 'Context' object has no attribute 'R2'  [check crashes]
+  removable together: none
+  cost: 3 runs 16.8 s baseline, 4 runs 21.3 s alone, 11 runs 57.1 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:11  EvolutionSuperOperator can be calculated with Lorenzian pure dephasing only
+  line  12  not redundant  Given I have PureDephasing object D with dephasing time <dtime> and initial density matrix R
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line  13  not redundant  When I calculate EvolutionSuperOperator using only PureDephasing D with <time_step> and <N_dense>
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  14  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line  15  not redundant  And I multiply each coherence element by corresponding exponential decay with dephasing time <dtime> to get RE at time <t_prop>
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 4 runs 15.3 s alone, 11 runs 49.8 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:34  EvolutionSuperOperator can be calculated with Gaussian pure dephasing only
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+tests/behave/features/evolsuperoperator_dephasing.feature:57  EvolutionSuperOperator can be calculated with Gaussian pure dephasing step by step
+  line  58  not redundant  Given I have PureDephasing object D with dephasing constant <dtime> and initial density matrix R
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line  59  not redundant  When I calculate EvolutionSuperOperator step by step using only PureDephasing D with <time_step> and <N_dense>
+            without it, line 60 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  60  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line  61  not redundant  And I multiply each coherence element by corresponding Gaussian decay with dephasing time <dtime> to get RE at time <t_prop>
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 122.5 s baseline, 4 runs 91.4 s alone, 11 runs 100.4 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:74  EvolutionSuperOperator can be calculated with Lindbladform and Gaussian pure dephasing step by step
+  line  75  not redundant  Given I have a Hamiltonian H, Lidblad form L, PureDephasing object D with dephasing constant <dtime> and initial density matrix R
+            without it, line 76 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line  76  not redundant  When I calculate EvolutionSuperOperator step by step using PureDephasing D and Lindblad form L with <time_step> and <N_dense>
+            without it, line 77 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  77  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line  78  not redundant  And I propagate with Lindblad form L and PureDephasing D to get RE at time <t_prop>
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 134.1 s baseline, 4 runs 111.0 s alone, 11 runs 112.3 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:92  EvolutionSuperOperator can be calculated with Gaussian pure dephasing in one shot
+  line  93  not redundant  Given I have PureDephasing object D with dephasing constant <dtime> and initial density matrix R
+            without it, line 94 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line  94  not redundant  When I calculate EvolutionSuperOperator in one shot using only PureDephasing D with <time_step> and <N_dense>
+            without it, line 95 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  95  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line  96  not redundant  And I multiply each coherence element by corresponding Gaussian decay with dephasing time <dtime> to get RE at time <t_prop>
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 134.2 s baseline, 4 runs 108.2 s alone, 11 runs 109.6 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:109  EvolutionSuperOperator can be calculated with Lindbladform and Gaussian pure dephasing in one shot
+  line 110  not redundant  Given I have a Hamiltonian H, Lidblad form L, PureDephasing object D with dephasing constant <dtime> and initial density matrix R
+            without it, line 111 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line 111  not redundant  When I calculate EvolutionSuperOperator in one shot using PureDephasing D and Lindblad form L with <time_step> and <N_dense>
+            without it, line 112 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line 112  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 114 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line 113  not redundant  And I propagate with Lindblad form L and PureDephasing D to get RE at time <t_prop>
+            without it, line 114 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 171.2 s baseline, 4 runs 120.1 s alone, 11 runs 104.4 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:134  EvolutionSuperOperator can be calculated with Lorentzian pure dephasing step by step
+  line 135  not redundant  Given I have PureDephasing object D with dephasing time <dtime> and initial density matrix R
+            without it, line 136 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line 136  not redundant  When I calculate EvolutionSuperOperator step by step using only PureDephasing D with <time_step> and <N_dense>
+            without it, line 137 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line 137  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 139 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line 138  not redundant  And I multiply each coherence element by corresponding exponential decay with dephasing time <dtime> to get RE at time <t_prop>
+            without it, line 139 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 23.5 s baseline, 4 runs 35.7 s alone, 11 runs 64.8 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:151  EvolutionSuperOperator can be calculated with Lindbladform and Lorentzian pure dephasing step by step
+  line 152  not redundant  Given I have a Hamiltonian H, Lidblad form L, PureDephasing object D with dephasing time <dtime> and initial density matrix R
+            without it, line 153 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line 153  not redundant  When I calculate EvolutionSuperOperator step by step using PureDephasing D and Lindblad form L with <time_step> and <N_dense>
+            without it, line 154 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line 154  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 156 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line 155  not redundant  And I propagate with Lindblad form L and PureDephasing D to get RE at time <t_prop>
+            without it, line 156 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 21.8 s baseline, 4 runs 24.5 s alone, 11 runs 63.7 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:169  EvolutionSuperOperator can be calculated with Lorentzian pure dephasing in one shot
+  line 170  not redundant  Given I have PureDephasing object D with dephasing time <dtime> and initial density matrix R
+            without it, line 171 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line 171  not redundant  When I calculate EvolutionSuperOperator in one shot using only PureDephasing D with <time_step> and <N_dense>
+            without it, line 172 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line 172  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 174 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line 173  not redundant  And I multiply each coherence element by corresponding exponential decay with dephasing time <dtime> to get RE at time <t_prop>
+            without it, line 174 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 20.4 s baseline, 4 runs 22.5 s alone, 11 runs 58.6 s groups
+
+tests/behave/features/evolsuperoperator_dephasing.feature:186  EvolutionSuperOperator can be calculated with Lindbladform and Lorentzian pure dephasing in one shot
+  line 187  not redundant  Given I have a Hamiltonian H, Lidblad form L, PureDephasing object D with dephasing time <dtime> and initial density matrix R
+            without it, line 188 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line 188  not redundant  When I calculate EvolutionSuperOperator in one shot using PureDephasing D and Lindblad form L with <time_step> and <N_dense>
+            without it, line 189 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line 189  not redundant  And I apply the EvolutionSuperOperator to R to get RD at time <t_prop>
+            without it, line 191 crashes: AttributeError: 'Context' object has no attribute 'RD'  [check crashes]
+  line 190  not redundant  And I propagate with Lindblad form L and PureDephasing D to get RE at time <t_prop>
+            without it, line 191 crashes: AttributeError: 'Context' object has no attribute 'RE'  [check crashes]
+  removable together: none
+  cost: 3 runs 24.3 s baseline, 4 runs 28.2 s alone, 11 runs 58.2 s groups
+
+tests/behave/features/evolsuperoperator_jit.feature  not tested: it has no Feature
+
+tests/behave/features/evolsuperoperator_prop.feature:9  Evolution superoperator can be calculated with a time step which is integer times larger than required for numerics
+  line  10  not redundant  Given I have a Hamiltonian H, Lidblad form L and initial density matrix R
+            without it, line 11 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line  11  not redundant  When I calculate evolution superoperator U with time step <N_dense> times large than needed for numerics
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  12  not redundant  And I calculate dynamics of R using H and L to get R1
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'R1'  [check crashes]
+  line  13  not redundant  And I apply the evolution superoperator to R to get R2 at times <t_prop>
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'R2'  [check crashes]
+  removable together: none
+  cost: 3 runs 21.5 s baseline, 4 runs 24.9 s alone, 11 runs 64.9 s groups
+
+tests/behave/features/evolsuperoperator_prop.feature:25  Evolution superoperator returns a superoperator whose application is equivalent to propagation by evolution super operator
+  line  26  not redundant  Given I have a Hamiltonian H, Lidblad form L and initial density matrix R
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'H'  [step breaks]
+  line  27  not redundant  When I calculate evolution superoperator U with time step <N_dense> times large than needed for numerics
+            without it, line 28 crashes: AttributeError: 'Context' object has no attribute 'U'  [step breaks]
+  line  28  not redundant  And I apply the evolution superoperator to R to get R2 at times <t_prop>
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'R2'  [check crashes]
+  line  29  not redundant  And I get the evolution super operator S at a single time <t_prop>
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'S'  [step breaks]
+  line  30  not redundant  And I apply the evolution superoperator S to R to get R3 at times <t_prop>
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'R3'  [check crashes]
+  removable together: none
+  cost: 3 runs 17.9 s baseline, 5 runs 28.9 s alone, 18 runs 90.0 s groups
+
+tests/behave/features/evolsuperoperator_prop.feature:42  Evolution superoperator can be calculated with additional pure dephasing
+  line  43  not redundant  Given I have an initial density matrix R and pure dephasing matrix D
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'dd'  [step breaks]
+  line  44  not redundant  And I set dephasing type as <deph_type>
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'DD'  [step breaks]
+  line  45  redundant      When I calculate evolution superoperator U with time step <N_dense> and D in place
+            coverage: weak, 1 product line runs only because of it: quantarhei/qm/liouvillespace/evolutionsuperoperator.py:560
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  46  not redundant  And I calculate dynamics of R using H, L and D to get R1
+            without it, line 48 crashes: AttributeError: 'Context' object has no attribute 'R1'  [check crashes]
+  line  47  not redundant  And I apply the evolution superoperator to R to get R2 at times <t_prop>
+            without it, line 48 crashes: AttributeError: 'Context' object has no attribute 'R2'  [check crashes]
+  removable together: line 45
+  cost: 3 runs 95.9 s baseline, 5 runs 81.5 s alone, 17 runs 106.8 s groups, 2 runs 79.0 s coverage, 7 runs 154.8 s mutation
+
+tests/behave/features/ghenerate.feature:4  Calling ghenerate with no arguments
+  left out: does not pass when run alone ('error',)
+
+tests/behave/features/ghenerate.feature:11  Calling ghenerate with a filename
+  left out: does not pass when run alone ('error',)
+
+tests/behave/features/ghenerate.feature:21  Calling ghenerate with a filename and destination option
+  left out: does not pass when run alone ('error', 'error', 'error', 'error', 'error', 'error')
+
+tests/behave/features/ghenerate.feature:40  if destination directory is missing, it is created before file is saved
+  left out: does not pass when run alone ('error', 'error', 'error', 'error', 'error', 'error', 'error')
+
+tests/behave/features/physics_integration.feature:11  Lindblad coherence decays exponentially at the prescribed rate
+  line  12  not redundant  Given a two-level molecule with transition energy 12000 invcm
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'e1_invcm'  [step breaks]
+  line  13  not redundant  And a Lindblad relaxation rate of 1 per 200 fs
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'lindblad_tau'  [step breaks]
+  line  14  not redundant  When I propagate the density matrix for 1000 fs with time step 1 fs
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'rhot'  [check crashes]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 3 runs 13.9 s alone, 4 runs 19.4 s groups
+
+tests/behave/features/physics_integration.feature:21  Heterodimer absorption peaks coincide with exciton eigenvalues
+  line  22  not redundant  Given a heterodimer with site energies 12000 and 12300 invcm and coupling 100 invcm
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'e1_invcm'  [step breaks]
+  line  23  not redundant  And an overdamped Brownian bath with reorganisation energy 20 invcm and correlation time 100 fs at 300 K
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'bath_ta'  [step breaks]
+  line  24  not redundant  When I calculate the absorption spectrum
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'H_abs'  [check crashes]
+  removable together: none
+  cost: 3 runs 14.4 s baseline, 3 runs 14.1 s alone, 4 runs 18.7 s groups
+
+tests/behave/features/physics_integration.feature:31  Redfield homodimer populations satisfy detailed balance at long times
+  line  32  not redundant  Given a homodimer-2-env test aggregate with coupling 100 invcm
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'cfce'  [step breaks]
+  line  33  not redundant  When I propagate with standard Redfield theory for 5000 fs with time step 1 fs
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'RRT'  [check crashes]
+  removable together: none
+  cost: 3 runs 18.9 s baseline, 2 runs 10.1 s alone, 1 runs 5.4 s groups
+
+tests/behave/features/physics_integration.feature:40  Density matrix trace is conserved during Redfield evolution
+  line  41  not redundant  Given a heterodimer with site energies 12000 and 12300 invcm and coupling 100 invcm
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'e1_invcm'  [step breaks]
+  line  42  not redundant  And an overdamped Brownian bath with reorganisation energy 20 invcm and correlation time 100 fs at 300 K
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'cfce'  [step breaks]
+  line  43  not redundant  When I propagate with standard Redfield theory for 1000 fs with time step 1 fs
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'rhot'  [check crashes]
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 3 runs 14.4 s alone, 4 runs 21.0 s groups
+
+tests/behave/features/physics_integration.feature:50  Foerster transfer rate matches the analytic weak-coupling formula
+  line  51  not redundant  Given a heterodimer with site energies 12000 and 12500 invcm and coupling 10 invcm
+            without it, line 53 crashes: AttributeError: 'Context' object has no attribute 'e1_invcm'  [step breaks]
+  line  52  not redundant  And an overdamped Brownian bath with reorganisation energy 20 invcm and correlation time 100 fs at 300 K
+            without it, line 53 crashes: AttributeError: 'Context' object has no attribute 'bath_ta'  [step breaks]
+  line  53  not redundant  When I calculate the Foerster rate matrix
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'RRf'  [check crashes]
+  removable together: none
+  cost: 3 runs 16.1 s baseline, 3 runs 18.1 s alone, 4 runs 22.4 s groups
+
+tests/behave/features/physics_integration.feature:61  2DES dimer has cross-peaks in the total spectrum
+  line  62  not redundant  Given a heterodimer with site energies 12000 and 12300 invcm and coupling 100 invcm
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'e1_invcm'  [step breaks]
+  line  63  not redundant  And a Lindblad relaxation rate of 1 per 200 fs
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'lindblad_tau'  [step breaks]
+  line  64  not redundant  When I calculate the 2D electronic spectrum at population time 0 fs
+            without it, line 65 crashes: AttributeError: 'Context' object has no attribute 'twod'  [check crashes]
+  removable together: none
+  cost: 3 runs 16.9 s baseline, 3 runs 14.7 s alone, 4 runs 19.1 s groups
+
+tests/behave/features/physics_integration.feature:71  HEOM population dynamics converge with increasing hierarchy depth
+  line  72  not redundant  Given a heterodimer with site energies 12000 and 12300 invcm and coupling 100 invcm
+            without it, line 74 crashes: AttributeError: 'Context' object has no attribute 'e1_invcm'  [step breaks]
+  line  73  not redundant  And an overdamped Brownian bath with reorganisation energy 100 invcm and correlation time 20 fs at 300 K
+            without it, line 74 crashes: AttributeError: 'Context' object has no attribute 'cfce'  [step breaks]
+  line  74  not redundant  When I propagate with HEOM at depth 2 and depth 4 for 200 fs with time step 2 fs
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'rhot_heom_shallow'  [check crashes]
+  removable together: none
+  cost: 3 runs 20.8 s baseline, 3 runs 15.5 s alone, 4 runs 17.3 s groups
+
+tests/behave/features/physics_integration.feature:82  Chiral dimer produces a bisignate CD spectrum
+  line  83  not redundant  Given a chiral heterodimer with site energies 12000 and 12300 invcm and coupling 100 invcm
+            without it, line 85 crashes: AttributeError: 'Context' object has no attribute 'e1_invcm'  [step breaks]
+  line  84  not redundant  And an overdamped Brownian bath with reorganisation energy 20 invcm and correlation time 100 fs at 300 K
+            without it, line 85 crashes: AttributeError: 'Context' object has no attribute 'bath_ta'  [step breaks]
+  line  85  not redundant  When I calculate the circular dichroism spectrum
+            without it, line 86 crashes: AttributeError: 'Context' object has no attribute 'cd_spectrum'  [check crashes]
+  removable together: none
+  cost: 3 runs 15.4 s baseline, 3 runs 14.5 s alone, 4 runs 18.5 s groups
+
+tests/behave/features/physics_integration.feature:92  Redfield rate matrix gives Boltzmann steady-state populations
+  line  93  not redundant  Given a heterodimer with site energies 12000 and 12300 invcm and coupling 100 invcm
+            without it, line 95 crashes: AttributeError: 'Context' object has no attribute 'e1_invcm'  [step breaks]
+  line  94  not redundant  And an overdamped Brownian bath with reorganisation energy 20 invcm and correlation time 100 fs at 300 K
+            without it, line 95 crashes: AttributeError: 'Context' object has no attribute 'bath_ta'  [step breaks]
+  line  95  not redundant  When I calculate the Redfield rate matrix
+            without it, line 96 crashes: AttributeError: 'Context' object has no attribute 'RRT_boltzmann'  [check crashes]
+  removable together: none
+  cost: 3 runs 14.0 s baseline, 3 runs 14.2 s alone, 4 runs 18.2 s groups
+
+tests/behave/features/qrhei.feature:3  All examples are fetchable
+  left out: does not pass when run alone ('error',)
+
+tests/behave/features/superoperator.feature:8  Application of superoperator in different basis leads to the same result
+  line   9  not redundant  Given I have a general superoperator S and two operators A and B
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'S'  [step breaks]
+  line  10  not redundant  When I apply S to A to get operator C
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'C'  [step breaks]
+  line  11  not redundant  And I transform S and A to the eigenbasis of B to get S_ and A_, respectively
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'S_'  [step breaks]
+  line  12  not redundant  And I apply S_ to A_ to get operator D
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'D'  [check crashes]
+  line  13  not redundant  And I transform C into eigenbasis of B to get C_
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'C_'  [check crashes]
+  removable together: none
+  cost: 3 runs 16.1 s baseline, 5 runs 25.4 s alone, 18 runs 87.1 s groups
+
+tests/behave/features/twod.feature:11  TwoDResponse can store data by liouville pathways
+  line  12  not redundant  Given that I have data corresponding to individual Liouville pathways in 2D spectrum
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [check crashes]
+  line  13  not redundant  When I create a new TwoDResponse object
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'twod'  [check crashes]
+  removable together: none
+  cost: 3 runs 18.5 s baseline, 2 runs 11.8 s alone, 1 runs 5.4 s groups
+
+tests/behave/features/twod.feature:34  TwoDResponse storing data in form of pathways can convert into storage of types of pathways
+  line  35  not redundant  Given that I have data corresponding to individual Liouville pathways in 2D spectrum
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line  36  not redundant  And I create a new TwoDResponse object
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line  37  not redundant  And I save 2D data using type and tag
+            without it, line 40 crashes: AttributeError: 'NoneType' object has no attribute 'length'  [check crashes]
+  line  38  redundant      When I convert the storage mode into the one storing only types of pathways
+            coverage: weak, 66 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:250, 251, 255, 256, 257, 258, 266, 267, 268, 272 and 56 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  removable together: line 38
+  cost: 3 runs 18.0 s baseline, 4 runs 21.3 s alone, 11 runs 58.9 s groups, 2 runs 25.7 s coverage, 7 runs 36.5 s mutation
+
+tests/behave/features/twod.feature:56  TwoDResponse storing data in form of pathways can convert into storage of spectra related to processes
+  line  57  not redundant  Given that I have data corresponding to individual Liouville pathways in 2D spectrum
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line  58  not redundant  And I create a new TwoDResponse object
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line  59  not redundant  And I save 2D data using type and tag
+            without it, line 62 crashes: AttributeError: 'NoneType' object has no attribute 'length'  [check crashes]
+  line  60  not redundant  When I convert the storage mode into the one storing spectra of processes
+            without it, line 63 fails  [check fails]
+  removable together: none
+  cost: 3 runs 16.3 s baseline, 4 runs 21.7 s alone, 11 runs 56.3 s groups
+
+tests/behave/features/twod.feature:77  TwoDResponse storing data in form of pathways can convert into storage of rephasing and non-rephasing signals
+  line  78  not redundant  Given that I have data corresponding to individual Liouville pathways in 2D spectrum
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line  79  not redundant  And I create a new TwoDResponse object
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line  80  not redundant  And I save 2D data using type and tag
+            without it, line 83 crashes: AttributeError: 'NoneType' object has no attribute 'length'  [check crashes]
+  line  81  redundant      When I convert the storage mode into the one storing rephasing and non-rephasing signals
+            coverage: weak, 62 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:277, 278, 282, 284, 285, 286, 294, 295, 296, 300 and 52 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  removable together: line 81
+  cost: 3 runs 15.8 s baseline, 4 runs 23.1 s alone, 11 runs 55.6 s groups, 2 runs 27.2 s coverage, 7 runs 35.3 s mutation
+
+tests/behave/features/twod.feature:98  TwoDResponse storing data in form of pathways can convert into storage of total spectrum
+  line  99  not redundant  Given that I have data corresponding to individual Liouville pathways in 2D spectrum
+            without it, line 101 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 100  not redundant  And I create a new TwoDResponse object
+            without it, line 101 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 101  not redundant  And I save 2D data using type and tag
+            without it, line 103 crashes: TypeError: unsupported operand type(s) for -: 'NoneType' and 'float'  [check crashes]
+  line 102  not redundant  When I convert the storage mode into the storing total spectrum
+            without it, line 105 fails  [check fails]
+  removable together: none
+  cost: 3 runs 17.7 s baseline, 4 runs 23.8 s alone, 11 runs 59.2 s groups
+
+tests/behave/features/twod.feature:119  TwoDSpectra storing data accoring to pathway types can convert into storage of spectra related to processes
+  line 120  not redundant  Given that I have data corresponding to Liouville pathway types
+            without it, line 122 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 121  not redundant  And I create a new TwoDResponse object
+            without it, line 122 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 122  not redundant  And I save 2D data using type information
+            without it, line 125 crashes: AttributeError: 'NoneType' object has no attribute 'length'  [check crashes]
+  line 123  not redundant  When I convert the storage mode into the one storing spectra of processes
+            without it, line 126 fails  [check fails]
+  removable together: none
+  cost: 3 runs 17.2 s baseline, 4 runs 21.6 s alone, 11 runs 61.3 s groups
+
+tests/behave/features/twod.feature:139  TwoDSpectra storing data accoring to pathway types can convert into storage of spectra related to signals
+  line 140  not redundant  Given that I have data corresponding to Liouville pathway types
+            without it, line 142 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 141  not redundant  And I create a new TwoDResponse object
+            without it, line 142 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 142  not redundant  And I save 2D data using type information
+            without it, line 145 crashes: AttributeError: 'NoneType' object has no attribute 'length'  [check crashes]
+  line 143  redundant      When I convert the storage mode into the one storing spectra of rephasing and non-rephasing signals
+            coverage: weak, 21 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:305, 306, 308, 309, 310, 318, 468, 493, 494, 495 and 11 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  removable together: line 143
+  cost: 3 runs 17.6 s baseline, 4 runs 21.5 s alone, 11 runs 57.2 s groups, 2 runs 26.9 s coverage, 7 runs 50.3 s mutation
+
+tests/behave/features/twod.feature:159  TwoDSpectra storing data accoring to pathway types can convert into storage of total spectrum only
+  line 160  not redundant  Given that I have data corresponding to Liouville pathway types
+            without it, line 162 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 161  not redundant  And I create a new TwoDResponse object
+            without it, line 162 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 162  not redundant  And I save 2D data using type information
+            without it, line 164 crashes: TypeError: unsupported operand type(s) for -: 'NoneType' and 'float'  [check crashes]
+  line 163  not redundant  When I convert the storage mode into the storing total spectrum
+            without it, line 166 fails  [check fails]
+  removable together: none
+  cost: 3 runs 17.7 s baseline, 4 runs 19.1 s alone, 11 runs 58.3 s groups
+
+tests/behave/features/twod.feature:180  TwoDSpectra storing data accoring to signal type can convert into storage of total spectrum only
+  line 181  not redundant  Given that I have data corresponding to signal types
+            without it, line 183 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 182  not redundant  And I create a new TwoDResponse object
+            without it, line 183 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 183  not redundant  And I save 2D data using signal types
+            without it, line 185 crashes: TypeError: unsupported operand type(s) for -: 'NoneType' and 'float'  [check crashes]
+  line 184  not redundant  When I convert the storage mode into the storing total spectrum
+            without it, line 187 fails  [check fails]
+  removable together: none
+  cost: 3 runs 17.0 s baseline, 4 runs 17.0 s alone, 11 runs 47.8 s groups
+
+tests/behave/features/twod.feature:202  TwoDSpectra storing data accoring to processes can convert into storage of total spectrum only
+  line 203  not redundant  Given that I have data corresponding to processes
+            without it, line 205 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 204  not redundant  And I create a new TwoDResponse object
+            without it, line 205 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 205  not redundant  And I save 2D data using processes
+            without it, line 207 crashes: TypeError: unsupported operand type(s) for -: 'NoneType' and 'float'  [check crashes]
+  line 206  redundant      When I convert the storage mode into the storing total spectrum
+            coverage: weak, 14 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:493, 515, 516, 517, 518, 522, 524, 1003, 1013, 1022 and 4 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 206
+  cost: 3 runs 13.4 s baseline, 4 runs 17.1 s alone, 11 runs 48.0 s groups, 2 runs 24.7 s coverage, 6 runs 28.3 s mutation
+
+tests/behave/features/twod.feature:224  TwoDSpectra storing only total data
+  line 225  not redundant  Given that I have data corresponding to total spectrum
+            without it, line 227 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 226  not redundant  And I create a new TwoDResponse object
+            without it, line 227 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 227  not redundant  When I save 2D data of the total spectrum
+            without it, line 228 crashes: AttributeError: 'NoneType' object has no attribute 'length'  [check crashes]
+  removable together: none
+  cost: 3 runs 14.9 s baseline, 3 runs 13.4 s alone, 4 runs 17.8 s groups
+
+tests/behave/features/twod.feature:249  TwoDSpectra storing data accoring to signal type can be trimmed
+  line 250  not redundant  Given that I have data corresponding to signal types
+            without it, line 252 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 251  not redundant  And I create a new TwoDResponse object
+            without it, line 252 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 252  not redundant  And I save 2D data using signal types
+            without it, line 253 crashes: AttributeError: 'NoneType' object has no attribute 'min'  [step breaks]
+  line 253  not redundant  And I trim the data to half the length of the axes
+            without it, line 255 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  line 254  not redundant  When I convert the storage mode into the storing total spectrum
+            without it, line 257 fails  [check fails]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 5 runs 22.2 s alone, 18 runs 77.8 s groups
+
+tests/behave/features/twod.feature:272  TwoDResponse storing data by liouville pathways can be trimmed
+  line 273  not redundant  Given that I have data corresponding to individual Liouville pathways in 2D spectrum
+            without it, line 275 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 274  not redundant  And I create a new TwoDResponse object
+            without it, line 275 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 275  not redundant  And I save 2D data using type and tag
+            without it, line 276 crashes: AttributeError: 'NoneType' object has no attribute 'min'  [step breaks]
+  line 276  not redundant  And I trim the data to half the length of the axes
+            without it, line 278 crashes: AttributeError: 'Context' object has no attribute 'shape'  [check crashes]
+  line 277  redundant      When I convert the storage mode into the storing total spectrum
+            coverage: weak, 67 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:250, 251, 255, 256, 257, 258, 266, 267, 268, 272 and 57 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: line 277
+  cost: 3 runs 13.0 s baseline, 5 runs 22.1 s alone, 18 runs 80.3 s groups, 2 runs 26.4 s coverage, 7 runs 33.0 s mutation
+
+tests/behave/features/twod.feature:285  TwoDSpectra in any storage mode can be devided by a number
+  line 286  not redundant  Given that I have data corresponding to individual Liouville pathways in 2D spectrum
+            without it, line 288 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 287  not redundant  And I create a new TwoDResponse object
+            without it, line 288 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 288  not redundant  And I save 2D data using type and tag
+            without it, line 290 crashes: AttributeError: 'TwoDResponse' object has no attribute '_d__data'  [step breaks]
+  line 289  redundant      And I convert the storage mode into <storage_mode>
+            coverage: weak, 135 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:250, 251, 255, 256, 257, 258, 266, 267, 268, 272 and 125 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 290  redundant      When I devide the spectrum by number <number>
+            coverage: weak, 48 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:1251, 1252, 1253, 1255, 1256, 1257, 1258, 1259, 1260, 1261 and 38 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 289 and 290
+  together: coverage weak, 152 product lines run only because of the group: quantarhei/spectroscopy/twodresponse.py:250, 251, 255, 256, 257, 258, 266, 267, 268, 272 and 142 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 13.8 s baseline, 5 runs 22.5 s alone, 10 runs 42.3 s groups, 4 runs 54.3 s coverage, 11 runs 52.4 s mutation
+
+tests/behave/features/twod.feature:309  From TwoDSpectra in any storage mode one can get value at a point
+  line 310  not redundant  Given that I have data corresponding to individual Liouville pathways in 2D spectrum
+            without it, line 312 crashes: AttributeError: 'Context' object has no attribute 'data_list'  [step breaks]
+  line 311  not redundant  And I create a new TwoDResponse object
+            without it, line 312 crashes: AttributeError: 'Context' object has no attribute 'twod'  [step breaks]
+  line 312  not redundant  And I save 2D data using type and tag
+            without it, line 314 crashes: AttributeError: 'TwoDResponse' object has no attribute '_d__data'  [step breaks]
+  line 313  redundant      And I convert the storage mode into <storage_mode>
+            coverage: weak, 135 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:250, 251, 255, 256, 257, 258, 266, 267, 268, 272 and 125 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line 314  redundant      When I devide the spectrum by number <number>
+            coverage: weak, 48 product lines run only because of it: quantarhei/spectroscopy/twodresponse.py:1251, 1252, 1253, 1255, 1256, 1257, 1258, 1259, 1260, 1261 and 38 more
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  removable together: lines 313 and 314
+  together: coverage weak, 152 product lines run only because of the group: quantarhei/spectroscopy/twodresponse.py:250, 251, 255, 256, 257, 258, 266, 267, 268, 272 and 142 more
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 13.3 s baseline, 5 runs 21.4 s alone, 10 runs 44.3 s groups, 4 runs 52.1 s coverage, 11 runs 49.1 s mutation
+
+tests/behave/features/twodcontainer.feature:14  TwoDResponseContainer indexes by an integer number
+  line  15  not redundant  Given that I have <N> TwoDResponse objects
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'spectra'  [step breaks]
+  line  16  not redundant  And I have an empty TwoDResponse container
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'container'  [step breaks]
+  line  17  not redundant  When I set the container to accept indexing by integers
+            without it, line 18 crashes: quantarhei.exceptions.QuantarheiError: Unknown type of indexing  [step breaks]
+  line  18  not redundant  And I add the spectra to the container one by one
+            without it, line 19 crashes: KeyError: 0  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 4 runs 16.3 s alone, 11 runs 48.1 s groups
+
+tests/behave/features/twodcontainer.feature:30  TwoDResponseContainer indexes by ValueAxis
+  line  31  not redundant  Given that I have <N> TwoDResponse objects
+            without it, line 35 crashes: AttributeError: 'Context' object has no attribute 'spectra'  [step breaks]
+  line  32  not redundant  And I have an empty TwoDResponse container
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'container'  [step breaks]
+  line  33  not redundant  And I have a ValueAxis of lenght <N> starting from zero with certain <step>
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'vaxis'  [step breaks]
+  line  34  not redundant  When I set the container to accept index by ValueAxis
+            without it, line 35 crashes: quantarhei.exceptions.QuantarheiError: Unknown type of indexing  [step breaks]
+  line  35  not redundant  And I add the spectra to the container using values from ValueAxis
+            without it, line 36 crashes: quantarhei.exceptions.QuantarheiError  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 5 runs 18.7 s alone, 18 runs 64.3 s groups
+
+tests/behave/features/twodcontainer.feature:50  TwoDResponseContainer indexes by TimeAxis
+  line  51  not redundant  Given that I have <N> TwoDResponse objects
+            without it, line 55 crashes: AttributeError: 'Context' object has no attribute 'spectra'  [step breaks]
+  line  52  not redundant  And I have an empty TwoDResponse container
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'container'  [step breaks]
+  line  53  not redundant  And I have a TimeAxis of lenght <N> starting from zero with certain <step>
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'vaxis'  [step breaks]
+  line  54  not redundant  When I set the container to accept index by TimeAxis
+            without it, line 55 crashes: quantarhei.exceptions.QuantarheiError: Unknown type of indexing  [step breaks]
+  line  55  not redundant  And I add the spectra to the container using values from TimeAxis
+            without it, line 56 crashes: quantarhei.exceptions.QuantarheiError  [check crashes]
+  removable together: none
+  cost: 3 runs 10.6 s baseline, 5 runs 17.7 s alone, 18 runs 64.0 s groups
+
+tests/behave/features/twodcontainer.feature:70  TwoDResponseContainer indexes by FrequencyAxis
+  line  71  not redundant  Given that I have <N> TwoDResponse objects
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'spectra'  [step breaks]
+  line  72  not redundant  And I have an empty TwoDResponse container
+            without it, line 74 crashes: AttributeError: 'Context' object has no attribute 'container'  [step breaks]
+  line  73  not redundant  And I have a FrequencyAxis of lenght <N> starting from zero with certain <step>
+            without it, line 74 crashes: AttributeError: 'Context' object has no attribute 'vaxis'  [step breaks]
+  line  74  not redundant  When I set the container to accept index by FrequencyAxis
+            without it, line 75 crashes: quantarhei.exceptions.QuantarheiError: Unknown type of indexing  [step breaks]
+  line  75  not redundant  And I add the spectra to the container using values from FrequencyAxis
+            without it, line 76 crashes: quantarhei.exceptions.QuantarheiError  [check crashes]
+  removable together: none
+  cost: 3 runs 10.7 s baseline, 5 runs 17.8 s alone, 18 runs 63.8 s groups
+
+tests/behave/features/twodcontainer.feature:90  TwoDResponseContainer indexes by strings
+  line  91  not redundant  Given that I have <N> TwoDResponse objects
+            without it, line 95 crashes: AttributeError: 'Context' object has no attribute 'spectra'  [step breaks]
+  line  92  not redundant  And I have an empty TwoDResponse container
+            without it, line 94 crashes: AttributeError: 'Context' object has no attribute 'container'  [step breaks]
+  line  93  not redundant  And I have a list of strings of lenght <N>
+            without it, line 95 crashes: AttributeError: 'Context' object has no attribute 'strlist'  [step breaks]
+  line  94  not redundant  When I set the container to accept index by strings
+            without it, line 95 crashes: quantarhei.exceptions.QuantarheiError: Unknown type of indexing  [step breaks]
+  line  95  not redundant  And I add the spectra to the container using values from the list of strings
+            without it, line 96 crashes: KeyError: 'string_0'  [check crashes]
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 5 runs 17.7 s alone, 18 runs 63.2 s groups
+
+tests/behave/features/twodcontainer.feature:110  TwoDResponseContainer can do Fourier transform when it is indexed by ValuesAxis
+  line 111  not redundant  Given that I have a TwoDResponseContainer containing <N> spectra indexed by ValueAxis
+            without it, line 112 crashes: AttributeError: 'Context' object has no attribute 'container'  [step breaks]
+  line 112  not redundant  When I calculate Fourier transform on the container
+            without it, line 113 crashes: AttributeError: 'Context' object has no attribute 'new_container'  [check crashes]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 2 runs 7.1 s alone, 1 runs 3.5 s groups
+
+tests/behave/features/twodcontainer.feature:123  TwoDResponseContainer can do Fourier transform when it is indexed by TimeAxis
+  line 124  not redundant  Given that I have a TwoDResponseContainer containing <N> spectra indexed by TimeAxis
+            without it, line 125 crashes: AttributeError: 'Context' object has no attribute 'container'  [step breaks]
+  line 125  not redundant  When I calculate Fourier transform on the container
+            without it, line 126 crashes: AttributeError: 'Context' object has no attribute 'new_container'  [check crashes]
+  removable together: none
+  cost: 3 runs 11.5 s baseline, 2 runs 7.5 s alone, 1 runs 3.6 s groups
+
+tests/behave/features/twodcontainer.feature:136  TwoDResponseContainer can do Fourier transform when it is indexed by FrequencyAxis
+  line 137  not redundant  Given that I have a TwoDResponseContainer containing <N> spectra indexed by FrequencyAxis
+            without it, line 138 crashes: AttributeError: 'Context' object has no attribute 'container'  [step breaks]
+  line 138  not redundant  When I calculate Fourier transform on the container
+            without it, line 139 crashes: AttributeError: 'Context' object has no attribute 'new_container'  [check crashes]
+  removable together: none
+  cost: 3 runs 11.6 s baseline, 2 runs 7.3 s alone, 1 runs 3.5 s groups
+
+=== 61 scenarios, 55 analysed, 6 left out
+205 steps checked, 10 redundant alone, 195 not redundant, 10 removable together
+why the needed steps are needed: 116 step breaks, 73 check crashes, 6 check fails
+group search: 43 scenarios with the exact search (every set tried: the largest group), 12 with ddmin + pair check (more Given/When steps)
+coverage: 10 redundant steps: 10 weak; 2 groups: 2 weak
+mutation: 48 mutants, 24 found by the unchanged scenario; finds lost without a redundant step: 18 of 31, without the group: 5 of 7
+
+not tested, cannot be read: tests/behave/features/evolsuperoperator_jit.feature
+
+cost: 183 runs 1737.0 s baseline, 205 runs 1447.6 s alone, 519 runs 2691.0 s groups, 20 runs 316.3 s coverage, 63 runs 439.7 s mutation
+total: 990 runs of Behave in 6631.5 s

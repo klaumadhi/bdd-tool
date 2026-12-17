@@ -1,0 +1,44 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/background_report.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/background_report.feature:7  HTML report includes content from background steps
+  line   8  not redundant  When I run the behavex command targeting the "background_features/background_tests.feature" feature
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.9 s baseline, 1 runs 1.3 s alone, 0 runs 0.0 s groups
+
+tests/features/background_report.feature:11  JSON report includes background steps structure for each scenario
+  line  12  not redundant  When I run the behavex command targeting the "background_features/background_tests.feature" feature
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.3 s baseline, 1 runs 1.3 s alone, 0 runs 0.0 s groups
+
+tests/features/background_report.feature:15  Console step count includes background steps executed for each scenario
+  line  16  not redundant  When I run the behavex command targeting the "background_features/background_tests.feature" feature
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.9 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+tests/features/background_report.feature:21  HTML and JUnit XML reports agree on the total scenario count
+  line  22  not redundant  When I run the behavex command targeting the "background_features/background_tests.feature" feature
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 9.0 s baseline, 1 runs 1.4 s alone, 0 runs 0.0 s groups
+
+tests/features/background_report.feature:25  HTML report shows the error of an undefined background step as one line
+  line  26  not redundant  When I run the behavex command targeting the "background_features/undefined_background_tests.feature" feature
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: none
+  cost: 3 runs 8.7 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+=== 5 scenarios, 5 analysed, 0 left out
+5 steps checked, 0 redundant alone, 5 not redundant, 0 removable together
+why the needed steps are needed: 5 check crashes
+group search: 5 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 15 runs 43.9 s baseline, 5 runs 6.4 s alone, 0 runs 0.0 s groups
+total: 20 runs of Behave in 50.4 s

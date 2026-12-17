@@ -1,0 +1,14 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+project,test/integration/features/lift/license/badge.feature,3,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 4,yes,no
+project,test/integration/features/lift/license/badge.feature,3,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 6,yes,no
+project,test/integration/features/lift/license/badge.feature,3,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,group 4 6,yes,no
+project,test/integration/features/lift/license/badge.feature,10,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 14,yes,no
+project,test/integration/features/lift/license/badge.feature,18,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 19,yes,no
+project,test/integration/features/lift/license/badge.feature,18,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 20,yes,no
+project,test/integration/features/lift/license/badge.feature,18,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 22,yes,no
+project,test/integration/features/lift/readme/badges.feature,35,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 36,yes,no
+project,test/integration/features/scaffold/dependency-updaters.feature,10,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 13,yes,no
+project,test/integration/features/scaffold/dependency-updaters.feature,10,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,group 11 12 13,yes,no
+project,test/integration/features/scaffold/documentation.feature,19,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 20,yes,no
+project,test/integration/features/scaffold/git.feature,3,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 5,yes,no
+project,test/integration/features/scaffold/git.feature,3,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,group 4 5,yes,no

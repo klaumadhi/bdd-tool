@@ -1,0 +1,472 @@
+Project:   C:\gh\jvm\java-sdk
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  spec/specification/assets/gherkin
+Maven compiled the copy once in 80.4 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+spec/specification/assets/gherkin/contextMerging.feature:6  A context entry is added to a single level
+  line   4  not redundant  Given a stable provider with retrievable context is registered
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getStringDetails(String, String, dev.openfeature.sdk.EvaluationContext)" bec  [step breaks]
+  line   7  not redundant  Given A context entry with key "key" and value "value" is added to the "<level>" level
+            without it, line 9 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line   8  not redundant  When Some flag was evaluated
+            without it, line 9 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 43.9 s baseline, 3 runs 48.4 s alone, 4 runs 58.3 s groups
+
+spec/specification/assets/gherkin/contextMerging.feature:37  For a transaction, a context entry is added to each level with different keys
+  line   4  not redundant  Given a stable provider with retrievable context is registered
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.setEvaluationContext(dev.openfeature.sdk.EvaluationContext)" because "this.s  [step breaks]
+  line  38  not redundant  Given A context entry with key "API" and value "API value" is added to the "API" level
+            without it, line 43 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  39  not redundant  And A context entry with key "Transaction" and value "Transaction value" is added to the "Transaction" level
+            without it, line 44 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  40  not redundant  And A context entry with key "Client" and value "Client value" is added to the "Client" level
+            without it, line 45 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  41  not redundant  And A context entry with key "Invocation" and value "Invocation value" is added to the "Invocation" level
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  42  not redundant  When Some flag was evaluated
+            without it, line 43 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 45.6 s baseline, 6 runs 105.3 s alone, 26 runs 369.8 s groups
+
+spec/specification/assets/gherkin/contextMerging.feature:49  For a hook, a context entry is added to each level with different keys
+  line   4  not redundant  Given a stable provider with retrievable context is registered
+            without it, line 51 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.setEvaluationContext(dev.openfeature.sdk.EvaluationContext)" because "this.s  [step breaks]
+  line  50  not redundant  Given A context entry with key "API" and value "API value" is added to the "API" level
+            without it, line 55 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  51  not redundant  And A context entry with key "Client" and value "Client value" is added to the "Client" level
+            without it, line 56 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  52  not redundant  And A context entry with key "Invocation" and value "Invocation value" is added to the "Invocation" level
+            without it, line 57 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  53  not redundant  And A context entry with key "Before Hooks" and value "Before Hooks value" is added to the "Before Hooks" level
+            without it, line 58 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  54  not redundant  When Some flag was evaluated
+            without it, line 55 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 35.0 s baseline, 6 runs 75.5 s alone, 26 runs 386.2 s groups
+
+spec/specification/assets/gherkin/contextMerging.feature:61  For a transaction and a hook, a context entry is added to each level with different keys
+  line   4  not redundant  Given a stable provider with retrievable context is registered
+            without it, line 64 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.setEvaluationContext(dev.openfeature.sdk.EvaluationContext)" because "this.s  [step breaks]
+  line  62  not redundant  Given A context entry with key "API" and value "API value" is added to the "API" level
+            without it, line 68 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  63  not redundant  And A context entry with key "Transaction" and value "Transaction value" is added to the "Transaction" level
+            without it, line 69 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  64  not redundant  And A context entry with key "Client" and value "Client value" is added to the "Client" level
+            without it, line 70 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  65  not redundant  And A context entry with key "Invocation" and value "Invocation value" is added to the "Invocation" level
+            without it, line 71 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  66  not redundant  And A context entry with key "Before Hooks" and value "Before Hooks value" is added to the "Before Hooks" level
+            without it, line 72 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  67  not redundant  When Some flag was evaluated
+            without it, line 68 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 47.0 s baseline, 7 runs 114.3 s alone, 34 runs 481.7 s groups
+
+spec/specification/assets/gherkin/contextMerging.feature:75  For a transaction, a context entry in one level overwrites values with the same key from preceding levels
+  line   4  not redundant  Given a stable provider with retrievable context is registered
+            without it, line 82 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getStringDetails(String, String, dev.openfeature.sdk.EvaluationContext)" bec  [step breaks]
+  line  76  not redundant  Given A table with levels of increasing precedence
+            without it, line 81 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because "this.state.levels" is null  [step breaks]
+  line  81  not redundant  And Context entries for each level from API level down to the "<level>" level, with key "key" and value "<level>"
+            without it, line 83 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line  82  not redundant  When Some flag was evaluated
+            without it, line 83 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 34.7 s baseline, 4 runs 62.8 s alone, 11 runs 152.2 s groups
+
+spec/specification/assets/gherkin/contextMerging.feature:93  For a hook, a context entry in one level overwrites values with the same key from preceding levels
+  line   4  not redundant  Given a stable provider with retrievable context is registered
+            without it, line 100 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getStringDetails(String, String, dev.openfeature.sdk.EvaluationContext)" bec  [step breaks]
+  line  94  not redundant  Given A table with levels of increasing precedence
+            without it, line 99 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because "this.state.levels" is null  [step breaks]
+  line  99  not redundant  And Context entries for each level from API level down to the "<level>" level, with key "key" and value "<level>"
+            without it, line 101 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line 100  not redundant  When Some flag was evaluated
+            without it, line 101 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 36.3 s baseline, 4 runs 53.7 s alone, 11 runs 148.3 s groups
+
+spec/specification/assets/gherkin/contextMerging.feature:111  For a transaction and a hook, context entry in one level overwrites values with the same key from preceding levels
+  line   4  not redundant  Given a stable provider with retrievable context is registered
+            without it, line 119 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getStringDetails(String, String, dev.openfeature.sdk.EvaluationContext)" bec  [step breaks]
+  line 112  not redundant  Given A table with levels of increasing precedence
+            without it, line 118 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because "this.state.levels" is null  [step breaks]
+  line 118  not redundant  And Context entries for each level from API level down to the "<level>" level, with key "key" and value "<level>"
+            without it, line 120 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  line 119  not redundant  When Some flag was evaluated
+            without it, line 120 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 32.1 s baseline, 4 runs 48.3 s alone, 11 runs 157.4 s groups
+
+spec/specification/assets/gherkin/evaluation.feature:10  Resolves boolean value
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  11  not redundant  When a boolean flag with key "boolean-flag" is evaluated with default value "false"
+            without it, line 12 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: line 7
+  cost: 3 runs 39.3 s baseline, 2 runs 25.8 s alone, 1 runs 12.3 s groups, 2 runs 44.1 s coverage, 8 runs 374.5 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:14  Resolves string value
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  15  not redundant  When a string flag with key "string-flag" is evaluated with default value "bye"
+            without it, line 16 fails: org.opentest4j.AssertionFailedError: expected: <hi> but was: <null>  [check fails]
+  removable together: line 7
+  cost: 3 runs 48.7 s baseline, 2 runs 28.8 s alone, 1 runs 15.3 s groups, 2 runs 32.0 s coverage, 9 runs 341.7 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:18  Resolves integer value
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  19  not redundant  When an integer flag with key "integer-flag" is evaluated with default value 1
+            without it, line 20 fails: org.opentest4j.AssertionFailedError: expected: <10> but was: <0>  [check fails]
+  removable together: line 7
+  cost: 3 runs 33.6 s baseline, 2 runs 23.1 s alone, 1 runs 12.9 s groups, 2 runs 33.0 s coverage, 9 runs 266.9 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:22  Resolves float value
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  23  not redundant  When a float flag with key "float-flag" is evaluated with default value 0.1
+            without it, line 24 fails: org.opentest4j.AssertionFailedError: expected: <0.5> but was: <0.0>  [check fails]
+  removable together: line 7
+  cost: 3 runs 49.0 s baseline, 2 runs 34.9 s alone, 1 runs 14.0 s groups, 2 runs 38.1 s coverage, 8 runs 299.9 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:26  Resolves object value
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  27  not redundant  When an object flag with key "object-flag" is evaluated with a null default value
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Value.asStructure()" because "this.objectFlagValue" is null  [check crashes]
+  removable together: line 7
+  cost: 3 runs 40.2 s baseline, 2 runs 23.5 s alone, 1 runs 13.8 s groups, 2 runs 43.4 s coverage, 7 runs 457.5 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:31  Resolves boolean details
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  32  not redundant  When a boolean flag with key "boolean-flag" is evaluated with details and default value "false"
+            without it, line 33 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.booleanFlagDetails" is null  [check crashes]
+  removable together: line 7
+  cost: 3 runs 39.2 s baseline, 2 runs 30.6 s alone, 1 runs 16.1 s groups, 2 runs 46.2 s coverage, 9 runs 363.2 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:35  Resolves string details
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  36  not redundant  When a string flag with key "string-flag" is evaluated with details and default value "bye"
+            without it, line 37 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.stringFlagDetails" is null  [check crashes]
+  removable together: line 7
+  cost: 3 runs 39.4 s baseline, 2 runs 28.1 s alone, 1 runs 14.9 s groups, 2 runs 42.7 s coverage, 8 runs 248.6 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:39  Resolves integer details
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  40  not redundant  When an integer flag with key "integer-flag" is evaluated with details and default value 1
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.intFlagDetails" is null  [check crashes]
+  removable together: line 7
+  cost: 3 runs 41.0 s baseline, 2 runs 29.3 s alone, 1 runs 13.0 s groups, 2 runs 38.2 s coverage, 8 runs 507.8 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:43  Resolves float details
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  44  not redundant  When a float flag with key "float-flag" is evaluated with details and default value 0.1
+            without it, line 45 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.doubleFlagDetails" is null  [check crashes]
+  removable together: line 7
+  cost: 3 runs 45.0 s baseline, 2 runs 28.7 s alone, 1 runs 16.0 s groups, 2 runs 37.3 s coverage, 8 runs 453.6 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:47  Resolves object details
+  line   7  redundant      Given a stable provider
+            coverage: weak, 15 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/MutableContext.java:26, 27, 34, 35 and 5 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  48  not redundant  When an object flag with key "object-flag" is evaluated with details and a null default value
+            without it, line 49 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.objectFlagDetails" is null  [check crashes]
+  removable together: line 7
+  cost: 3 runs 46.6 s baseline, 2 runs 29.3 s alone, 1 runs 12.3 s groups, 2 runs 36.0 s coverage, 8 runs 334.1 s mutation
+
+spec/specification/assets/gherkin/evaluation.feature:53  Resolves based on context
+  left out: does not pass when run alone ('failed',)
+
+spec/specification/assets/gherkin/evaluation.feature:60  Flag not found
+  left out: does not pass when run alone ('undefined',)
+
+spec/specification/assets/gherkin/evaluation.feature:65  Type error
+  left out: does not pass when run alone ('undefined',)
+
+spec/specification/assets/gherkin/evaluation_v2.feature:13  Resolve values
+  line   7  not redundant  Given a stable provider
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line  14  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line  15  not redundant  When the flag was evaluated with details
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 40.0 s baseline, 3 runs 45.6 s alone, 4 runs 63.6 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:38  Resolves zero value
+  line   7  not redundant  Given a stable provider
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line  39  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line  40  not redundant  When the flag was evaluated with details
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 42.8 s baseline, 3 runs 41.0 s alone, 4 runs 54.9 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:68  Resolves zero value with targeting
+  line   7  not redundant  Given a stable provider
+            without it, line 71 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line  69  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 71 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line  70  not redundant  And a context containing a key "email", with type "String" and with value "ballmer@macrosoft.com"
+            without it, line 73 fails: org.opentest4j.AssertionFailedError:  [check fails]
+  line  71  not redundant  When the flag was evaluated with details
+            without it, line 72 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 39.1 s baseline, 4 runs 52.9 s alone, 11 runs 167.7 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:99  Resolves zero value with targeting using default
+  line   7  not redundant  Given a stable provider
+            without it, line 102 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 100  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 102 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 101  redundant      And a context containing a key "email", with type "String" and with value "ballmer@none.com"
+            coverage: weak, 13 product lines run only because of it: src/main/java/dev/openfeature/sdk/AbstractStructure.java:50, src/main/java/dev/openfeature/sdk/MutableStructure.java:89, src/main/java/dev/openfeature/sdk/Structure.java:69, 73, 77, 88, 89, src/main/java/dev/openfeature/sdk/Value.java:99, 108, 117 and 3 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 102  not redundant  When the flag was evaluated with details
+            without it, line 103 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: line 101
+  cost: 3 runs 42.4 s baseline, 4 runs 58.1 s alone, 11 runs 131.2 s groups, 2 runs 29.1 s coverage, 7 runs 336.5 s mutation
+
+spec/specification/assets/gherkin/evaluation_v2.feature:131  Flag not found error
+  line   7  not redundant  Given a stable provider
+            without it, line 133 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 132  not redundant  Given a <type>-flag with key "non-existent-flag" and a fallback value "<default>"
+            without it, line 133 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 133  not redundant  When the flag was evaluated with details
+            without it, line 134 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 39.9 s baseline, 3 runs 32.7 s alone, 4 runs 55.8 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:164  Type mismatch error
+  line   7  not redundant  Given a stable provider
+            without it, line 166 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 165  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 166 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 166  not redundant  When the flag was evaluated with details
+            without it, line 167 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 40.0 s baseline, 3 runs 34.1 s alone, 4 runs 53.3 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:196  Provider not ready error
+  line   7  redundant      Given a stable provider
+            coverage: weak, 8 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/FeatureProviderStateManager.java:101, src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 197  not redundant  Given a not ready provider
+            without it, line 200 fails: org.opentest4j.AssertionFailedError:  [check fails]
+  line 198  not redundant  And a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 199 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 199  not redundant  When the flag was evaluated with details
+            without it, line 200 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: line 7
+  cost: 3 runs 47.5 s baseline, 4 runs 60.2 s alone, 11 runs 116.1 s groups, 2 runs 29.9 s coverage, 8 runs 392.8 s mutation
+
+spec/specification/assets/gherkin/evaluation_v2.feature:229  Provider in fatal state error
+  line   7  redundant      Given a stable provider
+            coverage: weak, 7 product lines run only because of it: src/main/java/dev/openfeature/sdk/EventProvider.java:70, 71, 79, 81, 88, 89, src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 230  not redundant  Given a fatal provider
+            without it, line 233 fails: org.opentest4j.AssertionFailedError:  [check fails]
+  line 231  not redundant  And a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 232 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 232  not redundant  When the flag was evaluated with details
+            without it, line 233 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: line 7
+  cost: 3 runs 35.2 s baseline, 4 runs 60.1 s alone, 11 runs 150.2 s groups, 2 runs 42.0 s coverage, 9 runs 412.3 s mutation
+
+spec/specification/assets/gherkin/evaluation_v2.feature:261  Complete evaluation details structure
+  line   7  not redundant  Given a stable provider
+            without it, line 263 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 262  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 263 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 263  not redundant  When the flag was evaluated with details
+            without it, line 264 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 42.8 s baseline, 3 runs 33.9 s alone, 4 runs 56.4 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:293  Flag metadata in evaluation details
+  line   7  not redundant  Given a stable provider
+            without it, line 295 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 294  not redundant  Given a Boolean-flag with key "metadata-flag" and a fallback value "true"
+            without it, line 295 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 295  not redundant  When the flag was evaluated with details
+            without it, line 296 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getFlagMetadata()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 36.8 s baseline, 3 runs 40.0 s alone, 4 runs 48.2 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:307  Empty evaluation context
+  line   7  not redundant  Given a stable provider
+            without it, line 309 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 308  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 309 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 309  not redundant  When the flag was evaluated with details
+            without it, line 310 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 41.9 s baseline, 3 runs 42.1 s alone, 4 runs 47.6 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:338  Null context values
+  line   7  not redundant  Given a stable provider
+            without it, line 341 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 339  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 341 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 340  redundant      And a context containing a key "email" with null value
+            coverage: weak, 11 product lines run only because of it: src/main/java/dev/openfeature/sdk/AbstractStructure.java:50, src/main/java/dev/openfeature/sdk/MutableStructure.java:89, src/main/java/dev/openfeature/sdk/Structure.java:69, 70, src/main/java/dev/openfeature/sdk/Value.java:33, 34, 35, 99, 314, src/main/java/dev/openfeature/sdk/providers/memory/InMemoryProvider.java:164 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 341  not redundant  When the flag was evaluated with details
+            without it, line 342 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: line 340
+  cost: 3 runs 33.1 s baseline, 4 runs 54.7 s alone, 11 runs 134.7 s groups, 2 runs 35.8 s coverage, 7 runs 255.6 s mutation
+
+spec/specification/assets/gherkin/evaluation_v2.feature:370  Multiple context attributes targeting
+  line   7  not redundant  Given a stable provider
+            without it, line 376 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getStringDetails(String, String, dev.openfeature.sdk.EvaluationContext)" bec  [step breaks]
+  line 371  not redundant  Given a String-flag with key "complex-targeted" and a fallback value "default"
+            without it, line 376 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 372  not redundant  And a context containing a key "email", with type "String" and with value "ballmer@macrosoft.com"
+            without it, line 377 fails: org.opentest4j.AssertionFailedError:  [check fails]
+  line 373  redundant      And a context containing a key "role", with type "String" and with value "admin"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 374  not redundant  And a context containing a key "age", with type "Integer" and with value "65"
+            without it, line 377 fails: org.opentest4j.AssertionFailedError:  [check fails]
+  line 375  not redundant  And a context containing a key "customer", with type "Boolean" and with value "false"
+            without it, line 377 fails: org.opentest4j.AssertionFailedError:  [check fails]
+  line 376  not redundant  When the flag was evaluated with details
+            without it, line 377 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: line 373
+  cost: 3 runs 44.5 s baseline, 7 runs 97.3 s alone, 36 runs 480.8 s groups, 2 runs 35.6 s coverage, 8 runs 321.0 s mutation
+
+spec/specification/assets/gherkin/evaluation_v2.feature:383  Structure flag evaluation
+  line   7  not redundant  Given a stable provider
+            without it, line 385 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getObjectDetails(String, dev.openfeature.sdk.Value, dev.openfeature.sdk.Eval  [step breaks]
+  line 384  not redundant  Given a Object-flag with key "object-flag" and a fallback value "{}"
+            without it, line 385 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 385  not redundant  When the flag was evaluated with details
+            without it, line 386 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 42.9 s baseline, 3 runs 54.1 s alone, 4 runs 57.0 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:392  Variant field population
+  line   7  not redundant  Given a stable provider
+            without it, line 394 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 393  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 394 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 394  not redundant  When the flag was evaluated with details
+            without it, line 395 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getVariant()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 44.0 s baseline, 3 runs 38.6 s alone, 4 runs 58.2 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:423  CACHED reason
+  left out: does not pass when run alone ('failed', 'failed')
+
+spec/specification/assets/gherkin/evaluation_v2.feature:437  DISABLED reason
+  line   7  not redundant  Given a stable provider
+            without it, line 439 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line 438  not redundant  Given a <type>-flag with key "<key>" and a fallback value "<default>"
+            without it, line 439 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line 439  not redundant  When the flag was evaluated with details
+            without it, line 440 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getValue()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 32.2 s baseline, 3 runs 46.6 s alone, 4 runs 50.0 s groups
+
+spec/specification/assets/gherkin/evaluation_v2.feature:469  Provider status accessibility
+  line   7  redundant      Given a stable provider
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 470  not redundant  Given a <status> provider
+            without it, line 471 fails: org.opentest4j.AssertionFailedError:  [check fails]
+  removable together: line 7
+  cost: 3 runs 39.7 s baseline, 2 runs 24.7 s alone, 1 runs 9.4 s groups, 2 runs 36.5 s coverage, 10 runs 296.2 s mutation
+
+spec/specification/assets/gherkin/evaluation_v2.feature:483  Evaluation options with hooks
+  left out: does not pass when run alone ('undefined',)
+
+spec/specification/assets/gherkin/evaluation_v2.feature:494  Evaluation context immutability
+  left out: does not pass when run alone ('undefined',)
+
+spec/specification/assets/gherkin/evaluation_v2.feature:504  Asynchronous flag evaluation
+  left out: does not pass when run alone ('undefined', 'undefined', 'undefined', 'undefined', 'undefined')
+
+spec/specification/assets/gherkin/hooks.feature:9  Passes evaluation details to after and finally hooks
+  line   7  not redundant  Given a stable provider
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.addHooks(dev.openfeature.sdk.Hook[])" because "this.state.client" is null  [step breaks]
+  line  10  not redundant  Given a client with added hook
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.e2e.MockHook.isBeforeCalled()" because "this.state.hook" is null  [check crashes]
+  line  11  not redundant  And a boolean-flag with key "boolean-flag" and a fallback value "false"
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line  12  not redundant  When the flag was evaluated with details
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: none
+  cost: 3 runs 38.4 s baseline, 4 runs 59.1 s alone, 11 runs 155.6 s groups
+
+spec/specification/assets/gherkin/hooks.feature:23  Flag not found
+  line   7  not redundant  Given a stable provider
+            without it, line 24 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.addHooks(dev.openfeature.sdk.Hook[])" because "this.state.client" is null  [step breaks]
+  line  24  not redundant  Given a client with added hook
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.e2e.MockHook.isBeforeCalled()" because "this.state.hook" is null  [check crashes]
+  line  25  not redundant  And a string-flag with key "missing-flag" and a fallback value "uh-oh"
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line  26  not redundant  When the flag was evaluated with details
+            without it, line 27 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: none
+  cost: 3 runs 50.3 s baseline, 4 runs 68.0 s alone, 11 runs 156.0 s groups
+
+spec/specification/assets/gherkin/hooks.feature:37  Type error
+  line   7  not redundant  Given a stable provider
+            without it, line 38 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.addHooks(dev.openfeature.sdk.Hook[])" because "this.state.client" is null  [step breaks]
+  line  38  not redundant  Given a client with added hook
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.e2e.MockHook.isBeforeCalled()" because "this.state.hook" is null  [check crashes]
+  line  39  not redundant  And a boolean-flag with key "wrong-flag" and a fallback value "false"
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line  40  not redundant  When the flag was evaluated with details
+            without it, line 41 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  removable together: none
+  cost: 3 runs 45.6 s baseline, 4 runs 57.8 s alone, 11 runs 144.6 s groups
+
+spec/specification/assets/gherkin/metadata.feature:7  Returns metadata
+  line   5  not redundant  Given a stable provider
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line   8  not redundant  Given a Boolean-flag with key "metadata-flag" and a fallback value "true"
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line   9  not redundant  When the flag was evaluated with details
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getFlagMetadata()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 38.1 s baseline, 3 runs 36.1 s alone, 4 runs 52.4 s groups
+
+spec/specification/assets/gherkin/metadata.feature:17  Returns no metadata
+  line   5  not redundant  Given a stable provider
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.Client.getBooleanDetails(String, java.lang.Boolean, dev.openfeature.sdk.EvaluationC  [step breaks]
+  line  18  not redundant  Given a <flag_type>-flag with key "<key>" and a fallback value "<default_value>"
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot read field "type" because "this.state.flag" is null  [step breaks]
+  line  19  not redundant  When the flag was evaluated with details
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "dev.openfeature.sdk.FlagEvaluationDetails.getFlagMetadata()" because "this.state.evaluation" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 36.5 s baseline, 3 runs 26.1 s alone, 4 runs 44.4 s groups
+
+=== 46 scenarios, 39 analysed, 7 left out
+131 steps checked, 16 redundant alone, 115 not redundant, 16 removable together
+why the needed steps are needed: 50 step breaks, 38 check fails, 27 check crashes
+group search: 35 scenarios with the exact search (every set tried: the largest group), 4 with ddmin + pair check (more Given/When steps)
+coverage: 16 redundant steps: 2 strong, 14 weak; 0 groups: -
+mutation: 96 mutants, 37 found by the unchanged scenario; finds lost without a redundant step: 2 of 37, without the group: 0 of 0
+
+cost: 138 runs 1888.0 s baseline, 131 runs 1854.4 s alone, 306 runs 4182.4 s groups, 32 runs 599.9 s coverage, 131 runs 5662.3 s mutation
+total: 738 runs of Cucumber-JVM in 14187.0 s

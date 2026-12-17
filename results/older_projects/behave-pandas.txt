@@ -1,0 +1,236 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\behave-pandas
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_bp\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.16.2
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/dtypes.feature:6  bool dtypes
+  line   7  not redundant  Given a gherkin table as input
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  13  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.4 s alone, 1 runs 1.4 s groups
+
+features/dtypes.feature:16  integer dtypes
+  line  17  not redundant  Given a gherkin table as input
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  22  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.2 s alone, 1 runs 1.4 s groups
+
+features/dtypes.feature:25  float dtypes
+  line  26  not redundant  Given a gherkin table as input
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  31  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/dtypes.feature:34  datetime dtypes
+  line  35  not redundant  Given a gherkin table as input
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  40  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 41 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.0 s alone, 1 runs 1.5 s groups
+
+features/dtypes.feature:43  object dtypes
+  line  44  not redundant  Given a gherkin table as input
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  49  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 50 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 2.9 s alone, 1 runs 1.6 s groups
+
+features/dtypes.feature:52  invalid dtypes
+  line  53  not redundant  Given a gherkin table as input
+            without it, line 59 fails  [check fails]
+  line  58  not redundant  When attempting to convert to a data frame using 0 row as column names and 0 column as index
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'exception'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 2 runs 2.8 s alone, 1 runs 1.6 s groups
+
+features/invalid_arguments.feature:6  negative column or index level numbers
+  line   7  not redundant  Given a gherkin table as input
+            without it, line 12 fails  [check fails]
+  line  11  not redundant  When attempting to convert to a data frame using invalid number of row (<index_levels>) or column (<column_levels>) index levels
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'exception'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 2.9 s alone, 1 runs 1.5 s groups
+
+features/missing_data.feature:6  bool dtypes
+  line   7  not redundant  Given a gherkin table as input
+            without it, line 14 fails  [check fails]
+  line  13  not redundant  When attempting to convert to a data frame using 0 row as column names and 0 column as index
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'exception'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.3 s baseline, 2 runs 3.1 s alone, 1 runs 1.4 s groups
+
+features/missing_data.feature:16  integer dtypes
+  line  17  not redundant  Given a gherkin table as input
+            without it, line 23 fails  [check fails]
+  line  22  not redundant  When attempting to convert to a data frame using 0 row as column names and 0 column as index
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'exception'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.0 s alone, 1 runs 1.5 s groups
+
+features/missing_data.feature:25  float dtypes
+  line  26  not redundant  Given a gherkin table as input
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  31  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 3.0 s alone, 1 runs 1.5 s groups
+
+features/missing_data.feature:34  datetime dtypes
+  line  35  not redundant  Given a gherkin table as input
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  40  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 41 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 2.9 s alone, 1 runs 1.6 s groups
+
+features/missing_data.feature:43  object dtypes
+  line  44  not redundant  Given a gherkin table as input
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  49  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 50 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 2.9 s alone, 1 runs 1.5 s groups
+
+features/missing_data.feature:52  empty table
+  line  53  not redundant  Given a gherkin table as input
+            without it, line 55 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  55  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 56 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 2 runs 2.9 s alone, 1 runs 1.5 s groups
+
+features/multi_index_support.feature:6  simple index
+  line   7  not redundant  Given a gherkin table as input
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  13  not redundant  When converted to a data frame using 1 row as column names and 1 column as index
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.1 s alone, 1 runs 1.6 s groups
+
+features/multi_index_support.feature:16  multi index
+  line  17  not redundant  Given a gherkin table as input
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  23  not redundant  When converted to a data frame using 1 row as column names and 2 column as index
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 2 runs 3.1 s alone, 1 runs 1.4 s groups
+
+features/multi_index_support.feature:26  multi index on columns
+  line  27  not redundant  Given a gherkin table as input
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  34  not redundant  When converted to a data frame using 2 row as column names and 0 column as index
+            without it, line 35 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/multi_index_support.feature:37  multi index on columns and single row index
+  line  38  not redundant  Given a gherkin table as input
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  45  not redundant  When converted to a data frame using 2 row as column names and 1 column as index
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.0 s alone, 1 runs 1.5 s groups
+
+features/multi_index_support.feature:48  multi index on columns and multi row index
+  line  49  not redundant  Given a gherkin table as input
+            without it, line 57 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  57  not redundant  When converted to a data frame using 2 row as column names and 2 column as index
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 2 runs 2.8 s alone, 1 runs 1.6 s groups
+
+features/multi_index_support.feature:60  multi index on columns and multi row index, index name flattening disabled
+  line  61  not redundant  Given a gherkin table as input
+            without it, line 69 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  69  not redundant  When converted to a data frame using 2 row as column names and 2 column as index without flattening index names
+            without it, line 70 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 2.8 s alone, 1 runs 1.5 s groups
+
+features/multi_index_support.feature:72  index level choice does not matter if the index name flattening is on
+  line  73  not redundant  Given a gherkin table as input
+            without it, line 81 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  81  not redundant  When converted to a data frame using 2 row as column names and 2 column as index
+            without it, line 82 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 2 runs 3.1 s alone, 1 runs 1.5 s groups
+
+features/multi_index_support.feature:91  multi index on columns and multi row index, index name flattening disabled, complex column name combination
+  line  92  not redundant  Given a gherkin table as input
+            without it, line 100 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 100  not redundant  When converted to a data frame using 2 row as column names and 3 column as index without flattening index names
+            without it, line 101 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 2 runs 3.1 s alone, 1 runs 1.5 s groups
+
+features/nullable_dtypes.feature:7  boolean dtype
+  line   8  not redundant  Given a gherkin table as input
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  13  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 2 runs 3.1 s alone, 1 runs 1.4 s groups
+
+features/nullable_dtypes.feature:16  integer dtype
+  line  17  not redundant  Given a gherkin table as input
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  22  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 3.1 s alone, 1 runs 1.6 s groups
+
+features/nullable_dtypes.feature:25  string dtypes
+  line  26  not redundant  Given a gherkin table as input
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  31  not redundant  When converted to a data frame using 0 row as column names and 0 column as index
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups
+
+features/printer.feature:6  simple index and valid data
+  line   7  not redundant  Given a gherkin table as input
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  13  not redundant  When converted to a data frame using 1 row as column names and 1 column as index
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [step breaks]
+  line  14  not redundant  And printed using data_frame_to_table
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 3 runs 4.7 s alone, 4 runs 6.5 s groups
+
+features/printer.feature:24  handle None, nan, NaT
+  line  25  not redundant  Given a gherkin table as input
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  31  not redundant  When converted to a data frame using 1 row as column names and 1 column as index
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [step breaks]
+  line  32  not redundant  And printed using data_frame_to_table
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 3 runs 4.4 s alone, 4 runs 6.1 s groups
+
+features/printer.feature:43  round trip new nullable types from pandas v1.0
+  line  44  not redundant  Given a gherkin table as input
+            without it, line 51 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  51  not redundant  When converted to a data frame using 1 row as column names and 1 column as index
+            without it, line 52 crashes: AttributeError: 'Context' object has no attribute 'parsed'  [step breaks]
+  line  52  not redundant  And printed using data_frame_to_table
+            without it, line 53 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 3 runs 4.5 s alone, 4 runs 6.0 s groups
+
+=== 27 scenarios, 27 analysed, 0 left out
+57 steps checked, 0 redundant alone, 57 not redundant, 0 removable together
+why the needed steps are needed: 27 check crashes, 26 step breaks, 4 check fails
+group search: 27 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 81 runs 123.5 s baseline, 57 runs 86.6 s alone, 36 runs 54.8 s groups
+total: 174 runs of Behave in 265.0 s

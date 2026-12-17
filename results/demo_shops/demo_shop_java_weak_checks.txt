@@ -1,0 +1,65 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects\demo_shop_java
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/features/weak_checks.feature
+Maven compiled the copy once in 30.0 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/features/weak_checks.feature:3  A guest's coupon gives no discount
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 5 crashes: shop.Errors$AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  not redundant  When a guest puts "pen" in the cart
+            without it, line 6 crashes: shop.Errors$AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line   6  redundant      And the guest tries the coupon "SAVE10"
+            coverage: weak, 4 product lines run only because of it: src/main/java/shop/Cart.java:38, 39, src/main/java/shop/Errors.java:33, 34
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  removable together: line 6
+  cost: 3 runs 9.8 s baseline, 3 runs 10.6 s alone, 4 runs 14.6 s groups, 2 runs 12.2 s coverage, 8 runs 47.0 s mutation
+
+src/test/resources/features/weak_checks.feature:9  An unknown coupon is refused
+  line  10  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 14 crashes: shop.Errors$AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  11  not redundant  And the customer database is loaded
+            without it, line 12 crashes: shop.Errors$AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line  12  not redundant  And a registered customer "Ann"
+            without it, line 13 crashes: shop.Errors$KeyError: unknown customer Ann  [step breaks]
+  line  13  redundant      And Ann is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/shop/Accounts.java:14, 17, 18, src/main/java/shop/Cart.java:41, 42, src/main/java/shop/Errors.java:26, 27
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  14  not redundant  When Ann adds "pen" to the cart
+            without it, line 15 crashes: shop.Errors$AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  15  not redundant  And Ann tries the coupon "WINTER"
+            without it, line 16 fails: java.lang.AssertionError: the coupon was not refused  [check fails]
+  removable together: lines 12 and 13
+  together: coverage weak, 9 product lines run only because of the group: src/main/java/shop/Accounts.java:10, 11, 14, 17, 18, src/main/java/shop/Cart.java:41, 42, src/main/java/shop/Errors.java:26, 27
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 9.5 s baseline, 6 runs 20.7 s alone, 24 runs 81.8 s groups, 3 runs 17.7 s coverage, 11 runs 55.0 s mutation
+
+src/test/resources/features/weak_checks.feature:18  Checks written as Given and When steps
+  line  19  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 22 crashes: shop.Errors$AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  20  not redundant  And the shop is open
+            without it, line 21 crashes: shop.Errors$AttributeError: 'Context' object has no attribute 'store'  [step breaks]
+  line  21  redundant      And the shop is open for business
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  22  not redundant  When a guest puts "pen" in the cart
+            without it, line 23 crashes: shop.Errors$AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  23  redundant      And the cart total is 10.00
+            coverage: weak, 6 product lines run only because of it: src/main/java/shop/Cart.java:23, 48, 49, 50, 51, 52
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  removable together: lines 20, 21 and 23
+  together: coverage weak, 12 product lines run only because of the group: src/main/java/shop/Cart.java:23, 48, 49, 50, 51, 52, src/main/java/shop/Store.java:3, 4, 5, 9 and 2 more
+  together: mutants: without the group the scenario misses 2 of the 4 it finds
+  cost: 3 runs 11.1 s baseline, 5 runs 16.1 s alone, 13 runs 47.4 s groups, 4 runs 24.7 s coverage, 17 runs 83.8 s mutation
+
+=== 3 scenarios, 3 analysed, 0 left out
+14 steps checked, 4 redundant alone, 10 not redundant, 6 removable together
+why the needed steps are needed: 9 step breaks, 1 check fails
+group search: 1 scenarios with the exact search (every set tried: the largest group), 2 with ddmin + pair check (more Given/When steps)
+coverage: 4 redundant steps: 1 strong, 3 weak; 2 groups: 2 weak
+mutation: 18 mutants, 11 found by the unchanged scenario; finds lost without a redundant step: 5 of 15, without the group: 3 of 7
+
+cost: 9 runs 30.4 s baseline, 14 runs 47.4 s alone, 41 runs 143.9 s groups, 9 runs 54.5 s coverage, 36 runs 185.8 s mutation
+total: 109 runs of Cucumber-JVM in 462.0 s

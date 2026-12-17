@@ -1,0 +1,471 @@
+Project:   C:\gh\cand_11_Dec\table_print
+Framework: cucumber-ruby (Gemfile.lock has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/adding_columns.feature:2  With the :include option
+  line   3  not redundant  Given a class named Foo
+            without it, line 4 crashes: uninitialized constant Sandbox::Foo (NameError)  [step breaks]
+  line   4  not redundant  Given Foo has attributes mood, blog
+            without it, line 11 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line   6  not redundant  Given a class named Foo::Blog
+            without it, line 7 crashes: uninitialized constant Sandbox::Foo::Blog (NameError)  [step breaks]
+  line   7  not redundant  Given Foo::Blog has attributes title, author
+            without it, line 12 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line   8  redundant      Given Foo::Blog has a class method named foo with lambda{"just testing!"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line   9  redundant      Given Foo::Blog has a method named two_args with lambda{|a, b| "Called with #{a}, #{b}"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  11  not redundant  When I instantiate a Foo with {:mood => "glad"}
+            without it, line 12 crashes: undefined method 'foo' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  When I instantiate a Foo::Blog with {:title => "post!", :author => 'Ryan'} and assign it to foo.blog
+            without it, line 14 fails: expected: "..ABBDEGGHILLLMOOOOORTTTU||"  [check fails]
+  line  13  not redundant  And table_print Foo, {:include => ["blog.author", "blog.title"]}
+            without it, line 14 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: lines 8 and 9
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 5 it finds
+  cost: 3 runs 30.4 s baseline, 9 runs 87.5 s alone, 46 runs 448.7 s groups, 4 runs 41.1 s coverage, 21 runs 211.4 s mutation
+
+features/adding_columns.feature:21  Naming two columns in one hash
+  line  22  not redundant  Given a class named Blog
+            without it, line 24 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  24  not redundant  Given Blog has attributes title, author
+            without it, line 26 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  26  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 27 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  27  not redundant  And table_print Blog, {:shout => lambda{|b| b.title.upcase}, :quiet => lambda{|b| b.author.downcase}}
+            without it, line 28 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 31.2 s baseline, 4 runs 38.4 s alone, 11 runs 111.6 s groups
+
+features/adding_columns.feature:35  Providing a named proc
+  line  36  not redundant  Given a class named Blog
+            without it, line 38 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  38  not redundant  Given Blog has attributes title, author
+            without it, line 40 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  40  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 41 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  And table_print Blog, {:wombat => {:display_method => lambda{|blog| blog.author.gsub(/[aeiou]/, "").downcase}}}
+            without it, line 42 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 28.5 s baseline, 4 runs 37.3 s alone, 11 runs 109.2 s groups
+
+features/adding_columns.feature:48  Providing a named proc without saying 'display_method', eg :foo => lambda{}
+  line  49  not redundant  Given a class named Blog
+            without it, line 51 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  51  not redundant  Given Blog has attributes title, author
+            without it, line 53 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  53  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 54 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  54  not redundant  And table_print Blog, {:wombat => lambda{|blog| blog.author.gsub(/[aeiou]/, "").downcase}}
+            without it, line 55 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 28.9 s baseline, 4 runs 40.0 s alone, 11 runs 109.1 s groups
+
+features/adding_columns.feature:62  Using a proc as a filter (ie, overriding an existing column with a proc)
+  left out: does not pass when run alone ()
+
+features/configuring_output.feature:3  Setting a (max? or specific?) width for all columns
+  left out: does not pass when run alone ()
+
+features/configuring_output.feature:4  Setting a specific width for an individual column
+  line   5  not redundant  Given a class named Blog
+            without it, line 7 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line   7  not redundant  Given Blog has attributes title, author
+            without it, line 9 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line   9  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan Ryan Ryan Ryan Ryan Ryan Ryan Ryan Ryan Ryan Ryan Ryan Ryan'}
+            without it, line 10 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  10  not redundant  And table_print Blog, {:include => {:author => {:width => 40}}}
+            without it, line 11 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.7 s baseline, 4 runs 39.3 s alone, 11 runs 110.1 s groups
+
+features/configuring_output.feature:18  Setting a minimum width for an individual column
+  line  19  not redundant  Given a class named Blog
+            without it, line 21 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  21  not redundant  Given Blog has attributes title, author
+            without it, line 23 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  23  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan Ryan'}
+            without it, line 24 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And table_print Blog, {:include => {:author => {:min_width => 40}}}
+            without it, line 25 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.1 s baseline, 4 runs 38.8 s alone, 11 runs 112.4 s groups
+
+features/configuring_output.feature:32  Setting a fixed width for an individual column, when data width is greater than fixed width
+  line  33  not redundant  Given a class named Blog
+            without it, line 35 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  35  not redundant  Given Blog has attributes title, author
+            without it, line 37 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  37  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan Ryan Ryan Ryan Ryan Ryan Ryan'}
+            without it, line 38 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  38  not redundant  And table_print Blog, {:include => {:author => {:fixed_width => 15}}}
+            without it, line 39 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.3 s baseline, 4 runs 38.9 s alone, 11 runs 107.5 s groups
+
+features/configuring_output.feature:46  Setting a fixed width for an individual column, when data width is less than fixed width
+  line  47  not redundant  Given a class named Blog
+            without it, line 49 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  49  not redundant  Given Blog has attributes title, author
+            without it, line 51 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  51  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan Ryan'}
+            without it, line 52 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  52  not redundant  And table_print Blog, {:include => {:author => {:fixed_width => 15}}}
+            without it, line 53 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 31.3 s baseline, 4 runs 40.0 s alone, 11 runs 110.0 s groups
+
+features/configuring_output.feature:60  Specifying configuration on a per-object basis
+  line  61  not redundant  Given a class named Blog
+            without it, line 63 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  63  not redundant  Given Blog has attributes title, author
+            without it, line 65 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  65  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 67 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  66  not redundant  And configure Blog with :title
+            without it, line 68 fails: expected: "EILTT"  [check fails]
+  line  67  not redundant  And table_print Blog
+            without it, line 68 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.3 s baseline, 5 runs 49.5 s alone, 18 runs 191.9 s groups
+
+features/configuring_output.feature:74  Specifying configuration on a per-object basis with an included column
+  line  75  not redundant  Given a class named Blog
+            without it, line 77 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  77  not redundant  Given Blog has attributes title, author
+            without it, line 79 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  79  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 81 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  80  not redundant  And configure Blog with {:include => {:foobar => lambda{|b| b.title}}}
+            without it, line 82 fails: expected: "AABEFHILOOORRTTTU||"  [check fails]
+  line  81  not redundant  And table_print Blog
+            without it, line 82 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.4 s baseline, 5 runs 51.2 s alone, 18 runs 178.9 s groups
+
+features/configuring_output.feature:89  Applying a formatter
+  left out: does not pass when run alone ()
+
+features/configuring_output.feature:90  Setting a column name
+  line  91  not redundant  Given a class named Blog
+            without it, line 93 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  93  not redundant  Given Blog has attributes title, author
+            without it, line 95 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  95  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 96 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  96  not redundant  And table_print Blog, {:wombat => {:display_method => :author}}
+            without it, line 97 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 31.7 s baseline, 4 runs 42.4 s alone, 11 runs 110.0 s groups
+
+features/configuring_output.feature:104  Setting a lowercase column name
+  line 105  not redundant  Given a class named Blog
+            without it, line 107 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line 107  not redundant  Given Blog has attributes title, author
+            without it, line 109 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line 109  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 111 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line 110  not redundant  And I configure capitalize_headers with false
+            without it, line 112 fails: expected: "BWamot"  [check fails]
+  line 111  not redundant  And table_print Blog, {:author => {:display_name => "Wom Bat"}}
+            without it, line 112 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.0 s baseline, 5 runs 52.0 s alone, 18 runs 181.2 s groups
+
+features/configuring_output.feature:119  Setting the value for unreachable cells
+  line 120  not redundant  Given a class named Blog
+            without it, line 122 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line 122  not redundant  Given Blog has attributes title
+            without it, line 124 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line 124  not redundant  When I instantiate a Blog with {:title => "post!"}
+            without it, line 126 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line 125  not redundant  And I configure unreachable_value with 'unreachable'
+            without it, line 127 fails: expected: "------------------|"  [check fails]
+  line 126  not redundant  And table_print Blog, [:title, :author]
+            without it, line 127 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.9 s baseline, 5 runs 50.6 s alone, 18 runs 181.7 s groups
+
+features/configuring_output.feature:134  Removing the headers
+  line 135  not redundant  Given a class named Blog
+            without it, line 137 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line 137  not redundant  Given Blog has attributes title, author
+            without it, line 139 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line 139  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 141 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line 140  not redundant  And I configure show_headers with false
+            without it, line 142 fails: expected: "!Ranopsty|"  [check fails]
+  line 141  not redundant  And table_print Blog
+            without it, line 142 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.1 s baseline, 5 runs 49.7 s alone, 18 runs 180.0 s groups
+
+features/configuring_output.feature:147  Setting the horizontal separator character
+  line 148  not redundant  Given a class named Blog
+            without it, line 150 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line 150  not redundant  Given Blog has attributes title, author
+            without it, line 152 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line 152  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 154 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line 153  not redundant  And I configure horizontal_separator with '='
+            without it, line 155 fails: expected: "=============|"  [check fails]
+  line 154  not redundant  And table_print Blog
+            without it, line 155 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 28.7 s baseline, 5 runs 51.7 s alone, 18 runs 179.0 s groups
+
+features/configuring_output.feature:162  Removing the horizontal separator
+  line 163  not redundant  Given a class named Blog
+            without it, line 165 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line 165  not redundant  Given Blog has attributes title, author
+            without it, line 167 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line 167  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 169 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line 168  not redundant  And I turn the horizontal separator off
+            without it, line 170 fails: expected: "!Ranopsty|"  [check fails]
+  line 169  not redundant  And table_print Blog
+            without it, line 170 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.1 s baseline, 5 runs 50.2 s alone, 18 runs 180.4 s groups
+
+features/configuring_output.feature:176  Setting the column separator
+  line 177  not redundant  Given a class named Blog
+            without it, line 179 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line 179  not redundant  Given Blog has attributes title, author
+            without it, line 181 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line 181  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 183 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line 182  not redundant  And I configure separator with ','
+            without it, line 184 fails: expected: ",AEHILORTTTU"  [check fails]
+  line 183  not redundant  And table_print Blog
+            without it, line 184 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.5 s baseline, 5 runs 48.8 s alone, 18 runs 181.7 s groups
+
+features/excluding_columns.feature:2  With the :except option
+  line   3  not redundant  Given a class named Blog
+            without it, line 5 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line   5  not redundant  Given Blog has attributes title, author
+            without it, line 7 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line   7  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan'}
+            without it, line 8 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line   8  not redundant  And table_print Blog, {:except => :title}
+            without it, line 9 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.5 s baseline, 4 runs 40.7 s alone, 11 runs 109.4 s groups
+
+features/excluding_columns.feature:16  By specifying columns
+  line  17  not redundant  Given a class named Blog
+            without it, line 19 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  19  not redundant  Given Blog has attributes title, author, url
+            without it, line 21 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  21  not redundant  When I instantiate a Blog with {:title => "post!", :author => 'Ryan', :url => "http://google.com"}
+            without it, line 22 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  22  not redundant  And table_print Blog, [:author, :url]
+            without it, line 23 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.3 s baseline, 4 runs 37.9 s alone, 11 runs 115.2 s groups
+
+features/multibyte.feature:5  A simple array of hashes
+  line   6  not redundant  Given a variable named data with
+            without it, line 11 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line  10  not redundant  When I configure multibyte with true
+            without it, line 12 fails: expected: "----------------------------|"  [check fails]
+  line  11  not redundant  When I table_print data
+            without it, line 12 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.0 s baseline, 3 runs 27.9 s alone, 4 runs 40.1 s groups
+
+features/printing_array.feature:3  An array of arrays
+  line   4  not redundant  Given an array of arrays named data with
+            without it, line 7 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line   7  not redundant  When I table_print data
+            without it, line 8 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.9 s baseline, 2 runs 20.5 s alone, 1 runs 9.5 s groups
+
+features/printing_array.feature:16  Choosing columns by index
+  line  17  not redundant  Given an array of arrays named data with
+            without it, line 20 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  When I table_print data, ["1"]
+            without it, line 21 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 28.8 s baseline, 2 runs 19.7 s alone, 1 runs 16.4 s groups
+
+features/printing_hash.feature:3  A simple array of hashes
+  line   4  not redundant  Given a variable named data with
+            without it, line 9 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  When I table_print data
+            without it, line 10 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 30.5 s baseline, 2 runs 20.1 s alone, 1 runs 9.8 s groups
+
+features/printing_hash.feature:19  A lambda column
+  line  20  not redundant  Given a variable named data with
+            without it, line 25 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  When I table_print data, [:include => {:two => lambda{|hash| hash[:author]*2}}]
+            without it, line 26 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 33.0 s baseline, 2 runs 19.7 s alone, 1 runs 9.5 s groups
+
+features/printing_hash.feature:35  A method on the object
+  line  36  not redundant  Given a variable named data with
+            without it, line 41 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  When I table_print data, [:include => :size]
+            without it, line 42 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 26.2 s baseline, 2 runs 17.4 s alone, 1 runs 10.1 s groups
+
+features/printing_struct.feature:3  A simple array of structs
+  line   4  not redundant  Given an array of structs named data with
+            without it, line 9 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line   9  not redundant  When I table_print data
+            without it, line 10 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 29.6 s baseline, 2 runs 18.6 s alone, 1 runs 9.9 s groups
+
+features/printing_struct.feature:19  A lambda column
+  line  20  not redundant  Given an array of structs named data with
+            without it, line 25 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  When I table_print data, [:include => {:two => lambda{|hash| hash[:author]*2}}]
+            without it, line 26 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 28.7 s baseline, 2 runs 19.6 s alone, 1 runs 9.8 s groups
+
+features/printing_struct.feature:35  A method on the object
+  line  36  not redundant  Given an array of structs named data with
+            without it, line 41 crashes: undefined method 'data' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  When I table_print data, [:include => :size]
+            without it, line 42 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 27.7 s baseline, 2 runs 18.4 s alone, 1 runs 9.5 s groups
+
+features/sensible_defaults.feature:10  A simple object
+  line  11  not redundant  Given a class named Foo
+            without it, line 12 crashes: uninitialized constant Sandbox::Foo (NameError)  [step breaks]
+  line  12  redundant      Given Foo has attributes mood
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 6 it finds (6 made)
+  line  13  redundant      Given Foo has a method named rallying_cry with lambda{"tally ho!"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 6 it finds (6 made)
+  line  15  not redundant  Given a class named Foo::Blog
+            without it, line 16 crashes: uninitialized constant Sandbox::Foo::Blog (NameError)  [step breaks]
+  line  16  not redundant  Given Foo::Blog has attributes title, author
+            without it, line 20 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  17  redundant      Given Foo::Blog has a class method named foo with lambda{"just testing!"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 6 it finds (6 made)
+  line  18  redundant      Given Foo::Blog has a method named two_args with lambda{|a, b| "Called with #{a}, #{b}"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 6 it finds (6 made)
+  line  20  not redundant  When I instantiate a Foo::Blog with {:title => "First post!", :author => 'Ryan'}
+            without it, line 21 crashes: undefined method 'foo::blog' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  And table_print Foo::Blog
+            without it, line 22 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: lines 11, 12, 13, 17 and 18
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 6 it finds
+  cost: 3 runs 29.4 s baseline, 9 runs 86.7 s alone, 37 runs 365.4 s groups, 6 runs 58.4 s coverage, 36 runs 341.7 s mutation
+
+features/sensible_defaults.feature:29  An array of objects
+  line  30  not redundant  Given a class named Post
+            without it, line 31 crashes: uninitialized constant Sandbox::Post (NameError)  [step breaks]
+  line  31  not redundant  Given Post has attributes title, author
+            without it, line 39 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  32  redundant      Given Post has a class method named foo with lambda{"just testing!"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  33  redundant      Given Post has a method named two_args with lambda{|a, b| "Called with #{a}, #{b}"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  35  not redundant  Given a class named Blog
+            without it, line 36 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  36  not redundant  Given Blog has attributes posts
+            without it, line 38 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  38  not redundant  When I instantiate a Blog with {:posts => []}
+            without it, line 39 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  39  not redundant  When I instantiate a Post with {:title => "First post!", :author => 'Ryan'} and add it to blog.posts
+            without it, line 43 fails: expected: "!FRainoprsstty|"  [check fails]
+  line  40  not redundant  When I instantiate a Post with {:title => "Second post!", :author => 'Ryan'} and add it to blog.posts
+            without it, line 43 fails: expected: "--------------------|"  [check fails]
+  line  41  redundant      When I instantiate a Post with {:title => "Third post!", :author => 'Ryan'} and add it to blog.posts
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  42  not redundant  And table_print blog.posts
+            without it, line 43 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: lines 32, 33 and 41
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 5 it finds
+  cost: 3 runs 26.9 s baseline, 11 runs 103.2 s alone, 69 runs 657.4 s groups, 5 runs 51.4 s coverage, 26 runs 260.3 s mutation
+
+features/sensible_defaults.feature:52  Nested objects
+  line  53  not redundant  Given a class named Comment
+            without it, line 54 crashes: uninitialized constant Sandbox::Comment (NameError)  [step breaks]
+  line  54  not redundant  Given Comment has attributes id, username, body
+            without it, line 60 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  56  not redundant  Given a class named Blog
+            without it, line 57 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  57  not redundant  Given Blog has attributes id, comments
+            without it, line 59 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  59  not redundant  Given I instantiate a Blog with {:id => 1, :comments => []}
+            without it, line 60 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  60  not redundant  And I instantiate a Comment with {:id => 1, :username => 'chris', :body => 'once upon a time'} and add it to blog.comments
+            without it, line 63 fails: expected: "11chirs||"  [check fails]
+  line  61  redundant      And I instantiate a Comment with {:id => 2, :username => 'joe', :body => 'once upon a time'} and add it to blog.comments
+            coverage: weak, 2 product lines run only because of it: lib/table_print/row_group.rb:235, 236
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  62  not redundant  When I table_print Blog, [:id, "comments.id", "comments.username"]
+            without it, line 63 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: line 61
+  cost: 3 runs 32.2 s baseline, 8 runs 79.9 s alone, 46 runs 448.9 s groups, 2 runs 19.6 s coverage, 7 runs 69.6 s mutation
+
+features/sensible_defaults.feature:71  An object with column info (like an ActiveRecord object)
+  line  72  not redundant  Given a class named ColumnInfo
+            without it, line 73 crashes: uninitialized constant Sandbox::ColumnInfo (NameError)  [step breaks]
+  line  73  not redundant  Given ColumnInfo has attributes name
+            without it, line 80 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  75  not redundant  Given a class named Blog
+            without it, line 76 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  76  not redundant  Given Blog has attributes title, author
+            without it, line 79 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  77  not redundant  Given Blog has a class method named columns with lambda{[Sandbox::ColumnInfo.new(:name => :title)]}
+            without it, line 81 fails: expected: "EILTT"  [check fails]
+  line  79  not redundant  When I instantiate a Blog with {:title => "First post!", :author => 'Ryan'}
+            without it, line 80 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  80  not redundant  And table_print Blog
+            without it, line 81 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 27.7 s baseline, 7 runs 64.0 s alone, 34 runs 325.9 s groups
+
+features/sensible_defaults.feature:88  An object with field info (like a Mongoid object)
+  line  89  not redundant  Given a class named Mongoid
+            without it, line 96 crashes: uninitialized constant Sandbox::Mongoid (NameError)  [step breaks]
+  line  91  not redundant  Given a class named Blog
+            without it, line 92 crashes: uninitialized constant Sandbox::Blog (NameError)  [step breaks]
+  line  92  not redundant  Given Blog has attributes title, author
+            without it, line 95 crashes: wrong number of arguments (given 1, expected 0) (ArgumentError)  [step breaks]
+  line  93  not redundant  Given Blog has a method named fields with lambda{{"title" => Sandbox::Mongoid.new}}
+            without it, line 97 fails: expected: "EILTT"  [check fails]
+  line  95  not redundant  When I instantiate a Blog with {:title => "First post!", :author => 'Ryan'}
+            without it, line 96 crashes: undefined method 'blog' for nil (NoMethodError)  [step breaks]
+  line  96  not redundant  And table_print Blog
+            without it, line 97 crashes: undefined method 'each_line' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 28.8 s baseline, 6 runs 57.8 s alone, 26 runs 244.4 s groups
+
+=== 36 scenarios, 33 analysed, 3 left out
+149 steps checked, 10 redundant alone, 139 not redundant, 11 removable together
+why the needed steps are needed: 91 step breaks, 33 check crashes, 15 check fails
+group search: 19 scenarios with the exact search (every set tried: the largest group), 14 with ddmin + pair check (more Given/When steps)
+coverage: 10 redundant steps: 9 strong, 1 weak; 3 groups: 3 strong
+mutation: 24 mutants, 18 found by the unchanged scenario; finds lost without a redundant step: 1 of 51, without the group: 0 of 16
+
+cost: 108 runs 1069.8 s baseline, 149 runs 1458.2 s alone, 524 runs 5174.7 s groups, 17 runs 170.5 s coverage, 90 runs 883.0 s mutation
+total: 888 runs of Cucumber-Ruby in 8756.2 s

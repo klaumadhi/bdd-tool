@@ -1,0 +1,355 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+New_Car_acce,src/test/resources/features/AdminDash.feature,2,src/main/java/today/edu/Car.java:13,no,price=p;,;,no,step 3,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,2,src/main/java/today/edu/User.java:11,no,birthDate =bd;,;,no,step 3,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,2,src/main/java/today/edu/Car.java:34,no,return carName;,return null;,yes,step 3,yes,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,2,src/main/java/today/edu/MyAppT.java:9,no,private   boolean isInstallation=false;,private   boolean isInstallation;,no,step 3,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,2,src/main/java/today/edu/MyAppT.java:28,no,cp.add(car);,;,no,step 3,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,2,src/main/java/today/edu/User.java:14,no,return userName;,return null;,no,step 3,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,6,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 7,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,6,src/main/java/today/edu/MyAppT.java:74,no,this.isLogged = false;,;,no,step 7,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,6,src/main/java/today/edu/MyAppT.java:81,no,up.add(u3);,;,no,step 7,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,6,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,step 7,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,6,src/main/java/today/edu/Car.java:14,no,availab=a;,;,no,step 7,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,6,src/main/java/today/edu/User.java:9,no,userName =un;,;,no,step 7,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,10,src/main/java/today/edu/MyAppT.java:84,no,"date.add(""20-10-2023"");",;,no,step 11,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,10,src/main/java/today/edu/MyAppT.java:14,no,private  List<Car> cp = new  ArrayList<>();,private  List<Car> cp;,yes,step 11,yes,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,10,src/main/java/today/edu/MyAppT.java:11,no,private boolean available1 = false;,private boolean available1;,no,step 11,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,10,src/main/java/today/edu/User.java:14,no,return userName;,return null;,yes,step 11,yes,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,10,src/main/java/today/edu/MyAppT.java:167,no,private boolean forget = false;,private boolean forget;,no,step 11,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,10,src/main/java/today/edu/MyAppT.java:82,no,"Order o1 = new Order(u3.getUserName(), c2.getCarName(), ""20-10-2023"");",Order o1 = null;,no,step 11,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,14,src/main/java/today/edu/MyAppT.java:79,no,cp.add(c2);,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,14,src/main/java/today/edu/MyAppT.java:86,no,"date.add(""5-11-2023"");",;,no,step 15,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,14,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,step 15,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,14,src/main/java/today/edu/MyAppT.java:13,no,private   List<User> up=new  ArrayList<>();,private   List<User> up;,yes,step 15,yes,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,14,src/main/java/today/edu/MyAppT.java:320,no,public int getCheck(){return checkPrice;},;,yes,step 15,yes,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,14,src/main/java/today/edu/Order.java:11,no,date = datee;,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:40,no,date.add(dates);,;,no,step 19,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:40,yes,date.add(dates);,;,no,step 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:40,yes,date.add(dates);,;,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/User.java:10,no,pass=pa;,;,no,step 19,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/User.java:10,no,pass=pa;,;,no,step 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/User.java:10,no,pass=pa;,;,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:80,no,"User u3= new User(""Fatina"",""1234"",""2\4\2004"");",User u3 = null;,yes,step 19,yes,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:80,no,"User u3= new User(""Fatina"",""1234"",""2\4\2004"");",User u3 = null;,yes,step 20,yes,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:80,no,"User u3= new User(""Fatina"",""1234"",""2\4\2004"");",User u3 = null;,yes,group 19 20,yes,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:84,no,"date.add(""20-10-2023"");",;,no,step 19,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:84,no,"date.add(""20-10-2023"");",;,no,step 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:84,no,"date.add(""20-10-2023"");",;,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:86,no,"date.add(""5-11-2023"");",;,no,step 19,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:86,no,"date.add(""5-11-2023"");",;,no,step 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/MyAppT.java:86,no,"date.add(""5-11-2023"");",;,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,step 19,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,step 20,,no
+New_Car_acce,src/test/resources/features/AdminDash.feature,18,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,3,src/main/java/today/edu/Car.java:13,no,price=p;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,3,src/main/java/today/edu/Car.java:20,no,price=0;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,3,src/main/java/today/edu/User.java:9,no,userName =un;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,3,src/main/java/today/edu/Order.java:9,no,uname =  unamee;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,3,src/main/java/today/edu/MyAppT.java:82,no,"Order o1 = new Order(u3.getUserName(), c2.getCarName(), ""20-10-2023"");",Order o1 = null;,no,step 4,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,3,src/main/java/today/edu/Order.java:11,no,date = datee;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:140,no,"logger.info("" || Price:- "");",;,no,step 9,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:140,yes,"logger.info("" || Price:- "");",;,no,step 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:140,yes,"logger.info("" || Price:- "");",;,no,group 9 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:141,no,logger.info(k);,;,no,step 9,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:141,yes,logger.info(k);,;,no,step 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:141,yes,logger.info(k);,;,no,group 9 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:137,no,String f=String.valueOf(c.getAvailab());,String f = null;,no,step 9,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:137,yes,String f=String.valueOf(c.getAvailab());,String f = null;,no,step 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:137,yes,String f=String.valueOf(c.getAvailab());,String f = null;,no,group 9 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:42,no,private static final Logger logger = Logger.getLogger(MyAppT.class.getName());,private static final Logger logger = null;,yes,step 9,yes,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:42,no,private static final Logger logger = Logger.getLogger(MyAppT.class.getName());,private static final Logger logger = null;,yes,step 10,yes,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:42,no,private static final Logger logger = Logger.getLogger(MyAppT.class.getName());,private static final Logger logger = null;,yes,group 9 10,yes,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/Car.java:11,no,carName =n;,;,no,step 9,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/Car.java:11,no,carName =n;,;,no,step 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/Car.java:11,no,carName =n;,;,no,group 9 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:319,no,private int checkPrice =0;,private int checkPrice;,no,step 9,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:319,no,private int checkPrice =0;,private int checkPrice;,no,step 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,8,src/main/java/today/edu/MyAppT.java:319,no,private int checkPrice =0;,private int checkPrice;,no,group 9 10,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/Car.java:38,no,return categorie;,return null;,no,step 14,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/Car.java:38,yes,return categorie;,return null;,no,step 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/Car.java:38,yes,return categorie;,return null;,no,group 14 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:261,no,if(categ.equals(c.getCategorie())){,if (false) {,no,step 14,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:261,yes,if(categ.equals(c.getCategorie())){,if (false) {,no,step 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:261,yes,if(categ.equals(c.getCategorie())){,if (false) {,no,group 14 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:81,no,up.add(u3);,;,no,step 14,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:81,no,up.add(u3);,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:81,no,up.add(u3);,;,no,group 14 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:83,no,op.add(o1);,;,no,step 14,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:83,no,op.add(o1);,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:83,no,op.add(o1);,;,no,group 14 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/Order.java:11,no,date = datee;,;,no,step 14,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/Order.java:11,no,date = datee;,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/Order.java:11,no,date = datee;,;,no,group 14 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:71,no,up.add(u1);,;,no,step 14,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:71,no,up.add(u1);,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,13,src/main/java/today/edu/MyAppT.java:71,no,up.add(u1);,;,no,group 14 15,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:269,no,if(price==c.getPrice()){,if (false) {,no,step 19,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:269,yes,if(price==c.getPrice()){,if (false) {,no,step 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:269,yes,if(price==c.getPrice()){,if (false) {,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/Car.java:26,no,return price;,return 0;,no,step 19,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/Car.java:26,yes,return price;,return 0;,no,step 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/Car.java:26,yes,return price;,return 0;,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:25,no,return cp;,return null;,yes,step 19,yes,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:25,yes,return cp;,return null;,yes,step 20,no (the line does not run),yes
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:25,yes,return cp;,return null;,yes,group 19 20,no (the line does not run),yes
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:12,no,private boolean available2 = false;,private boolean available2;,no,step 19,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:12,no,private boolean available2 = false;,private boolean available2;,no,step 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:12,no,private boolean available2 = false;,private boolean available2;,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:83,no,op.add(o1);,;,no,step 19,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:83,no,op.add(o1);,;,no,step 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:83,no,op.add(o1);,;,no,group 19 20,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:76,no,"Car c1 = new Car(""motor"",""Interior"",5000,1,""essintial part"");",Car c1 = null;,yes,step 19,yes,no
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:76,no,"Car c1 = new Car(""motor"",""Interior"",5000,1,""essintial part"");",Car c1 = null;,yes,step 20,no,yes
+New_Car_acce,src/test/resources/features/Catalog.feature,18,src/main/java/today/edu/MyAppT.java:76,no,"Car c1 = new Car(""motor"",""Interior"",5000,1,""essintial part"");",Car c1 = null;,yes,group 19 20,no,yes
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:276,no,if(c.getPrice()>=price1 && c.getPrice()<=price2 && categorie.equals(c.getCategorie())){,if (false) {,no,step 24,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:276,no,if(c.getPrice()>=price1 && c.getPrice()<=price2 && categorie.equals(c.getCategorie())){,if (false) {,no,step 25,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:276,yes,if(c.getPrice()>=price1 && c.getPrice()<=price2 && categorie.equals(c.getCategorie())){,if (false) {,no,step 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:276,yes,if(c.getPrice()>=price1 && c.getPrice()<=price2 && categorie.equals(c.getCategorie())){,if (false) {,no,group 24 25 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/Car.java:26,no,return price;,return 0;,no,step 24,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/Car.java:26,no,return price;,return 0;,no,step 25,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/Car.java:26,yes,return price;,return 0;,no,step 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/Car.java:26,yes,return price;,return 0;,no,group 24 25 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,no,step 24,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,no,step 25,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,no,step 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,no,group 24 25 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 24,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 25,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,group 24 25 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,step 24,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,step 25,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,step 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,group 24 25 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/Car.java:20,no,price=0;,;,no,step 24,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/Car.java:20,no,price=0;,;,no,step 25,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/Car.java:20,no,price=0;,;,no,step 26,,no
+New_Car_acce,src/test/resources/features/Catalog.feature,23,src/main/java/today/edu/Car.java:20,no,price=0;,;,no,group 24 25 26,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:156,no,int yuy=0;,int yuy;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:156,no,int yuy=0;,int yuy;,no,step 8,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:156,no,int yuy=0;,int yuy;,no,group 7 8,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:78,no,"Car c2 = new Car(""motor-v2"",""Interior"",5000,100,""essintial part"");",Car c2 = null;,yes,step 7,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:78,no,"Car c2 = new Car(""motor-v2"",""Interior"",5000,100,""essintial part"");",Car c2 = null;,yes,step 8,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:78,no,"Car c2 = new Car(""motor-v2"",""Interior"",5000,100,""essintial part"");",Car c2 = null;,yes,group 7 8,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 8,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,group 7 8,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:281,no,private boolean updates = false;,private boolean updates;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:281,no,private boolean updates = false;,private boolean updates;,no,step 8,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:281,no,private boolean updates = false;,private boolean updates;,no,group 7 8,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,no,step 8,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,no,group 7 8,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:14,no,private  List<Car> cp = new  ArrayList<>();,private  List<Car> cp;,yes,step 7,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:14,no,private  List<Car> cp = new  ArrayList<>();,private  List<Car> cp;,yes,step 8,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,6,src/main/java/today/edu/MyAppT.java:14,no,private  List<Car> cp = new  ArrayList<>();,private  List<Car> cp;,yes,group 7 8,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:37,no,return date;,return null;,yes,step 15,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:37,no,return date;,return null;,yes,step 16,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:37,yes,return date;,return null;,yes,step 18,no (the line does not run),yes
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:37,yes,return date;,return null;,yes,group 15 16 18,no (the line does not run),yes
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:233,no,if (d.equals(datee)) {,if (false) {,no,step 15,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:233,no,if (d.equals(datee)) {,if (false) {,no,step 16,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:233,yes,if (d.equals(datee)) {,if (false) {,no,step 18,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:233,yes,if (d.equals(datee)) {,if (false) {,no,group 15 16 18,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:240,no,if (model.equals(c.getCarName())){,if (false) {,no,step 15,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:240,no,if (model.equals(c.getCarName())){,if (false) {,no,step 16,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:240,yes,if (model.equals(c.getCarName())){,if (false) {,no,step 18,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:240,yes,if (model.equals(c.getCarName())){,if (false) {,no,group 15 16 18,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:78,no,"Car c2 = new Car(""motor-v2"",""Interior"",5000,100,""essintial part"");",Car c2 = null;,yes,step 15,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:78,no,"Car c2 = new Car(""motor-v2"",""Interior"",5000,100,""essintial part"");",Car c2 = null;,yes,step 16,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:78,no,"Car c2 = new Car(""motor-v2"",""Interior"",5000,100,""essintial part"");",Car c2 = null;,yes,step 18,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:78,no,"Car c2 = new Car(""motor-v2"",""Interior"",5000,100,""essintial part"");",Car c2 = null;,yes,group 15 16 18,yes,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,step 15,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,step 16,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,step 18,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,group 15 16 18,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/Car.java:46,no,this.availab = availab;,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/Car.java:46,no,this.availab = availab;,;,no,step 16,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/Car.java:46,no,this.availab = availab;,;,no,step 18,,no
+New_Car_acce,src/test/resources/features/Installation_R.feature,14,src/main/java/today/edu/Car.java:46,no,this.availab = availab;,;,no,group 15 16 18,,no
+New_Car_acce,src/test/resources/features/login.feature,3,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/login.feature,3,src/main/java/today/edu/MyAppT.java:156,no,int yuy=0;,int yuy;,no,step 4,,no
+New_Car_acce,src/test/resources/features/login.feature,3,src/main/java/today/edu/MyAppT.java:319,no,private int checkPrice =0;,private int checkPrice;,no,step 4,,no
+New_Car_acce,src/test/resources/features/login.feature,3,src/main/java/today/edu/Car.java:34,no,return carName;,return null;,no,step 4,,no
+New_Car_acce,src/test/resources/features/login.feature,3,src/main/java/today/edu/MyAppT.java:9,no,private   boolean isInstallation=false;,private   boolean isInstallation;,no,step 4,,no
+New_Car_acce,src/test/resources/features/login.feature,3,src/main/java/today/edu/MyAppT.java:96,no,break;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,step 10,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:124,no,obj.isLogged=false;,;,no,step 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,group 10 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:102,no,if (name.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,step 10,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:102,yes,if (name.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,step 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:102,yes,if (name.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,group 10 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,step 10,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,step 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,group 10 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:73,no,up.add(u2);,;,no,step 10,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:73,no,up.add(u2);,;,no,step 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:73,no,up.add(u2);,;,no,group 10 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 10,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,group 10 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:77,no,cp.add(c1);,;,no,step 10,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:77,no,cp.add(c1);,;,no,step 11,,no
+New_Car_acce,src/test/resources/features/login.feature,9,src/main/java/today/edu/MyAppT.java:77,no,cp.add(c1);,;,no,group 10 11,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/User.java:17,no,return pass;,return null;,yes,step 16,yes,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/User.java:17,yes,return pass;,return null;,yes,step 17,no (the line does not run),yes
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/User.java:17,yes,return pass;,return null;,yes,group 16 17,no (the line does not run),yes
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,step 16,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:124,no,obj.isLogged=false;,;,no,step 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,group 16 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:109,no,if (name.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,step 16,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:109,yes,if (name.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,step 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:109,yes,if (name.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,group 16 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/User.java:11,no,birthDate =bd;,;,no,step 16,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/User.java:11,no,birthDate =bd;,;,no,step 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/User.java:11,no,birthDate =bd;,;,no,group 16 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/Car.java:34,no,return carName;,return null;,no,step 16,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/Car.java:34,no,return carName;,return null;,no,step 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/Car.java:34,no,return carName;,return null;,no,group 16 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:82,no,"Order o1 = new Order(u3.getUserName(), c2.getCarName(), ""20-10-2023"");",Order o1 = null;,no,step 16,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:82,no,"Order o1 = new Order(u3.getUserName(), c2.getCarName(), ""20-10-2023"");",Order o1 = null;,no,step 17,,no
+New_Car_acce,src/test/resources/features/login.feature,15,src/main/java/today/edu/MyAppT.java:82,no,"Order o1 = new Order(u3.getUserName(), c2.getCarName(), ""20-10-2023"");",Order o1 = null;,no,group 16 17,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,step 22,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:124,no,obj.isLogged=false;,;,no,step 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,group 22 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:116,no,validation = false;,;,no,step 22,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:116,yes,validation = false;,;,no,step 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:116,yes,validation = false;,;,no,group 22 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:115,no,if (name.isEmpty() && !pass.isEmpty()),;,no,step 22,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:115,yes,if (name.isEmpty() && !pass.isEmpty()),;,no,step 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:115,yes,if (name.isEmpty() && !pass.isEmpty()),;,no,group 22 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:86,no,"date.add(""5-11-2023"");",;,no,step 22,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:86,no,"date.add(""5-11-2023"");",;,no,step 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:86,no,"date.add(""5-11-2023"");",;,no,group 22 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 22,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,group 22 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:307,no,private int exist=0;,private int exist;,no,step 22,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:307,no,private int exist=0;,private int exist;,no,step 23,,no
+New_Car_acce,src/test/resources/features/login.feature,21,src/main/java/today/edu/MyAppT.java:307,no,private int exist=0;,private int exist;,no,group 22 23,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:120,no,validation = false;,;,no,step 27,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:120,yes,validation = false;,;,no,step 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:120,yes,validation = false;,;,no,group 27 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,step 27,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:124,no,obj.isLogged=false;,;,no,step 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,group 27 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:119,no,if (pass.isEmpty()&& !name.isEmpty()),;,no,step 27,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:119,yes,if (pass.isEmpty()&& !name.isEmpty()),;,no,step 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:119,yes,if (pass.isEmpty()&& !name.isEmpty()),;,no,group 27 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:13,no,private   List<User> up=new  ArrayList<>();,private   List<User> up;,yes,step 27,yes,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:13,no,private   List<User> up=new  ArrayList<>();,private   List<User> up;,yes,step 28,yes,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/MyAppT.java:13,no,private   List<User> up=new  ArrayList<>();,private   List<User> up;,yes,group 27 28,yes,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,step 27,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,step 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,group 27 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/User.java:10,no,pass=pa;,;,no,step 27,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/User.java:10,no,pass=pa;,;,no,step 28,,no
+New_Car_acce,src/test/resources/features/login.feature,26,src/main/java/today/edu/User.java:10,no,pass=pa;,;,no,group 27 28,,no
+New_Car_acce,src/test/resources/features/login.feature,31,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,step 32,,no
+New_Car_acce,src/test/resources/features/login.feature,31,src/main/java/today/edu/MyAppT.java:176,no,return enteredUsername;,return null;,no,step 32,,no
+New_Car_acce,src/test/resources/features/login.feature,31,src/main/java/today/edu/MyAppT.java:16,no,private  List<String>date = new  ArrayList<>();,private  List<String>date;,yes,step 32,yes,no
+New_Car_acce,src/test/resources/features/login.feature,31,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,step 32,,no
+New_Car_acce,src/test/resources/features/login.feature,31,src/main/java/today/edu/Car.java:14,no,availab=a;,;,no,step 32,,no
+New_Car_acce,src/test/resources/features/login.feature,31,src/main/java/today/edu/User.java:17,no,return pass;,return null;,yes,step 32,yes,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,step 37,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:124,no,obj.isLogged=false;,;,no,step 38,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:124,yes,obj.isLogged=false;,;,no,group 37 38,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:47,no,this.isLogged=isLogged;,;,no,step 37,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:47,yes,this.isLogged=isLogged;,;,no,step 38,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:47,yes,this.isLogged=isLogged;,;,no,group 37 38,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,yes,step 37,yes,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,yes,step 38,yes,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:70,no,"User u1= new User(""haya"",""123"",""7\3\2004"");",User u1 = null;,yes,group 37 38,yes,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:84,no,"date.add(""20-10-2023"");",;,no,step 37,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:84,no,"date.add(""20-10-2023"");",;,no,step 38,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:84,no,"date.add(""20-10-2023"");",;,no,group 37 38,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,step 37,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,step 38,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,group 37 38,,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:210,no,userCreated = true;,;,yes,step 37,yes,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:210,no,userCreated = true;,;,yes,step 38,yes,no
+New_Car_acce,src/test/resources/features/login.feature,36,src/main/java/today/edu/MyAppT.java:210,no,userCreated = true;,;,yes,group 37 38,yes,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:53,no,return isInstallation;,return false;,no,step 5,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:53,yes,return isInstallation;,return false;,no,step 6,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:53,no,return isInstallation;,return false;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:53,yes,return isInstallation;,return false;,no,group 5 6 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/User.java:14,no,return userName;,return null;,no,step 5,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/User.java:14,no,return userName;,return null;,no,step 6,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/User.java:14,no,return userName;,return null;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/User.java:14,no,return userName;,return null;,no,group 5 6 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 5,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 6,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,group 5 6 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 5,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 6,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,group 5 6 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:74,no,this.isLogged = false;,;,no,step 5,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:74,no,this.isLogged = false;,;,no,step 6,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:74,no,this.isLogged = false;,;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:74,no,this.isLogged = false;,;,no,group 5 6 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:255,no,private List<Car> carArrayList = new ArrayList<>();,private List<Car> carArrayList;,no,step 5,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:255,no,private List<Car> carArrayList = new ArrayList<>();,private List<Car> carArrayList;,no,step 6,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:255,no,private List<Car> carArrayList = new ArrayList<>();,private List<Car> carArrayList;,no,step 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,4,src/main/java/today/edu/MyAppT.java:255,no,private List<Car> carArrayList = new ArrayList<>();,private List<Car> carArrayList;,no,group 5 6 7,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/User.java:9,no,userName =un;,;,no,step 11,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/User.java:9,no,userName =un;,;,no,step 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/User.java:9,no,userName =un;,;,no,group 11 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:16,no,private  List<String>date = new  ArrayList<>();,private  List<String>date;,yes,step 11,yes,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:16,no,private  List<String>date = new  ArrayList<>();,private  List<String>date;,yes,step 12,yes,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:16,no,private  List<String>date = new  ArrayList<>();,private  List<String>date;,yes,group 11 12,yes,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/User.java:14,no,return userName;,return null;,no,step 11,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/User.java:14,no,return userName;,return null;,no,step 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/User.java:14,no,return userName;,return null;,no,group 11 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:73,no,up.add(u2);,;,no,step 11,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:73,no,up.add(u2);,;,no,step 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:73,no,up.add(u2);,;,no,group 11 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:79,no,cp.add(c2);,;,no,step 11,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:79,no,cp.add(c2);,;,no,step 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/MyAppT.java:79,no,cp.add(c2);,;,no,group 11 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,step 11,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,step 12,,no
+New_Car_acce,src/test/resources/features/Notifications.feature,10,src/main/java/today/edu/Order.java:10,no,cname = cnamee;,;,no,group 11 12,,no
+New_Car_acce,src/test/resources/features/role.feature,3,src/main/java/today/edu/MyAppT.java:219,yes,break;,;,no,step 6,,no
+New_Car_acce,src/test/resources/features/role.feature,3,src/main/java/today/edu/User.java:17,yes,return pass;,return null;,yes,step 6,no (the line does not run),yes
+New_Car_acce,src/test/resources/features/role.feature,3,src/main/java/today/edu/MyAppT.java:217,yes,if (userName.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,step 6,,no
+New_Car_acce,src/test/resources/features/role.feature,3,src/main/java/today/edu/MyAppT.java:76,no,"Car c1 = new Car(""motor"",""Interior"",5000,1,""essintial part"");",Car c1 = null;,no,step 6,,no
+New_Car_acce,src/test/resources/features/role.feature,3,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 6,,no
+New_Car_acce,src/test/resources/features/role.feature,3,src/main/java/today/edu/MyAppT.java:307,no,private int exist=0;,private int exist;,no,step 6,,no
+New_Car_acce,src/test/resources/features/role.feature,12,src/main/java/today/edu/MyAppT.java:217,yes,if (userName.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,step 15,,no
+New_Car_acce,src/test/resources/features/role.feature,12,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/role.feature,12,src/main/java/today/edu/Order.java:9,no,uname =  unamee;,;,no,step 15,,no
+New_Car_acce,src/test/resources/features/role.feature,12,src/main/java/today/edu/MyAppT.java:86,no,"date.add(""5-11-2023"");",;,no,step 15,,no
+New_Car_acce,src/test/resources/features/role.feature,12,src/main/java/today/edu/MyAppT.java:178,no,private boolean passwordUpdated = false;,private boolean passwordUpdated;,no,step 15,,no
+New_Car_acce,src/test/resources/features/role.feature,12,src/main/java/today/edu/MyAppT.java:281,no,private boolean updates = false;,private boolean updates;,no,step 15,,no
+New_Car_acce,src/test/resources/features/role.feature,21,src/main/java/today/edu/MyAppT.java:217,yes,if (userName.equals(u.getUserName()) && u.getPass().equals(pass)) {,if (false) {,no,step 24,,no
+New_Car_acce,src/test/resources/features/role.feature,21,src/main/java/today/edu/User.java:17,yes,return pass;,return null;,yes,step 24,no (the line does not run),yes
+New_Car_acce,src/test/resources/features/role.feature,21,src/main/java/today/edu/MyAppT.java:218,yes,validation = true;,;,no,step 24,,no
+New_Car_acce,src/test/resources/features/role.feature,21,src/main/java/today/edu/Car.java:15,no,descr=d;,;,no,step 24,,no
+New_Car_acce,src/test/resources/features/role.feature,21,src/main/java/today/edu/Car.java:34,no,return carName;,return null;,no,step 24,,no
+New_Car_acce,src/test/resources/features/role.feature,21,src/main/java/today/edu/MyAppT.java:71,no,up.add(u1);,;,no,step 24,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:80,no,"User u3= new User(""Fatina"",""1234"",""2\4\2004"");",User u3 = null;,yes,step 4,yes,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:80,no,"User u3= new User(""Fatina"",""1234"",""2\4\2004"");",User u3 = null;,yes,step 6,yes,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:80,no,"User u3= new User(""Fatina"",""1234"",""2\4\2004"");",User u3 = null;,yes,group 4 6,yes,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:81,no,up.add(u3);,;,yes,step 4,yes,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:81,no,up.add(u3);,;,yes,step 6,yes,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:81,no,up.add(u3);,;,yes,group 4 6,yes,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:79,no,cp.add(c2);,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:79,no,cp.add(c2);,;,no,step 6,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:79,no,cp.add(c2);,;,no,group 4 6,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/Car.java:14,no,availab=a;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/Car.java:14,no,availab=a;,;,no,step 6,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/Car.java:14,no,availab=a;,;,no,group 4 6,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 4,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,step 6,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:10,no,private boolean submit = false;,private boolean submit;,no,group 4 6,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:294,no,break;,;,no,step 4,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:294,no,break;,;,no,step 6,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,3,src/main/java/today/edu/MyAppT.java:294,no,break;,;,no,group 4 6,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,9,src/main/java/today/edu/MyAppT.java:71,no,up.add(u1);,;,no,step 10,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,9,src/main/java/today/edu/Order.java:11,no,date = datee;,;,no,step 10,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,9,src/main/java/today/edu/MyAppT.java:287,no,return appear;,return false;,yes,step 10,yes,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,9,src/main/java/today/edu/MyAppT.java:72,no,"User u2= new User(""Asma@gmail.com"",""1234"",""7\3\2004"");",User u2 = null;,no,step 10,,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,9,src/main/java/today/edu/MyAppT.java:15,no,private   List<Order> op = new  ArrayList<>();,private   List<Order> op;,yes,step 10,yes,no
+New_Car_acce,src/test/resources/features/UserProfile.feature,9,src/main/java/today/edu/MyAppT.java:167,no,private boolean forget = false;,private boolean forget;,no,step 10,,no

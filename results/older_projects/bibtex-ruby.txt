@@ -1,0 +1,279 @@
+Project:   C:\gh\cand_4_Dec\bibtex-ruby
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/asiannames.feature:5  Name splitting
+  line   6  not redundant  When I parse the name "<name>"
+            without it, line 7 crashes: undefined method 'first' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+features/bibtex.feature:5  A BibTeX file with lots of objects and comments
+  line   6  not redundant  When I parse the following file:
+            without it, line 92 crashes: undefined method 'find_by_type' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.2 s baseline, 1 runs 5.1 s alone, 0 runs 0.0 s groups
+
+features/entries.feature:6  A BibTeX file with three books
+  line   7  not redundant  When I parse the following file:
+            without it, line 60 crashes: undefined method 'q' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.5 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+features/identifiers.feature:6  A field name containing <name> (<mode>)
+  line   7  not redundant  When I parse the following file with options <options>:
+            without it, line 12 crashes: undefined method 'q' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.0 s baseline, 1 runs 5.1 s alone, 0 runs 0.0 s groups
+
+features/identifiers.feature:39  A @string named <name> and a reference to it (<mode>)
+  line  40  not redundant  When I parse the following file with options <options>:
+            without it, line 45 crashes: undefined method 'replace_strings' for nil (NoMethodError)  [step breaks]
+  line  45  not redundant  And I replace all strings in my bibliography
+            without it, line 47 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 14.0 s baseline, 2 runs 12.9 s alone, 1 runs 4.6 s groups
+
+features/identifiers.feature:62  Percent signs in names depend on :strip_comments
+  line  63  not redundant  When I parse the following file with options strict: true:
+            without it, line 68 crashes: undefined method 'replace_strings' for nil (NoMethodError)  [step breaks]
+  line  68  not redundant  And I replace all strings in my bibliography
+            without it, line 69 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 2 runs 9.3 s alone, 1 runs 4.4 s groups
+
+features/identifiers.feature:71  Percent signs start a comment with :strip_comments
+  line  72  not redundant  When I parse the following file with options strip_comments: true:
+            without it, line 79 crashes: undefined method 'replace_strings' for nil (NoMethodError)  [step breaks]
+  line  79  not redundant  And I replace all strings in my bibliography
+            without it, line 80 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 13.8 s baseline, 2 runs 11.2 s alone, 1 runs 4.8 s groups
+
+features/identifiers.feature:82  Field names made of several words in non-strict mode
+  line  83  not redundant  When I parse the following file with options strict: false:
+            without it, line 87 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups
+
+features/identifiers.feature:89  Keys containing '/' with <options>
+  line  90  not redundant  When I parse the following file with options <options>:
+            without it, line 94 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 15.1 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+features/issues/braced_strings.feature:7  A simple string assignment
+  line   8  not redundant  When I parse the following file:
+            without it, line 12 crashes: undefined method 'q' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 1 runs 4.5 s alone, 0 runs 0.0 s groups
+
+features/issues/braced_strings.feature:15  A BibTeX file with string assignments
+  line  16  not redundant  When I parse the following file:
+            without it, line 32 crashes: undefined method 'q' for nil (NoMethodError)  [check crashes]
+  line  44  not redundant  When I replace and join all strings in my bibliography
+            without it, line 45 fails: --- expected  [check fails]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 8.7 s alone, 1 runs 4.3 s groups
+
+features/issues/crossref.feature:5  A BibTeX file with six entries and three cross-references
+  line   6  not redundant  When I parse the following file:
+            without it, line 59 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups
+
+features/issues/latex_filter.feature:7  A BibTeX file containing a LaTeX umlaut
+  line   8  not redundant  When I parse the following file:
+            without it, line 16 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line  17  not redundant  When I convert all entries using the filter "latex"
+            without it, line 18 fails: Expected: "An umlaut: ü!"  [check fails]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 2 runs 8.7 s alone, 1 runs 4.3 s groups
+
+features/issues/latex_filter.feature:21  A BibTeX file containing a variety of LaTeX strings
+  line  22  not redundant  When I parse the following file:
+            without it, line 161 crashes: undefined method 'convert' for nil (NoMethodError)  [step breaks]
+  line 161  not redundant  When I convert all entries using the filter "latex"
+            without it, line 162 fails: Expected: "Proust, Joëlle"  [check fails]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 2 runs 8.4 s alone, 1 runs 4.3 s groups
+
+features/issues/multiline_strings.feature:6  Multiline value
+  line   7  not redundant  When I parse the following file:
+            without it, line 14 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 1 runs 4.4 s alone, 0 runs 0.0 s groups
+
+features/issues/name_parsing.feature:5  Name Parsing
+  line   6  not redundant  When I parse the name "<name>"
+            without it, line 7 crashes: undefined method 'first' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.2 s baseline, 1 runs 4.5 s alone, 0 runs 0.0 s groups
+
+features/issues/non_ascii_default_keys.feature:7  A single entry with an author whose name contains non-ASCII characters
+  line   8  not redundant  When I create an entry with these elements:
+            without it, line 11 crashes: undefined method 'detect' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 1 runs 4.4 s alone, 0 runs 0.0 s groups
+
+features/issues/non_ascii_default_keys.feature:14  Multiple entries with an author whose name contains non-ASCII characters
+  line  15  not redundant  When I create entries with these elements:
+            without it, line 19 crashes: undefined method 'detect' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.7 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups
+
+features/issues/non_ascii_keys.feature:6  An entry whose key contains a German umlaut
+  line   7  not redundant  When I parse the following file:
+            without it, line 17 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.9 s baseline, 1 runs 4.4 s alone, 0 runs 0.0 s groups
+
+features/issues/number_keys.feature:6  Two entries with keys starting with a number
+  line   7  not redundant  When I parse the following file:
+            without it, line 35 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 1 runs 4.0 s alone, 0 runs 0.0 s groups
+
+features/issues/number_keys.feature:38  An entry with a number-only key
+  line  39  not redundant  When I parse the following file:
+            without it, line 45 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups
+
+features/issues/parse_months.feature:5  Numeric months
+  line   6  not redundant  When I parse the following file:
+            without it, line 21 crashes: undefined method 'q' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.2 s baseline, 1 runs 4.2 s alone, 0 runs 0.0 s groups
+
+features/issues/parse_months.feature:25  Full month names
+  line  26  not redundant  When I parse the following file:
+            without it, line 41 crashes: undefined method 'q' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 1 runs 4.1 s alone, 0 runs 0.0 s groups
+
+features/issues/slash_keys.feature:6  An entry taken from the DBLP
+  line   7  not redundant  When I parse the following file:
+            without it, line 21 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 1 runs 4.0 s alone, 0 runs 0.0 s groups
+
+features/issues/trailing_comma.feature:5  A BibTeX file with lots of objects and comments
+  line   6  not redundant  When I parse the following file:
+            without it, line 19 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 1 runs 4.7 s alone, 0 runs 0.0 s groups
+
+features/issues/whitespace_keys.feature:6  An entry with spaces before the cite key
+  line   7  not redundant  When I parse the following file:
+            without it, line 23 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.2 s baseline, 1 runs 3.9 s alone, 0 runs 0.0 s groups
+
+features/meta_content.feature:6  A Markdown document with strings and entries
+  line   7  not redundant  When I parse the following file keeping the text between objects:
+            without it, line 25 crashes: undefined method 'replace_strings' for nil (NoMethodError)  [step breaks]
+  line  25  redundant      And I replace all strings in my bibliography
+            coverage: weak, 10 product lines run only because of it: lib/bibtex/bibliography.rb:284, 285, 497, lib/bibtex/elements.rb:66, lib/bibtex/entry.rb:451, 452, 453, lib/bibtex/names.rb:38, lib/bibtex/replaceable.rb:36, 37
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  26  not redundant  And I search for "@entry, @meta_content"
+            without it, line 27 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  removable together: line 25
+  cost: 3 runs 12.2 s baseline, 3 runs 12.1 s alone, 4 runs 16.0 s groups, 2 runs 8.4 s coverage, 8 runs 33.1 s mutation
+
+features/names.feature:5  Name splitting
+  line   6  not redundant  When I parse the name "<name>"
+            without it, line 7 crashes: undefined method 'first' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 1 runs 4.7 s alone, 0 runs 0.0 s groups
+
+features/preambles.feature:6  A BibTeX file with preambles and strings
+  line   7  not redundant  When I parse the following file:
+            without it, line 22 crashes: undefined method 'each_with_index' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 1 runs 4.1 s alone, 0 runs 0.0 s groups
+
+features/query.feature:6  Find entries in a simple bibliography
+  line   7  not redundant  Given the bibliography:
+            without it, line 36 crashes: undefined method 'query' for nil (NoMethodError)  [step breaks]
+  line  36  not redundant  When I search for "pickaxe"
+            without it, line 37 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line  38  redundant      When I search for :pickaxe
+            coverage: weak, 1 product line runs only because of it: lib/bibtex/elements.rb:106
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  40  not redundant  When I search for "camel"
+            without it, line 41 fails: Expected: 0  [check fails]
+  line  42  not redundant  When I search for "@book"
+            without it, line 43 fails: Expected: 2  [check fails]
+  line  44  not redundant  When I search for /@book/
+            without it, line 45 fails: Expected: 3  [check fails]
+  line  46  not redundant  When I search for "@book[]"
+            without it, line 47 fails: Expected: 2  [check fails]
+  line  48  not redundant  When I search for "@book[year=2007]"
+            without it, line 49 fails: Expected: 1  [check fails]
+  line  50  redundant      When I search for "@book[year=2009, keywords=ruby]"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  52  not redundant  When I search for "@book[year=2009, keywords=yacc]"
+            without it, line 53 fails: Expected: 0  [check fails]
+  line  54  not redundant  When I search for "@book, @article"
+            without it, line 55 fails: Expected: 3  [check fails]
+  line  56  redundant      When I search for "@entry"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  58  redundant      When I search for "@*"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  60  not redundant  When I search for "@*[year=2007]"
+            without it, line 61 fails: Expected: 1  [check fails]
+  line  62  not redundant  When I search for "@*[keywords!~lex]"
+            without it, line 63 fails: Expected: 2  [check fails]
+  removable together: lines 38, 50, 56 and 58
+  together: coverage weak, 1 product line runs only because of the group: lib/bibtex/elements.rb:106
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 12.6 s baseline, 15 runs 62.9 s alone, 118 runs 485.6 s groups, 6 runs 25.9 s coverage, 14 runs 59.2 s mutation
+
+features/query.feature:66  Find entries using compound queries
+  line  67  not redundant  Given the bibliography:
+            without it, line 97 crashes: undefined method 'query' for nil (NoMethodError)  [step breaks]
+  line  97  not redundant  When I search for "@*[keywords = @book || edition = second]"
+            without it, line 98 crashes: undefined method 'length' for nil (NoMethodError)  [check crashes]
+  line  99  not redundant  When I search for "@*[keywords = @book && edition = second]"
+            without it, line 100 fails: Expected: 0  [check fails]
+  line 101  not redundant  When I search for "@*[keywords = @book && title ~= Article]"
+            without it, line 102 fails: Expected: 1  [check fails]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 4 runs 16.3 s alone, 11 runs 45.4 s groups
+
+features/replacement.feature:8  A BibTeX file with string assignments and symbols
+  line   9  not redundant  When I parse the following file:
+            without it, line 28 crashes: undefined method 'q' for nil (NoMethodError)  [check crashes]
+  line  41  redundant      When I replace all strings in my bibliography
+            coverage: weak, 14 product lines run only because of it: lib/bibtex/bibliography.rb:284, 285, lib/bibtex/entry.rb:451, 452, 453, lib/bibtex/replaceable.rb:36, 37, lib/bibtex/value.rb:131, 133, 134 and 4 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  55  redundant      When I join all strings in my bibliography
+            coverage: weak, 11 product lines run only because of it: lib/bibtex/bibliography.rb:291, 292, lib/bibtex/entry.rb:457, 458, lib/bibtex/replaceable.rb:41, 42, lib/bibtex/value.rb:154, 155, 156, 158 and 1 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 41 and 55
+  together: coverage weak, 25 product lines run only because of the group: lib/bibtex/bibliography.rb:284, 285, 291, 292, 497, lib/bibtex/entry.rb:451, 452, 453, 457, 458 and 15 more
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 12.2 s baseline, 3 runs 12.1 s alone, 4 runs 16.2 s groups, 4 runs 16.9 s coverage, 12 runs 48.6 s mutation
+
+features/strings.feature:6  A BibTeX file with string assignments
+  line   7  not redundant  When I parse the following file:
+            without it, line 35 crashes: undefined method 'each_with_index' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 1 runs 4.8 s alone, 0 runs 0.0 s groups
+
+=== 33 scenarios, 33 analysed, 0 left out
+60 steps checked, 7 redundant alone, 53 not redundant, 7 removable together
+why the needed steps are needed: 29 check crashes, 17 check fails, 7 step breaks
+group search: 32 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+coverage: 7 redundant steps: 3 strong, 4 weak; 2 groups: 2 weak
+mutation: 18 mutants, 6 found by the unchanged scenario; finds lost without a redundant step: 1 of 14, without the group: 1 of 4
+
+cost: 99 runs 435.7 s baseline, 60 runs 264.7 s alone, 143 runs 589.9 s groups, 12 runs 51.1 s coverage, 34 runs 140.9 s mutation
+total: 348 runs of Cucumber-Ruby in 1482.3 s

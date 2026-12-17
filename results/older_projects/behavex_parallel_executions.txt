@@ -1,0 +1,43 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/parallel_executions.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/parallel_executions.feature:4  Parallel executions by <parallel_scheme> and <parallel_processes> parallel processes
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   6  not redundant  When I run the behavex command with "<parallel_processes>" parallel processes and parallel scheme set as "<parallel_scheme>"
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 32.4 s baseline, 2 runs 11.9 s alone, 1 runs 1.3 s groups, 2 runs 27.4 s coverage, 8 runs 59.5 s mutation
+
+tests/features/parallel_executions.feature:21  Parallel executions by <parallel_scheme> and <parallel_processes> parallel processes with tags <tags>
+  line  22  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  23  not redundant  When I run the behavex command with the following scheme, processes and tags
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 22
+  cost: 3 runs 35.0 s baseline, 2 runs 12.9 s alone, 1 runs 1.3 s groups, 2 runs 29.1 s coverage, 10 runs 91.3 s mutation
+
+tests/features/parallel_executions.feature:44  JSON report scenario count is consistent between single and parallel execution
+  line  45  not redundant  When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  line  47  redundant      When I run the behavex command targeting the "xml_report_features/xml_validation_tests.feature" feature with "<parallel_processes>" parallel processes
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  removable together: line 47
+  cost: 3 runs 31.1 s baseline, 2 runs 7.0 s alone, 1 runs 1.7 s groups, 2 runs 22.5 s coverage, 10 runs 68.3 s mutation
+
+=== 3 scenarios, 3 analysed, 0 left out
+6 steps checked, 3 redundant alone, 3 not redundant, 3 removable together
+why the needed steps are needed: 3 check crashes
+group search: 3 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 3 redundant steps: 3 strong; 0 groups: -
+mutation: 18 mutants, 10 found by the unchanged scenario; finds lost without a redundant step: 3 of 10, without the group: 0 of 0
+
+cost: 9 runs 98.5 s baseline, 6 runs 31.8 s alone, 3 runs 4.2 s groups, 6 runs 79.0 s coverage, 28 runs 219.1 s mutation
+total: 52 runs of Behave in 432.5 s

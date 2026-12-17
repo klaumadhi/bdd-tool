@@ -1,0 +1,7 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/runner.feature,4,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,step 5,,no
+behavex,tests/features/runner.feature,4,behavex/conf_mgr.py:119,no,if len(keys) == 1:,if False:,no,step 5,,no
+behavex,tests/features/runner.feature,4,behavex/outputs/report_utils.py:327,no,tag_version = global_vars.tag_expression_version,pass,no,step 5,,no
+behavex,tests/features/runner.feature,4,behavex/conf_mgr.py:122,no,for key in keys:,for key in []:,no,step 5,,no
+behavex,tests/features/runner.feature,4,behavex/utils.py:591,no,if key == 'evidence_path':,if False:,no,step 5,,no
+behavex,tests/features/runner.feature,4,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 5,,no

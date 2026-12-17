@@ -1,0 +1,11 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+github-actions-node-ci,test/integration/features/lift/additional-branches.feature,3,step 5,strong,20,0,
+github-actions-node-ci,test/integration/features/lift/additional-branches.feature,17,step 19,strong,20,0,
+github-actions-node-ci,test/integration/features/lift/additional-branches.feature,24,step 25,strong,20,0,
+github-actions-node-ci,test/integration/features/lift/engines-matrix.feature,3,step 5,strong,20,0,
+github-actions-node-ci,test/integration/features/lift/engines-matrix.feature,39,step 42,strong,20,0,
+github-actions-node-ci,test/integration/features/lift/install.feature,3,step 6,strong,20,0,
+github-actions-node-ci,test/integration/features/lift/node-version.feature,3,step 6,not measured,20,0,
+github-actions-node-ci,test/integration/features/scaffold/verify.feature,10,step 11,strong,20,0,
+github-actions-node-ci,test/integration/features/scaffold/verify.feature,10,step 12,strong,20,0,
+github-actions-node-ci,test/integration/features/scaffold/verify.feature,10,group 11 12,strong,20,0,

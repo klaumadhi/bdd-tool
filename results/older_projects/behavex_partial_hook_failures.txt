@@ -1,0 +1,34 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/partial_hook_failures.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/partial_hook_failures.feature:4  A scenario's hook failure must not fail its siblings in the same feature
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   6  not redundant  When I run the behavex command on "tests/features/partial_hook_failures/partial_hook_failure.feature" with "2" parallel processes and parallel scheme set as "feature"
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 11.6 s baseline, 2 runs 5.1 s alone, 1 runs 1.3 s groups, 2 runs 13.3 s coverage, 8 runs 25.9 s mutation
+
+tests/features/partial_hook_failures.feature:18  A scenario's hook failure must be reported with a valid allure status
+  line  19  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  20  not redundant  When I run the behavex command with allure formatter on "partial_hook_failures/partial_hook_failure.feature"
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: line 19
+  cost: 3 runs 8.5 s baseline, 2 runs 4.8 s alone, 1 runs 1.4 s groups, 2 runs 11.7 s coverage, 7 runs 18.5 s mutation
+
+=== 2 scenarios, 2 analysed, 0 left out
+4 steps checked, 2 redundant alone, 2 not redundant, 2 removable together
+why the needed steps are needed: 2 check crashes
+group search: 2 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 2 redundant steps: 2 strong; 0 groups: -
+mutation: 12 mutants, 3 found by the unchanged scenario; finds lost without a redundant step: 0 of 3, without the group: 0 of 0
+
+cost: 6 runs 20.1 s baseline, 4 runs 9.9 s alone, 2 runs 2.7 s groups, 4 runs 25.0 s coverage, 15 runs 44.4 s mutation
+total: 31 runs of Behave in 102.1 s

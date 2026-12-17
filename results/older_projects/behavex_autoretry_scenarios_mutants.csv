@@ -1,0 +1,31 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/autoretry_scenarios.feature,4,behavex/global_vars.py:147,no,version_parts = version_str.split('.'),pass,yes,step 5,yes,no
+behavex,tests/features/autoretry_scenarios.feature,4,behavex/conf_mgr.py:22,no,CONFIG = None,pass,yes,step 5,yes,no
+behavex,tests/features/autoretry_scenarios.feature,4,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 5,,no
+behavex,tests/features/autoretry_scenarios.feature,4,behavex/utils.py:541,no,"if isinstance(scenario_tags, set):",if False:,no,step 5,,no
+behavex,tests/features/autoretry_scenarios.feature,4,behavex/utils.py:707,no,pattern = '^AUTORETRY(_(\\d+))*$',pass,yes,step 5,yes,no
+behavex,tests/features/autoretry_scenarios.feature,4,behavex/utils.py:48,no,ELAPSED_START_TIME = time.time(),pass,no,step 5,,no
+behavex,tests/features/autoretry_scenarios.feature,23,behavex/global_vars.py:32,no,self._rerun_failures = False,pass,no,step 24,,no
+behavex,tests/features/autoretry_scenarios.feature,23,behavex/conf_mgr.py:83,no,spec = config_spec.split('\n'),pass,yes,step 24,yes,no
+behavex,tests/features/autoretry_scenarios.feature,23,behavex/global_vars.py:35,no,self._execution_end_time = None,pass,no,step 24,,no
+behavex,tests/features/autoretry_scenarios.feature,23,behavex/outputs/report_xml.py:76,no,return scenarios,pass,no,step 24,,no
+behavex,tests/features/autoretry_scenarios.feature,23,behavex/conf_mgr.py:124,no,"if isinstance(result, str):",if False:,no,step 24,,no
+behavex,tests/features/autoretry_scenarios.feature,23,behavex/conf_mgr.py:86,no,"CONFIG.validate(validator, copy=True)",pass,no,step 24,,no
+behavex,tests/features/autoretry_scenarios.feature,40,behavex/utils.py:541,no,"if isinstance(scenario_tags, set):",if False:,no,step 41,,no
+behavex,tests/features/autoretry_scenarios.feature,40,behavex/conf_mgr.py:86,no,"CONFIG.validate(validator, copy=True)",pass,no,step 41,,no
+behavex,tests/features/autoretry_scenarios.feature,40,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,step 41,yes,no
+behavex,tests/features/autoretry_scenarios.feature,40,behavex/utils.py:558,no,all_scenarios = list(feature.scenarios),pass,no,step 41,,no
+behavex,tests/features/autoretry_scenarios.feature,40,behavex/global_vars.py:147,no,version_parts = version_str.split('.'),pass,no,step 41,,no
+behavex,tests/features/autoretry_scenarios.feature,40,behavex/outputs/report_utils.py:37,no,behave_tag_parser_available = True,pass,no,step 41,,no
+behavex,tests/features/autoretry_scenarios.feature,51,behavex/global_vars.py:148,no,major = int(version_parts[0]),pass,no,step 52,,no
+behavex,tests/features/autoretry_scenarios.feature,51,behavex/conf_mgr.py:82,no,CONFIG_PATH = os.environ.get('CONFIG'),pass,no,step 52,,no
+behavex,tests/features/autoretry_scenarios.feature,51,behavex/runner.py:1329,no,_bhx_worker_hooks_runner = None,pass,no,step 52,,no
+behavex,tests/features/autoretry_scenarios.feature,51,behavex/conf_mgr.py:146,no,return config_value,pass,no,step 52,,no
+behavex,tests/features/autoretry_scenarios.feature,51,behavex/utils.py:708,no,attempts = 0,pass,no,step 52,,no
+behavex,tests/features/autoretry_scenarios.feature,51,behavex/outputs/report_utils.py:37,no,behave_tag_parser_available = True,pass,no,step 52,,no
+behavex,tests/features/autoretry_scenarios.feature,63,behavex/utils.py:708,no,attempts = 0,pass,no,step 64,,no
+behavex,tests/features/autoretry_scenarios.feature,63,behavex/outputs/report_utils.py:283,no,if not get_env('behave_tags'):,if False:,no,step 64,,no
+behavex,tests/features/autoretry_scenarios.feature,63,behavex/utils.py:709,no,for tag in tags:,for tag in []:,no,step 64,,no
+behavex,tests/features/autoretry_scenarios.feature,63,behavex/utils.py:40,no,"LOGGING_CFG = ConfigObj(os.path.join(global_vars.execution_path, 'conf_logging.cfg'))",pass,yes,step 64,yes,no
+behavex,tests/features/autoretry_scenarios.feature,63,behavex/global_vars.py:31,no,self._steps_definitions = {},pass,no,step 64,,no
+behavex,tests/features/autoretry_scenarios.feature,63,behavex/conf_mgr.py:83,no,spec = config_spec.split('\n'),pass,yes,step 64,yes,no

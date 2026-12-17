@@ -1,0 +1,343 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/session.rb:129,no,@config.log.debug s,nil,no,step 11,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/session.rb:129,no,@config.log.debug s,nil,no,step 12,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/session.rb:129,no,@config.log.debug s,nil,no,group 11 12,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/session.rb:195,no,"socket.setsockopt(Socket::SOL_SOCKET, Socket::SO_OOBINLINE, 1)",nil,no,step 11,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/session.rb:195,no,"socket.setsockopt(Socket::SOL_SOCKET, Socket::SO_OOBINLINE, 1)",nil,no,step 12,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/session.rb:195,no,"socket.setsockopt(Socket::SOL_SOCKET, Socket::SO_OOBINLINE, 1)",nil,no,group 11 12,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/null_logger.rb:20,no,stub :debug,nil,yes,step 11,yes,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/null_logger.rb:20,no,stub :debug,nil,yes,step 12,yes,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/null_logger.rb:20,no,stub :debug,nil,yes,group 11 12,yes,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/telnet.rb:65,no,IP   = 244.chr    # 0xf4,nil,yes,step 11,yes,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/telnet.rb:65,no,IP   = 244.chr    # 0xf4,nil,yes,step 12,yes,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/telnet.rb:65,no,IP   = 244.chr    # 0xf4,nil,yes,group 11 12,yes,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/disk_file_system.rb:282,no,translate_exceptions :file_info,nil,no,step 11,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/disk_file_system.rb:282,no,translate_exceptions :file_info,nil,no,step 12,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/disk_file_system.rb:282,no,translate_exceptions :file_info,nil,no,group 11 12,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/null_logger.rb:17,no,stub :error,nil,no,step 11,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/null_logger.rb:17,no,stub :error,nil,no,step 12,,no
+ftpd,features/ftp_server/concurrent_sessions.feature,10,lib/ftpd/null_logger.rb:17,no,stub :error,nil,no,group 11 12,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/translate_exceptions.rb:59,no,exception_translator.register_exception e,nil,no,step 12,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/translate_exceptions.rb:59,yes,exception_translator.register_exception e,nil,no,step 13,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/session.rb:167,no,@file_system = file_system,nil,no,step 12,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/session.rb:167,yes,@file_system = file_system,nil,no,step 13,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/cmd_type.rb:19,no,self.data_type = 'I',nil,no,step 12,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/cmd_type.rb:19,yes,self.data_type = 'I',nil,no,step 13,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/list_format/ls.rb:37,no,SIX_MONTHS = 180 * 24 * 60 * 60,nil,no,step 12,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/list_format/ls.rb:37,no,SIX_MONTHS = 180 * 24 * 60 * 60,nil,no,step 13,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/disk_file_system.rb:404,no,include DiskFileSystem::Rmdir,nil,no,step 12,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/disk_file_system.rb:404,no,include DiskFileSystem::Rmdir,nil,no,step 13,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/cmd_login.rb:21,no,@user = nil,nil,no,step 12,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,7,lib/ftpd/cmd_login.rb:21,no,@user = nil,nil,no,step 13,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/session.rb:212,no,@logged_in = false,nil,no,step 17,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/session.rb:212,no,@logged_in = false,nil,no,step 20,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/session.rb:212,no,@logged_in = false,nil,no,step 21,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/session.rb:212,no,@logged_in = false,nil,no,step 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/session.rb:212,yes,@logged_in = false,nil,no,group 17 18 19 20 21 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/exceptions.rb:29,no,(400..599).cover?(code),nil,no,step 17,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/exceptions.rb:29,no,(400..599).cover?(code),nil,no,step 20,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/exceptions.rb:29,no,(400..599).cover?(code),nil,no,step 21,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/exceptions.rb:29,no,(400..599).cover?(code),nil,no,step 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/exceptions.rb:29,yes,(400..599).cover?(code),nil,no,group 17 18 19 20 21 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/ftp_server.rb:191,no,@passive_ports = nil,nil,no,step 17,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/ftp_server.rb:191,no,@passive_ports = nil,nil,no,step 20,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/ftp_server.rb:191,no,@passive_ports = nil,nil,no,step 21,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/ftp_server.rb:191,no,@passive_ports = nil,nil,no,step 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/ftp_server.rb:191,yes,@passive_ports = nil,nil,no,group 17 18 19 20 21 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:399,no,include DiskFileSystem::Delete,nil,no,step 17,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:399,no,include DiskFileSystem::Delete,nil,no,step 20,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:399,no,include DiskFileSystem::Delete,nil,no,step 21,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:399,no,include DiskFileSystem::Delete,nil,no,step 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:399,no,include DiskFileSystem::Delete,nil,no,group 17 18 19 20 21 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:255,no,include TranslateExceptions,nil,yes,step 17,yes,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:255,no,include TranslateExceptions,nil,yes,step 20,yes,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:255,no,include TranslateExceptions,nil,yes,step 21,yes,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:255,no,include TranslateExceptions,nil,yes,step 22,yes,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:255,no,include TranslateExceptions,nil,yes,group 17 18 19 20 21 22,yes,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:194,no,translate_exceptions :append,nil,no,step 17,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:194,no,translate_exceptions :append,nil,no,step 20,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:194,no,translate_exceptions :append,nil,no,step 21,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:194,no,translate_exceptions :append,nil,no,step 22,,no
+ftpd,features/ftp_server/delay_after_failed_login.feature,16,lib/ftpd/disk_file_system.rb:194,no,translate_exceptions :append,nil,no,group 17 18 19 20 21 22,,no
+ftpd,features/ftp_server/delete.feature,29,lib/ftpd/gets_peer_address.rb:31,no,host,nil,no,step 31,,no
+ftpd,features/ftp_server/delete.feature,29,lib/ftpd/list_format/ls.rb:141,no,GROUP_EXECUTE = 3,nil,no,step 31,,no
+ftpd,features/ftp_server/delete.feature,29,lib/ftpd/telnet.rb:64,no,WILL = 251.chr    # 0xfb,nil,yes,step 31,yes,no
+ftpd,features/ftp_server/delete.feature,29,lib/ftpd/auth_levels.rb:9,no,AUTH_ACCOUNT = 2,nil,no,step 31,,no
+ftpd,features/ftp_server/delete.feature,29,lib/ftpd/session.rb:44,no,register_commands,nil,yes,step 31,yes,no
+ftpd,features/ftp_server/delete.feature,29,lib/ftpd/connection_tracker.rb:55,no,@socket_ips[socket.object_id] = ip,nil,no,step 31,,no
+ftpd,features/ftp_server/delete.feature,55,lib/ftpd/cmd_login.rb:21,no,@user = nil,nil,no,step 58,,no
+ftpd,features/ftp_server/delete.feature,55,lib/ftpd/tls_server.rb:43,no,socket = super,nil,yes,step 58,yes,no
+ftpd,features/ftp_server/delete.feature,55,lib/ftpd/null_logger.rb:15,no,stub :unknown,nil,no,step 58,,no
+ftpd,features/ftp_server/delete.feature,55,lib/ftpd/disk_file_system.rb:367,no,include TranslateExceptions,nil,no,step 58,,no
+ftpd,features/ftp_server/delete.feature,55,lib/ftpd/connection_throttle.rb:34,no,allow_by_total_count &&,nil,no,step 58,,no
+ftpd,features/ftp_server/delete.feature,55,lib/ftpd/session.rb:37,no,@protocols = Protocols.new(@socket),nil,no,step 58,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:36,no,set_socket_options,nil,no,step 18,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:36,no,set_socket_options,nil,no,step 21,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:36,no,set_socket_options,nil,no,step 22,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:36,no,set_socket_options,nil,no,step 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:36,no,set_socket_options,nil,no,group 18 22 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/connection_throttle.rb:27,no,@max_connections_per_ip = DEFAULT_MAX_CONNECTIONS_PER_IP,nil,no,step 18,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/connection_throttle.rb:27,no,@max_connections_per_ip = DEFAULT_MAX_CONNECTIONS_PER_IP,nil,no,step 21,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/connection_throttle.rb:27,no,@max_connections_per_ip = DEFAULT_MAX_CONNECTIONS_PER_IP,nil,no,step 22,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/connection_throttle.rb:27,no,@max_connections_per_ip = DEFAULT_MAX_CONNECTIONS_PER_IP,nil,no,step 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/connection_throttle.rb:27,no,@max_connections_per_ip = DEFAULT_MAX_CONNECTIONS_PER_IP,nil,no,group 18 22 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:136,no,failed_auth,nil,no,step 18,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:136,no,failed_auth,nil,no,step 21,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:136,no,failed_auth,nil,no,step 22,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:136,no,failed_auth,nil,no,step 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/session.rb:136,no,failed_auth,nil,no,group 18 22 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/disk_file_system.rb:402,no,include DiskFileSystem::Read,nil,no,step 18,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/disk_file_system.rb:402,no,include DiskFileSystem::Read,nil,no,step 21,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/disk_file_system.rb:402,no,include DiskFileSystem::Read,nil,no,step 22,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/disk_file_system.rb:402,no,include DiskFileSystem::Read,nil,no,step 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/disk_file_system.rb:402,no,include DiskFileSystem::Read,nil,no,group 18 22 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:108,no,break,nil,no,step 18,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:108,no,break,nil,no,step 21,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:108,no,break,nil,no,step 22,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:108,no,break,nil,no,step 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:108,no,break,nil,no,group 18 22 23,,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:104,no,while !scanner.eos?,while false,yes,step 18,yes,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:104,no,while !scanner.eos?,while false,yes,step 21,yes,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:104,no,while !scanner.eos?,while false,yes,step 22,yes,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:104,no,while !scanner.eos?,while false,yes,step 23,yes,no
+ftpd,features/ftp_server/disconnect_after_failed_logins.feature,17,lib/ftpd/telnet.rb:104,no,while !scanner.eos?,while false,yes,group 18 22 23,yes,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/ftp_server.rb:222,no,config.nat_ip = @nat_ip,nil,no,step 12,,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/ftp_server.rb:222,yes,config.nat_ip = @nat_ip,nil,no,group 10 11 12,,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/telnet.rb:71,yes,@plain << scanner[1],nil,yes,step 12,no (the line does not run),yes
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/telnet.rb:71,yes,@plain << scanner[1],nil,yes,group 10 11 12,no (the line does not run),yes
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/command_sequence_checker.rb:48,yes,if @expected_command,if false,no,step 12,,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/command_sequence_checker.rb:48,yes,if @expected_command,if false,no,group 10 11 12,,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/telnet.rb:63,no,WONT = 252.chr    # 0xfc,nil,yes,step 12,yes,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/telnet.rb:63,no,WONT = 252.chr    # 0xfc,nil,yes,group 10 11 12,yes,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/cmd_mkd.rb:21,no,alias cmd_xmkd :cmd_mkd,nil,no,step 12,,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/cmd_mkd.rb:21,no,alias cmd_xmkd :cmd_mkd,nil,no,group 10 11 12,,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/command_handler.rb:17,no,include FileSystemHelper,nil,no,step 12,,no
+ftpd,features/ftp_server/features.feature,9,lib/ftpd/command_handler.rb:17,no,include FileSystemHelper,nil,no,group 10 11 12,,no
+ftpd,features/ftp_server/file_structure.feature,17,lib/ftpd/session.rb:215,no,@structure = 'F',nil,no,step 19,,no
+ftpd,features/ftp_server/file_structure.feature,17,lib/ftpd/command_loop.rb:12,no,@session = session,nil,yes,step 19,yes,no
+ftpd,features/ftp_server/file_structure.feature,17,lib/ftpd/server.rb:56,no,@server_thread = make_server_thread,nil,yes,step 19,yes,no
+ftpd,features/ftp_server/file_structure.feature,17,lib/ftpd/tls_server.rb:52,no,socket = @server_socket.accept,nil,yes,step 19,yes,no
+ftpd,features/ftp_server/file_structure.feature,17,lib/ftpd/list_format/ls.rb:141,no,GROUP_EXECUTE = 3,nil,no,step 19,,no
+ftpd,features/ftp_server/file_structure.feature,17,lib/ftpd/ftp_server.rb:226,no,config.server_version = @server_version,nil,no,step 19,,no
+ftpd,features/ftp_server/file_structure.feature,23,lib/ftpd/session.rb:214,no,@mode = 'S',nil,no,step 25,,no
+ftpd,features/ftp_server/file_structure.feature,23,lib/ftpd/ftp_server.rb:228,no,config.tls = @tls,nil,no,step 25,,no
+ftpd,features/ftp_server/file_structure.feature,23,lib/ftpd/session.rb:135,no,unless authenticate(*auth_tokens),unless true,no,step 25,,no
+ftpd,features/ftp_server/file_structure.feature,23,lib/ftpd/disk_file_system.rb:399,no,include DiskFileSystem::Delete,nil,no,step 25,,no
+ftpd,features/ftp_server/file_structure.feature,23,lib/ftpd/ftp_server.rb:226,no,config.server_version = @server_version,nil,no,step 25,,no
+ftpd,features/ftp_server/file_structure.feature,23,lib/ftpd/session.rb:119,no,return unless @data_server,nil,yes,step 25,yes,no
+ftpd,features/ftp_server/file_structure.feature,29,lib/ftpd/command_loop.rb:29,no,"execute_command command, argument",nil,yes,step 31,yes,no
+ftpd,features/ftp_server/file_structure.feature,29,lib/ftpd/command_handler.rb:13,no,extend Forwardable,nil,yes,step 31,yes,no
+ftpd,features/ftp_server/file_structure.feature,29,lib/ftpd/cmd_login.rb:48,no,"login @user, @password",nil,yes,step 31,yes,no
+ftpd,features/ftp_server/file_structure.feature,29,lib/ftpd/session.rb:44,no,register_commands,nil,yes,step 31,yes,no
+ftpd,features/ftp_server/file_structure.feature,29,lib/ftpd/server.rb:74,no,"return TCPServer.new(@interface, @port)",nil,yes,step 31,yes,no
+ftpd,features/ftp_server/file_structure.feature,29,lib/ftpd/disk_file_system.rb:424,no,include DiskFileSystem::Read,nil,no,step 31,,no
+ftpd,features/ftp_server/get.feature,75,lib/ftpd/cmd_pasv.rb:17,no,ip = config.nat_ip || data_server.addr[3],nil,yes,step 78,yes,no
+ftpd,features/ftp_server/get.feature,75,lib/ftpd/server.rb:93,no,start_session socket,nil,yes,step 78,yes,no
+ftpd,features/ftp_server/get.feature,75,lib/ftpd/telnet.rb:71,no,@plain << scanner[1],nil,yes,step 78,yes,no
+ftpd,features/ftp_server/get.feature,75,lib/ftpd/telnet.rb:103,no,scanner = StringScanner.new(command),nil,yes,step 78,yes,no
+ftpd,features/ftp_server/get.feature,75,lib/ftpd/command_handlers.rb:30,no,@commands.has_key?(command),nil,yes,step 78,yes,no
+ftpd,features/ftp_server/get.feature,75,lib/ftpd/command_loop.rb:28,no,command_sequence_checker.check command,nil,no,step 78,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,11,lib/ftpd/cmd_login.rb:57,yes,"login @user, @password, account",nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,11,lib/ftpd/cmd_login.rb:56,yes,account = argument,nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,11,lib/ftpd/cmd_login.rb:45,yes,"reply ""332 Account required""",nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,11,lib/ftpd/session.rb:111,no,@command_sequence_checker.expect command,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,11,lib/ftpd/cmd_type.rb:19,no,self.data_type = 'I',nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,11,lib/ftpd/ftp_server.rb:200,no,@connection_throttle.allow?(socket),nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,16,lib/ftpd/cmd_login.rb:46,yes,expect 'acct',nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,16,lib/ftpd/cmd_login.rb:55,yes,syntax_error unless argument,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,16,lib/ftpd/cmd_login.rb:57,yes,"login @user, @password, account",nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,16,lib/ftpd/data_server_factory.rb:24,no,RandomEphemeralPort.new(interface),nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,16,lib/ftpd/disk_file_system.rb:152,no,include FileWriting,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,16,lib/ftpd/command_loop.rb:21,no,s = get_command,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,22,lib/ftpd/cmd_login.rb:55,yes,syntax_error unless argument,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,22,lib/ftpd/cmd_login.rb:46,yes,expect 'acct',nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,22,lib/ftpd/cmd_login.rb:56,yes,account = argument,nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,22,lib/ftpd/auth_levels.rb:8,no,AUTH_PASSWORD = 1,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,22,lib/ftpd/ftp_server.rb:220,no,config.log = @log,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,22,lib/ftpd/ftp_server.rb:191,no,@passive_ports = nil,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/cmd_login.rb:46,yes,expect 'acct',nil,yes,step 44,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/cmd_login.rb:46,yes,expect 'acct',nil,yes,group 8 44,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/cmd_login.rb:42,yes,syntax_error unless argument,nil,no,step 44,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/cmd_login.rb:42,yes,syntax_error unless argument,nil,no,group 8 44,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/cmd_login.rb:43,yes,@password = argument,nil,no,step 44,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/cmd_login.rb:43,yes,@password = argument,nil,no,group 8 44,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/ftp_server.rb:190,no,@nat_ip = nil,nil,no,step 44,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/ftp_server.rb:190,no,@nat_ip = nil,nil,no,group 8 44,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/ftp_server.rb:180,no,super(),nil,yes,step 44,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/ftp_server.rb:180,no,super(),nil,yes,group 8 44,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/server.rb:74,no,"return TCPServer.new(@interface, @port)",nil,yes,step 44,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,41,lib/ftpd/server.rb:74,no,"return TCPServer.new(@interface, @port)",nil,yes,group 8 44,yes,no
+ftpd,features/ftp_server/login_auth_level_account.feature,48,lib/ftpd/list_format/ls.rb:143,no,GROUP_READ = 5,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,48,lib/ftpd/command_loop.rb:57,no,"config.log.debug s.sub(/^PASS .*/, 'PASS **FILTERED**') # Filter real password",nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,48,lib/ftpd/session.rb:219,no,@data_port = nil,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,48,lib/ftpd/disk_file_system.rb:168,no,translate_exceptions :write,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,48,lib/ftpd/command_handler.rb:17,no,include FileSystemHelper,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_account.feature,48,lib/ftpd/ftp_server.rb:190,no,@nat_ip = nil,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,11,lib/ftpd/session.rb:171,no,checker = CommandSequenceChecker.new,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,11,lib/ftpd/list_format/ls.rb:146,no,OWNER_READ = 8,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,11,lib/ftpd/disk_file_system.rb:398,no,include DiskFileSystem::Append,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,11,lib/ftpd/command_loop.rb:74,no,unless telnet.reply.empty?,unless true,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,11,lib/ftpd/translate_exceptions.rb:44,no,original_method = instance_method(method_name),nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,11,lib/ftpd/connection_tracker.rb:11,no,include GetsPeerAddress,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,16,lib/ftpd/session.rb:191,no,"socket.setsockopt(Socket::IPPROTO_TCP, Socket::TCP_NODELAY, 1)",nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,16,lib/ftpd/tls_server.rb:52,no,socket = @server_socket.accept,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,16,lib/ftpd/telnet.rb:104,no,while !scanner.eos?,while false,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,16,lib/ftpd/tls_server.rb:37,no,@tls = :off,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,16,lib/ftpd/tls_server.rb:57,no,socket,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,16,lib/ftpd/session.rb:62,no,"error ""Not logged in"", 530",nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,22,lib/ftpd/list_format/ls.rb:139,no,OTHER_WRITE = 1,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,22,lib/ftpd/connection_tracker.rb:40,no,start_track socket,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,22,lib/ftpd/session.rb:125,no,if @config.response_delay.to_i != 0,if false,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,22,lib/ftpd/command_loop.rb:18,no,"reply ""220 #{server_name_and_version}""",nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,22,lib/ftpd/translate_exceptions.rb:44,no,original_method = instance_method(method_name),nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,22,lib/ftpd/ftp_server.rb:191,no,@passive_ports = nil,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,28,lib/ftpd/data_connection_helper.rb:86,no,if path,if false,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,28,lib/ftpd/disk_file_system.rb:122,no,include TranslateExceptions,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,28,lib/ftpd/session.rb:32,no,if @config.tls == :implicit,if false,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,28,lib/ftpd/list_path.rb:25,no,argument = '' if argument =~ /^-/,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,28,lib/ftpd/disk_file_system.rb:243,no,translate_exceptions :rmdir,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,28,lib/ftpd/command_handler.rb:15,no,include DataConnectionHelper,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,34,lib/ftpd/disk_file_system.rb:343,no,include TranslateExceptions,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,34,lib/ftpd/disk_file_system.rb:422,no,include DiskFileSystem::Base,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,34,lib/ftpd/command_handlers.rb:30,no,@commands.has_key?(command),nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,34,lib/ftpd/session.rb:213,no,@data_type = 'A',nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,34,lib/ftpd/connection_throttle.rb:52,no,return true unless @max_connections_per_ip,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,34,lib/ftpd/cmd_type.rb:10,no,ensure_logged_in,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,39,lib/ftpd/session.rb:45,no,initialize_session,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,39,lib/ftpd/disk_file_system.rb:401,no,include DiskFileSystem::Mkdir,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,39,lib/ftpd/telnet.rb:62,no,DO   = 253.chr    # 0xfd,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,39,lib/ftpd/connection_throttle.rb:27,no,@max_connections_per_ip = DEFAULT_MAX_CONNECTIONS_PER_IP,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,39,lib/ftpd/command_handlers.rb:20,no,@commands[command] = command_handler,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,39,lib/ftpd/disk_file_system.rb:179,no,include FileWriting,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,44,lib/ftpd/server.rb:120,no,session socket,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,44,lib/ftpd/list_format/ls.rb:10,no,extend Forwardable,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,44,lib/ftpd/command_loop.rb:22,no,s = process_telnet_sequences(s),nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,44,lib/ftpd/cmd_cwd.rb:18,no,alias cmd_xcwd :cmd_cwd,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,44,lib/ftpd/connection_throttle.rb:26,no,@max_connections = DEFAULT_MAX_CONNECTIONS,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,44,lib/ftpd/session.rb:186,no,disable_nagle @socket,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,49,lib/ftpd/exceptions.rb:29,no,(400..599).cover?(code),nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,49,lib/ftpd/telnet.rb:61,no,DONT = 254.chr    # 0xfe,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,49,lib/ftpd/telnet.rb:108,no,break,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,49,lib/ftpd/command_sequence_checker.rb:27,no,@expected_command = command,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,49,lib/ftpd/disk_file_system.rb:141,no,translate_exceptions :read,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,49,lib/ftpd/session.rb:212,no,@logged_in = false,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,55,lib/ftpd/disk_file_system.rb:392,no,include DiskFileSystem::Base,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,55,lib/ftpd/list_format/ls.rb:140,no,OTHER_READ = 2,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,55,lib/ftpd/server.rb:6,no,include Memoizer,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_password.feature,55,lib/ftpd/ftp_server.rb:192,no,self.log = nil,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,55,lib/ftpd/disk_file_system.rb:403,no,include DiskFileSystem::Rename,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_password.feature,55,lib/ftpd/ftp_server.rb:225,no,config.server_name = @server_name,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,11,lib/ftpd/cmd_login.rb:35,yes,login @user,nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_user.feature,11,lib/ftpd/temp_dir.rb:16,no,FileUtils.rm_rf path,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,11,lib/ftpd/protocols.rb:12,no,IPV4 = 1,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,11,lib/ftpd/command_handler.rb:19,no,COMMAND_FILENAME_PREFIX = 'cmd_',nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,11,lib/ftpd/tls_server.rb:53,no,if tls_enabled?,if false,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,11,lib/ftpd/command_handler.rb:36,no,"method.gsub(/^#{COMMAND_METHOD_PREFIX}/, '')",nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_user.feature,16,lib/ftpd/cmd_login.rb:35,yes,login @user,nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_user.feature,16,lib/ftpd/list_format/ls.rb:149,no,SET_UID = 11,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,16,lib/ftpd/session.rb:160,no,handlers = CommandHandlerFactory.standard_command_handlers,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_user.feature,16,lib/ftpd/command_handler.rb:39,no,memoize :commands,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,16,lib/ftpd/connection_tracker.rb:55,no,@socket_ips[socket.object_id] = ip,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,16,lib/ftpd/ftp_server.rb:209,no,run_session socket,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_user.feature,22,lib/ftpd/cmd_login.rb:35,yes,login @user,nil,yes,step 8,no (the line does not run),yes
+ftpd,features/ftp_server/login_auth_level_user.feature,22,testlib/network.rb:4,no,extend self,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,22,lib/ftpd/cmd_list.rb:16,no,"transmit_file(StringIO.new(list(path)), 'A')",nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_user.feature,22,lib/ftpd/session.rb:195,no,"socket.setsockopt(Socket::SOL_SOCKET, Socket::SO_OOBINLINE, 1)",nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,22,lib/ftpd/disk_file_system.rb:194,no,translate_exceptions :append,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,22,lib/ftpd/ftp_server.rb:217,no,config.driver = @driver,nil,yes,step 8,yes,no
+ftpd,features/ftp_server/login_auth_level_user.feature,28,lib/ftpd/session.rb:219,no,@data_port = nil,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,28,lib/ftpd/disk_file_system.rb:424,no,include DiskFileSystem::Read,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,28,lib/ftpd/list_format/eplf.rb:11,no,extend Forwardable,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,28,lib/ftpd/command_sequence_checker.rb:12,no,include Error,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,28,lib/ftpd/connection_throttle.rb:27,no,@max_connections_per_ip = DEFAULT_MAX_CONNECTIONS_PER_IP,nil,no,step 8,,no
+ftpd,features/ftp_server/login_auth_level_user.feature,28,lib/ftpd/command_loop.rb:62,no,"ready = IO.select([socket], nil, nil, config.session_timeout)",nil,yes,step 8,yes,no
+ftpd,features/ftp_server/max_connections.feature,15,lib/ftpd/connection_tracker.rb:52,no,ip = peer_ip(socket),nil,yes,step 18,yes,no
+ftpd,features/ftp_server/max_connections.feature,15,lib/ftpd/telnet.rb:65,no,IP   = 244.chr    # 0xf4,nil,yes,step 18,yes,no
+ftpd,features/ftp_server/max_connections.feature,15,lib/ftpd/command_loop.rb:21,no,s = get_command,nil,no,step 18,,no
+ftpd,features/ftp_server/max_connections.feature,15,lib/ftpd/command_handler.rb:26,no,@session = session,nil,no,step 18,,no
+ftpd,features/ftp_server/max_connections.feature,15,lib/ftpd/list_format/ls.rb:145,no,OWNER_WRITE = 7,nil,no,step 18,,no
+ftpd,features/ftp_server/max_connections.feature,15,lib/ftpd/tls_server.rb:52,no,socket = @server_socket.accept,nil,yes,step 18,yes,no
+ftpd,features/ftp_server/mdtm.feature,48,lib/ftpd/translate_exceptions.rb:59,no,exception_translator.register_exception e,nil,no,step 51,,no
+ftpd,features/ftp_server/mdtm.feature,48,lib/ftpd/session.rb:218,no,@data_hostname = nil,nil,no,step 51,,no
+ftpd,features/ftp_server/mdtm.feature,48,lib/ftpd/command_handler.rb:20,no,COMMAND_KLASS_PREFIX = 'Cmd',nil,no,step 51,,no
+ftpd,features/ftp_server/mdtm.feature,48,lib/ftpd/exceptions.rb:17,no,@code = code,nil,yes,step 51,yes,no
+ftpd,features/ftp_server/mdtm.feature,48,lib/ftpd/command_handlers.rb:29,no,command = canonical_command(command),nil,no,step 51,,no
+ftpd,features/ftp_server/mdtm.feature,48,lib/ftpd/ftp_server.rb:222,no,config.nat_ip = @nat_ip,nil,no,step 51,,no
+ftpd,features/ftp_server/mode.feature,17,lib/ftpd/cmd_type.rb:11,no,syntax_error unless argument =~ /^\S(?: \S+)?$/,nil,no,step 19,,no
+ftpd,features/ftp_server/mode.feature,17,lib/ftpd/connection_throttle.rb:52,no,return true unless @max_connections_per_ip,nil,yes,step 19,yes,no
+ftpd,features/ftp_server/mode.feature,17,lib/ftpd/disk_file_system.rb:218,no,translate_exceptions :mkdir,nil,no,step 19,,no
+ftpd,features/ftp_server/mode.feature,17,lib/ftpd/command_loop.rb:54,no,s = gets_with_timeout(socket),nil,yes,step 19,yes,no
+ftpd,features/ftp_server/mode.feature,17,lib/ftpd/disk_file_system.rb:180,no,include TranslateExceptions,nil,yes,step 19,yes,no
+ftpd,features/ftp_server/mode.feature,17,lib/ftpd/server.rb:40,no,@server_socket.addr[1],nil,yes,step 19,yes,no
+ftpd,features/ftp_server/mode.feature,23,lib/ftpd/telnet.rb:60,no,IAC  = 255.chr    # 0xff,nil,yes,step 25,yes,no
+ftpd,features/ftp_server/mode.feature,23,lib/ftpd/ftp_server.rb:57,no,@log = logger || NullLogger.new,nil,yes,step 25,yes,no
+ftpd,features/ftp_server/mode.feature,23,lib/ftpd/session.rb:49,no,@command_loop.read_and_execute_commands,nil,yes,step 25,yes,no
+ftpd,features/ftp_server/mode.feature,23,lib/ftpd/ftp_server.rb:225,no,config.server_name = @server_name,nil,no,step 25,,no
+ftpd,features/ftp_server/mode.feature,23,lib/ftpd/session.rb:221,no,@epsv_all = false,nil,no,step 25,,no
+ftpd,features/ftp_server/mode.feature,23,lib/ftpd/command_handler.rb:20,no,COMMAND_KLASS_PREFIX = 'Cmd',nil,no,step 25,,no
+ftpd,features/ftp_server/mode.feature,29,lib/ftpd/ftp_server.rb:190,no,@nat_ip = nil,nil,no,step 31,,no
+ftpd,features/ftp_server/mode.feature,29,lib/ftpd/disk_file_system.rb:168,no,translate_exceptions :write,nil,no,step 31,,no
+ftpd,features/ftp_server/mode.feature,29,lib/ftpd/ftp_server.rb:183,no,@list_formatter = ListFormat::Ls,nil,no,step 31,,no
+ftpd,features/ftp_server/mode.feature,29,lib/ftpd/server.rb:102,no,if allow_session?(socket),if false,yes,step 31,yes,no
+ftpd,features/ftp_server/mode.feature,29,lib/ftpd/telnet.rb:62,no,DO   = 253.chr    # 0xfd,nil,yes,step 31,yes,no
+ftpd,features/ftp_server/mode.feature,29,lib/ftpd/telnet.rb:64,no,WILL = 251.chr    # 0xfb,nil,yes,step 31,yes,no
+ftpd,features/ftp_server/port.feature,14,lib/ftpd/ftp_server.rb:187,no,@server_version = Release::VERSION,nil,no,step 15,,no
+ftpd,features/ftp_server/port.feature,14,lib/ftpd/disk_file_system.rb:122,no,include TranslateExceptions,nil,yes,step 15,yes,no
+ftpd,features/ftp_server/port.feature,14,lib/ftpd/list_format/ls.rb:147,no,STICKY = 9,nil,no,step 15,,no
+ftpd,features/ftp_server/port.feature,14,lib/ftpd/command_loop.rb:18,no,"reply ""220 #{server_name_and_version}""",nil,yes,step 15,yes,no
+ftpd,features/ftp_server/port.feature,14,lib/ftpd/exception_translator.rb:19,no,@exceptions << e,nil,no,step 15,,no
+ftpd,features/ftp_server/port.feature,14,lib/ftpd/session.rb:217,no,@data_channel_protection_level = :clear,nil,no,step 15,,no
+ftpd,features/ftp_server/rename.feature,80,lib/ftpd/file_system_helper.rb:16,no,unimplemented_error,nil,yes,step 83,yes,no
+ftpd,features/ftp_server/rename.feature,80,lib/ftpd/disk_file_system.rb:255,no,include TranslateExceptions,nil,yes,step 83,yes,no
+ftpd,features/ftp_server/rename.feature,80,lib/ftpd/session.rb:39,no,@command_loop = CommandLoop.new(self),nil,yes,step 83,yes,no
+ftpd,features/ftp_server/rename.feature,80,lib/ftpd/file_system_helper.rb:15,no,unless file_system.respond_to?(method),unless true,yes,step 83,yes,no
+ftpd,features/ftp_server/rename.feature,80,lib/ftpd/protocols.rb:22,no,@socket = socket,nil,no,step 83,,no
+ftpd,features/ftp_server/rename.feature,80,lib/ftpd/session.rb:187,no,receive_oob_data_inline @socket,nil,no,step 83,,no
+ftpd,features/ftp_server/size.feature,64,lib/ftpd/tls_server.rb:108,no,@tls != :off,nil,no,step 67,,no
+ftpd,features/ftp_server/size.feature,64,lib/ftpd/command_loop.rb:12,no,@session = session,nil,yes,step 67,yes,no
+ftpd,features/ftp_server/size.feature,64,lib/ftpd/session.rb:175,no,checker,nil,yes,step 67,yes,no
+ftpd,features/ftp_server/size.feature,64,lib/ftpd/cmd_login.rb:20,no,super,nil,yes,step 67,yes,no
+ftpd,features/ftp_server/size.feature,64,lib/ftpd/ftp_server.rb:228,no,config.tls = @tls,nil,no,step 67,,no
+ftpd,features/ftp_server/size.feature,64,lib/ftpd/session.rb:139,no,"reply ""230 Logged in""",nil,yes,step 67,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/translate_exceptions.rb:36,no,includer.extend ClassMethods,nil,yes,step 15,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/translate_exceptions.rb:36,no,includer.extend ClassMethods,nil,yes,step 18,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/translate_exceptions.rb:36,no,includer.extend ClassMethods,nil,yes,group 15 18,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/command_handler.rb:21,no,COMMAND_METHOD_PREFIX = 'cmd_',nil,yes,step 15,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/command_handler.rb:21,no,COMMAND_METHOD_PREFIX = 'cmd_',nil,yes,step 18,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/command_handler.rb:21,no,COMMAND_METHOD_PREFIX = 'cmd_',nil,yes,group 15 18,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/ftp_server.rb:225,no,config.server_name = @server_name,nil,no,step 15,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/ftp_server.rb:225,no,config.server_name = @server_name,nil,no,step 18,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/ftp_server.rb:225,no,config.server_name = @server_name,nil,no,group 15 18,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/session.rb:213,no,@data_type = 'A',nil,no,step 15,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/session.rb:213,no,@data_type = 'A',nil,no,step 18,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/session.rb:213,no,@data_type = 'A',nil,no,group 15 18,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/server.rb:30,no,@stopping = false,nil,no,step 15,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/server.rb:30,no,@stopping = false,nil,no,step 18,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/server.rb:30,no,@stopping = false,nil,no,group 15 18,,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/command_handlers.rb:30,no,@commands.has_key?(command),nil,yes,step 15,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/command_handlers.rb:30,no,@commands.has_key?(command),nil,yes,step 18,yes,no
+ftpd,features/ftp_server/timeout.feature,14,lib/ftpd/command_handlers.rb:30,no,@commands.has_key?(command),nil,yes,group 15 18,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/cmd_type.rb:19,no,self.data_type = 'I',nil,no,step 22,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/cmd_type.rb:19,no,self.data_type = 'I',nil,no,step 25,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/cmd_type.rb:19,no,self.data_type = 'I',nil,no,group 22 25,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/disk_file_system.rb:400,no,include DiskFileSystem::List,nil,no,step 22,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/disk_file_system.rb:400,no,include DiskFileSystem::List,nil,no,step 25,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/disk_file_system.rb:400,no,include DiskFileSystem::List,nil,no,group 22 25,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/telnet.rb:68,no,include Codes,nil,yes,step 22,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/telnet.rb:68,no,include Codes,nil,yes,step 25,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/telnet.rb:68,no,include Codes,nil,yes,group 22 25,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/disk_file_system.rb:111,no,translate_exceptions :delete,nil,no,step 22,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/disk_file_system.rb:111,no,translate_exceptions :delete,nil,no,step 25,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/disk_file_system.rb:111,no,translate_exceptions :delete,nil,no,group 22 25,,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/connection_throttle.rb:47,no,return true unless @max_connections,nil,yes,step 22,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/connection_throttle.rb:47,no,return true unless @max_connections,nil,yes,step 25,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/connection_throttle.rb:47,no,return true unless @max_connections,nil,yes,group 22 25,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/telnet.rb:60,no,IAC  = 255.chr    # 0xff,nil,yes,step 22,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/telnet.rb:60,no,IAC  = 255.chr    # 0xff,nil,yes,step 25,yes,no
+ftpd,features/ftp_server/timeout.feature,21,lib/ftpd/telnet.rb:60,no,IAC  = 255.chr    # 0xff,nil,yes,group 22 25,yes,no
+ftpd,features/ftp_server/type.feature,18,lib/ftpd/cmd_type.rb:17,yes,self.data_type = 'A',nil,no,step 20,,no
+ftpd,features/ftp_server/type.feature,18,testlib/network.rb:4,no,extend self,nil,no,step 20,,no
+ftpd,features/ftp_server/type.feature,18,lib/ftpd/cmd_login.rb:48,no,"login @user, @password",nil,yes,step 20,yes,no
+ftpd,features/ftp_server/type.feature,18,lib/ftpd/telnet.rb:60,no,IAC  = 255.chr    # 0xff,nil,yes,step 20,yes,no
+ftpd,features/ftp_server/type.feature,18,lib/ftpd/gets_peer_address.rb:30,no,"_port, host = Socket.unpack_sockaddr_in(sockaddr)",nil,yes,step 20,yes,no
+ftpd,features/ftp_server/type.feature,18,lib/ftpd/command_loop.rb:23,no,syntax_error unless s =~ /^(\w+)(?: (.*))?$/,nil,yes,step 20,no,yes

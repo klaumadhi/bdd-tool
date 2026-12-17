@@ -1,0 +1,4 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+uk_account_validator,features/invalid_formats.feature,5,step 6,strong,124,0,
+uk_account_validator,features/invalid_formats.feature,11,step 12,strong,125,0,
+uk_account_validator,features/invalid_formats.feature,17,step 18,strong,126,0,

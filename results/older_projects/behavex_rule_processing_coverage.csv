@@ -1,0 +1,8 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/rule_processing.feature,4,step 5,strong,558,0,
+behavex,tests/features/rule_processing.feature,14,step 15,strong,558,0,
+behavex,tests/features/rule_processing.feature,21,step 22,strong,558,0,
+behavex,tests/features/rule_processing.feature,28,step 29,strong,558,0,
+behavex,tests/features/rule_processing.feature,38,step 39,strong,558,0,
+behavex,tests/features/rule_processing.feature,46,step 47,strong,558,0,
+behavex,tests/features/rule_processing.feature,52,step 53,strong,558,0,

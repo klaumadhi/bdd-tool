@@ -1,0 +1,151 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/config_file.feature,16,behavex/global_vars.py:31,no,self._steps_definitions = {},pass,no,step 8,,no
+behavex,tests/features/config_file.feature,16,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,16,behavex/runner.py:85,no,match_include = None,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,16,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,16,behavex/__init__.py:11,no,os.environ['BEHAVEX_PATH'] = os.path.dirname(os.path.realpath(__file__)),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,16,behavex/global_vars.py:120,no,return self._behave_version,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,30,behavex/utils.py:361,no,"_BEHAVEX_CONFIG_SECTIONS = frozenset({'params', 'output', 'test_run', 'progress_bar'})",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,30,behavex/runner.py:1697,no,if __name__ == '__main__':,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,30,behavex/outputs/report_utils.py:327,no,tag_version = global_vars.tag_expression_version,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,30,behavex/global_vars.py:147,no,version_parts = version_str.split('.'),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,30,behavex/outputs/report_utils.py:283,no,if not get_env('behave_tags'):,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,30,behavex/utils.py:708,no,attempts = 0,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,38,behavex/conf_mgr.py:118,no,keys = key_chain.split('.'),pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,38,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,38,behavex/runner.py:84,no,"os.environ.setdefault('EXECUTION_CODE', '1')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,38,behavex/conf_mgr.py:123,no,"result = dictionary.get(key, '')",pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,38,behavex/conf_mgr.py:127,no,dictionary = result,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,38,behavex/runner.py:78,no,"ERROR_OR_UNDEFINED_STATUSES = ('error', 'undefined')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,46,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,46,behavex/global_vars.py:118,no,if self._behave_version is None:,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,46,behavex/utils.py:709,no,for tag in tags:,for tag in []:,no,step 8,,no
+behavex,tests/features/config_file.feature,46,behavex/conf_mgr.py:85,no,"CONFIG = ConfigObj(CONFIG_PATH, configspec=spec)",pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,46,behavex/global_vars.py:35,no,self._execution_end_time = None,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,46,behavex/outputs/report_xml.py:75,no,scenarios = flatter_scenarios(get_all_feature_scenarios(feature_)) if isobject else feature_['scenarios'],pass,no,step 8,,no
+behavex,tests/features/config_file.feature,54,behavex/utils.py:606,no,"return object.__getattribute__(self, key)",pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,54,behavex/global_vars.py:132,no,if self._tag_expression_version is None:,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,54,behavex/runner.py:78,no,"ERROR_OR_UNDEFINED_STATUSES = ('error', 'undefined')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,54,behavex/conf_mgr.py:156,no,"return ConfigRun().get_param(key_chain, arg)",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,54,behavex/outputs/report_xml.py:76,no,return scenarios,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,54,behavex/conf_mgr.py:127,no,dictionary = result,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,65,behavex/global_vars.py:38,no,self._behave_version = None,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,65,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,65,behavex/global_vars.py:46,no,return self._execution_path,pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,65,behavex/global_vars.py:19,no,"self._behave_tags_file = os.path.join('behave', 'behave.tags')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,65,behavex/global_vars.py:146,no,version_str = behave.__version__,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,65,behavex/__init__.py:11,no,os.environ['BEHAVEX_PATH'] = os.path.dirname(os.path.realpath(__file__)),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,74,behavex/runner.py:78,no,"ERROR_OR_UNDEFINED_STATUSES = ('error', 'undefined')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,74,behavex/conf_mgr.py:22,no,CONFIG = None,pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,74,behavex/global_vars.py:209,no,global_vars = GlobalVars(),pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,74,behavex/__init__.py:11,no,os.environ['BEHAVEX_PATH'] = os.path.dirname(os.path.realpath(__file__)),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,74,behavex/conf_mgr.py:123,no,"result = dictionary.get(key, '')",pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,74,behavex/conf_mgr.py:88,no,return CONFIG,pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,82,behavex/utils.py:710,no,"result = re.search(pattern, tag, re.IGNORECASE)",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,82,behavex/global_vars.py:41,no,self._tag_expression_version = None,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,82,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,step 8,,no
+behavex,tests/features/config_file.feature,82,behavex/conf_mgr.py:149,no,return config_value,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,82,behavex/conf_mgr.py:146,no,return config_value,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,82,behavex/global_vars.py:175,no,if not tags_env:,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,96,behavex/global_vars.py:149,no,minor = int(version_parts[1]) if len(version_parts) > 1 else 0,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,96,behavex/utils.py:48,no,ELAPSED_START_TIME = time.time(),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,96,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,96,behavex/runner.py:84,no,"os.environ.setdefault('EXECUTION_CODE', '1')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,96,behavex/utils.py:714,no,return attempts,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,96,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,109,behavex/utils.py:559,no,"for rule in getattr(feature, 'rules', []):",for rule in []:,no,step 8,,no
+behavex,tests/features/config_file.feature,109,behavex/global_vars.py:46,no,return self._execution_path,pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,109,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,109,behavex/global_vars.py:13,no,self._execution_path = os.environ.get('BEHAVEX_PATH'),pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,109,behavex/outputs/report_utils.py:327,no,tag_version = global_vars.tag_expression_version,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,109,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,118,behavex/runner.py:1697,no,if __name__ == '__main__':,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,118,behavex/conf_mgr.py:125,no,return result,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,118,behavex/global_vars.py:41,no,self._tag_expression_version = None,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,118,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,118,behavex/conf_mgr.py:93,no,self.config = get_config(),pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,118,behavex/conf_mgr.py:146,no,return config_value,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,131,behavex/global_vars.py:31,no,self._steps_definitions = {},pass,no,step 8,,no
+behavex,tests/features/config_file.feature,131,behavex/global_vars.py:38,no,self._behave_version = None,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,131,behavex/execution_singleton.py:6,no,if cls not in cls._instances:,if False:,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,131,behavex/conf_mgr.py:129,no,return result,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,131,behavex/utils.py:48,no,ELAPSED_START_TIME = time.time(),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,131,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,146,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,146,behavex/utils.py:546,no,scenario_tags_set = set(scenario_tags),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,146,behavex/conf_mgr.py:118,no,keys = key_chain.split('.'),pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,146,behavex/__init__.py:13,no,"os.environ['FEATURES_PATH'] = os.environ.get('FEATURES_PATH', 'features')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,146,behavex/conf_mgr.py:93,no,self.config = get_config(),pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,146,behavex/conf_mgr.py:81,no,if CONFIG is None or CONFIG_PATH != os.environ.get('CONFIG'):,if False:,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,164,behavex/outputs/report_utils.py:281,no,if get_param('no_report'):,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,164,behavex/outputs/report_utils.py:281,no,if get_param('no_report'):,if False:,no,step 165,,no
+behavex,tests/features/config_file.feature,164,behavex/outputs/report_utils.py:281,no,if get_param('no_report'):,if False:,no,group 8 165,,no
+behavex,tests/features/config_file.feature,164,behavex/outputs/report_utils.py:283,no,if not get_env('behave_tags'):,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,164,behavex/outputs/report_utils.py:283,no,if not get_env('behave_tags'):,if False:,no,step 165,,no
+behavex,tests/features/config_file.feature,164,behavex/outputs/report_utils.py:283,no,if not get_env('behave_tags'):,if False:,no,group 8 165,,no
+behavex,tests/features/config_file.feature,164,behavex/global_vars.py:209,no,global_vars = GlobalVars(),pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,164,behavex/global_vars.py:209,no,global_vars = GlobalVars(),pass,yes,step 165,yes,no
+behavex,tests/features/config_file.feature,164,behavex/global_vars.py:209,no,global_vars = GlobalVars(),pass,yes,group 8 165,yes,no
+behavex,tests/features/config_file.feature,164,behavex/conf_mgr.py:127,no,dictionary = result,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,164,behavex/conf_mgr.py:127,no,dictionary = result,pass,no,step 165,,no
+behavex,tests/features/config_file.feature,164,behavex/conf_mgr.py:127,no,dictionary = result,pass,no,group 8 165,,no
+behavex,tests/features/config_file.feature,164,behavex/conf_mgr.py:119,no,if len(keys) == 1:,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,164,behavex/conf_mgr.py:119,no,if len(keys) == 1:,if False:,no,step 165,,no
+behavex,tests/features/config_file.feature,164,behavex/conf_mgr.py:119,no,if len(keys) == 1:,if False:,no,group 8 165,,no
+behavex,tests/features/config_file.feature,164,behavex/utils.py:714,no,return attempts,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,164,behavex/utils.py:714,no,return attempts,pass,no,step 165,,no
+behavex,tests/features/config_file.feature,164,behavex/utils.py:714,no,return attempts,pass,no,group 8 165,,no
+behavex,tests/features/config_file.feature,173,behavex/global_vars.py:176,no,return 'v1'  # Default to v1 if no tags,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,173,behavex/global_vars.py:176,no,return 'v1'  # Default to v1 if no tags,pass,no,step 175,,no
+behavex,tests/features/config_file.feature,173,behavex/global_vars.py:176,no,return 'v1'  # Default to v1 if no tags,pass,no,group 8 175,,no
+behavex,tests/features/config_file.feature,173,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,173,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,step 175,,no
+behavex,tests/features/config_file.feature,173,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,group 8 175,,no
+behavex,tests/features/config_file.feature,173,behavex/execution_singleton.py:10,no,return cls._instances[cls],pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,173,behavex/execution_singleton.py:10,no,return cls._instances[cls],pass,yes,step 175,yes,no
+behavex,tests/features/config_file.feature,173,behavex/execution_singleton.py:10,no,return cls._instances[cls],pass,yes,group 8 175,yes,no
+behavex,tests/features/config_file.feature,173,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,step 8,,no
+behavex,tests/features/config_file.feature,173,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,step 175,,no
+behavex,tests/features/config_file.feature,173,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,group 8 175,,no
+behavex,tests/features/config_file.feature,173,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,173,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 175,,no
+behavex,tests/features/config_file.feature,173,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,group 8 175,,no
+behavex,tests/features/config_file.feature,173,behavex/global_vars.py:150,no,patch = int(version_parts[2]) if len(version_parts) > 2 else 0,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,173,behavex/global_vars.py:150,no,patch = int(version_parts[2]) if len(version_parts) > 2 else 0,pass,no,step 175,,no
+behavex,tests/features/config_file.feature,173,behavex/global_vars.py:150,no,patch = int(version_parts[2]) if len(version_parts) > 2 else 0,pass,no,group 8 175,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:361,no,"_BEHAVEX_CONFIG_SECTIONS = frozenset({'params', 'output', 'test_run', 'progress_bar'})",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:361,no,"_BEHAVEX_CONFIG_SECTIONS = frozenset({'params', 'output', 'test_run', 'progress_bar'})",pass,no,step 184,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:361,no,"_BEHAVEX_CONFIG_SECTIONS = frozenset({'params', 'output', 'test_run', 'progress_bar'})",pass,no,group 8 184,,no
+behavex,tests/features/config_file.feature,182,behavex/outputs/report_xml.py:161,no,"_export_feature_to_xml(feature, isobject)",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,182,behavex/outputs/report_xml.py:161,no,"_export_feature_to_xml(feature, isobject)",pass,no,step 184,,no
+behavex,tests/features/config_file.feature,182,behavex/outputs/report_xml.py:161,no,"_export_feature_to_xml(feature, isobject)",pass,no,group 8 184,,no
+behavex,tests/features/config_file.feature,182,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,182,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,step 184,yes,no
+behavex,tests/features/config_file.feature,182,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,group 8 184,yes,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:708,no,attempts = 0,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:708,no,attempts = 0,pass,no,step 184,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:708,no,attempts = 0,pass,no,group 8 184,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:543,no,"if include_outline_example_tags and isinstance(scenario, ScenarioOutline):",if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:543,no,"if include_outline_example_tags and isinstance(scenario, ScenarioOutline):",if False:,no,step 184,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:543,no,"if include_outline_example_tags and isinstance(scenario, ScenarioOutline):",if False:,no,group 8 184,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:547,no,result = list(scenario_tags_set),pass,no,step 8,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:547,no,result = list(scenario_tags_set),pass,no,step 184,,no
+behavex,tests/features/config_file.feature,182,behavex/utils.py:547,no,result = list(scenario_tags_set),pass,no,group 8 184,,no
+behavex,tests/features/config_file.feature,196,behavex/conf_mgr.py:156,no,"return ConfigRun().get_param(key_chain, arg)",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,196,behavex/conf_mgr.py:152,no,"return self.environ.get(key.lower(), optional)",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,196,behavex/conf_mgr.py:22,no,CONFIG = None,pass,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,196,behavex/global_vars.py:38,no,self._behave_version = None,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,196,behavex/conf_mgr.py:133,no,if not arg:,if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,196,behavex/runner.py:84,no,"os.environ.setdefault('EXECUTION_CODE', '1')",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,214,behavex/utils.py:535,no,"if hasattr(scenario, 'effective_tags'):",if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,214,behavex/conf_mgr.py:134,no,arg = key_chain.split('.')[-1],pass,no,step 8,,no
+behavex,tests/features/config_file.feature,214,behavex/conf_mgr.py:127,no,dictionary = result,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,214,behavex/conf_mgr.py:81,no,if CONFIG is None or CONFIG_PATH != os.environ.get('CONFIG'):,if False:,yes,step 8,yes,no
+behavex,tests/features/config_file.feature,214,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,214,behavex/outputs/report_utils.py:37,no,behave_tag_parser_available = True,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,222,behavex/conf_mgr.py:122,no,for key in keys:,for key in []:,no,step 8,,no
+behavex,tests/features/config_file.feature,222,behavex/global_vars.py:38,no,self._behave_version = None,pass,no,step 8,,no
+behavex,tests/features/config_file.feature,222,behavex/utils.py:361,no,"_BEHAVEX_CONFIG_SECTIONS = frozenset({'params', 'output', 'test_run', 'progress_bar'})",pass,no,step 8,,no
+behavex,tests/features/config_file.feature,222,behavex/conf_mgr.py:145,no,"if config_value not in (None, '', [], {}):",if False:,no,step 8,,no
+behavex,tests/features/config_file.feature,222,behavex/conf_mgr.py:134,no,arg = key_chain.split('.')[-1],pass,no,step 8,,no
+behavex,tests/features/config_file.feature,222,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,step 8,yes,no

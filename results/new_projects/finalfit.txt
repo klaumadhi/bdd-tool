@@ -1,0 +1,531 @@
+Project:   C:\gh\cand_11_Dec\finalfit
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/feature
+Maven compiled the copy once in 76.5 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/feature/AccountManagement.feature:4  Client updates personal details
+  line   5  not redundant  Given I am logged in as a general client "Hiba"
+            without it, line 8 crashes: org.junit.ComparisonFailure: expected:<[Personal details updated successfull]y> but was:<[Username cannot be null or empt]y>  [check crashes]
+  line   6  redundant      When I navigate to the "Account Management" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   7  not redundant  And I update my personal details with age "25" and fitness goals "Weight loss"
+            without it, line 8 fails: java.lang.AssertionError: Result should not be null  [check fails]
+  removable together: line 6
+  cost: 3 runs 20.1 s baseline, 3 runs 17.9 s alone, 4 runs 25.1 s groups, 2 runs 16.9 s coverage, 7 runs 92.8 s mutation
+
+src/feature/AccountManagement.feature:10  Client updates dietary preferences
+  line  11  not redundant  Given I am logged in as a general client "Hiba"
+            without it, line 14 crashes: org.junit.ComparisonFailure: expected:<[Dietary preferences updated successfully]> but was:<[User not found]>  [check crashes]
+  line  12  redundant      When I navigate to the "Account Management" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  13  not redundant  And I update my dietary preferences to "Vegetarian"
+            without it, line 14 fails: java.lang.AssertionError: Result should not be null  [check fails]
+  removable together: line 12
+  cost: 3 runs 22.4 s baseline, 3 runs 21.2 s alone, 4 runs 25.3 s groups, 2 runs 20.0 s coverage, 9 runs 113.8 s mutation
+
+src/feature/AccountManagement.feature:16  Admin updates user details
+  line  17  redundant      Given I am logged in as an admin "Wafaa"
+            coverage: weak, 3 product lines run only because of it: src/main/java/fit/AccountManagement.java:381, 384, 385
+            mutants: without it the scenario misses 2 of the 5 it finds (6 made)
+  line  18  redundant      When I navigate to the "User Management" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  19  not redundant  And I select the user "Hiba"
+            without it, line 21 crashes: org.junit.ComparisonFailure: Expected message matches result expected:<User [details updated successfully]> but was:<User [not found]>  [check crashes]
+  line  20  not redundant  And I update the user's email to "hiba_updated@gmail.com"
+            without it, line 21 fails: java.lang.AssertionError: Result should not be null  [check fails]
+  removable together: lines 17 and 18
+  together: coverage weak, 3 product lines run only because of the group: src/main/java/fit/AccountManagement.java:381, 384, 385
+  together: mutants: without the group the scenario misses 2 of the 5 it finds
+  cost: 3 runs 21.3 s baseline, 4 runs 26.5 s alone, 6 runs 38.9 s groups, 4 runs 43.1 s coverage, 17 runs 159.0 s mutation
+
+src/feature/AccountManagement.feature:23  Client tries to update account without logging in
+  line  24  not redundant  Given I am not logged in
+            without it, line 26 fails: java.lang.AssertionError: Result should not be null  [check fails]
+  line  25  redundant      When I navigate to the "Account Management" page
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 25
+  cost: 3 runs 22.8 s baseline, 2 runs 14.9 s alone, 1 runs 6.2 s groups, 1 runs 9.1 s coverage
+
+src/feature/AccountManagement.feature:28  Client updates password
+  left out: does not pass when run alone ('failed',)
+
+src/feature/AccountManagement.feature:34  Admin deletes a user account
+  left out: does not pass when run alone ('failed',)
+
+src/feature/clientInteraction.feature:4  Sending a message to a client
+  line   5  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   6  redundant      And I select the client "Hiba"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   7  redundant      When I send a message "Great progress this week! Keep it up!"
+            coverage: weak, 4 product lines run only because of it: src/main/java/fit/ClientInteraction.java:13, 14, 15, 16
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 5, 6 and 7
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/fit/ClientInteraction.java:13, 14, 15, 16
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.1 s baseline, 3 runs 25.2 s alone, 1 runs 8.4 s groups, 5 runs 42.4 s coverage, 14 runs 135.5 s mutation
+
+src/feature/clientInteraction.feature:10  Viewing client messages
+  line  11  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  12  redundant      And I select the client "Hiba"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  13  not redundant  When I view the messages from the client
+            without it, line 14 fails: java.lang.AssertionError: Client messages should not be null  [check fails]
+  removable together: lines 11 and 12
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 19.6 s baseline, 3 runs 18.8 s alone, 2 runs 15.8 s groups, 4 runs 39.1 s coverage, 12 runs 139.1 s mutation
+
+src/feature/clientInteraction.feature:16  Providing feedback to a client
+  line  17  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  18  redundant      And I select the client "Hiba"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  19  redundant      When I provide feedback "You need to focus more on consistency in your training."
+            coverage: weak, 4 product lines run only because of it: src/main/java/fit/ClientInteraction.java:40, 41, 42, 43
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 17, 18 and 19
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/fit/ClientInteraction.java:40, 41, 42, 43
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 20.1 s baseline, 3 runs 16.1 s alone, 1 runs 7.5 s groups, 5 runs 47.4 s coverage, 14 runs 137.0 s mutation
+
+src/feature/clientInteraction.feature:22  Viewing client progress
+  line  23  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (4 made)
+  line  24  redundant      And I select the client "Hiba"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (4 made)
+  line  25  not redundant  When I view the client progress
+            without it, line 26 fails: java.lang.AssertionError: Progress details should not be null  [check fails]
+  removable together: lines 23 and 24
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 18.6 s baseline, 3 runs 22.9 s alone, 2 runs 11.7 s groups, 4 runs 37.5 s coverage, 4 runs 49.4 s mutation
+
+src/feature/clientInteraction.feature:28  Responding to a discussion
+  line  29  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  30  redundant      And I select the discussion with the client "Hiba"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  31  redundant      When I respond to the discussion with "I will adjust the program as needed."
+            coverage: weak, 4 product lines run only because of it: src/main/java/fit/ClientInteraction.java:13, 14, 15, 16
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 29, 30 and 31
+  together: coverage weak, 4 product lines run only because of the group: src/main/java/fit/ClientInteraction.java:13, 14, 15, 16
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 19.9 s baseline, 3 runs 22.8 s alone, 1 runs 6.0 s groups, 5 runs 52.1 s coverage, 14 runs 150.5 s mutation
+
+src/feature/Notifications.feature:4  Client receives notification about a new program
+  line   5  redundant      Given I am logged in as a client "Hiba"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line   6  redundant      When a new program "Yoga for Beginners" is added
+            coverage: weak, 7 product lines run only because of it: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  removable together: lines 5 and 6
+  together: coverage weak, 7 product lines run only because of the group: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+  together: mutants: without the group the scenario misses 1 of the 4 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.7 s baseline, 2 runs 12.3 s alone, 1 runs 5.6 s groups, 4 runs 39.4 s coverage, 16 runs 174.2 s mutation
+
+src/feature/Notifications.feature:9  Instructor receives notification about client enrollment
+  line  10  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  11  redundant      When a client "Hiba" enrolls in the program "Yoga for Beginners"
+            coverage: weak, 7 product lines run only because of it: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 10 and 11
+  together: coverage weak, 7 product lines run only because of the group: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.5 s baseline, 2 runs 16.3 s alone, 1 runs 8.2 s groups, 4 runs 31.4 s coverage, 15 runs 145.9 s mutation
+
+src/feature/Notifications.feature:14  Client receives notification about program updates
+  line  15  redundant      Given I am logged in as a client "Hiba"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  16  redundant      When the program "Yoga for Beginners" is updated
+            coverage: weak, 7 product lines run only because of it: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  removable together: lines 15 and 16
+  together: coverage weak, 7 product lines run only because of the group: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+  together: mutants: without the group the scenario misses 1 of the 4 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.9 s baseline, 2 runs 8.9 s alone, 1 runs 4.2 s groups, 4 runs 41.9 s coverage, 16 runs 152.2 s mutation
+
+src/feature/Notifications.feature:19  Instructor receives notification about a client message
+  line  20  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  21  redundant      When the client "Hiba" sends a message "I have a question about my schedule."
+            coverage: weak, 7 product lines run only because of it: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 20 and 21
+  together: coverage weak, 7 product lines run only because of the group: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 19.7 s baseline, 2 runs 10.8 s alone, 1 runs 6.4 s groups, 4 runs 36.9 s coverage, 15 runs 144.4 s mutation
+
+src/feature/Notifications.feature:24  Client receives notification about program cancellation
+  line  25  redundant      Given I am logged in as a client "Hiba"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  26  redundant      When the program "Yoga for Beginners" is canceled
+            coverage: weak, 7 product lines run only because of it: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 25 and 26
+  together: coverage weak, 7 product lines run only because of the group: src/main/java/fit/NotificationsAndUpdates.java:18, 19, 21, 22, 26, 27, 28
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 23.1 s baseline, 2 runs 12.4 s alone, 1 runs 6.9 s groups, 4 runs 41.5 s coverage, 12 runs 123.7 s mutation
+
+src/feature/ProgramManagement.feature:4  Create a new fitness program successfully
+  line   5  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (4 made)
+  line   6  redundant      And I navigate to the "Create Program" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (4 made)
+  line   7  redundant      When I enter a valid program title "Yoga for Beginners"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (4 made)
+  line   8  redundant      And I enter a duration of "4 weeks"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (4 made)
+  line   9  redundant      And I define the goals as "Improve flexibility and reduce stress"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (4 made)
+  line  10  redundant      And I set the price to "$50"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (4 made)
+  line  11  not redundant  And I save the program
+            without it, line 12 crashes: org.junit.ComparisonFailure: Expected message matches expected:<[Program created successfully]> but was:<[Access denied. Please log in to manage your   [check crashes]
+  removable together: lines 5, 6, 7, 8, 9 and 10
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 19.9 s baseline, 7 runs 45.0 s alone, 7 runs 52.6 s groups, 8 runs 76.7 s coverage, 11 runs 109.3 s mutation
+
+src/feature/ProgramManagement.feature:14  Edit an existing fitness program
+  line  15  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  16  redundant      And I navigate to the "Manage Programs" page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  17  redundant      And I select the program "Yoga for Beginners"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  18  redundant      When I update the duration to "6 weeks"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  19  redundant      And I change the price to "$75"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  20  redundant      And I save the changes
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  removable together: lines 15, 16, 17, 19 and 20
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 5 it finds
+  note: line 18 is redundant alone, but not together with the others
+  cost: 3 runs 18.9 s baseline, 6 runs 47.6 s alone, 4 runs 28.1 s groups, 8 runs 75.3 s coverage, 41 runs 336.5 s mutation
+
+src/feature/ProgramManagement.feature:23  Delete an existing fitness program
+  left out: does not pass when run alone ('failed',)
+
+src/feature/ProgramManagement.feature:31  Attempt to create a program without a title
+  line  32  redundant      Given I am logged in as an instructor "Rasmiya"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  33  redundant      And I navigate to the "Create Program" page
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  34  redundant      When I leave the program title field empty
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  35  redundant      And I try to save the program
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 32, 33, 34 and 35
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.2 s baseline, 4 runs 24.0 s alone, 1 runs 7.7 s groups, 1 runs 13.8 s coverage
+
+src/feature/ProgramManagement.feature:38  Non-instructor trying to manage programs
+  line  39  redundant      Given I am logged in as a client "Hiba"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  40  not redundant  When I try to navigate to the "Manage Programs" page
+            without it, line 41 fails: java.lang.AssertionError: Result message should not be null  [check fails]
+  removable together: line 39
+  cost: 3 runs 12.6 s baseline, 2 runs 19.4 s alone, 1 runs 3.8 s groups, 1 runs 6.3 s coverage
+
+src/feature/ProgramMonitoring.feature:6  View popular programs by enrollment
+  line   7  not redundant  Given I am logged in as an admin for program monitoring
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "fit.ProgramMonitoring.getPopularPrograms()" because "this.programMonitoring" is null  [step breaks]
+  line   8  not redundant  When I access the program statistics section
+            without it, line 9 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 14.1 s baseline, 2 runs 11.0 s alone, 1 runs 3.4 s groups
+
+src/feature/ProgramMonitoring.feature:11  Generate revenue reports
+  line  12  not redundant  Given I am logged in as an admin for program monitoring
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "fit.ProgramMonitoring.generateRevenueReport()" because "this.programMonitoring" is null  [step breaks]
+  line  13  not redundant  When I select to generate a revenue report
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 14.1 s baseline, 2 runs 7.7 s alone, 1 runs 7.1 s groups
+
+src/feature/ProgramMonitoring.feature:16  Monitor attendance in programs
+  line  17  not redundant  Given I am logged in as an admin for program monitoring
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "fit.ProgramMonitoring.getAttendanceStatistics()" because "this.programMonitoring" is null  [step breaks]
+  line  18  not redundant  When I access the attendance tracking section
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 2 runs 10.4 s alone, 1 runs 3.2 s groups
+
+src/feature/ProgramMonitoring.feature:21  Generate client progress reports
+  line  22  not redundant  Given I am logged in as an admin for program monitoring
+            without it, line 23 crashes: java.lang.NullPointerException: Cannot invoke "fit.ProgramMonitoring.generateClientProgressReport()" because "this.programMonitoring" is null  [step breaks]
+  line  23  not redundant  When I choose to generate a progress report for clients
+            without it, line 24 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 12.9 s baseline, 2 runs 7.9 s alone, 1 runs 3.1 s groups
+
+src/feature/ProgramMonitoring.feature:26  Track active and completed programs
+  line  27  not redundant  Given I am logged in as an admin for program monitoring
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "fit.ProgramMonitoring.getActiveAndCompletedPrograms()" because "this.programMonitoring" is null  [step breaks]
+  line  28  not redundant  When I look at the current program roster
+            without it, line 29 fails: org.opentest4j.AssertionFailedError: expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 11.6 s baseline, 2 runs 12.7 s alone, 1 runs 3.1 s groups
+
+src/feature/sign.feature:3  Successful login with valid details
+  line   4  redundant      Given the user is on the login page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   5  not redundant  When the user enters valid username and password "Wafaa"+"N002"
+            without it, line 7 fails: org.opentest4j.AssertionFailedError: expected: <true> but was: <false>  [check fails]
+  line   6  redundant      And the user clicks the login button
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 4 and 6
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 14.4 s baseline, 3 runs 14.7 s alone, 3 runs 22.0 s groups, 4 runs 28.1 s coverage, 15 runs 99.3 s mutation
+
+src/feature/sign.feature:10  Unsuccessful login with invalid details
+  line  11  redundant      Given the user is on the login page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  12  redundant      When the user enters an invalid username or password "Rasmiya"+"0000"
+            coverage: weak, 15 product lines run only because of it: src/main/java/fit/SiginSource.java:21, 22, 25, 27, 29, 30, 31, 32, 33, 37 and 5 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  13  redundant      And the user clicks the login button
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 11, 12 and 13
+  together: coverage weak, 15 product lines run only because of the group: src/main/java/fit/SiginSource.java:21, 22, 25, 27, 29, 30, 31, 32, 33, 37 and 5 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 13.5 s baseline, 3 runs 10.6 s alone, 1 runs 4.0 s groups, 5 runs 32.6 s coverage, 8 runs 71.1 s mutation
+
+src/feature/sign.feature:16  Unsuccessful login with missing details
+  line  17  redundant      Given the user is on the login page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (3 made)
+  line  18  redundant      When the user leaves the username or password field empty
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (3 made)
+  line  19  redundant      And the user clicks the login button
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (3 made)
+  removable together: lines 17, 18 and 19
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 12.5 s baseline, 3 runs 13.4 s alone, 1 runs 4.7 s groups, 5 runs 35.3 s coverage, 3 runs 42.0 s mutation
+
+src/feature/Signup.feature:4  Successful sign-up
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+src/feature/Signup.feature:14  Sign-up with invalid email
+  line  15  redundant      Given I am on the sign-up page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  16  not redundant  When I enter a valid username "Ahmed2023"
+            without it, line 21 crashes: java.lang.NullPointerException: Cannot invoke "String.matches(String)" because "username" is null  [step breaks]
+  line  17  not redundant  And I enter an invalid email "ahmedemail.com"
+            without it, line 21 crashes: java.lang.NullPointerException: Cannot invoke "String.endsWith(String)" because "email" is null  [step breaks]
+  line  18  redundant      And I enter a valid role "Admin"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  19  redundant      And I enter a valid password "Ahmed@1234"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  20  redundant      And I confirm the password "Ahmed@1234"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  21  not redundant  And I click the sign-up button
+            without it, line 22 fails: org.opentest4j.AssertionFailedError: expected: <Email must end with @gmail.com> but was: <null>  [check fails]
+  removable together: lines 15, 18, 19 and 20
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 15.5 s baseline, 7 runs 36.9 s alone, 17 runs 95.6 s groups, 6 runs 59.8 s coverage, 21 runs 202.1 s mutation
+
+src/feature/Signup.feature:24  Sign-up with invalid password
+  line  25  redundant      Given I am on the sign-up page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  26  not redundant  When I enter a valid username "Mohammed123"
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "String.matches(String)" because "username" is null  [step breaks]
+  line  27  not redundant  And I enter a valid email "mohammed123@gmail.com"
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "String.endsWith(String)" because "email" is null  [step breaks]
+  line  28  redundant      And I enter a valid role "Instructor"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  29  not redundant  And I enter an invalid password "12345"
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "String.length()" because "password" is null  [step breaks]
+  line  30  redundant      And I confirm the password "12345"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  31  not redundant  And I click the sign-up button
+            without it, line 32 fails: org.opentest4j.AssertionFailedError: expected: <Password must be at least 6 characters long and contain at least one letter> but was: <null>  [check fails]
+  removable together: lines 25, 28 and 30
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 24.6 s baseline, 7 runs 31.7 s alone, 30 runs 159.2 s groups, 5 runs 41.7 s coverage, 6 runs 76.8 s mutation
+
+src/feature/Signup.feature:34  Passwords do not match
+  line  35  redundant      Given I am on the sign-up page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  36  not redundant  When I enter a valid username "Sarah"
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "String.matches(String)" because "username" is null  [step breaks]
+  line  37  not redundant  And I enter a valid email "sarah@gmail.com"
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "String.endsWith(String)" because "email" is null  [step breaks]
+  line  38  redundant      And I enter a valid role "Client"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  39  not redundant  And I enter a valid password "Sarah@123"
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "String.length()" because "password" is null  [step breaks]
+  line  40  redundant      And I confirm the password "Sarah@124"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  41  not redundant  And I click the sign-up button
+            without it, line 42 fails: org.opentest4j.AssertionFailedError: expected: <Passwords do not match. Please make sure to confirm correctly> but was: <null>  [check fails]
+  removable together: lines 35, 38 and 40
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 12.7 s baseline, 7 runs 33.0 s alone, 30 runs 167.4 s groups, 5 runs 36.3 s coverage, 10 runs 100.5 s mutation
+
+src/feature/Signup.feature:44  Sign-up with invalid role
+  line  45  redundant      Given I am on the sign-up page
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  46  not redundant  When I enter a valid username "JohnDoe"
+            without it, line 51 crashes: java.lang.NullPointerException: Cannot invoke "String.matches(String)" because "username" is null  [step breaks]
+  line  47  not redundant  And I enter a valid email "johndoe@gmail.com"
+            without it, line 51 crashes: java.lang.NullPointerException: Cannot invoke "String.endsWith(String)" because "email" is null  [step breaks]
+  line  48  not redundant  And I enter an invalid role "Chef"
+            without it, line 51 crashes: java.lang.NullPointerException  [step breaks]
+  line  49  not redundant  And I enter a valid password "JohnDoe@123"
+            without it, line 51 crashes: java.lang.NullPointerException: Cannot invoke "String.length()" because "password" is null  [step breaks]
+  line  50  not redundant  And I confirm the password "JohnDoe@123"
+            without it, line 52 fails: org.opentest4j.AssertionFailedError: expected: <Invalid role. Available roles are: Admin, Instructor, Client, Store Owner> but was: <Passwords do not   [check fails]
+  line  51  not redundant  And I click the sign-up button
+            without it, line 52 fails: org.opentest4j.AssertionFailedError: expected: <Invalid role. Available roles are: Admin, Instructor, Client, Store Owner> but was: <null>  [check fails]
+  removable together: line 45
+  cost: 3 runs 12.7 s baseline, 7 runs 38.5 s alone, 33 runs 186.3 s groups, 2 runs 11.1 s coverage, 11 runs 90.3 s mutation
+
+src/feature/SubscriptionManagement.feature:6  Adding a subscription plan
+  line   7  redundant      Given I am logged in as an admin
+            coverage: weak, 15 product lines run only because of it: src/main/java/fit/UserManagementSource.java:8, 11, 12, 16, 19, 20, 21, 74, 75, 76 and 5 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   8  not redundant  When I add a new plan "Elite" with price 200
+            without it, line 9 fails: org.opentest4j.AssertionFailedError: The plan was not added successfully. ==> expected: <true> but was: <false>  [check fails]
+  removable together: line 7
+  cost: 3 runs 21.1 s baseline, 2 runs 13.9 s alone, 1 runs 4.1 s groups, 2 runs 20.9 s coverage, 7 runs 78.0 s mutation
+
+src/feature/SubscriptionManagement.feature:11  Deleting a subscription plan
+  line  12  redundant      Given I am logged in as an admin
+            coverage: weak, 15 product lines run only because of it: src/main/java/fit/UserManagementSource.java:8, 11, 12, 16, 19, 20, 21, 74, 75, 76 and 5 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  13  not redundant  And the plan "Basic" exists
+            without it, line 15 fails: org.opentest4j.AssertionFailedError: The plan was not removed successfully. ==> expected: <true> but was: <false>  [check fails]
+  line  14  redundant      When I delete the plan "Basic"
+            coverage: weak, 5 product lines run only because of it: src/main/java/fit/SubscriptionManagementSource.java:78, 79, 80, 81, 82
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: lines 12 and 14
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/fit/SubscriptionManagementSource.java:78, 79, 80, 81, 82, src/main/java/fit/UserManagementSource.java:8, 11, 12, 16, 19 and 10 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 11.5 s baseline, 3 runs 14.1 s alone, 3 runs 15.4 s groups, 4 runs 24.8 s coverage, 9 runs 54.2 s mutation
+
+src/feature/SubscriptionManagement.feature:17  Rejecting a subscription upgrade request
+  line  18  redundant      Given I am logged in as an admin
+            coverage: weak, 15 product lines run only because of it: src/main/java/fit/UserManagementSource.java:8, 11, 12, 16, 19, 20, 21, 74, 75, 76 and 5 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  19  not redundant  And a client has requested an upgrade with email "client@gmail.com"
+            without it, line 21 fails: org.opentest4j.AssertionFailedError: The subscription upgrade was not correctly rejected. ==> expected: <true> but was: <false>  [check fails]
+  line  20  not redundant  When I reject the upgrade for client with email "client@gmail.com"
+            without it, line 21 fails: org.opentest4j.AssertionFailedError: The subscription upgrade was not correctly rejected. ==> expected: <true> but was: <false>  [check fails]
+  removable together: line 18
+  cost: 3 runs 13.2 s baseline, 3 runs 13.1 s alone, 4 runs 14.0 s groups, 2 runs 10.9 s coverage, 7 runs 62.4 s mutation
+
+src/feature/UserManagement.feature:6  Adding a new user
+  line   7  not redundant  Given I am logged in as an admin
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "fit.UserManagementSource.addUser(String, String, String, String, String)" because "this.userManagement"  [step breaks]
+  line   8  not redundant  When I add a new user "omar" with email "omar@gmail.com" and role "Instructor"
+            without it, line 9 fails: org.opentest4j.AssertionFailedError: expected: <User omar added successfully.> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 14.1 s baseline, 2 runs 6.5 s alone, 1 runs 4.0 s groups
+
+src/feature/UserManagement.feature:11  Updating a user's role
+  line  12  not redundant  Given I am logged in as an admin
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "fit.UserManagementSource.updateUserRole(String, String)" because "this.userManagement" is null  [step breaks]
+  line  13  not redundant  When I update the role of user "rasmiya@gmail.com" to "Client"
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: expected: <User Rasmiya's role updated to Client.> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 12.2 s baseline, 2 runs 6.2 s alone, 1 runs 6.5 s groups
+
+src/feature/UserManagement.feature:16  Disabling a user's account
+  line  17  not redundant  Given I am logged in as an admin
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "fit.UserManagementSource.disableUser(String)" because "this.userManagement" is null  [step breaks]
+  line  18  not redundant  When I disable the account of user "hiba@gmail.com"
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: expected: <User Hiba's account has been disabled.> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 9.2 s baseline, 2 runs 8.2 s alone, 1 runs 2.9 s groups
+
+src/feature/UserManagement.feature:21  Approving a new instructor registration
+  line  22  not redundant  Given I am logged in as an admin
+            without it, line 23 crashes: java.lang.NullPointerException: Cannot invoke "fit.UserManagementSource.approveInstructorRegistration(String)" because "this.userManagement" is null  [step breaks]
+  line  23  not redundant  When I approve the registration for "rasmiya@gmail.com"
+            without it, line 24 fails: org.opentest4j.AssertionFailedError: expected: <Instructor Rasmiya has been approved.> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 11.7 s baseline, 2 runs 8.0 s alone, 1 runs 4.9 s groups
+
+=== 41 scenarios, 37 analysed, 4 left out
+119 steps checked, 68 redundant alone, 51 not redundant, 67 removable together
+why the needed steps are needed: 26 check fails, 21 step breaks, 4 check crashes
+group search: 31 scenarios with the exact search (every set tried: the largest group), 6 with ddmin + pair check (more Given/When steps)
+11 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 68 redundant steps: 48 strong, 14 weak, 6 not measurable; 21 groups: 9 strong, 11 weak, 1 not measurable
+mutation: 143 mutants, 55 found by the unchanged scenario; finds lost without a redundant step: 6 of 137, without the group: 6 of 44
+
+cost: 123 runs 678.5 s baseline, 119 runs 681.3 s alone, 172 runs 979.2 s groups, 110 runs 972.2 s coverage, 314 runs 3040.1 s mutation
+total: 838 runs of Cucumber-JVM in 6351.3 s

@@ -1,0 +1,94 @@
+Project:   C:\gh\jvm\flight-booking-clean-architecture
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/features
+Maven compiled the copy once in 57.4 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/features/FetchFlights.feature:4  fetch flights in skyPicker
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/features/FlightRecordsManagement.feature:4  Get all flight records when database is empty
+  line   5  redundant      Given the flight records database is empty
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   6  not redundant  When I request all flight records
+            without it, line 8 fails: java.lang.AssertionError: HTTP status should match  [check fails]
+  removable together: line 5
+  cost: 3 runs 72.4 s baseline, 2 runs 48.4 s alone, 1 runs 29.6 s groups, 2 runs 59.1 s coverage, 7 runs 204.5 s mutation
+
+src/test/resources/features/FlightRecordsManagement.feature:11  Create and retrieve flight records
+  line  12  redundant      Given the flight records database is empty
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  13  redundant      When I create a flight record with flyTo "LIS" and currency "EUR"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  14  not redundant  And I request all flight records
+            without it, line 15 fails: java.lang.AssertionError: Response should not be null  [check fails]
+  removable together: lines 12 and 13
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 72.9 s baseline, 3 runs 75.1 s alone, 2 runs 49.6 s groups, 4 runs 106.3 s coverage, 15 runs 407.5 s mutation
+
+src/test/resources/features/FlightRecordsManagement.feature:19  Delete all flight records
+  line  20  redundant      Given I have 3 flight records in the database
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  21  not redundant  When I delete all flight records
+            without it, line 22 fails: java.lang.AssertionError: HTTP status should match  [check fails]
+  removable together: line 20
+  cost: 3 runs 76.8 s baseline, 2 runs 50.1 s alone, 1 runs 23.7 s groups, 2 runs 55.8 s coverage, 10 runs 297.4 s mutation
+
+src/test/resources/features/FlightRecordsManagement.feature:26  Delete flight record by ID
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/features/FlightRecordsManagement.feature:33  Delete non-existent flight record
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/features/FlightRecordsManagement.feature:39  Get flight records with pagination
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/features/FlightSearchErrorHandling.feature:4  Handle invalid flight search parameters
+  line   5  redundant      Given I have invalid flight search parameters
+            coverage: weak, 17 product lines run only because of it: src/main/java/org/pt/flightbooking/adapters/logger/LoggerGatewayImpl.java:19, 20, src/main/java/org/pt/flightbooking/application/dto/request/FlightSearchInputDto.java:5, src/main/java/org/pt/flightbooking/application/exception/AverageFlightsException.java:14, 15, src/main/java/org/pt/flightbooking/application/exception/FlightDestinyException.java:8, 9, 11, 12, src/main/java/org/pt/flightbooking/application/usecases/impl/FlightsUseCaseImpl.java:49 and 7 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   6  redundant      When I submit a flight search with empty flyTo parameter
+            coverage: weak, 16 product lines run only because of it: src/main/java/org/pt/flightbooking/adapters/logger/LoggerGatewayImpl.java:19, 20, src/main/java/org/pt/flightbooking/application/exception/AverageFlightsException.java:14, 15, src/main/java/org/pt/flightbooking/application/exception/FlightDestinyException.java:8, 9, 11, 12, src/main/java/org/pt/flightbooking/application/usecases/impl/FlightsUseCaseImpl.java:49, 66 and 6 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 5
+  note: line 6 is redundant alone, but not together with the others
+  cost: 3 runs 72.6 s baseline, 2 runs 49.7 s alone, 1 runs 24.9 s groups, 3 runs 82.9 s coverage, 6 runs 213.9 s mutation
+
+src/test/resources/features/FlightSearchErrorHandling.feature:11  Handle flight search with null parameters
+  line  12  redundant      Given I have null flight search parameters
+            coverage: weak, 1 product line runs only because of it: src/main/java/org/pt/flightbooking/application/dto/request/FlightSearchInputDto.java:5
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  13  redundant      When I submit a flight search with null parameters
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 12
+  note: line 13 is redundant alone, but not together with the others
+  cost: 3 runs 75.7 s baseline, 2 runs 49.0 s alone, 1 runs 23.6 s groups, 3 runs 82.3 s coverage, 6 runs 227.8 s mutation
+
+src/test/resources/features/FlightSearchErrorHandling.feature:18  Handle flight search with invalid date format
+  line  19  redundant      Given I have flight search parameters with invalid date format
+            coverage: weak, 83 product lines run only because of it: src/main/java/org/pt/flightbooking/adapters/exception/error/ErrorBuilder.java:15, 16, 17, 18, 19, 20, 21, src/main/java/org/pt/flightbooking/adapters/exception/mappings/ExceptionMapper.java:25, 41, 42 and 73 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  20  redundant      When I submit a flight search with invalid dates
+            coverage: weak, 82 product lines run only because of it: src/main/java/org/pt/flightbooking/adapters/exception/error/ErrorBuilder.java:15, 16, 17, 18, 19, 20, 21, src/main/java/org/pt/flightbooking/adapters/exception/mappings/ExceptionMapper.java:25, 41, 42 and 72 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 19
+  note: line 20 is redundant alone, but not together with the others
+  cost: 3 runs 79.5 s baseline, 2 runs 49.2 s alone, 1 runs 24.1 s groups, 3 runs 84.4 s coverage, 8 runs 281.4 s mutation
+
+=== 10 scenarios, 6 analysed, 4 left out
+13 steps checked, 10 redundant alone, 3 not redundant, 7 removable together
+why the needed steps are needed: 3 check fails
+group search: 6 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 10 redundant steps: 5 strong, 5 weak; 1 groups: 1 strong
+mutation: 36 mutants, 9 found by the unchanged scenario; finds lost without a redundant step: 2 of 13, without the group: 0 of 3
+
+cost: 30 runs 758.2 s baseline, 13 runs 321.6 s alone, 7 runs 175.4 s groups, 17 runs 470.7 s coverage, 52 runs 1632.5 s mutation
+total: 119 runs of Cucumber-JVM in 3358.4 s

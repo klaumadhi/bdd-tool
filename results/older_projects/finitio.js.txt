@@ -1,0 +1,1743 @@
+Project:   C:\gh\js\finitio.js
+Framework: cucumber-js (package.json has @cucumber/cucumber)
+Runner:    C:\Program Files\nodejs\node.EXE
+Features:  features
+Coverage:  Node's own V8 coverage (NODE_V8_COVERAGE), node v22.14.0; only .js, .cjs and .mjs files
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/finitio/dressing/multi-relation-type.feature:11  Dressing a valid multi relation
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: No such type `Info`  [check crashes]
+  line  13  not redundant  Given I dress JSON's '[{ "name": "Finitio", "age": 1 }]' with Info
+            without it, line 14 crashes: Error: null is not a representation for Info  [check crashes]
+  removable together: none
+  cost: 3 runs 7.3 s baseline, 2 runs 3.3 s alone, 1 runs 1.4 s groups
+
+features/finitio/dressing/multi-relation-type.feature:16  Dressing when age is missing
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: No such type `Info`  [check crashes]
+  line  18  not redundant  Given I dress JSON's '[{ "name": "Finitio" }]' with Info
+            without it, line 19 crashes: Error: null is not a representation for Info  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 2.9 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/multi-relation-type.feature:21  Dressing when name is missing
+  line   5  not redundant  Given the System is
+            without it, line 24 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  23  not redundant  Given I dress JSON's '[{ "age": 1 }]' with Info
+            without it, line 24 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 2.9 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/multi-relation-type.feature:29  Dressing with an extra attribute
+  line   5  not redundant  Given the System is
+            without it, line 32 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  31  not redundant  Given I dress JSON's '[{ "name": "Finitio", "age": 1, "extra": "foo" }]' with Info
+            without it, line 32 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.4 s baseline, 2 runs 3.1 s alone, 1 runs 1.4 s groups
+
+features/finitio/dressing/multi-relation-type.feature:37  Dressing with an invalid attribute
+  line   5  not redundant  Given the System is
+            without it, line 40 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  39  not redundant  Given I dress JSON's '[{ "name": "Finitio", "age": -1 }]' with Info
+            without it, line 40 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 4.3 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/multi-tuple-type.feature:11  Dressing a valid multi tuple
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: No such type `Info`  [check crashes]
+  line  13  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1 }' with Info
+            without it, line 14 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/multi-tuple-type.feature:16  Dressing when age is missing
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: No such type `Info`  [check crashes]
+  line  18  not redundant  Given I dress JSON's '{ "name": "Finitio" }' with Info
+            without it, line 19 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/multi-tuple-type.feature:21  Dressing when name is missing
+  line   5  not redundant  Given the System is
+            without it, line 24 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  23  not redundant  Given I dress JSON's '{ "age": 1 }' with Info
+            without it, line 24 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/multi-tuple-type.feature:29  Dressing with an extra attribute
+  line   5  not redundant  Given the System is
+            without it, line 32 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  31  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1, "extra": "foo" }' with Info
+            without it, line 32 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/multi-tuple-type.feature:37  Dressing with an invalid attribute
+  line   5  not redundant  Given the System is
+            without it, line 40 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  39  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": -1 }' with Info
+            without it, line 40 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.0 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/relation-type.feature:11  Dressing a valid tuple
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: No such type `Info`  [check crashes]
+  line  13  not redundant  Given I dress JSON's '[{ "name": "Finitio", "age": 1 }]' with Info
+            without it, line 14 crashes: Error: null is not a representation for Info  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/relation-type.feature:16  Dressing when an invalid tuple
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  18  not redundant  Given I dress JSON's '[{ "name": "Finitio" }]' with Info
+            without it, line 19 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.3 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/relation-type.feature:24  Dressing in presence of duplicates
+  line   5  not redundant  Given the System is
+            without it, line 31 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  26  not redundant  Given I dress the following JSON document with Info:
+            without it, line 31 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/seq-type.feature:10  Dressing an empty sequence
+  line   5  not redundant  Given the System is
+            without it, line 13 crashes: Error: No such type `IntSeq`  [check crashes]
+  line  12  not redundant  Given I dress JSON's '[]' with IntSeq
+            without it, line 13 crashes: Error: null is not a representation for IntSeq  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.4 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/seq-type.feature:15  Dressing a sequence of integers
+  line   5  not redundant  Given the System is
+            without it, line 18 crashes: Error: No such type `IntSeq`  [check crashes]
+  line  17  not redundant  Given I dress JSON's '[12, 16]' with IntSeq
+            without it, line 18 crashes: Error: null is not a representation for IntSeq  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.2 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/seq-type.feature:20  Dressing a sequence with duplicates
+  line   5  not redundant  Given the System is
+            without it, line 23 crashes: Error: No such type `IntSeq`  [check crashes]
+  line  22  not redundant  Given I dress JSON's '[12, 15, 12]' with IntSeq
+            without it, line 23 crashes: Error: null is not a representation for IntSeq  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/seq-type.feature:25  Dressing a sequence containing reals
+  line   5  not redundant  Given the System is
+            without it, line 28 crashes: Error: No such type `IntSeq`  [check crashes]
+  line  27  not redundant  Given I dress JSON's '[12, 2.5]' with IntSeq
+            without it, line 28 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/set-type.feature:10  Dressing an empty set
+  line   5  not redundant  Given the System is
+            without it, line 13 crashes: Error: No such type `IntSet`  [check crashes]
+  line  12  not redundant  Given I dress JSON's '[]' with IntSet
+            without it, line 13 crashes: Error: null is not a representation for IntSet  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/set-type.feature:15  Dressing a set of integers
+  line   5  not redundant  Given the System is
+            without it, line 18 crashes: Error: No such type `IntSet`  [check crashes]
+  line  17  not redundant  Given I dress JSON's '[12, 16]' with IntSet
+            without it, line 18 crashes: Error: null is not a representation for IntSet  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.0 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/set-type.feature:20  Dressing in presence of duplicates
+  line   5  not redundant  Given the System is
+            without it, line 23 crashes: Error: TypeError expected, got `Error: No such type `IntSet`` (Error)  [check crashes]
+  line  22  not redundant  Given I dress JSON's '[12, 15, 12]' with IntSet
+            without it, line 23 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.1 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/set-type.feature:28  Dressing a set containing reals
+  line   5  not redundant  Given the System is
+            without it, line 31 crashes: Error: TypeError expected, got `Error: No such type `IntSet`` (Error)  [check crashes]
+  line  30  not redundant  Given I dress JSON's '[12, 2.5]' with IntSet
+            without it, line 31 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.2 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/struct-type.feature:11  Dressing a valid struct
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: No such type `Info`  [check crashes]
+  line  13  not redundant  Given I dress JSON's '["Finitio", 1]' with Info
+            without it, line 14 crashes: Error: null is not a representation for Info  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/struct-type.feature:16  Dressing when an attribute is missing
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  18  not redundant  Given I dress JSON's '["Finitio"]' with Info
+            without it, line 19 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.3 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/struct-type.feature:24  Dressing with an extra attribute
+  line   5  not redundant  Given the System is
+            without it, line 27 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  26  not redundant  Given I dress JSON's '["Finitio", 1, "foo"]' with Info
+            without it, line 27 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.1 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/struct-type.feature:32  Dressing with an invalid attribute
+  line   5  not redundant  Given the System is
+            without it, line 35 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  34  not redundant  Given I dress JSON's '["Finitio", -1]' with Info
+            without it, line 35 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.1 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/sub-type.feature:21  Dressing a valid integer
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 24 crashes: Error: No such type `Posint`  [check crashes]
+  line  23  not redundant  Given I dress JSON's '12' with Posint
+            without it, line 24 crashes: Error: null is not a representation for Posint  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 3 runs 4.9 s alone, 4 runs 6.3 s groups
+
+features/finitio/dressing/sub-type.feature:26  Dressing an invalid integer
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 29 crashes: Error: No such type `Posint`  [check crashes]
+  line  28  not redundant  Given I dress JSON's '-12' with Posint
+            without it, line 29 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 3 runs 4.8 s alone, 4 runs 7.4 s groups
+
+features/finitio/dressing/sub-type.feature:33  Dressing a valid Name
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 36 crashes: Error: No such type `Name`  [check crashes]
+  line  35  not redundant  Given I dress JSON's '"hello"' with Name
+            without it, line 36 crashes: Error: null is not a representation for Name  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 3 runs 5.2 s alone, 4 runs 6.6 s groups
+
+features/finitio/dressing/sub-type.feature:38  Dressing an invalid Name
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 41 crashes: Error: No such type `Name`  [check crashes]
+  line  40  not redundant  Given I dress JSON's '"hello world"' with Name
+            without it, line 41 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 3 runs 4.8 s alone, 4 runs 6.6 s groups
+
+features/finitio/dressing/sub-type.feature:45  Dressing a valid Age
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 48 crashes: Error: No such type `Age`  [check crashes]
+  line  47  not redundant  Given I dress JSON's '35' with Age
+            without it, line 48 crashes: Error: null is not a representation for Age  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 3 runs 4.9 s alone, 4 runs 6.3 s groups
+
+features/finitio/dressing/sub-type.feature:50  Dressing an invalid Age
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 53 crashes: Error: No such type `Age`  [check crashes]
+  line  52  not redundant  Given I dress JSON's '265' with Age
+            without it, line 53 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 3 runs 4.8 s alone, 4 runs 6.5 s groups
+
+features/finitio/dressing/sub-type.feature:57  Dressing a valid Score
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 60 crashes: Error: No such type `Score`  [check crashes]
+  line  59  not redundant  Given I dress JSON's '10' with Score
+            without it, line 60 crashes: Error: null is not a representation for Score  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 3 runs 4.8 s alone, 4 runs 6.5 s groups
+
+features/finitio/dressing/sub-type.feature:62  Dressing an invalid Score
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 65 crashes: Error: No such type `Score`  [check crashes]
+  line  64  not redundant  Given I dress JSON's '265' with Score
+            without it, line 65 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 3 runs 5.0 s alone, 4 runs 6.5 s groups
+
+features/finitio/dressing/sub-type.feature:69  Dressing a valid Even
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 72 crashes: Error: No such type `Even`  [check crashes]
+  line  71  not redundant  Given I dress JSON's '10' with Even
+            without it, line 72 crashes: Error: null is not a representation for Even  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 3 runs 4.9 s alone, 4 runs 6.6 s groups
+
+features/finitio/dressing/sub-type.feature:74  Dressing an invalid Even
+  line   5  not redundant  Given the World is
+            without it, line 12 crashes: Error: Invalid Et: `{"types":[{"name":"Posint","ty...`  [step breaks]
+  line  12  not redundant  Given the System is
+            without it, line 77 crashes: Error: No such type `Even`  [check crashes]
+  line  76  not redundant  Given I dress JSON's '265' with Even
+            without it, line 77 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 3 runs 4.8 s alone, 4 runs 6.5 s groups
+
+features/finitio/dressing/tuple-type-with-extra.feature:21  A tuple with no extra clause rejects extra attributes
+  line  13  not redundant  Given the System is
+            without it, line 24 crashes: Error: TypeError expected, got `Error: No such type `Strict`` (Error)  [check crashes]
+  line  23  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1 }' with Strict
+            without it, line 24 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/tuple-type-with-extra.feature:29  An untyped `...` accepts extra attributes
+  line  13  not redundant  Given the System is
+            without it, line 32 crashes: Error: No such type `Info`  [check crashes]
+  line  31  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1, "foo": 42 }' with Info
+            without it, line 32 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.1 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/tuple-type-with-extra.feature:34  An untyped `...` drops the extra attributes it cannot vouch for
+  line  13  not redundant  Given the System is
+            without it, line 37 crashes: Error: No such type `Info`  [check crashes]
+  line  36  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1, "foo": 42 }' with Info
+            without it, line 37 fails: AssertionError: expected null to equal Object { name: 'Finitio' }  [check fails]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/tuple-type-with-extra.feature:41  An untyped `...` drops extra attributes whatever their value
+  line  13  not redundant  Given the System is
+            without it, line 44 crashes: Error: No such type `Info`  [check crashes]
+  line  43  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": "not a number" }' with Info
+            without it, line 44 fails: AssertionError: expected null to equal Object { name: 'Finitio' }  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/tuple-type-with-extra.feature:46  A typed `...` keeps the extra attributes it guarantees
+  line  13  not redundant  Given the System is
+            without it, line 49 crashes: Error: No such type `Guaranteed`  [check crashes]
+  line  48  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1, "size": 42 }' with Guaranteed
+            without it, line 49 fails: AssertionError: expected null to equal Object { name: 'Finitio', age: 1, size: 42 }  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.1 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/tuple-type-with-extra.feature:51  A typed `...` rejects extra attributes that break its guarantee
+  line  13  not redundant  Given the System is
+            without it, line 54 crashes: Error: TypeError expected, got `Error: No such type `Guaranteed`` (Error)  [check crashes]
+  line  53  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": -1 }' with Guaranteed
+            without it, line 54 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.3 s alone, 1 runs 1.8 s groups
+
+features/finitio/dressing/tuple-type-with-extra.feature:56  Dressing when a declared attribute is missing
+  line  13  not redundant  Given the System is
+            without it, line 59 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  58  not redundant  Given I dress JSON's '{ "age": 42, "foo": 42 }' with Info
+            without it, line 59 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.2 s alone, 1 runs 1.8 s groups
+
+features/finitio/dressing/tuple-type-with-typed-extra.feature:11  Dressing a valid tuple
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: No such type `Info`  [check crashes]
+  line  13  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1, "foo": 42 }' with Info
+            without it, line 14 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.2 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/tuple-type-with-typed-extra.feature:16  Dressing with an invalid extra field
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  18  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 42, "foo": "42" }' with Info
+            without it, line 19 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/tuple-type.feature:11  Dressing a valid tuple
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: No such type `Info`  [check crashes]
+  line  13  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1 }' with Info
+            without it, line 14 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.2 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/tuple-type.feature:16  Dressing when an attribute is missing
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  18  not redundant  Given I dress JSON's '{ "name": "Finitio" }' with Info
+            without it, line 19 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups
+
+features/finitio/dressing/tuple-type.feature:24  Dressing with an extra attribute
+  line   5  not redundant  Given the System is
+            without it, line 27 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  26  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": 1, "extra": "foo" }' with Info
+            without it, line 27 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/tuple-type.feature:32  Dressing with an invalid attribute
+  line   5  not redundant  Given the System is
+            without it, line 35 crashes: Error: TypeError expected, got `Error: No such type `Info`` (Error)  [check crashes]
+  line  34  not redundant  Given I dress JSON's '{ "name": "Finitio", "age": -1 }' with Info
+            without it, line 35 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.3 s alone, 1 runs 1.5 s groups
+
+features/finitio/dressing/union-type.feature:10  Dressing an integer
+  line   5  not redundant  Given the System is
+            without it, line 13 crashes: Error: No such type `AnyNumber`  [check crashes]
+  line  12  not redundant  Given I dress JSON's '12' with AnyNumber
+            without it, line 13 crashes: Error: null is not a representation for AnyNumber  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.4 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/union-type.feature:15  Dressing a real
+  line   5  not redundant  Given the System is
+            without it, line 18 crashes: Error: No such type `AnyNumber`  [check crashes]
+  line  17  not redundant  Given I dress JSON's '12.5' with AnyNumber
+            without it, line 18 crashes: Error: null is not a representation for AnyNumber  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.1 s alone, 1 runs 1.7 s groups
+
+features/finitio/dressing/union-type.feature:20  Dressing anything else
+  line   5  not redundant  Given the System is
+            without it, line 23 crashes: Error: No such type `AnyNumber`  [check crashes]
+  line  22  not redundant  Given I dress JSON's '"foo"' with AnyNumber
+            without it, line 23 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.3 s alone, 1 runs 1.4 s groups
+
+features/finitio/hierarchy/any.feature:17  Against itself
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/any.feature:21  Against any other type
+  line   5  not redundant  Given the System is
+            without it, line 23 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/relation.feature:11  Against itself
+  line   5  not redundant  Given the System is
+            without it, line 13 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/relation.feature:15  Against a relation type with sbyc sub types
+  line   5  not redundant  Given the System is
+            without it, line 17 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/seq.feature:12  Against itself
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 1 runs 1.4 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/seq.feature:16  Against a subtype of the element type
+  line   5  not redundant  Given the System is
+            without it, line 18 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.9 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/seq.feature:20  Against a sbyc type subtyping it further
+  line   5  not redundant  Given the System is
+            without it, line 22 crashes: Error: No such type `Sub`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.4 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/set.feature:12  Against itself
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/set.feature:16  Against a subtype for the element type
+  line   5  not redundant  Given the System is
+            without it, line 18 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/set.feature:20  Against a sbyc type subtyping it further
+  line   5  not redundant  Given the System is
+            without it, line 22 crashes: Error: No such type `Sub`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/struct.feature:11  Against itself
+  line   5  not redundant  Given the System is
+            without it, line 13 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/struct.feature:15  Against a struct type with sbyc sub types
+  line   5  not redundant  Given the System is
+            without it, line 17 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/subtype.feature:13  Against itself
+  line   5  not redundant  Given the System is
+            without it, line 15 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/subtype.feature:17  Against sbyc subtypes
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/subtype.feature:22  Against sbyc of sbyc
+  line   5  not redundant  Given the System is
+            without it, line 24 crashes: Error: No such type `Pos`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/subtype.feature:26  With syntactic sugar for constraints
+  line   5  not redundant  Given the System is
+            without it, line 28 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/tuple.feature:3  Against itself
+  line   5  not redundant  Given the System is
+            without it, line 9 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/tuple.feature:11  Against an equivalent type
+  line  13  not redundant  Given the System is
+            without it, line 18 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 1 runs 1.4 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/tuple.feature:21  Against a tuple type with sbyc sub types
+  line  23  not redundant  Given the System is
+            without it, line 28 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/tuple.feature:31  Against a tuple type that reinforces a maybe
+  line  33  not redundant  Given the System is
+            without it, line 38 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 1 runs 1.4 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/tuple.feature:41  Against a tuple type that reinforces an extra
+  line  43  not redundant  Given the System is
+            without it, line 48 crashes: Error: No such type `Top`  [check crashes]
+  line  51  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  59  not redundant  Given the System is
+            without it, line 64 crashes: Error: Expected Top not to be a super type of Sub  [check crashes]
+  removable together: line 51
+  cost: 3 runs 4.9 s baseline, 3 runs 4.7 s alone, 4 runs 6.4 s groups, 2 runs 4.3 s coverage, 7 runs 12.5 s mutation
+
+features/finitio/hierarchy/union.feature:3  Against itself
+  line   5  not redundant  Given the System is
+            without it, line 9 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/union.feature:11  Against one of the component
+  line  13  not redundant  Given the System is
+            without it, line 17 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/union.feature:20  Against a subtype of component
+  line  22  not redundant  Given the System is
+            without it, line 27 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 1 runs 1.8 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/union.feature:29  Against the same union but with a different order
+  line  31  not redundant  Given the System is
+            without it, line 36 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/hierarchy/union.feature:38  Against a sub union
+  line  40  not redundant  Given the System is
+            without it, line 48 crashes: Error: No such type `Top`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/import/import.feature:13  Importing an entire system
+  line   5  not redundant  Given the following system is known as 'import/example'
+            without it, line 15 crashes: Error: Invalid Et: `{"types":[],"imports":[{"from"...`  [step breaks]
+  line  15  not redundant  Given the System is
+            without it, line 19 crashes: Error: No such type `Foo`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.0 s alone, 1 runs 1.7 s groups
+
+features/finitio/language/import/import.feature:22  Denoting a system by a prefix
+  line   5  not redundant  Given the following system is known as 'import/example'
+            without it, line 24 crashes: Error: Invalid Et: `{"types":[],"imports":[{"from"...`  [step breaks]
+  line  24  not redundant  Given the System is
+            without it, line 30 crashes: Error: No such type `ex.Foo`  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/language/literals/boolean.feature:6  Parsing boolean literals
+  line   4  not redundant  Given the grammar rule is literal
+            without it, line 12 crashes: SyntaxError: Expected "." or [a-z0-9] but end of input found.  [check crashes]
+  line   8  not redundant  Given the source is
+            without it, line 12 crashes: TypeError: Cannot read properties of undefined (reading 'charAt')  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/language/literals/integer.feature:6  Parsing integer literals
+  line   4  not redundant  Given the grammar rule is literal
+            without it, line 12 crashes: SyntaxError: Expected "#", ".", "/-", "<", "@import", "[", "{", "{{", [ \t\n], [A-Z], or [a-z] but "0" found.  [check crashes]
+  line   8  not redundant  Given the source is
+            without it, line 12 crashes: TypeError: Cannot read properties of undefined (reading 'charAt')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.3 s alone, 1 runs 1.6 s groups
+
+features/finitio/language/literals/real.feature:6  Parsing real literals
+  line   4  not redundant  Given the grammar rule is literal
+            without it, line 12 crashes: Error: Expected .0 to evaluate to Real  [check crashes]
+  line   8  not redundant  Given the source is
+            without it, line 12 crashes: TypeError: Cannot read properties of undefined (reading 'charAt')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.4 s alone, 1 runs 1.7 s groups
+
+features/finitio/language/literals/string.feature:6  Parsing string literals
+  line   4  not redundant  Given the grammar rule is literal
+            without it, line 12 crashes: SyntaxError: Expected "#", ".", "/-", "<", "@import", "[", "{", "{{", [ \t\n], [A-Z], or [a-z] but "\"" found.  [check crashes]
+  line   8  not redundant  Given the source is
+            without it, line 12 crashes: TypeError: Cannot read properties of undefined (reading 'charAt')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.3 s alone, 1 runs 1.8 s groups
+
+features/finitio/language/metadata.feature:40  Metadata on type definitions
+  line   5  not redundant  Given the System is
+            without it, line 42 crashes: Error: No such type `Posint`  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/metadata.feature:54  Metadata on attributes
+  line   5  not redundant  Given the System is
+            without it, line 56 crashes: Error: No such type `Main/name`  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 1 runs 1.8 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/metadata.feature:65  Matadata on constraints
+  line   5  not redundant  Given the System is
+            without it, line 67 crashes: Error: No such type `Nineties/min`  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/metadata.feature:76  Matadata on information contracts
+  line   5  not redundant  Given the System is
+            without it, line 78 crashes: Error: No such type `Color/rgb`  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/scoping.feature:3  Using a type definition that comes later
+  line   5  not redundant  Given the System is
+            without it, line 14 crashes: Error: Error: No such type `Bigint` <> 257  [check crashes]
+  line  13  not redundant  When I dress JSON's '257' with Bigint
+            without it, line 14 crashes: Error: null <> 257  [check crashes]
+  line  16  redundant      When I dress JSON's '257' with Posint
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 16
+  cost: 3 runs 5.1 s baseline, 3 runs 4.8 s alone, 4 runs 6.7 s groups, 2 runs 3.7 s coverage, 8 runs 16.7 s mutation
+
+features/finitio/language/spacing/commas.feature:3  allowing commas in various inline scenarios
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 5
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.2 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups, 2 runs 4.4 s coverage, 8 runs 14.3 s mutation
+
+features/finitio/language/spacing/commas.feature:17  allowing commas to be omitted in various inline scenarios
+  line  19  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 19
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.3 s baseline, 1 runs 1.9 s alone, 0 runs 0.0 s groups, 2 runs 3.8 s coverage, 7 runs 13.7 s mutation
+
+features/finitio/language/spacing/commas.feature:31  allowing commas to be omitted in multiline headings
+  line  33  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 33
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.0 s baseline, 1 runs 1.8 s alone, 0 runs 0.0 s groups, 2 runs 3.7 s coverage, 7 runs 13.1 s mutation
+
+features/finitio/language/spacing/commas.feature:42  allowing trailing commas in multiline headings
+  line  44  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 44
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.3 s baseline, 1 runs 1.8 s alone, 0 runs 0.0 s groups, 2 runs 3.7 s coverage, 6 runs 12.2 s mutation
+
+features/finitio/language/spacing/commas.feature:55  allowing commas to be omitted in multiline constraints
+  line  57  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 57
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 4.9 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups, 2 runs 3.8 s coverage, 6 runs 11.8 s mutation
+
+features/finitio/language/spacing/commas.feature:66  allowing trailing commas in multiline constraints
+  line  68  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 68
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.0 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups, 2 runs 3.8 s coverage, 7 runs 15.1 s mutation
+
+features/finitio/language/spacing/commas.feature:79  allowing commas to be omitted in multiline info contracts
+  line  81  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 81
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.1 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups, 2 runs 4.0 s coverage, 7 runs 13.6 s mutation
+
+features/finitio/language/spacing/commas.feature:89  allowing trailing commas in multiline info contracts
+  line  91  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 91
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.1 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups, 2 runs 3.8 s coverage, 7 runs 14.2 s mutation
+
+features/finitio/language/spacing/spacing.feature:3  allowing spaces in union types
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 5
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.0 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups, 2 runs 3.7 s coverage, 7 runs 13.8 s mutation
+
+features/finitio/language/spacing/spacing.feature:11  allowing spaces to be omitted in union types
+  line  13  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 13
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.0 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups, 2 runs 3.9 s coverage, 7 runs 14.2 s mutation
+
+features/finitio/language/types/namespaced_types.feature:3  Namespacing types
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: line 5
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 4.7 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups, 2 runs 3.8 s coverage, 7 runs 13.4 s mutation
+
+features/finitio/language/types/relation_type.feature:3  Pure relation types
+  line   5  not redundant  Given the System is
+            without it, line 9 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/relation_type.feature:13  Support for optional attributes
+  line  15  not redundant  Given the System is
+            without it, line 19 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/relation_type.feature:23  Support for extra attributes
+  line  25  not redundant  Given the System is
+            without it, line 29 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/relation_type.feature:33  Support for catch all relation type
+  line  35  not redundant  Given the System is
+            without it, line 39 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 1 runs 1.9 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/sub_type.feature:3  Through an explicit constraint
+  line   5  not redundant  Given the System is
+            without it, line 9 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/sub_type.feature:11  Through a range constraint shortcut
+  line  13  not redundant  Given the System is
+            without it, line 17 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/sub_type.feature:19  Through a set constraint shortcut
+  line  21  not redundant  Given the System is
+            without it, line 25 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/tuple_type.feature:3  Pure tuple types
+  line   5  not redundant  Given the System is
+            without it, line 9 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/tuple_type.feature:13  Support for optional attributes
+  line  15  not redundant  Given the System is
+            without it, line 19 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/tuple_type.feature:23  Support for extra attributes
+  line  25  not redundant  Given the System is
+            without it, line 29 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/tuple_type.feature:33  Support for catch all tuple type
+  line  35  not redundant  Given the System is
+            without it, line 39 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 1 runs 1.7 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/tuple_type.feature:42  Support for typed extra attributes
+  line  44  not redundant  Given the System is
+            without it, line 48 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 1 runs 1.6 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/tuple_type.feature:52  Support for catch all (typed) tuple type
+  line  54  not redundant  Given the System is
+            without it, line 58 fails: AssertionError: expected null to be an instance of r  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 1 runs 1.8 s alone, 0 runs 0.0 s groups
+
+features/finitio/language/types/type_aliases.feature:3  Aliasing a named type
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 5
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 4.7 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups, 2 runs 3.9 s coverage, 6 runs 12.2 s mutation
+
+features/finitio/language/types/type_aliases.feature:12  Aliasing through information contracts
+  line  14  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 14
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.1 s baseline, 1 runs 1.5 s alone, 0 runs 0.0 s groups, 2 runs 3.6 s coverage, 8 runs 16.0 s mutation
+
+features/finitio/test-system/any.feature:6  Against null
+  line   4  not redundant  Given the type under test is Any
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  redundant      Given I dress JSON's 'null'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 4 and 8
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.1 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups, 3 runs 6.0 s coverage, 12 runs 21.5 s mutation
+
+features/finitio/test-system/any.feature:11  Against a string
+  line   4  not redundant  Given the type under test is Any
+            without it, line 14 crashes: Error: TypeError: Cannot read properties of null (reading 'dress') <> 12  [check crashes]
+  line  13  not redundant  Given I dress JSON's '12'
+            without it, line 14 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.5 s alone, 1 runs 1.8 s groups
+
+features/finitio/test-system/boolean.feature:6  Against true
+  line   4  not redundant  Given the type under test is Boolean
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's 'true'
+            without it, line 9 crashes: Error: null is not a representation for Boolean  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.5 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/boolean.feature:12  Against false
+  line   4  not redundant  Given the type under test is Boolean
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  14  not redundant  Given I dress JSON's 'false'
+            without it, line 15 crashes: Error: null is not a representation for Boolean  [check crashes]
+  removable together: none
+  cost: 3 runs 5.7 s baseline, 2 runs 3.4 s alone, 1 runs 1.8 s groups
+
+features/finitio/test-system/boolean.feature:18  Against null
+  line   4  not redundant  Given the type under test is Boolean
+            without it, line 21 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  20  not redundant  Given I dress JSON's 'null'
+            without it, line 21 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.2 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/boolean.feature:25  Against an arbitrary value
+  line   4  not redundant  Given the type under test is Boolean
+            without it, line 28 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  27  not redundant  Given I dress JSON's '12'
+            without it, line 28 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.6 s alone, 1 runs 1.4 s groups
+
+features/finitio/test-system/date.feature:6  Against a valid date string in iso8601
+  line   4  not redundant  Given the type under test is Date
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's '"2014-03-13"'
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.3 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/date.feature:12  Against a valid date string as milliseconds
+  line   4  not redundant  Given the type under test is Date
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  14  not redundant  Given I dress JSON's '1394668800000'
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.5 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/date.feature:18  Against an invalid date string
+  line   4  not redundant  Given the type under test is Date
+            without it, line 21 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  20  not redundant  Given I dress JSON's '"2014-15-13"'
+            without it, line 21 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.4 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/date.feature:25  Against null
+  line   4  not redundant  Given the type under test is Date
+            without it, line 28 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  27  not redundant  Given I dress JSON's 'null'
+            without it, line 28 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/false.feature:6  Against false
+  line   4  not redundant  Given the type under test is False
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's 'false'
+            without it, line 9 crashes: Error: null is not a representation for False  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.0 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/false.feature:13  Against true
+  line   4  not redundant  Given the type under test is False
+            without it, line 16 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  15  not redundant  Given I dress JSON's 'true'
+            without it, line 16 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.4 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/false.feature:20  Against null
+  line   4  not redundant  Given the type under test is False
+            without it, line 23 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  22  not redundant  Given I dress JSON's 'null'
+            without it, line 23 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.3 s alone, 1 runs 1.8 s groups
+
+features/finitio/test-system/false.feature:27  Against an arbitrary value
+  line   4  not redundant  Given the type under test is False
+            without it, line 30 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  29  not redundant  Given I dress JSON's '12'
+            without it, line 30 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.5 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/hierarchy.feature:3  True/False are subtypes of Boolean
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/finitio/test-system/hierarchy.feature:9  Numeric and its sub types
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+features/finitio/test-system/integer.feature:6  Against an integer
+  line   4  not redundant  Given the type under test is Integer
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's '12'
+            without it, line 9 crashes: Error: null is not a representation for Integer  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.5 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/integer.feature:12  Against a real
+  line   4  not redundant  Given the type under test is Integer
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  14  not redundant  Given I dress JSON's '12.5'
+            without it, line 15 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.8 s alone, 1 runs 1.8 s groups
+
+features/finitio/test-system/integer.feature:19  Against an integer literal
+  line   4  not redundant  Given the type under test is Integer
+            without it, line 22 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  21  not redundant  Given I dress JSON's '"12"'
+            without it, line 22 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.9 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/integer.feature:26  Against null
+  line   4  not redundant  Given the type under test is Integer
+            without it, line 29 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  28  not redundant  Given I dress JSON's 'null'
+            without it, line 29 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.0 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/integer.feature:33  Against true
+  line   4  not redundant  Given the type under test is Integer
+            without it, line 36 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  35  not redundant  Given I dress JSON's 'true'
+            without it, line 36 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.3 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/integer.feature:40  Against an arbitrary value
+  line   4  not redundant  Given the type under test is Integer
+            without it, line 43 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  42  not redundant  Given I dress JSON's '"foo"'
+            without it, line 43 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/nil.feature:6  Against null
+  line   4  not redundant  Given the type under test is Nil
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  redundant      Given I dress JSON's 'null'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 4 and 8
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.1 s baseline, 2 runs 3.5 s alone, 1 runs 1.8 s groups, 3 runs 5.8 s coverage, 8 runs 15.5 s mutation
+
+features/finitio/test-system/nil.feature:11  Against a string
+  line   4  not redundant  Given the type under test is Nil
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  13  not redundant  Given I dress JSON's '"bar"'
+            without it, line 15 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.3 s alone, 1 runs 1.8 s groups
+
+features/finitio/test-system/numeric.feature:6  Against an integer
+  line   4  not redundant  Given the type under test is Numeric
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's '12'
+            without it, line 9 crashes: Error: null is not a representation for Numeric  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/numeric.feature:12  Against a real
+  line   4  not redundant  Given the type under test is Numeric
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  14  not redundant  Given I dress JSON's '12.5'
+            without it, line 15 crashes: Error: null is not a representation for Numeric  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.4 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/numeric.feature:18  Against an integer literal
+  line   4  not redundant  Given the type under test is Numeric
+            without it, line 21 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  20  not redundant  Given I dress JSON's '"12"'
+            without it, line 21 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.1 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/numeric.feature:25  Against null
+  line   4  not redundant  Given the type under test is Numeric
+            without it, line 28 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  27  not redundant  Given I dress JSON's 'null'
+            without it, line 28 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.2 s alone, 1 runs 1.8 s groups
+
+features/finitio/test-system/numeric.feature:32  Against an arbitrary value
+  line   4  not redundant  Given the type under test is Numeric
+            without it, line 35 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  34  not redundant  Given I dress JSON's '"foo"'
+            without it, line 35 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.5 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/real.feature:6  Against an real
+  line   4  not redundant  Given the type under test is Real
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's '12.5'
+            without it, line 9 crashes: Error: null is not a representation for Real  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/real.feature:12  Against zero
+  line   4  not redundant  Given the type under test is Real
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  14  not redundant  Given I dress JSON's '0.00'
+            without it, line 15 crashes: Error: null is not a representation for Real  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.2 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/real.feature:18  Against an integer
+  line   4  not redundant  Given the type under test is Real
+            without it, line 21 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  20  not redundant  Given I dress JSON's '12'
+            without it, line 21 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.4 s baseline, 2 runs 3.7 s alone, 1 runs 2.1 s groups
+
+features/finitio/test-system/real.feature:25  Against a real literal
+  line   4  not redundant  Given the type under test is Real
+            without it, line 28 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  27  not redundant  Given I dress JSON's '"12.5"'
+            without it, line 28 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.7 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/real.feature:32  Against null
+  line   4  not redundant  Given the type under test is Real
+            without it, line 35 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  34  not redundant  Given I dress JSON's 'null'
+            without it, line 35 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/real.feature:39  Against an arbitrary value
+  line   4  not redundant  Given the type under test is Real
+            without it, line 42 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  41  not redundant  Given I dress JSON's '"foo"'
+            without it, line 42 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.5 s alone, 1 runs 1.8 s groups
+
+features/finitio/test-system/string.feature:6  Against a string
+  line   4  not redundant  Given the type under test is String
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's '"foo"'
+            without it, line 9 crashes: Error: null is not a representation for String  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.3 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/string.feature:12  Against null
+  line   4  not redundant  Given the type under test is String
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  14  not redundant  Given I dress JSON's 'null'
+            without it, line 15 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.3 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/string.feature:19  Against true
+  line   4  not redundant  Given the type under test is String
+            without it, line 22 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  21  not redundant  Given I dress JSON's 'true'
+            without it, line 22 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.3 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/string.feature:26  Against an integer
+  line   4  not redundant  Given the type under test is String
+            without it, line 29 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  28  not redundant  Given I dress JSON's '12'
+            without it, line 29 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.1 s alone, 1 runs 1.9 s groups
+
+features/finitio/test-system/time.feature:6  Against a valid time string in iso8601
+  line   4  not redundant  Given the type under test is Time
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's '"2014-03-13T08:30:00"'
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.5 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/time.feature:12  Against an invalid date string
+  line   4  not redundant  Given the type under test is Time
+            without it, line 15 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  14  not redundant  Given I dress JSON's '"2014-03-13T98:20:11"'
+            without it, line 15 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 2 runs 3.7 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/time.feature:19  Against null
+  line   4  not redundant  Given the type under test is Time
+            without it, line 22 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  21  not redundant  Given I dress JSON's 'null'
+            without it, line 22 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.3 s alone, 1 runs 1.7 s groups
+
+features/finitio/test-system/true.feature:6  Against true
+  line   4  not redundant  Given the type under test is True
+            without it, line 9 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line   8  not redundant  Given I dress JSON's 'true'
+            without it, line 9 crashes: Error: null is not a representation for True  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 2.9 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/true.feature:13  Against false
+  line   4  not redundant  Given the type under test is True
+            without it, line 16 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  15  not redundant  Given I dress JSON's 'false'
+            without it, line 16 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.0 s alone, 1 runs 1.5 s groups
+
+features/finitio/test-system/true.feature:20  Against null
+  line   4  not redundant  Given the type under test is True
+            without it, line 23 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  22  not redundant  Given I dress JSON's 'null'
+            without it, line 23 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.0 s alone, 1 runs 1.6 s groups
+
+features/finitio/test-system/true.feature:27  Against an arbitrary value
+  line   4  not redundant  Given the type under test is True
+            without it, line 30 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  29  not redundant  Given I dress JSON's '12'
+            without it, line 30 crashes: Error: null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.1 s alone, 1 runs 1.5 s groups
+
+features/finitio/undressing/between-equivalent-types.feature:3  Undressing between equivalent Integer types
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: Error: No such type `Source` <> 12  [check crashes]
+  line  10  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 11 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.5 s alone, 1 runs 1.7 s groups
+
+features/finitio/undressing/between-equivalent-types.feature:13  Undressing between equivalent Tuple types
+  line  15  not redundant  Given the System is
+            without it, line 21 crashes: Error: No such type `Source`  [check crashes]
+  line  20  not redundant  Given I undress JSON's '{ "age": 12 }' from Source to Target
+            without it, line 21 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 3.3 s alone, 1 runs 1.7 s groups
+
+features/finitio/undressing/from-adt-type.feature:3  Undressing from unbound ADT
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: Error: No such type `Source` <> 12  [check crashes]
+  line  10  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 11 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.1 s alone, 1 runs 1.5 s groups
+
+features/finitio/undressing/from-adt-type.feature:13  Undressing from bound ADT
+  line  15  not redundant  Given the System is
+            without it, line 21 crashes: Error: Error: No such type `Source` <> 2014-03-13  [step breaks]
+  line  20  not redundant  Given I undress JSON's '"2014-03-13"' from Source to Target
+            without it, line 21 crashes: Error: null <> 2014-03-13  [step breaks]
+  line  21  redundant      And the result should be the string '2014-03-13'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 15, 20 and 21
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 5.0 s baseline, 3 runs 4.8 s alone, 1 runs 1.5 s groups, 3 runs 5.5 s coverage, 10 runs 16.2 s mutation
+
+features/finitio/undressing/from-relation-type.feature:3  Undressing to another compatible relation type
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: No such type `Source`  [check crashes]
+  line  10  not redundant  And I undress JSON's '[{"since": "2014-03-13"}]' from Source to Target
+            without it, line 11 crashes: Error: null is not a representation for Target  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/undressing/from-relation-type.feature:13  Undressing to a compatible seq type
+  line  15  not redundant  Given the System is
+            without it, line 21 crashes: Error: No such type `Source`  [check crashes]
+  line  20  not redundant  And I undress JSON's '[{"since": "2014-03-13"}]' from Source to Target
+            without it, line 21 crashes: Error: null is not a representation for Target  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 3.3 s alone, 1 runs 1.8 s groups
+
+features/finitio/undressing/from-relation-type.feature:23  Undressing to an incompatible type
+  line  25  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  30  not redundant  And I undress JSON's '[{"since": "2014-03-13"}]' from Source to Target
+            without it, line 31 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 25
+  cost: 3 runs 4.8 s baseline, 2 runs 3.1 s alone, 1 runs 1.8 s groups, 2 runs 3.9 s coverage, 7 runs 13.6 s mutation
+
+features/finitio/undressing/from-seq-type.feature:3  Undressing to another compatible seq type
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: No such type `Source`  [check crashes]
+  line  10  not redundant  And I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 11 crashes: Error: null is not a representation for Target  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.3 s alone, 1 runs 1.7 s groups
+
+features/finitio/undressing/from-seq-type.feature:13  Undressing to an incompatible type
+  line  15  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  20  not redundant  And I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 21 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 15
+  cost: 3 runs 5.0 s baseline, 2 runs 3.1 s alone, 1 runs 1.7 s groups, 2 runs 4.0 s coverage, 6 runs 11.8 s mutation
+
+features/finitio/undressing/from-seq-type.feature:23  Undressing to an set type
+  line  25  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  30  not redundant  And I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 31 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 25
+  cost: 3 runs 4.7 s baseline, 2 runs 3.6 s alone, 1 runs 1.6 s groups, 2 runs 3.6 s coverage, 6 runs 13.0 s mutation
+
+features/finitio/undressing/from-set-type.feature:3  Undressing to another compatible set type
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: No such type `Source`  [check crashes]
+  line  10  not redundant  And I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 11 crashes: Error: null is not a representation for Target  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.0 s alone, 1 runs 1.6 s groups
+
+features/finitio/undressing/from-set-type.feature:13  Undressing to a seq type
+  line  15  not redundant  Given the System is
+            without it, line 21 crashes: Error: No such type `Source`  [check crashes]
+  line  20  not redundant  And I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 21 crashes: Error: null is not a representation for Target  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.3 s alone, 1 runs 1.5 s groups
+
+features/finitio/undressing/from-set-type.feature:23  Undressing to an incompatible type
+  line  25  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  30  not redundant  And I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 31 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 25
+  cost: 3 runs 5.2 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups, 2 runs 3.7 s coverage, 7 runs 13.6 s mutation
+
+features/finitio/undressing/from-struct-type.feature:3  Undressing towards a super struct type
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: No such type `Source`  [check crashes]
+  line  10  not redundant  Given I undress JSON's '[12, "foo"]' from Source to Target
+            without it, line 11 crashes: Error: null is not a representation for Target  [check crashes]
+  removable together: none
+  cost: 3 runs 5.5 s baseline, 2 runs 3.1 s alone, 1 runs 1.8 s groups
+
+features/finitio/undressing/from-struct-type.feature:13  Undressing towards a compatible struct type
+  line  15  not redundant  Given the System is
+            without it, line 21 crashes: Error: No such type `Source`  [check crashes]
+  line  20  not redundant  Given I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 21 crashes: Error: null is not a representation for Target  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.5 s alone, 1 runs 1.6 s groups
+
+features/finitio/undressing/from-struct-type.feature:23  Undressing towards an incompatible struct type
+  line  25  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  30  not redundant  Given I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 31 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 25
+  cost: 3 runs 5.0 s baseline, 2 runs 3.2 s alone, 1 runs 1.9 s groups, 2 runs 3.7 s coverage, 6 runs 12.6 s mutation
+
+features/finitio/undressing/from-struct-type.feature:33  Undressing when sub-undressing fails
+  line  35  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  40  not redundant  Given I undress JSON's '["2014-03-13"]' from Source to Target
+            without it, line 41 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 35
+  cost: 3 runs 5.1 s baseline, 2 runs 3.4 s alone, 1 runs 2.0 s groups, 2 runs 3.9 s coverage, 6 runs 12.8 s mutation
+
+features/finitio/undressing/from-tuple-type.feature:3  Undressing from pure tuple type
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: No such type `Source`  [check crashes]
+  line  10  not redundant  And I undress JSON's '{ "since": "2014-03-13" }' from Source to Target
+            without it, line 11 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.4 s baseline, 2 runs 3.6 s alone, 1 runs 1.9 s groups
+
+features/finitio/undressing/from-tuple-type.feature:13  Undressing when attribute may be missing
+  line  15  not redundant  Given the System is
+            without it, line 21 crashes: Error: No such type `Source`  [check crashes]
+  line  20  not redundant  And I undress JSON's '{ }' from Source to Target
+            without it, line 21 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/undressing/from-tuple-type.feature:24  Undressing when target type has an additional attribute
+  line  26  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  31  not redundant  And I undress JSON's '{ "since": "2014-03-13" }' from Source to Target
+            without it, line 32 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 26
+  cost: 3 runs 5.3 s baseline, 2 runs 3.3 s alone, 1 runs 1.8 s groups, 2 runs 3.9 s coverage, 6 runs 12.7 s mutation
+
+features/finitio/undressing/from-tuple-type.feature:34  Undressing when target type has a missing attribute
+  line  36  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  41  not redundant  And I undress JSON's '{ "since": "2014-03-13" }' from Source to Target
+            without it, line 42 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 36
+  cost: 3 runs 5.0 s baseline, 2 runs 3.0 s alone, 1 runs 1.7 s groups, 2 runs 3.8 s coverage, 6 runs 12.5 s mutation
+
+features/finitio/undressing/from-tuple-type.feature:44  Undressing when target type disagrees on required attribute
+  line  46  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  51  not redundant  And I undress JSON's '{ "since": "2014-03-13" }' from Source to Target
+            without it, line 52 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 46
+  cost: 3 runs 5.1 s baseline, 2 runs 3.0 s alone, 1 runs 1.5 s groups, 2 runs 3.9 s coverage, 8 runs 16.4 s mutation
+
+features/finitio/undressing/from-union-type.feature:3  Undressing to Any
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: Error: No such type `Source` <> 12  [check crashes]
+  line  10  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 11 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.4 s alone, 1 runs 1.8 s groups
+
+features/finitio/undressing/from-union-type.feature:13  Undressing to an equivalent candidate
+  line  15  not redundant  Given the System is
+            without it, line 21 crashes: Error: Error: No such type `Source` <> 12  [check crashes]
+  line  20  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 21 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/undressing/from-union-type.feature:23  Undressing to a supertype of a candidate
+  line  25  not redundant  Given the System is
+            without it, line 32 crashes: Error: Error: No such type `Source` <> 12  [check crashes]
+  line  31  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 32 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 2 runs 3.1 s alone, 1 runs 1.9 s groups
+
+features/finitio/undressing/from-union-type.feature:34  Undressing when no candidate
+  line  36  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  41  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 42 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 36
+  cost: 3 runs 4.7 s baseline, 2 runs 3.4 s alone, 1 runs 1.4 s groups, 2 runs 3.9 s coverage, 6 runs 12.6 s mutation
+
+features/finitio/undressing/to-alias-type.feature:3  Undressing from an ADT
+  line   5  not redundant  Given the System is
+            without it, line 12 crashes: Error: Error: No such type `Source` <> 2014-03-13  [check crashes]
+  line  11  not redundant  Given I undress JSON's '"2014-03-13"' from Source to Target
+            without it, line 12 crashes: Error: null <> 2014-03-13  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/finitio/undressing/to-super-types.feature:3  Undressing towards Any
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: Error: No such type `Source` <> 12  [check crashes]
+  line  10  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 11 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.4 s alone, 1 runs 1.6 s groups
+
+features/finitio/undressing/to-super-types.feature:13  Undressing towards the supertype of a SubType
+  line  15  not redundant  Given the System is
+            without it, line 21 crashes: Error: Error: No such type `Source` <> 12  [check crashes]
+  line  20  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 21 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.4 s alone, 1 runs 1.8 s groups
+
+features/finitio/undressing/when-value-is-included.feature:3  Undressing towards Any
+  line   5  not redundant  Given the System is
+            without it, line 11 crashes: Error: Error: No such type `Source` <> 12  [check crashes]
+  line  10  not redundant  Given I undress JSON's '12' from Source to Target
+            without it, line 11 crashes: Error: null <> 12  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.0 s alone, 1 runs 1.5 s groups
+
+features/finitio/use-cases/coercing/coercing-dates.feature:13  Coercing a valid representation
+  line   5  not redundant  Given the System is
+            without it, line 20 crashes: Error: No main on System  [check crashes]
+  line  15  not redundant  Given I dress the following JSON document:
+            without it, line 21 crashes: Error: null is not an object  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.4 s alone, 1 runs 1.8 s groups
+
+features/finitio/use-cases/documents/tuple-document.feature:16  Validating data against valid document
+  line   5  not redundant  Given the System is
+            without it, line 31 crashes: Error: No main on System  [check crashes]
+  line  18  redundant      Given I dress the following JSON document:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 5 and 18
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.1 s baseline, 2 runs 3.5 s alone, 1 runs 1.6 s groups, 3 runs 6.0 s coverage, 8 runs 15.2 s mutation
+
+features/finitio/use-cases/documents/tuple-document.feature:33  Validating data against an invalid document (I)
+  line   5  not redundant  Given the System is
+            without it, line 48 crashes: Error: TypeError expected, got `Error: No main on System` (Error)  [check crashes]
+  line  35  not redundant  Given I dress the following JSON document:
+            without it, line 48 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.7 s alone, 1 runs 1.9 s groups
+
+features/finitio/use-cases/documents/tuple-document.feature:53  Validating data against an invalid document (II)
+  line   5  not redundant  Given the System is
+            without it, line 68 crashes: Error: TypeError expected, got `Error: No main on System` (Error)  [check crashes]
+  line  55  not redundant  Given I dress the following JSON document:
+            without it, line 68 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 6.1 s baseline, 2 runs 3.3 s alone, 1 runs 1.8 s groups
+
+features/finitio/use-cases/missing-information/with-nil.feature:10  Validating non nil against Integer
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  12  not redundant  Given I dress JSON's '12' with Integer
+            without it, line 14 crashes: Error: null <> 12  [check crashes]
+  removable together: line 5
+  cost: 3 runs 5.3 s baseline, 2 runs 3.2 s alone, 1 runs 1.8 s groups, 2 runs 3.9 s coverage, 7 runs 14.4 s mutation
+
+features/finitio/use-cases/missing-information/with-nil.feature:16  Validating nil against Integer
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  18  not redundant  Given I dress JSON's 'null' with Integer
+            without it, line 19 crashes: Error: null  [check crashes]
+  removable together: line 5
+  cost: 3 runs 4.6 s baseline, 2 runs 3.6 s alone, 1 runs 1.6 s groups, 2 runs 4.0 s coverage, 6 runs 12.5 s mutation
+
+features/finitio/use-cases/missing-information/with-nil.feature:23  Validating nil against MaybeInt
+  line   5  not redundant  Given the System is
+            without it, line 26 crashes: Error: No such type `MaybeInt`  [check crashes]
+  line  25  redundant      Given I dress JSON's 'null' with MaybeInt
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 5 and 25
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 4.7 s baseline, 2 runs 3.9 s alone, 1 runs 1.6 s groups, 3 runs 6.0 s coverage, 6 runs 12.3 s mutation
+
+features/finitio/use-cases/missing-information/with-optional-attributes.feature:10  Validating when age is not specified
+  line   5  not redundant  Given the System is
+            without it, line 13 crashes: TypeError: Cannot read properties of null (reading 'dress')  [check crashes]
+  line  12  redundant      Given I dress JSON's '{ "name": "Finitio" }'
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 5 and 12
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 4.9 s baseline, 2 runs 3.7 s alone, 1 runs 1.8 s groups, 3 runs 5.8 s coverage, 6 runs 12.7 s mutation
+
+features/finitio/use-cases/physical-logical.feature:19  round tripping
+  line   4  not redundant  Given the System is
+            without it, line 22 crashes: Error: No such type `High`  [check crashes]
+  line  21  not redundant  Given I dress JSON's '{ "age": 34, "at": "2014-06-22T12:00" }' with High
+            without it, line 22 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  line  25  not redundant  When I undress the result from High to Low
+            without it, line 26 crashes: Error: [object Object] is not a representation for Low  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 3 runs 5.2 s alone, 4 runs 7.0 s groups
+
+features/finitio/use-cases/types/high-order-types.feature:33  Coercing a valid representation of an object
+  line   5  not redundant  Given the System is
+            without it, line 50 crashes: Error: No such type `People`  [check crashes]
+  line  35  redundant      Given I dress the following JSON document with People:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 5 and 35
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.3 s baseline, 2 runs 3.1 s alone, 1 runs 1.6 s groups, 3 runs 5.9 s coverage, 6 runs 12.6 s mutation
+
+features/finitio/use-cases/types/high-order-types.feature:52  Coercing a valid representation of a collection
+  line   5  not redundant  Given the System is
+            without it, line 76 crashes: Error: No such type `Peoples`  [check crashes]
+  line  54  redundant      Given I dress the following JSON document with Peoples:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 5 and 54
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.1 s baseline, 2 runs 3.7 s alone, 1 runs 1.5 s groups, 3 runs 6.3 s coverage, 6 runs 12.4 s mutation
+
+features/finitio/use-cases/types/high-order-types.feature:83  Two instantiations of one generic, in declaration order
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  85  not redundant  Given the System is
+            without it, line 100 crashes: Error: No main on System  [check crashes]
+  line  93  not redundant  Given I dress the following JSON document:
+            without it, line 100 fails: AssertionError: expected null to equal Object {  [check fails]
+  removable together: line 5
+  cost: 3 runs 5.2 s baseline, 3 runs 5.1 s alone, 4 runs 7.1 s groups, 2 runs 3.6 s coverage, 7 runs 14.0 s mutation
+
+features/finitio/use-cases/types/high-order-types.feature:102  The order of instantiation does not matter
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 104  not redundant  Given the System is
+            without it, line 119 crashes: Error: No main on System  [check crashes]
+  line 112  not redundant  Given I dress the following JSON document:
+            without it, line 119 fails: AssertionError: expected null to equal Object {  [check fails]
+  removable together: line 5
+  cost: 3 runs 5.5 s baseline, 3 runs 5.4 s alone, 4 runs 7.4 s groups, 2 runs 3.9 s coverage, 9 runs 17.2 s mutation
+
+features/finitio/use-cases/types/high-order-types.feature:121  Each instantiation keeps rejecting the other's payload
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 123  not redundant  Given the System is
+            without it, line 138 crashes: Error: TypeError expected, got `Error: No main on System` (Error)  [check crashes]
+  line 131  not redundant  Given I dress the following JSON document:
+            without it, line 138 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 5
+  cost: 3 runs 5.2 s baseline, 3 runs 5.7 s alone, 4 runs 6.8 s groups, 2 runs 4.0 s coverage, 6 runs 13.4 s mutation
+
+features/finitio/use-cases/types/high-order-types.feature:140  Constraints survive into each instantiation
+  line   5  redundant      Given the System is
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 142  not redundant  Given the System is
+            without it, line 157 crashes: Error: TypeError expected, got `Error: No main on System` (Error)  [check crashes]
+  line 150  not redundant  Given I dress the following JSON document:
+            without it, line 157 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: line 5
+  cost: 3 runs 5.1 s baseline, 3 runs 5.5 s alone, 4 runs 7.2 s groups, 2 runs 4.8 s coverage, 6 runs 13.5 s mutation
+
+features/finitio/use-cases/types/recursive-type.feature:14  Dressing a valid tree
+  line   5  not redundant  Given the System is
+            without it, line 29 crashes: Error: No main on System  [check crashes]
+  line  16  redundant      Given I dress the following JSON document:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 5 and 16
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 6.0 s baseline, 2 runs 3.4 s alone, 1 runs 1.8 s groups, 3 runs 5.9 s coverage, 6 runs 12.7 s mutation
+
+features/finitio/use-cases/validating/against-relations.feature:12  Validating against a valid Colors representation
+  line   5  not redundant  Given the System is
+            without it, line 20 crashes: Error: No such type `Colors`  [check crashes]
+  line  14  not redundant  Given I dress the following JSON document with Colors:
+            without it, line 21 crashes: Error: null is not a representation for Colors  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.7 s alone, 1 runs 1.6 s groups
+
+features/finitio/use-cases/validating/against-relations.feature:23  Validating against an invalid Colors representation (I)
+  line   5  not redundant  Given the System is
+            without it, line 31 crashes: Error: TypeError expected, got `Error: No such type `Colors`` (Error)  [check crashes]
+  line  25  not redundant  Given I dress the following JSON document with Colors:
+            without it, line 31 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.5 s alone, 1 runs 1.6 s groups
+
+features/finitio/use-cases/validating/against-relations.feature:36  Validating against an invalid Colors representation (II)
+  line   5  not redundant  Given the System is
+            without it, line 44 crashes: Error: TypeError expected, got `Error: No such type `Colors`` (Error)  [check crashes]
+  line  38  not redundant  Given I dress the following JSON document with Colors:
+            without it, line 44 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.7 s baseline, 2 runs 3.5 s alone, 1 runs 1.8 s groups
+
+features/finitio/use-cases/validating/against-scalars.feature:10  Against a valid byte
+  line   5  not redundant  Given the System is
+            without it, line 13 crashes: Error: No such type `Byte`  [check crashes]
+  line  12  not redundant  Given I dress JSON's '12' with Byte
+            without it, line 13 crashes: Error: null is not a representation for Byte  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.3 s alone, 1 runs 1.5 s groups
+
+features/finitio/use-cases/validating/against-scalars.feature:16  Against an invalid byte
+  line   5  not redundant  Given the System is
+            without it, line 19 crashes: Error: TypeError expected, got `Error: No such type `Byte`` (Error)  [check crashes]
+  line  18  not redundant  Given I dress JSON's '"foo"' with Byte
+            without it, line 19 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.4 s baseline, 2 runs 3.5 s alone, 1 runs 1.7 s groups
+
+features/finitio/use-cases/validating/against-tuples.feature:11  Validating against a valid Color representation
+  line   5  not redundant  Given the System is
+            without it, line 18 crashes: Error: No such type `Color`  [check crashes]
+  line  13  not redundant  Given I dress the following JSON document with Color:
+            without it, line 19 crashes: Error: Enumerable (Array, Object, String) expected, got null  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.3 s alone, 1 runs 1.6 s groups
+
+features/finitio/use-cases/validating/against-tuples.feature:21  Validating an incomplete Color representation
+  line   5  not redundant  Given the System is
+            without it, line 28 crashes: Error: TypeError expected, got `Error: No such type `Color`` (Error)  [check crashes]
+  line  23  not redundant  Given I dress the following JSON document with Color:
+            without it, line 28 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.5 s alone, 1 runs 1.6 s groups
+
+features/finitio/use-cases/validating/against-tuples.feature:33  Validating a Color representation with extra attributes
+  line   5  not redundant  Given the System is
+            without it, line 40 crashes: Error: TypeError expected, got `Error: No such type `Color`` (Error)  [check crashes]
+  line  35  not redundant  Given I dress the following JSON document with Color:
+            without it, line 40 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.5 s alone, 1 runs 1.6 s groups
+
+features/finitio/use-cases/validating/against-tuples.feature:45  Validating a Color representation with an invalid attribute type
+  line   5  not redundant  Given the System is
+            without it, line 52 crashes: Error: TypeError expected, got `Error: No such type `Color`` (Error)  [check crashes]
+  line  47  not redundant  Given I dress the following JSON document with Color:
+            without it, line 52 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.2 s alone, 1 runs 1.7 s groups
+
+features/finitio/use-cases/validating/against-tuples.feature:57  Validating a Color representation with an invalid value
+  line   5  not redundant  Given the System is
+            without it, line 64 crashes: Error: TypeError expected, got `Error: No such type `Color`` (Error)  [check crashes]
+  line  59  not redundant  Given I dress the following JSON document with Color:
+            without it, line 64 crashes: TypeError: Cannot read properties of null (reading 'constructor')  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.2 s alone, 1 runs 2.0 s groups
+
+=== 216 scenarios, 216 analysed, 0 left out
+391 steps checked, 40 redundant alone, 351 not redundant, 50 removable together
+why the needed steps are needed: 319 check crashes, 18 check fails, 14 step breaks
+group search: 214 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+22 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 40 redundant steps: 40 strong; 9 groups: 9 strong
+mutation: 240 mutants, 31 found by the unchanged scenario; finds lost without a redundant step: 0 of 31, without the group: 0 of 7
+
+cost: 648 runs 1070.5 s baseline, 391 runs 646.7 s alone, 210 runs 346.7 s groups, 89 runs 173.3 s coverage, 278 runs 554.6 s mutation
+total: 1616 runs of Cucumber.js in 2791.8 s

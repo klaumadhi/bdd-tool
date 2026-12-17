@@ -1,0 +1,43 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/stack_trace_report.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/stack_trace_report.feature:8  Simple exception shows clickable error and stack trace content
+  line   9  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  10  not redundant  When I run the behavex command with chained exception tests
+            without it, line 11 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 9
+  cost: 3 runs 9.3 s baseline, 2 runs 4.4 s alone, 1 runs 1.3 s groups, 2 runs 11.7 s coverage, 8 runs 17.4 s mutation
+
+tests/features/stack_trace_report.feature:19  Chained exception includes all levels in the stack trace
+  line  20  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  21  not redundant  When I run the behavex command with chained exception tests
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 20
+  cost: 3 runs 9.5 s baseline, 2 runs 4.2 s alone, 1 runs 1.4 s groups, 2 runs 11.8 s coverage, 9 runs 15.5 s mutation
+
+tests/features/stack_trace_report.feature:29  Passing scenarios do not have stack trace markers
+  line  30  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  31  not redundant  When I run the behavex command with only passing chained exception test
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 30
+  cost: 3 runs 8.7 s baseline, 2 runs 4.3 s alone, 1 runs 1.4 s groups, 2 runs 11.5 s coverage, 7 runs 19.1 s mutation
+
+=== 3 scenarios, 3 analysed, 0 left out
+6 steps checked, 3 redundant alone, 3 not redundant, 3 removable together
+why the needed steps are needed: 3 check crashes
+group search: 3 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 3 redundant steps: 3 strong; 0 groups: -
+mutation: 18 mutants, 6 found by the unchanged scenario; finds lost without a redundant step: 0 of 6, without the group: 0 of 0
+
+cost: 9 runs 27.5 s baseline, 6 runs 12.9 s alone, 3 runs 4.1 s groups, 6 runs 35.1 s coverage, 24 runs 52.0 s mutation
+total: 48 runs of Behave in 131.6 s

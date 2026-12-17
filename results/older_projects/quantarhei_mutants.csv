@@ -1,0 +1,73 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+quantarhei,tests/behave/features/evolsuperoperator_prop.feature,42,quantarhei/qm/liouvillespace/evolutionsuperoperator.py:560,yes,"Udt = numpy.tensordot(Ut1, Udt)",pass,yes,step 45,no (the line does not run),yes
+quantarhei,tests/behave/features/evolsuperoperator_prop.feature,42,quantarhei/builders/aggregate_states.py:380,no,self.band: int = 0,pass,no,step 45,,no
+quantarhei,tests/behave/features/evolsuperoperator_prop.feature,42,quantarhei/spectroscopy/response_implementations.py:1719,no,"dc[""R1g""] = R1g",pass,no,step 45,,no
+quantarhei,tests/behave/features/evolsuperoperator_prop.feature,42,quantarhei/qm/liouvillespace/systembathinteraction.py:169,no,"self.sbitype = ""Lindblad_Form""",pass,no,step 45,,no
+quantarhei,tests/behave/features/evolsuperoperator_prop.feature,42,quantarhei/qm/propagators/dmevolution.py:87,no,if self.manager.warn_about_basis_change:,if False:,no,step 45,,no
+quantarhei,tests/behave/features/evolsuperoperator_prop.feature,42,quantarhei/qm/propagators/rdmpropagator.py:206,no,self.Odt = self.TimeAxis.data[1] - self.TimeAxis.data[0],pass,yes,step 45,yes,no
+quantarhei,tests/behave/features/twod.feature,34,quantarhei/spectroscopy/twodresponse.py:955,yes,self.storage_resolution = _resolutions[end],pass,yes,step 38,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,34,quantarhei/spectroscopy/twodresponse.py:286,yes,ddata = obj._d__data[dtype],pass,yes,step 38,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,34,quantarhei/spectroscopy/twodresponse.py:962,yes,storage = {},pass,yes,step 38,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,34,quantarhei/spectroscopy/labsetup.py:1180,no,cmplx_sign = sign,pass,no,step 38,,no
+quantarhei,tests/behave/features/twod.feature,34,quantarhei/utils/logging.py:13,no,LOG_REPORT = 3,pass,yes,step 38,yes,no
+quantarhei,tests/behave/features/twod.feature,34,quantarhei/core/unit_enums.py:23,no,"INV_CM = ""1/cm""",pass,no,step 38,,no
+quantarhei,tests/behave/features/twod.feature,77,quantarhei/spectroscopy/twodresponse.py:310,yes,data += obj._d__data[signal],pass,yes,step 81,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,77,quantarhei/spectroscopy/twodresponse.py:953,yes,end = step,pass,yes,step 81,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,77,quantarhei/spectroscopy/twodresponse.py:914,yes,res_new = _resolution2number(resolution),pass,yes,step 81,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,77,quantarhei/qm/liouvillespace/foerstertensor.py:21,no,_has_cutoff_time: bool,pass,no,step 81,,no
+quantarhei,tests/behave/features/twod.feature,77,quantarhei/spectroscopy/response_implementations.py:1731,no,"dc[""R1g_scM1g""] = R1g_scM1g",pass,no,step 81,,no
+quantarhei,tests/behave/features/twod.feature,77,quantarhei/core/managers.py:487,no,"units_file = os.path.join(self.conf_path, units_file)",pass,yes,step 81,yes,no
+quantarhei,tests/behave/features/twod.feature,139,quantarhei/spectroscopy/twodresponse.py:993,yes,elif (old == 3) and (new == 2):,elif False:,no,step 143,,no
+quantarhei,tests/behave/features/twod.feature,139,quantarhei/spectroscopy/twodresponse.py:493,yes,"elif self.storage_resolution == ""signals"":",elif False:,yes,step 143,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,139,quantarhei/spectroscopy/twodresponse.py:1006,yes,for signal in _signals.keys():,for signal in []:,yes,step 143,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,139,quantarhei/core/managers.py:652,no,return val / cfact,pass,yes,step 143,yes,no
+quantarhei,tests/behave/features/twod.feature,139,quantarhei/spectroscopy/labsetup.py:1392,no,"pol = _labarray(""pol"", ""e"")",pass,no,step 143,,no
+quantarhei,tests/behave/features/twod.feature,139,quantarhei/core/unit_enums.py:47,no,"NS = ""ns""",pass,no,step 143,,no
+quantarhei,tests/behave/features/twod.feature,202,quantarhei/spectroscopy/twodresponse.py:515,yes,"elif self.storage_resolution == ""off"":",elif False:,yes,step 206,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,202,quantarhei/spectroscopy/twodresponse.py:1003,yes,elif (old == 3) and (new == 1):,elif False:,no,step 206,,no
+quantarhei,tests/behave/features/twod.feature,202,quantarhei/spectroscopy/twodresponse.py:1022,yes,elif (old == 2) and (new == 0):,elif False:,yes,step 206,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,202,quantarhei/spectroscopy/response_implementations.py:1723,no,"dc[""R1f""] = R1f",pass,no,step 206,,no
+quantarhei,tests/behave/features/twod.feature,202,quantarhei/core/unit_enums.py:46,no,"PS = ""ps""",pass,no,step 206,,no
+quantarhei,tests/behave/features/twod.feature,202,quantarhei/qm/liouvillespace/puredephasing.py:107,no,eigenbasis = _eigenb(),pass,no,step 206,,no
+quantarhei,tests/behave/features/twod.feature,272,quantarhei/spectroscopy/twodresponse.py:988,yes,storage[dtype] = data,pass,no,step 277,,no
+quantarhei,tests/behave/features/twod.feature,272,quantarhei/spectroscopy/twodresponse.py:997,yes,"data = _types_to_processes(self, process)",pass,yes,step 277,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,272,quantarhei/spectroscopy/twodresponse.py:493,yes,"elif self.storage_resolution == ""signals"":",elif False:,no,step 277,,no
+quantarhei,tests/behave/features/twod.feature,272,quantarhei/core/managers.py:343,no,self.gen_conf = GenConf(),pass,no,step 277,,no
+quantarhei,tests/behave/features/twod.feature,272,quantarhei/spectroscopy/twodresponse.py:238,no,"data = numpy.zeros((obj.xaxis.length, obj.yaxis.length), dtype=COMPLEX)",pass,yes,step 277,yes,no
+quantarhei,tests/behave/features/twod.feature,272,quantarhei/__init__.py:212,no,"ptype_R4g = ""pathway_type_R4g""",pass,no,step 277,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:919,yes,"self._convert_resolution(res_old, res_new)",pass,no,step 289,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:919,no,"self._convert_resolution(res_old, res_new)",pass,no,step 290,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:919,yes,"self._convert_resolution(res_old, res_new)",pass,no,group 289 290,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:955,yes,self.storage_resolution = _resolutions[end],pass,yes,step 289,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:955,no,self.storage_resolution = _resolutions[end],pass,yes,step 290,yes,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:955,yes,self.storage_resolution = _resolutions[end],pass,yes,group 289 290,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:1548,no,data = data_dict[data_key],pass,yes,step 289,yes,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:1548,yes,data = data_dict[data_key],pass,yes,step 290,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:1548,yes,data = data_dict[data_key],pass,yes,group 289 290,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/core/numconf.py:8,no,self.num_threads = -1,pass,no,step 289,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/core/numconf.py:8,no,self.num_threads = -1,pass,no,step 290,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/core/numconf.py:8,no,self.num_threads = -1,pass,no,group 289 290,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:831,no,for typ in _ptypes:,for typ in []:,yes,step 289,yes,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:831,no,for typ in _ptypes:,for typ in []:,yes,step 290,yes,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/spectroscopy/twodresponse.py:831,no,for typ in _ptypes:,for typ in []:,yes,group 289 290,yes,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/wizard/input/input.py:78,no,script: Any,pass,no,step 289,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/wizard/input/input.py:78,no,script: Any,pass,no,step 290,,no
+quantarhei,tests/behave/features/twod.feature,285,quantarhei/wizard/input/input.py:78,no,script: Any,pass,no,group 289 290,,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:951,yes,start = old,pass,yes,step 313,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:951,no,start = old,pass,yes,step 314,yes,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:951,yes,start = old,pass,yes,group 313 314,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:318,yes,return data,pass,yes,step 313,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:318,no,return data,pass,yes,step 314,yes,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:318,yes,return data,pass,yes,group 313 314,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:1293,yes,key = typ,pass,yes,step 313,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:1293,yes,key = typ,pass,yes,step 314,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/twodresponse.py:1293,yes,key = typ,pass,yes,group 313 314,no (the line does not run),yes
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/__init__.py:176,no,"signal_NONR = ""nonrephasing_2D_signal""",pass,yes,step 313,yes,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/__init__.py:176,no,"signal_NONR = ""nonrephasing_2D_signal""",pass,yes,step 314,yes,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/__init__.py:176,no,"signal_NONR = ""nonrephasing_2D_signal""",pass,yes,group 313 314,yes,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/labsetup.py:1160,no,"return property(prop_getter, prop_setter)",pass,no,step 313,,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/labsetup.py:1160,no,"return property(prop_getter, prop_setter)",pass,no,step 314,,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/spectroscopy/labsetup.py:1160,no,"return property(prop_getter, prop_setter)",pass,no,group 313 314,,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/core/unit_enums.py:24,no,"THZ = ""THz""",pass,no,step 313,,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/core/unit_enums.py:24,no,"THZ = ""THz""",pass,no,step 314,,no
+quantarhei,tests/behave/features/twod.feature,309,quantarhei/core/unit_enums.py:24,no,"THZ = ""THz""",pass,no,group 313 314,,no

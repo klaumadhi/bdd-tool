@@ -1,0 +1,529 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:276,no,"save_original_data(adapted_cell, cell_ast)",nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:276,no,"save_original_data(adapted_cell, cell_ast)",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:276,no,"save_original_data(adapted_cell, cell_ast)",nil,no,step 15,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:276,no,"save_original_data(adapted_cell, cell_ast)",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:280,no,adapted_cell['column'] = cell_ast.location.column,nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:280,no,adapted_cell['column'] = cell_ast.location.column,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:280,no,adapted_cell['column'] = cell_ast.location.column,nil,no,step 15,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:280,no,adapted_cell['column'] = cell_ast.location.column,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:279,no,adapted_cell['line'] = cell_ast.location.line,nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:279,no,adapted_cell['line'] = cell_ast.location.line,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:279,no,adapted_cell['line'] = cell_ast.location.line,nil,no,step 15,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:279,no,adapted_cell['line'] = cell_ast.location.line,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:351,no,Parsing.dialects[Parsing.dialect]['scenarioOutline'].include?(test_ast.scenario.keyword),nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:351,no,Parsing.dialects[Parsing.dialect]['scenarioOutline'].include?(test_ast.scenario.keyword),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:351,no,Parsing.dialects[Parsing.dialect]['scenarioOutline'].include?(test_ast.scenario.keyword),nil,no,step 15,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:351,no,Parsing.dialects[Parsing.dialect]['scenarioOutline'].include?(test_ast.scenario.keyword),nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:249,no,adapted_step_table,nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:249,no,adapted_step_table,nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:249,no,adapted_step_table,nil,yes,step 15,yes,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:249,no,adapted_step_table,nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/models/rule.rb:11,no,include Sourceable,nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/models/rule.rb:11,no,include Sourceable,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/models/rule.rb:11,no,include Sourceable,nil,no,step 15,,no
+cuke_modeler,testing/cucumber/features/analysis/step_comparison.feature,6,lib/cuke_modeler/models/rule.rb:11,no,include Sourceable,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:258,no,"clear_child_elements(adapted_table_row, [[:cells]])",nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:258,no,"clear_child_elements(adapted_table_row, [[:cells]])",nil,no,step 13,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:258,yes,"clear_child_elements(adapted_table_row, [[:cells]])",nil,no,step 19,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:258,no,"clear_child_elements(adapted_table_row, [[:cells]])",nil,no,group 7 13,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/cell.rb:78,no,populate_source_location(parsed_cell_data),nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/cell.rb:78,no,populate_source_location(parsed_cell_data),nil,no,step 13,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/cell.rb:78,yes,populate_source_location(parsed_cell_data),nil,no,step 19,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/cell.rb:78,no,populate_source_location(parsed_cell_data),nil,no,group 7 13,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/outline.rb:124,no,populate_parsing_data(parsed_outline_data),nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/outline.rb:124,no,populate_parsing_data(parsed_outline_data),nil,no,step 13,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/outline.rb:124,yes,populate_parsing_data(parsed_outline_data),nil,no,step 19,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/outline.rb:124,no,populate_parsing_data(parsed_outline_data),nil,no,group 7 13,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/rule.rb:6,no,include Parsing,nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/rule.rb:6,no,include Parsing,nil,no,step 13,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/rule.rb:6,no,include Parsing,nil,no,step 19,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/models/rule.rb:6,no,include Parsing,nil,no,group 7 13,,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:35,no,"save_original_data(adapted_feature, feature_ast)",nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:35,no,"save_original_data(adapted_feature, feature_ast)",nil,yes,step 13,yes,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:35,no,"save_original_data(adapted_feature, feature_ast)",nil,yes,step 19,yes,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:35,no,"save_original_data(adapted_feature, feature_ast)",nil,yes,group 7 13,yes,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/parsing.rb:81,no,gherkin_version = Gem.loaded_specs['cucumber-gherkin'].version.version,nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/parsing.rb:81,no,gherkin_version = Gem.loaded_specs['cucumber-gherkin'].version.version,nil,yes,step 13,yes,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/parsing.rb:81,no,gherkin_version = Gem.loaded_specs['cucumber-gherkin'].version.version,nil,yes,step 19,yes,no
+cuke_modeler,testing/cucumber/features/analysis/test_comparison.feature,6,lib/cuke_modeler/parsing.rb:81,no,gherkin_version = Gem.loaded_specs['cucumber-gherkin'].version.version,nil,yes,group 7 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/models/background.rb:104,yes,"base_file_string = ""# language: #{Parsing.dialect}\n#{dialect_feature_keyword}: Fake feature to parse\n""",nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/models/background.rb:104,yes,"base_file_string = ""# language: #{Parsing.dialect}\n#{dialect_feature_keyword}: Fake feature to parse\n""",nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/parsing.rb:47,yes,Gherkin::DIALECTS,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/parsing.rb:47,yes,Gherkin::DIALECTS,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/described.rb:47,no,"description.join(""\n"")",nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/described.rb:47,no,"description.join(""\n"")",nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/containing.rb:86,no,return unless parsed_feature_data['elements'],nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/containing.rb:86,no,return unless parsed_feature_data['elements'],nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/parsing.rb:100,no,raise error_message.parse_error.message if error_message,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,63,lib/cuke_modeler/parsing.rb:100,no,raise error_message.parse_error.message if error_message,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/parsing.rb:47,yes,Gherkin::DIALECTS,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/parsing.rb:47,yes,Gherkin::DIALECTS,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/models/background.rb:109,yes,parsed_file['feature']['elements'].first,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/models/background.rb:109,yes,parsed_file['feature']['elements'].first,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:41,no,adapted_feature['name'] = feature_ast.name,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:41,no,adapted_feature['name'] = feature_ast.name,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/models/feature.rb:165,no,parsed_file['feature'],nil,yes,step 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/models/feature.rb:165,no,parsed_file['feature'],nil,yes,group 7 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/models/scenario.rb:6,no,include Parsing,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/background_modeling.feature,85,lib/cuke_modeler/models/scenario.rb:6,no,include Parsing,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/parsing.rb:200,no,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/parsing.rb:196,no,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/models/cell.rb:71,no,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_cell.feature')",nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/models/cell.rb:71,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_cell.feature')",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/models/cell.rb:71,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_cell.feature')",nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/described.rb:47,no,"description.join(""\n"")",nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/described.rb:47,no,"description.join(""\n"")",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/described.rb:47,no,"description.join(""\n"")",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:258,no,"clear_child_elements(adapted_table_row, [[:cells]])",nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:258,no,"clear_child_elements(adapted_table_row, [[:cells]])",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:258,no,"clear_child_elements(adapted_table_row, [[:cells]])",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,24,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/parsing.rb:183,no,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/cell.rb:73,no,parsed_file['feature']['elements'].first['steps'].first['table']['rows'].first['cells'].first,nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/cell.rb:73,yes,parsed_file['feature']['elements'].first['steps'].first['table']['rows'].first['cells'].first,nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/cell.rb:73,yes,parsed_file['feature']['elements'].first['steps'].first['table']['rows'].first['cells'].first,nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/cell.rb:65,no,"base_file_string = ""# language: #{Parsing.dialect}",nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/cell.rb:65,yes,"base_file_string = ""# language: #{Parsing.dialect}",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/cell.rb:65,yes,"base_file_string = ""# language: #{Parsing.dialect}",nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/scenario.rb:124,no,populate_tags(parsed_scenario_data),nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/scenario.rb:124,no,populate_tags(parsed_scenario_data),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/models/scenario.rb:124,no,populate_tags(parsed_scenario_data),nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,step 7,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:240,no,"clear_child_elements(adapted_step_table, [[:rows]])",nil,no,step 7,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:240,no,"clear_child_elements(adapted_step_table, [[:rows]])",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/cell_modeling.feature,47,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:240,no,"clear_child_elements(adapted_step_table, [[:rows]])",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/models/comment.rb:68,yes,parsed_file['comments'].last,nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/models/comment.rb:68,yes,parsed_file['comments'].last,nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/models/rule.rb:7,no,include Parsed,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/models/rule.rb:7,no,include Parsed,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/models/background.rb:8,no,include Named,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,lib/cuke_modeler/models/background.rb:8,no,include Named,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,testing/file_helper.rb:36,no,options[:directory] ||= Dir.mktmpdir,nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,24,testing/file_helper.rb:36,no,options[:directory] ||= Dir.mktmpdir,nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/models/comment.rb:64,yes,"source_text = ""# language: #{Parsing.dialect}\n"" + source_text + base_file_string",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/models/comment.rb:64,yes,"source_text = ""# language: #{Parsing.dialect}\n"" + source_text + base_file_string",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/models/comment.rb:66,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_comment.feature')",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/models/comment.rb:66,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_comment.feature')",nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:46,no,adapted_feature['elements'] = adapt_child_elements(feature_ast),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:46,no,adapted_feature['elements'] = adapt_child_elements(feature_ast),nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:190,no,adapted_comment['line'] = comment_ast.location.line,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:190,no,adapted_comment['line'] = comment_ast.location.line,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:187,no,"save_original_data(adapted_comment, comment_ast)",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/comment_modeling.feature,44,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:187,no,"save_original_data(adapted_comment, comment_ast)",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/directory.rb:112,no,if File.directory?(entry),if false,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/directory.rb:112,no,if File.directory?(entry),if false,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/directory.rb:112,no,if File.directory?(entry),if false,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/directory.rb:112,no,if File.directory?(entry),if false,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/directory.rb:112,yes,if File.directory?(entry),if false,no,group 8 9 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/parsing.rb:74,no,adapter_class.new.adapt(parsed_result),nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/parsing.rb:74,no,adapter_class.new.adapt(parsed_result),nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/parsing.rb:74,no,adapter_class.new.adapt(parsed_result),nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/parsing.rb:74,no,adapter_class.new.adapt(parsed_result),nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/parsing.rb:74,yes,adapter_class.new.adapt(parsed_result),nil,yes,group 8 9 10 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:47,no,adapted_feature['tags'] = adapt_tags(feature_ast),nil,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:47,no,adapted_feature['tags'] = adapt_tags(feature_ast),nil,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:47,no,adapted_feature['tags'] = adapt_tags(feature_ast),nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:47,no,adapted_feature['tags'] = adapt_tags(feature_ast),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:47,yes,adapted_feature['tags'] = adapt_tags(feature_ast),nil,no,group 8 9 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,testing/file_helper.rb:31,no,@created_directories ||= [],nil,yes,group 8 9 10 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,cuke_modeler_helper.rb:12,no,Gem.loaded_specs[gem_name].version.version.match(/^(\d+)\./)[1].to_i,nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,cuke_modeler_helper.rb:12,no,Gem.loaded_specs[gem_name].version.version.match(/^(\d+)\./)[1].to_i,nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,cuke_modeler_helper.rb:12,no,Gem.loaded_specs[gem_name].version.version.match(/^(\d+)\./)[1].to_i,nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,cuke_modeler_helper.rb:12,no,Gem.loaded_specs[gem_name].version.version.match(/^(\d+)\./)[1].to_i,nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,cuke_modeler_helper.rb:12,no,Gem.loaded_specs[gem_name].version.version.match(/^(\d+)\./)[1].to_i,nil,yes,group 8 9 10 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/feature.rb:6,no,include Parsed,nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/feature.rb:6,no,include Parsed,nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/feature.rb:6,no,include Parsed,nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/feature.rb:6,no,include Parsed,nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,14,lib/cuke_modeler/models/feature.rb:6,no,include Parsed,nil,yes,group 8 9 10 11,no,yes
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:22,no,adapted_ast['comments'] = adapt_comments(ast),nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:22,no,adapted_ast['comments'] = adapt_comments(ast),nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:22,no,adapted_ast['comments'] = adapt_comments(ast),nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:22,no,adapted_ast['comments'] = adapt_comments(ast),nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:22,yes,adapted_ast['comments'] = adapt_comments(ast),nil,yes,group 8 9 10 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:46,no,adapted_feature['elements'] = adapt_child_elements(feature_ast),nil,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:46,no,adapted_feature['elements'] = adapt_child_elements(feature_ast),nil,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:46,no,adapted_feature['elements'] = adapt_child_elements(feature_ast),nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:46,no,adapted_feature['elements'] = adapt_child_elements(feature_ast),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:46,yes,adapted_feature['elements'] = adapt_child_elements(feature_ast),nil,no,group 8 9 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:336,no,property_path = traversal_path[0..-2].join('.'),nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:336,no,property_path = traversal_path[0..-2].join('.'),nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:336,no,property_path = traversal_path[0..-2].join('.'),nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:336,no,property_path = traversal_path[0..-2].join('.'),nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:336,yes,property_path = traversal_path[0..-2].join('.'),nil,yes,group 8 9 10 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/table.rb:8,no,include Sourceable,nil,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/table.rb:8,no,include Sourceable,nil,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/table.rb:8,no,include Sourceable,nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/table.rb:8,no,include Sourceable,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/table.rb:8,no,include Sourceable,nil,no,group 8 9 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,.simplecov:16,no,"coverage_dir ""#{ENV.fetch('CUKE_MODELER_REPORT_FOLDER')}/coverage""",nil,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,.simplecov:16,no,"coverage_dir ""#{ENV.fetch('CUKE_MODELER_REPORT_FOLDER')}/coverage""",nil,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,.simplecov:16,no,"coverage_dir ""#{ENV.fetch('CUKE_MODELER_REPORT_FOLDER')}/coverage""",nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,.simplecov:16,no,"coverage_dir ""#{ENV.fetch('CUKE_MODELER_REPORT_FOLDER')}/coverage""",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,.simplecov:16,no,"coverage_dir ""#{ENV.fetch('CUKE_MODELER_REPORT_FOLDER')}/coverage""",nil,no,group 8 9 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/model.rb:27,no,source_data = process_source(source_text),nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/model.rb:27,no,source_data = process_source(source_text),nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/model.rb:27,no,source_data = process_source(source_text),nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/model.rb:27,no,source_data = process_source(source_text),nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,25,lib/cuke_modeler/models/model.rb:27,no,source_data = process_source(source_text),nil,yes,group 8 9 10 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/directory.rb:113,no,directory_data['directories'] << process_directory(entry),nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/directory.rb:113,yes,directory_data['directories'] << process_directory(entry),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/directory.rb:113,yes,directory_data['directories'] << process_directory(entry),nil,no,group 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/directory.rb:134,no,"@directories << build_child_model(Directory, directory_data)",nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/directory.rb:134,yes,"@directories << build_child_model(Directory, directory_data)",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/directory.rb:134,yes,"@directories << build_child_model(Directory, directory_data)",nil,no,group 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/model.rb:28,no,populate_model(source_data),nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/model.rb:28,no,populate_model(source_data),nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/model.rb:28,no,populate_model(source_data),nil,yes,group 10 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:356,no,private_constant :Gherkin20Adapter,nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:356,no,private_constant :Gherkin20Adapter,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:356,no,private_constant :Gherkin20Adapter,nil,no,group 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/background.rb:6,no,include Parsing,nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/background.rb:6,no,include Parsing,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/background.rb:6,no,include Parsing,nil,no,group 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/scenario.rb:12,no,include Taggable,nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/scenario.rb:12,no,include Taggable,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,36,lib/cuke_modeler/models/scenario.rb:12,no,include Taggable,nil,no,group 10 11,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/sourceable.rb:24,no,@source_line = parsed_model_data['line'],nil,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/sourceable.rb:24,no,@source_line = parsed_model_data['line'],nil,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/sourceable.rb:24,no,@source_line = parsed_model_data['line'],nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/sourceable.rb:24,yes,@source_line = parsed_model_data['line'],nil,no,group 7 8 9 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:19,no,"save_original_data(adapted_ast, ast)",nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:19,no,"save_original_data(adapted_ast, ast)",nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:19,no,"save_original_data(adapted_ast, ast)",nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:19,yes,"save_original_data(adapted_ast, ast)",nil,yes,group 7 8 9 10,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/described.rb:40,no,"description = description.split(""\n"")",nil,yes,step 8,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/described.rb:40,no,"description = description.split(""\n"")",nil,yes,step 9,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/described.rb:40,no,"description = description.split(""\n"")",nil,yes,step 10,yes,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/described.rb:40,yes,"description = description.split(""\n"")",nil,yes,group 7 8 9 10,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/models/example.rb:9,no,include Parsing,nil,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/models/example.rb:9,no,include Parsing,nil,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/models/example.rb:9,no,include Parsing,nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/models/example.rb:9,no,include Parsing,nil,no,group 7 8 9 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/containing.rb:74,no,model.parent_model = self,nil,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/containing.rb:74,no,model.parent_model = self,nil,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/containing.rb:74,no,model.parent_model = self,nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/containing.rb:74,no,model.parent_model = self,nil,no,group 7 8 9 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/models/background.rb:8,no,include Named,nil,no,step 8,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/models/background.rb:8,no,include Named,nil,no,step 9,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/models/background.rb:8,no,include Named,nil,no,step 10,,no
+cuke_modeler,testing/cucumber/features/modeling/directory_modeling.feature,52,lib/cuke_modeler/models/background.rb:8,no,include Named,nil,no,group 7 8 9 10,,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/parsing.rb:187,yes,get_word(Parsing.dialects[Parsing.dialect]['scenario']),nil,yes,step 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/parsing.rb:187,yes,get_word(Parsing.dialects[Parsing.dialect]['scenario']),nil,yes,group 7 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,step 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,group 7 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:106,no,adapted_scenario['description'] = test_ast.scenario.description,nil,yes,step 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:106,no,adapted_scenario['description'] = test_ast.scenario.description,nil,yes,group 7 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/described.rb:40,no,"description = description.split(""\n"")",nil,yes,step 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/described.rb:40,no,"description = description.split(""\n"")",nil,yes,group 7 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:307,no,if child_element.background,if false,no,step 13,,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,36,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:307,no,if child_element.background,if false,no,group 7 13,,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/models/doc_string.rb:73,yes,source_text = base_file_string + source_text,nil,yes,step 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/models/doc_string.rb:73,yes,source_text = base_file_string + source_text,nil,yes,group 7 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,step 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,group 7 13,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/models/model.rb:25,no,return unless source_text,nil,yes,step 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/models/model.rb:25,no,return unless source_text,nil,yes,group 7 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/models/scenario.rb:12,no,include Taggable,nil,yes,step 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/models/scenario.rb:12,no,include Taggable,nil,yes,group 7 13,yes,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/models/feature.rb:172,no,populate_keyword(parsed_feature_data),nil,no,step 13,,no
+cuke_modeler,testing/cucumber/features/modeling/doc_string_modeling.feature,62,lib/cuke_modeler/models/feature.rb:172,no,populate_keyword(parsed_feature_data),nil,no,group 7 13,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/models/example.rb:200,yes,source_text = base_file_string + source_text,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/models/example.rb:200,yes,source_text = base_file_string + source_text,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/models/example.rb:202,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_example.feature')",nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/models/example.rb:202,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_example.feature')",nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/described.rb:51,no,description.replace(description.drop_while { |line| line !~ /\S/ }),nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/described.rb:51,no,description.replace(description.drop_while { |line| line !~ /\S/ }),nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/adapters/gherkin_base_adapter.rb:16,no,private_constant :GherkinBaseAdapter,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/adapters/gherkin_base_adapter.rb:16,no,private_constant :GherkinBaseAdapter,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/models/outline.rb:7,no,include Parsed,nil,yes,step 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,62,lib/cuke_modeler/models/outline.rb:7,no,include Parsed,nil,yes,group 7 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/models/tag.rb:23,yes,super,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/models/tag.rb:23,yes,super,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/models/example.rb:204,yes,parsed_file['feature']['elements'].first['examples'].first,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/models/example.rb:204,yes,parsed_file['feature']['elements'].first['examples'].first,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/models/example.rb:202,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_example.feature')",nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/models/example.rb:202,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_example.feature')",nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,environments/common_env.rb:4,no,MOST_CURRENT_GHERKIN_VERSION = ENV['MOST_CURRENT_GHERKIN_VERSION'].to_i,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,environments/common_env.rb:4,no,MOST_CURRENT_GHERKIN_VERSION = ENV['MOST_CURRENT_GHERKIN_VERSION'].to_i,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:290,no,file_ast.comments.map { |comment| adapt_comment(comment) },nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:290,no,file_ast.comments.map { |comment| adapt_comment(comment) },nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/models/table.rb:7,no,include Parsed,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,107,lib/cuke_modeler/models/table.rb:7,no,include Parsed,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/taggable.rb:52,yes,"@tags << build_child_model(Tag, tag)",nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/taggable.rb:52,yes,"@tags << build_child_model(Tag, tag)",nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,.simplecov:22,no,merge_timeout 300,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,.simplecov:22,no,merge_timeout 300,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/parsing.rb:81,no,gherkin_version = Gem.loaded_specs['cucumber-gherkin'].version.version,nil,yes,step 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/parsing.rb:81,no,gherkin_version = Gem.loaded_specs['cucumber-gherkin'].version.version,nil,yes,group 7 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/models/example.rb:210,no,populate_source_location(parsed_example_data),nil,yes,step 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/example_modeling.feature,132,lib/cuke_modeler/models/example.rb:210,no,populate_source_location(parsed_example_data),nil,yes,group 7 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/models/outline.rb:120,yes,parsed_file['feature']['elements'].first,nil,yes,step 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/models/outline.rb:120,yes,parsed_file['feature']['elements'].first,nil,yes,group 7 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,step 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,group 7 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/models/background.rb:6,no,include Parsing,nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/models/background.rb:6,no,include Parsing,nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/models/step.rb:113,no,populate_keyword(parsed_step_data),nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,lib/cuke_modeler/models/step.rb:113,no,populate_keyword(parsed_step_data),nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,environments/common_env.rb:4,no,MOST_CURRENT_GHERKIN_VERSION = ENV['MOST_CURRENT_GHERKIN_VERSION'].to_i,nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,80,environments/common_env.rb:4,no,MOST_CURRENT_GHERKIN_VERSION = ENV['MOST_CURRENT_GHERKIN_VERSION'].to_i,nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/models/outline.rb:115,yes,"base_file_string = ""# language: #{Parsing.dialect}\n#{dialect_feature_keyword}: Fake feature to parse\n""",nil,yes,step 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/models/outline.rb:115,yes,"base_file_string = ""# language: #{Parsing.dialect}\n#{dialect_feature_keyword}: Fake feature to parse\n""",nil,yes,group 7 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,step 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,group 7 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/models/rule.rb:9,no,include Described,nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/models/rule.rb:9,no,include Described,nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/models/scenario.rb:11,no,include Sourceable,nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/models/scenario.rb:11,no,include Sourceable,nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/models/outline.rb:10,no,include Stepped,nil,yes,step 28,yes,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,127,lib/cuke_modeler/models/outline.rb:10,no,include Stepped,nil,yes,group 7 28,yes,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/models/outline.rb:120,yes,parsed_file['feature']['elements'].first,nil,yes,step 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/models/outline.rb:120,yes,parsed_file['feature']['elements'].first,nil,yes,group 7 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 28,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/models/example.rb:211,no,populate_name(parsed_example_data),nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/models/example.rb:211,no,populate_name(parsed_example_data),nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/models/step.rb:111,no,populate_text(parsed_step_data),nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/models/step.rb:111,no,populate_text(parsed_step_data),nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/described.rb:44,no,trim_leading_spaces(description),nil,no,step 28,,no
+cuke_modeler,testing/cucumber/features/modeling/outline_modeling.feature,152,lib/cuke_modeler/described.rb:44,no,trim_leading_spaces(description),nil,no,group 7 28,,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/models/row.rb:88,yes,parsed_file['feature']['elements'].first['steps'].first['table']['rows'].first,nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/models/row.rb:88,yes,parsed_file['feature']['elements'].first['steps'].first['table']['rows'].first,nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/parsing.rb:187,yes,get_word(Parsing.dialects[Parsing.dialect]['scenario']),nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/parsing.rb:187,yes,get_word(Parsing.dialects[Parsing.dialect]['scenario']),nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/models/row.rb:80,yes,"base_file_string = ""# language: #{Parsing.dialect}",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/models/row.rb:80,yes,"base_file_string = ""# language: #{Parsing.dialect}",nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:239,no,"save_original_data(adapted_step_table, step_table_ast)",nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:239,no,"save_original_data(adapted_step_table, step_table_ast)",nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:263,no,adapted_table_row['cells'] = [],nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:263,no,adapted_table_row['cells'] = [],nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/models/row.rb:7,no,include Parsing,nil,yes,step 11,no,yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,26,lib/cuke_modeler/models/row.rb:7,no,include Parsing,nil,yes,group 7 11,no,yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/models/row.rb:84,yes,source_text = base_file_string + source_text,nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/models/row.rb:84,yes,source_text = base_file_string + source_text,nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/models/outline.rb:7,no,include Parsed,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/models/outline.rb:7,no,include Parsed,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/models/rule.rb:9,no,include Described,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/models/rule.rb:9,no,include Described,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/models/rule.rb:7,no,include Parsed,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/row_modeling.feature,49,lib/cuke_modeler/models/rule.rb:7,no,include Parsed,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/containing.rb:95,yes,"@background = build_child_model(Background, element)",nil,no,step 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/containing.rb:95,yes,"@background = build_child_model(Background, element)",nil,no,group 9 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:145,yes,"save_original_data(adapted_example, example_ast)",nil,yes,step 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:145,yes,"save_original_data(adapted_example, example_ast)",nil,yes,group 9 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:156,yes,adapted_example['rows'] = [],nil,yes,step 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:156,yes,adapted_example['rows'] = [],nil,yes,group 9 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,.simplecov:15,no,root __dir__,nil,no,step 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,.simplecov:15,no,root __dir__,nil,no,group 9 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/containing.rb:8,no,include Enumerable,nil,no,step 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/containing.rb:8,no,include Enumerable,nil,no,group 9 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/models/scenario.rb:12,no,include Taggable,nil,yes,step 33,no,yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,91,lib/cuke_modeler/models/scenario.rb:12,no,include Taggable,nil,yes,group 9 33,no,yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 9 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/models/outline.rb:127,yes,populate_name(parsed_outline_data),nil,no,step 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/models/outline.rb:127,yes,populate_name(parsed_outline_data),nil,no,group 9 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:347,yes,ast_node.scenario.examples.any?,nil,no,step 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:347,yes,ast_node.scenario.examples.any?,nil,no,group 9 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:336,no,property_path = traversal_path[0..-2].join('.'),nil,yes,step 33,yes,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:336,no,property_path = traversal_path[0..-2].join('.'),nil,yes,group 9 33,yes,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/containing.rb:97,no,"@rules << build_child_model(Rule, element)",nil,yes,step 33,yes,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/containing.rb:97,no,"@rules << build_child_model(Rule, element)",nil,yes,group 9 33,yes,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/models/model.rb:23,no,"raise(ArgumentError, error_message) if source_text && !source_text.is_a?(String)",nil,no,step 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,131,lib/cuke_modeler/models/model.rb:23,no,"raise(ArgumentError, error_message) if source_text && !source_text.is_a?(String)",nil,no,group 9 33,,no
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/rule.rb:134,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_rule.feature')",nil,yes,step 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/rule.rb:134,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_rule.feature')",nil,yes,group 9 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/example.rb:36,yes,@rows = [],nil,yes,step 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/example.rb:36,yes,@rows = [],nil,yes,group 9 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:106,yes,adapted_scenario['description'] = test_ast.scenario.description,nil,yes,step 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:106,yes,adapted_scenario['description'] = test_ast.scenario.description,nil,yes,group 9 33,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/step.rb:8,no,include Parsed,nil,yes,step 33,no,yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/step.rb:8,no,include Parsed,nil,yes,group 9 33,no,yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/background.rb:7,no,include Parsed,nil,yes,step 33,no,yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/background.rb:7,no,include Parsed,nil,yes,group 9 33,no,yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/outline.rb:9,no,include Described,nil,yes,step 33,no,yes
+cuke_modeler,testing/cucumber/features/modeling/rule_modeling.feature,152,lib/cuke_modeler/models/outline.rb:9,no,include Described,nil,yes,group 9 33,no,yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/models/scenario.rb:112,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_scenario.feature')",nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/models/scenario.rb:112,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_scenario.feature')",nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/models/step.rb:8,no,include Parsed,nil,yes,step 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/models/step.rb:8,no,include Parsed,nil,yes,group 7 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/models/model.rb:7,no,include Containing,nil,yes,step 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/models/model.rb:7,no,include Containing,nil,yes,group 7 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/models/row.rb:6,no,include Sourceable,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,63,lib/cuke_modeler/models/row.rb:6,no,include Sourceable,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/models/scenario.rb:112,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_scenario.feature')",nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/models/scenario.rb:112,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_scenario.feature')",nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/models/comment.rb:8,no,include Sourceable,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/models/comment.rb:8,no,include Sourceable,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/models/background.rb:10,no,include Stepped,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/models/background.rb:10,no,include Stepped,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:49,no,adapted_feature,nil,yes,step 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,104,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:49,no,adapted_feature,nil,yes,group 7 20,yes,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/models/scenario.rb:114,yes,parsed_file['feature']['elements'].first,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/models/scenario.rb:114,yes,parsed_file['feature']['elements'].first,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/models/scenario.rb:109,yes,"base_file_string = ""# language: #{Parsing.dialect}\n#{dialect_feature_keyword}: Fake feature to parse\n""",nil,yes,step 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/models/scenario.rb:109,yes,"base_file_string = ""# language: #{Parsing.dialect}\n#{dialect_feature_keyword}: Fake feature to parse\n""",nil,yes,group 7 20,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/models/tag.rb:7,no,include Parsed,nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/models/tag.rb:7,no,include Parsed,nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/models/scenario.rb:118,no,populate_parsing_data(parsed_scenario_data),nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/models/scenario.rb:118,no,populate_parsing_data(parsed_scenario_data),nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:332,no,"next unless eval(""ast['cuke_modeler_parsing_data'].#{traversal_path.join('.')}"", binding, __FILE__, __LINE__)",nil,no,step 20,,no
+cuke_modeler,testing/cucumber/features/modeling/scenario_modeling.feature,126,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:332,no,"next unless eval(""ast['cuke_modeler_parsing_data'].#{traversal_path.join('.')}"", binding, __FILE__, __LINE__)",nil,no,group 7 20,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/models/step.rb:100,yes,"base_file_string = ""# language: #{Parsing.dialect}",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/models/step.rb:100,yes,"base_file_string = ""# language: #{Parsing.dialect}",nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/models/step.rb:105,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_step.feature')",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/models/step.rb:105,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_step.feature')",nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/parsing.rb:187,yes,get_word(Parsing.dialects[Parsing.dialect]['scenario']),nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/parsing.rb:187,yes,get_word(Parsing.dialects[Parsing.dialect]['scenario']),nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:99,no,"save_original_data(adapted_scenario, test_ast)",nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:99,no,"save_original_data(adapted_scenario, test_ast)",nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/containing.rb:73,no,"model.send('populate_model', model_data)",nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/containing.rb:73,no,"model.send('populate_model', model_data)",nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/models/cell.rb:7,no,include Parsing,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,31,lib/cuke_modeler/models/cell.rb:7,no,include Parsing,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/models/step.rb:105,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_step.feature')",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/models/step.rb:105,yes,"parsed_file = Parsing.parse_text(source_text, 'cuke_modeler_stand_alone_step.feature')",nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/parsing.rb:200,yes,word_set = word_set.split('|') unless word_set.is_a?(Array),nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/models/outline.rb:11,no,include Sourceable,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/models/outline.rb:11,no,include Sourceable,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/models/feature.rb:172,no,populate_keyword(parsed_feature_data),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,lib/cuke_modeler/models/feature.rb:172,no,populate_keyword(parsed_feature_data),nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,.simplecov:16,no,"coverage_dir ""#{ENV.fetch('CUKE_MODELER_REPORT_FOLDER')}/coverage""",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,53,.simplecov:16,no,"coverage_dir ""#{ENV.fetch('CUKE_MODELER_REPORT_FOLDER')}/coverage""",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/models/step.rb:125,yes,elsif parsed_step_data['doc_string'],elsif false,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/models/step.rb:125,yes,elsif parsed_step_data['doc_string'],elsif false,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/models/model.rb:22,no,"error_message = ""Can only create models from Strings but was given a #{source_text.class}.""",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/models/model.rb:22,no,"error_message = ""Can only create models from Strings but was given a #{source_text.class}.""",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:16,no,adapted_ast = {},nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:16,no,adapted_ast = {},nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/models/doc_string.rb:8,no,include Sourceable,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/models/doc_string.rb:8,no,include Sourceable,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/parsing.rb:202,no,word_set.first,nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/parsing.rb:202,no,word_set.first,nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:23,no,adapted_ast['feature'] = adapt_feature(ast.feature),nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,75,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:23,no,adapted_ast['feature'] = adapt_feature(ast.feature),nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:212,yes,elsif step_ast.data_table,elsif false,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:212,yes,elsif step_ast.data_table,elsif false,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:44,no,adapted_feature['column'] = feature_ast.location.column,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:44,no,adapted_feature['column'] = feature_ast.location.column,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/models/rule.rb:9,no,include Described,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/models/rule.rb:9,no,include Described,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:341,no,"eval(""ast['cuke_modeler_parsing_data']#{property_path}.instance_variable_set(\""@#{traversal_path.last}\"", nil)"", binding, __FILE__, __LINE__) # rubocop:disable Layout/LineLength",nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/adapters/gherkin_20_adapter.rb:341,no,"eval(""ast['cuke_modeler_parsing_data']#{property_path}.instance_variable_set(\""@#{traversal_path.last}\"", nil)"", binding, __FILE__, __LINE__) # rubocop:disable Layout/LineLength",nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/models/doc_string.rb:84,no,populate_source_location(parsed_doc_string_data),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/models/doc_string.rb:84,no,populate_source_location(parsed_doc_string_data),nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/models/background.rb:7,no,include Parsed,nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/step_modeling.feature,90,lib/cuke_modeler/models/background.rb:7,no,include Parsed,nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,step 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,group 7 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/models/table.rb:83,yes,source_text = base_file_string + source_text,nil,yes,step 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/models/table.rb:83,yes,source_text = base_file_string + source_text,nil,yes,group 7 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/parsing.rb:187,yes,get_word(Parsing.dialects[Parsing.dialect]['scenario']),nil,yes,step 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/parsing.rb:187,yes,get_word(Parsing.dialects[Parsing.dialect]['scenario']),nil,yes,group 7 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/models/rule.rb:9,no,include Described,nil,no,step 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/models/rule.rb:9,no,include Described,nil,no,group 7 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/models/scenario.rb:30,no,@steps = [],nil,yes,step 12,yes,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/models/scenario.rb:30,no,@steps = [],nil,yes,group 7 12,yes,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/described.rb:44,no,trim_leading_spaces(description),nil,no,step 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,27,lib/cuke_modeler/described.rb:44,no,trim_leading_spaces(description),nil,no,group 7 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,step 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,group 7 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,step 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/parsing.rb:196,yes,get_word(Parsing.dialects[Parsing.dialect]['given']),nil,yes,group 7 12,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/models/table.rb:92,no,populate_parsing_data(parsed_table_data),nil,no,step 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/models/table.rb:92,no,populate_parsing_data(parsed_table_data),nil,no,group 7 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/containing.rb:74,no,model.parent_model = self,nil,no,step 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/containing.rb:74,no,model.parent_model = self,nil,no,group 7 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/models/doc_string.rb:8,no,include Sourceable,nil,no,step 12,,no
+cuke_modeler,testing/cucumber/features/modeling/table_modeling.feature,51,lib/cuke_modeler/models/doc_string.rb:8,no,include Sourceable,nil,no,group 7 12,,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,lib/cuke_modeler/models/tag.rb:60,yes,"base_file_string = ""\n#{dialect_feature_keyword}: Fake feature to parse""",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,lib/cuke_modeler/models/tag.rb:60,yes,"base_file_string = ""\n#{dialect_feature_keyword}: Fake feature to parse""",nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,lib/cuke_modeler/parsing.rb:202,yes,word_set.first,nil,yes,group 7 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,testing/file_helper.rb:36,no,options[:directory] ||= Dir.mktmpdir,nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,testing/file_helper.rb:36,no,options[:directory] ||= Dir.mktmpdir,nil,yes,group 7 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,testing/file_helper.rb:40,no,Dir.mkdir(path),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,testing/file_helper.rb:40,no,Dir.mkdir(path),nil,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,lib/cuke_modeler/parsing.rb:64,no,unless source_text.is_a?(String),unless true,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,24,lib/cuke_modeler/parsing.rb:64,no,unless source_text.is_a?(String),unless true,no,group 7 11,,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:37,no,@dialect || 'en',nil,yes,step 54,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:37,yes,@dialect || 'en',nil,yes,group 7 11 54,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:183,no,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,step 54,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:183,yes,get_word(Parsing.dialects[Parsing.dialect]['feature']),nil,yes,group 7 11 54,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/models/tag.rb:60,yes,"base_file_string = ""\n#{dialect_feature_keyword}: Fake feature to parse""",nil,yes,step 11,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/models/tag.rb:60,no,"base_file_string = ""\n#{dialect_feature_keyword}: Fake feature to parse""",nil,yes,step 54,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/models/tag.rb:60,yes,"base_file_string = ""\n#{dialect_feature_keyword}: Fake feature to parse""",nil,yes,group 7 11 54,no (the line does not run),yes
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:97,no,error_message = messages.find(&:parse_error),nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:97,no,error_message = messages.find(&:parse_error),nil,yes,step 54,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/parsing.rb:97,no,error_message = messages.find(&:parse_error),nil,yes,group 7 11 54,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,.simplecov:3,no,SimpleCov.command_name(ENV.fetch('CUKE_MODELER_SIMPLECOV_COMMAND_NAME')),nil,no,step 11,,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,.simplecov:3,no,SimpleCov.command_name(ENV.fetch('CUKE_MODELER_SIMPLECOV_COMMAND_NAME')),nil,no,step 54,,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,.simplecov:3,no,SimpleCov.command_name(ENV.fetch('CUKE_MODELER_SIMPLECOV_COMMAND_NAME')),nil,no,group 7 11 54,,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/models/tag.rb:7,no,include Parsed,nil,yes,step 11,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/models/tag.rb:7,no,include Parsed,nil,yes,step 54,yes,no
+cuke_modeler,testing/cucumber/features/modeling/tag_modeling.feature,44,lib/cuke_modeler/models/tag.rb:7,no,include Parsed,nil,yes,group 7 11 54,yes,no

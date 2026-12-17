@@ -1,0 +1,37 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Cart.java:39,yes,"throw new Errors.PermissionError(""coupons need a logged in customer"");",;,yes,step 6,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Cart.java:38,yes,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,yes,step 6,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Errors.java:33,yes,super(message);,;,no,step 6,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Cart.java:14,no,this.owner = owner;,this.owner = null;,no,step 6,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Catalog.java:10,no,this.prices = new HashMap<>(prices);,this.prices = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,3,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 6,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:10,no,"loggedIn.put(name, false);",;,yes,step 13,no,yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:10,yes,"loggedIn.put(name, false);",;,yes,group 12 13,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Errors.java:26,yes,super(message);,;,no,step 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Errors.java:26,yes,super(message);,;,no,group 12 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:17,yes,"loggedIn.put(name, true);",;,no,step 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:17,yes,"loggedIn.put(name, true);",;,no,group 12 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 13,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,group 12 13,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,step 13,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Accounts.java:7,no,"private final Map<String, Boolean> loggedIn = new HashMap<>();","private final Map<String, Boolean> loggedIn = null;",yes,group 12 13,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Cart.java:38,no,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,no,step 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,9,src/main/java/shop/Cart.java:38,no,if (owner == null || !accounts.isLoggedIn(owner)) {,if (false) {,no,group 12 13,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:9,no,isOpen = true;,;,yes,step 21,no,yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:9,no,isOpen = true;,;,yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:9,yes,isOpen = true;,;,yes,group 20 21 23,no (the line does not run),yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:5,no,public int openedCount = 0;,public int openedCount;,no,step 21,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:5,no,public int openedCount = 0;,public int openedCount;,no,step 23,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:5,yes,public int openedCount = 0;,public int openedCount;,no,group 20 21 23,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:10,no,openedCount += 1;,;,no,step 21,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:10,no,openedCount += 1;,;,no,step 23,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Store.java:10,yes,openedCount += 1;,;,no,group 20 21 23,,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,step 21,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,step 23,no,yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Catalog.java:17,no,return prices.get(item);,return 0;,yes,group 20 21 23,no,yes
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 21,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:9,no,public final List<Double> items = new ArrayList<>();,public final List<Double> items = null;,yes,group 20 21 23,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 21,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,step 23,yes,no
+demo_shop_java,src/test/resources/features/weak_checks.feature,18,src/main/java/shop/Cart.java:13,no,this.catalog = catalog;,this.catalog = null;,yes,group 20 21 23,yes,no

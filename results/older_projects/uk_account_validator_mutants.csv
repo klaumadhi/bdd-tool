@@ -1,0 +1,19 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+uk_account_validator,features/invalid_formats.feature,5,lib/uk_account_validator/backports/array_bsearch_index.rb:2,no,unless Array.method_defined? :bsearch_index,unless true,no,step 6,,no
+uk_account_validator,features/invalid_formats.feature,5,lib/uk_account_validator/validator.rb:34,no,return false unless valid_format?,nil,yes,step 6,yes,no
+uk_account_validator,features/invalid_formats.feature,5,lib/uk_account_validator/validator.rb:55,no,return false if account_number =~ /\D/,nil,yes,step 6,yes,no
+uk_account_validator,features/invalid_formats.feature,5,lib/uk_account_validator/validator.rb:8,no,@account_number = account_number,nil,no,step 6,,no
+uk_account_validator,features/invalid_formats.feature,5,lib/uk_account_validator/validators/base_validator.rb:4,no,include NumberIndices,nil,no,step 6,,no
+uk_account_validator,features/invalid_formats.feature,5,lib/uk_account_validator/exceptions/base_exception.rb:2,no,include NumberIndices,nil,no,step 6,,no
+uk_account_validator,features/invalid_formats.feature,11,lib/uk_account_validator/validators/base_validator.rb:4,no,include NumberIndices,nil,no,step 12,,no
+uk_account_validator,features/invalid_formats.feature,11,lib/uk_account_validator/validator.rb:8,no,@account_number = account_number,nil,no,step 12,,no
+uk_account_validator,features/invalid_formats.feature,11,lib/uk_account_validator/exceptions/base_exception.rb:2,no,include NumberIndices,nil,no,step 12,,no
+uk_account_validator,features/invalid_formats.feature,11,lib/uk_account_validator/validator.rb:34,no,return false unless valid_format?,nil,yes,step 12,yes,no
+uk_account_validator,features/invalid_formats.feature,11,lib/uk_account_validator/backports/array_bsearch_index.rb:2,no,unless Array.method_defined? :bsearch_index,unless true,no,step 12,,no
+uk_account_validator,features/invalid_formats.feature,11,lib/uk_account_validator/validator.rb:56,no,return false if account_number.length < 6,nil,yes,step 12,yes,no
+uk_account_validator,features/invalid_formats.feature,17,lib/uk_account_validator/validator.rb:34,no,return false unless valid_format?,nil,yes,step 18,yes,no
+uk_account_validator,features/invalid_formats.feature,17,lib/uk_account_validator/validator.rb:55,no,return false if account_number =~ /\D/,nil,no,step 18,,no
+uk_account_validator,features/invalid_formats.feature,17,lib/uk_account_validator/validator.rb:57,no,return false if account_number.length > 10,nil,yes,step 18,yes,no
+uk_account_validator,features/invalid_formats.feature,17,lib/uk_account_validator/validator.rb:8,no,@account_number = account_number,nil,no,step 18,,no
+uk_account_validator,features/invalid_formats.feature,17,lib/uk_account_validator/validators/base_validator.rb:4,no,include NumberIndices,nil,no,step 18,,no
+uk_account_validator,features/invalid_formats.feature,17,lib/uk_account_validator/exceptions/base_exception.rb:2,no,include NumberIndices,nil,no,step 18,,no

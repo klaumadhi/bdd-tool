@@ -1,0 +1,379 @@
+Project:   C:\gh\cand_11_Dec\judges
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/echo.feature:7  Echo flag prints command line
+  line   8  not redundant  When I run bin/judges with "--echo version"
+            without it, line 9 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 74.5 s baseline, 1 runs 16.3 s alone, 0 runs 0.0 s groups
+
+features/gem_package.feature:8  Gem can be packaged
+  line   9  not redundant  Given I make a temp directory
+            without it, line 19 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line  19  not redundant  When I run bash with:
+            without it, line 27 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 53.3 s baseline, 2 runs 29.3 s alone, 1 runs 12.4 s groups
+
+features/hello.feature:7  Hello flag prints diagnostic information
+  line   8  not redundant  When I run bin/judges with "--hello version"
+            without it, line 9 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 88.3 s baseline, 1 runs 16.4 s alone, 0 runs 0.0 s groups
+
+features/import.feature:7  Simple import of a small YAML
+  line   8  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 8
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 67.7 s baseline, 1 runs 20.3 s alone, 0 runs 0.0 s groups, 1 runs 23.9 s coverage
+
+features/inspect.feature:7  Simple inspect of a small factbase
+  line   8  not redundant  Given I make a temp directory
+            without it, line 11 crashes: STDOUT doesn't contain 'Facts: 1':  [check crashes]
+  removable together: none
+  cost: 3 runs 85.3 s baseline, 1 runs 34.2 s alone, 0 runs 0.0 s groups
+
+features/inspect.feature:14  Inspect with a summary
+  line  15  not redundant  Given I make a temp directory
+            without it, line 18 crashes: STDOUT doesn't contain 'Facts: 1':  [check crashes]
+  removable together: none
+  cost: 3 runs 87.7 s baseline, 1 runs 27.7 s alone, 0 runs 0.0 s groups
+
+features/join.feature:7  Simple join of two small factbases
+  line   8  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 8
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 176.9 s baseline, 1 runs 55.3 s alone, 0 runs 0.0 s groups, 1 runs 53.3 s coverage
+
+features/misc.feature:7  Help can be printed
+  line   8  not redundant  When I run bin/judges with "--help --hello"
+            without it, line 9 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 71.2 s baseline, 1 runs 15.7 s alone, 0 runs 0.0 s groups
+
+features/misc.feature:12  Version can be printed
+  line  13  not redundant  When I run bin/judges with "--version"
+            without it, line 14 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 64.6 s baseline, 1 runs 13.9 s alone, 0 runs 0.0 s groups
+
+features/misc.feature:16  Unicode symbols are replaced with ASCII
+  line  17  not redundant  When I run bin/judges with "--ascii test ./fixtures"
+            without it, line 18 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 80.3 s baseline, 1 runs 15.7 s alone, 0 runs 0.0 s groups
+
+features/print.feature:7  Simple print of a small factbase, to YAML
+  line   8  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 8
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 95.8 s baseline, 1 runs 36.3 s alone, 0 runs 0.0 s groups, 1 runs 29.9 s coverage
+
+features/print.feature:14  Simple print of a small factbase, to HTML
+  line  15  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 15
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 103.4 s baseline, 1 runs 34.3 s alone, 0 runs 0.0 s groups, 1 runs 34.5 s coverage
+
+features/print.feature:21  Simple print of a small factbase, to HTML, in offline mode
+  line  22  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 22
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 103.8 s baseline, 1 runs 36.2 s alone, 0 runs 0.0 s groups, 1 runs 31.2 s coverage
+
+features/print.feature:29  Simple print of a small factbase, to JSON
+  line  30  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 30
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 101.0 s baseline, 1 runs 28.4 s alone, 0 runs 0.0 s groups, 1 runs 29.3 s coverage
+
+features/print.feature:36  Simple print of a small factbase, to XML
+  line  37  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 37
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 95.9 s baseline, 1 runs 33.6 s alone, 0 runs 0.0 s groups, 1 runs 34.8 s coverage
+
+features/print.feature:43  Simple print of a small factbase, to XML, with a query
+  line  44  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 44
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 117.8 s baseline, 1 runs 39.0 s alone, 0 runs 0.0 s groups, 1 runs 42.7 s coverage
+
+features/print.feature:51  Print twice, without --force
+  line  52  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 52
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 131.3 s baseline, 1 runs 42.7 s alone, 0 runs 0.0 s groups, 1 runs 41.1 s coverage
+
+features/print_force.feature:6  Replace an edited report even when its cache is current
+  line   7  redundant      Given I make a temp directory
+            coverage: not measured, the scenario gives another result with coverage on
+  line   8  not redundant  When I run bin/judges with "--offline eval base.fb '$fb.insert.what = 42'"
+            without it, line 9 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  line  10  not redundant  When I run bin/judges with "--offline print --format=yaml base.fb report.yml"
+            without it, line 18 crashes: The file report.yml doesn't contain 'manually edited':  [check crashes]
+  line  12  not redundant  Given I have a "report.yml" file with content:
+            without it, line 18 crashes: The file report.yml doesn't contain 'manually edited':  [check crashes]
+  line  16  redundant      When I run bin/judges with "--offline print --format=yaml base.fb report.yml"
+            coverage: not measured, the scenario gives another result with coverage on
+  line  19  not redundant  When I run bin/judges with "--offline print --format=yaml --force base.fb report.yml"
+            without it, line 21 crashes: The file report.yml doesn't contain 'what: 42':  [check crashes]
+  removable together: lines 7, 10 and 16
+  together: coverage not measured, the scenario gives another result with coverage on
+  cost: 3 runs 165.0 s baseline, 6 runs 250.7 s alone, 26 runs 749.5 s groups, 1 runs 60.2 s coverage
+
+features/pull.feature:7  Pull a small factbase, which is absent on the server
+  line   8  redundant      Given We are online
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   9  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 8 and 9
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 81.2 s baseline, 2 runs 57.5 s alone, 1 runs 29.9 s groups, 1 runs 29.7 s coverage
+
+features/push.feature:7  Push a small factbase
+  line   8  redundant      Given We are online
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line   9  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 8 and 9
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 143.4 s baseline, 2 runs 89.6 s alone, 1 runs 47.3 s groups, 1 runs 52.1 s coverage
+
+features/test.feature:7  Simple test of a few judges
+  line   8  not redundant  Given I run bin/judges with "test ./fixtures"
+            without it, line 9 crashes: undefined method 'include?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 103.5 s baseline, 1 runs 20.1 s alone, 0 runs 0.0 s groups
+
+features/test.feature:13  Simple test of just one judge
+  line  14  not redundant  Given I run bin/judges with "test --judge guess ./fixtures"
+            without it, line 15 crashes: undefined method 'include?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 105.3 s baseline, 1 runs 19.1 s alone, 0 runs 0.0 s groups
+
+features/test.feature:18  Factbase version can be set
+  line  19  not redundant  When I run bin/judges with "--factbase 0.19.16 --verbose test --judge guess ./fixtures"
+            without it, line 20 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 100.7 s baseline, 1 runs 15.2 s alone, 0 runs 0.0 s groups
+
+features/test.feature:23  A judge name that matches nothing is refused
+  line  24  not redundant  Given I run bin/judges with "test --judge absent_for_sure ./fixtures"
+            without it, line 25 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 106.3 s baseline, 1 runs 17.5 s alone, 0 runs 0.0 s groups
+
+features/test.feature:27  Simple test of no judges at all
+  line  28  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  29  not redundant  Given I run bin/judges with "test ."
+            without it, line 30 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: line 28
+  cost: 3 runs 102.4 s baseline, 2 runs 48.5 s alone, 1 runs 20.9 s groups, 1 runs 34.8 s coverage
+
+features/test.feature:32  Simple test of no judges at all
+  line  33  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  34  not redundant  Given I run bin/judges with "test --judge some ."
+            without it, line 35 crashes: undefined method 'zero?' for nil (NoMethodError)  [check crashes]
+  removable together: line 33
+  cost: 3 runs 107.5 s baseline, 2 runs 49.0 s alone, 1 runs 15.4 s groups, 1 runs 29.2 s coverage
+
+features/test.feature:37  Simple test of a few judges, with a lib
+  line  38  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 38
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 80.8 s baseline, 1 runs 29.2 s alone, 0 runs 0.0 s groups, 1 runs 30.9 s coverage
+
+features/test.feature:58  Simple test with many runs
+  line  59  not redundant  Given I make a temp directory
+            without it, line 74 crashes: STDOUT doesn't contain 'All 1 judge(s) and 1 tests passed':  [check crashes]
+  removable together: none
+  cost: 3 runs 75.0 s baseline, 1 runs 22.6 s alone, 0 runs 0.0 s groups
+
+features/test.feature:77  Simple test with many runs and many asserts
+  line  78  not redundant  Given I make a temp directory
+            without it, line 94 crashes: STDOUT doesn't contain 'All 1 judge(s) and 1 tests passed':  [check crashes]
+  removable together: none
+  cost: 3 runs 71.4 s baseline, 1 runs 24.8 s alone, 0 runs 0.0 s groups
+
+features/test.feature:97  Enable only one category
+  line  98  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 98
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 167.3 s baseline, 1 runs 51.4 s alone, 0 runs 0.0 s groups, 1 runs 58.8 s coverage
+
+features/test.feature:128  Test with a pre-condition
+  line 129  not redundant  Given I make a temp directory
+            without it, line 149 crashes: Non-zero exit 1:  [check crashes]
+  removable together: none
+  cost: 3 runs 83.2 s baseline, 1 runs 26.2 s alone, 0 runs 0.0 s groups
+
+features/test.feature:151  Test with a post-assert
+  line 152  not redundant  Given I make a temp directory
+            without it, line 171 crashes: Non-zero exit 1:  [check crashes]
+  removable together: none
+  cost: 3 runs 85.8 s baseline, 1 runs 26.3 s alone, 0 runs 0.0 s groups
+
+features/test.feature:173  Test with exception
+  line 174  not redundant  Given I make a temp directory
+            without it, line 186 crashes: Non-zero exit 1:  [check crashes]
+  removable together: none
+  cost: 3 runs 84.1 s baseline, 1 runs 28.5 s alone, 0 runs 0.0 s groups
+
+features/trim.feature:7  Simple trimming of a factbase, with a query
+  line   8  not redundant  Given I make a temp directory
+            without it, line 11 crashes: STDOUT doesn't contain '1 fact(s) deleted':  [check crashes]
+  line  10  not redundant  Given I run bin/judges with "trim --query '(eq foo 42)' simple.fb"
+            without it, line 11 crashes: STDOUT doesn't contain '1 fact(s) deleted':  [check crashes]
+  removable together: none
+  cost: 3 runs 83.6 s baseline, 2 runs 51.4 s alone, 1 runs 27.6 s groups
+
+features/trim.feature:14  Delete nothing by default
+  line  15  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  17  not redundant  Given I run bin/judges with "trim simple.fb"
+            without it, line 18 crashes: STDOUT doesn't contain 'No facts deleted':  [check crashes]
+  removable together: line 15
+  cost: 3 runs 93.5 s baseline, 2 runs 50.7 s alone, 1 runs 20.2 s groups, 1 runs 32.7 s coverage
+
+features/update.feature:7  Simple run of a few judges
+  line   8  not redundant  Given I make a temp directory
+            without it, line 17 crashes: STDOUT doesn't contain '1 judge(s) processed':  [check crashes]
+  removable together: none
+  cost: 3 runs 84.1 s baseline, 1 runs 29.3 s alone, 0 runs 0.0 s groups
+
+features/update.feature:21  Generate a summary fact, with errors
+  line  22  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 22
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 102.2 s baseline, 1 runs 35.3 s alone, 0 runs 0.0 s groups, 1 runs 32.1 s coverage
+
+features/update.feature:33  Append to existing summary fact, with errors
+  line  34  not redundant  Given I make a temp directory
+            without it, line 41 crashes: STDOUT doesn't contain 'Summary fact not found':  [check crashes]
+  removable together: none
+  cost: 3 runs 129.0 s baseline, 1 runs 26.3 s alone, 0 runs 0.0 s groups
+
+features/update.feature:48  Delete a previous summary fact and create new one
+  line  49  not redundant  Given I make a temp directory
+            without it, line 56 crashes: STDOUT doesn't contain 'Summary fact not found':  [check crashes]
+  removable together: none
+  cost: 3 runs 118.0 s baseline, 1 runs 29.5 s alone, 0 runs 0.0 s groups
+
+features/update.feature:61  Skips the judge on lifetime running out
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+features/update.feature:78  Use options from a file
+  line  79  not redundant  Given I make a temp directory
+            without it, line 92 crashes: STDOUT doesn't contain '1 judge(s) processed':  [check crashes]
+  removable together: none
+  cost: 3 runs 102.6 s baseline, 1 runs 45.9 s alone, 0 runs 0.0 s groups
+
+features/update.feature:96  Simple run with a timeout for a judge
+  line  97  not redundant  Given I make a temp directory
+            without it, line 105 crashes: STDOUT doesn't contain '1 judge(s) processed':  [check crashes]
+  removable together: none
+  cost: 3 runs 98.0 s baseline, 1 runs 51.5 s alone, 0 runs 0.0 s groups
+
+features/update.feature:109  Simple run of a few judges, with a lib
+  line 110  not redundant  Given I make a temp directory
+            without it, line 121 crashes: STDOUT doesn't contain '1 judge(s) processed':  [check crashes]
+  removable together: none
+  cost: 3 runs 85.8 s baseline, 1 runs 29.9 s alone, 0 runs 0.0 s groups
+
+features/update.feature:125  The update fails when a bug in a judge
+  line 126  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 126
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 80.2 s baseline, 1 runs 27.5 s alone, 0 runs 0.0 s groups, 1 runs 26.2 s coverage
+
+features/update.feature:135  The update fails when a broken Ruby syntax in a judge
+  line 136  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 136
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 82.4 s baseline, 1 runs 20.4 s alone, 0 runs 0.0 s groups, 1 runs 30.4 s coverage
+
+features/update.feature:145  Avoid duplicate insert on error in the middle
+  line 146  not redundant  Given I make a temp directory
+            without it, line 157 crashes: STDOUT doesn't contain 'Facts: 1':  [check crashes]
+  removable together: none
+  cost: 3 runs 115.5 s baseline, 1 runs 49.0 s alone, 0 runs 0.0 s groups
+
+features/update.feature:159  Simple demote of a single judge
+  line 160  not redundant  Given I make a temp directory
+            without it, line 177 crashes: STDOUT doesn't contain '3 judge(s) processed':  [check crashes]
+  removable together: none
+  cost: 3 runs 88.1 s baseline, 1 runs 46.6 s alone, 0 runs 0.0 s groups
+
+features/update.feature:180  Demote multiple judges
+  line 181  not redundant  Given I make a temp directory
+            without it, line 203 crashes: STDOUT doesn't contain '4 judge(s) processed':  [check crashes]
+  removable together: none
+  cost: 3 runs 93.5 s baseline, 1 runs 41.7 s alone, 0 runs 0.0 s groups
+
+features/update.feature:206  Combine boost and demote
+  line 207  not redundant  Given I make a temp directory
+            without it, line 224 crashes: STDOUT doesn't contain '3 judge(s) processed':  [check crashes]
+  removable together: none
+  cost: 3 runs 104.0 s baseline, 1 runs 48.0 s alone, 0 runs 0.0 s groups
+
+features/update.feature:227  Show statistics for judge execution
+  line 228  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 228
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 90.3 s baseline, 1 runs 46.9 s alone, 0 runs 0.0 s groups, 1 runs 33.2 s coverage
+
+features/update.feature:249  Summarize results in statistics
+  left out: does not pass when run alone ('failed',)
+
+features/update.feature:268  Accept a fractional timeout for a judge
+  line 269  not redundant  Given I make a temp directory
+            without it, line 277 crashes: STDOUT doesn't contain 'Update completed in 1 cycle(s), did nothing':  [check crashes]
+  removable together: none
+  cost: 3 runs 109.6 s baseline, 1 runs 47.3 s alone, 0 runs 0.0 s groups
+
+features/update.feature:280  Accept a fractional lifetime
+  line 281  not redundant  Given I make a temp directory
+            without it, line 287 crashes: STDOUT doesn't contain 'Update completed in 1 cycle(s)':  [check crashes]
+  removable together: none
+  cost: 3 runs 113.8 s baseline, 1 runs 37.3 s alone, 0 runs 0.0 s groups
+
+features/version.feature:7  Print the version
+  line   8  redundant      Given I make a temp directory
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 8
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 101.8 s baseline, 1 runs 27.6 s alone, 0 runs 0.0 s groups, 1 runs 26.2 s coverage
+
+=== 54 scenarios, 52 analysed, 2 left out
+64 steps checked, 25 redundant alone, 39 not redundant, 26 removable together
+why the needed steps are needed: 38 check crashes, 1 step breaks
+group search: 51 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+18 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 25 redundant steps: 23 not measurable, 2 not measured; 3 groups: 2 not measurable, 1 not measured
+
+cost: 162 runs 5357.8 s baseline, 64 runs 2013.7 s alone, 33 runs 923.2 s groups, 22 runs 797.0 s coverage
+total: 281 runs of Cucumber-Ruby in 9091.7 s

@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+quick-translate,features/target_import.feature,25,src/Source.res.mjs:94,yes,if (cellIndex !== colIndex) {,if (false) {,yes,step 31,no (the line does not run),yes
+quick-translate,features/target_import.feature,25,src/Source.res.mjs:95,yes,return cell;,;,yes,step 31,no (the line does not run),yes
+quick-translate,features/target_import.feature,25,src/Source.res.mjs:99,yes,"return Stdlib_Option.mapOr(Belt_MapString.get(targetMap, idCell.value), DataSheet.Cell.empty(), value => DataSheet.Cell.make(undefined, undefined, undefined, value));",;,yes,step 31,no (the line does not run),yes
+quick-translate,features/target_import.feature,25,src/Source.res.mjs:36,no,"let value = Stdlib_Option.mapOr(Stdlib_Option.flatMap(b[0], key => Belt_MapString.get(targetMap, key.value)), DataSheet.Cell.empty(), value => DataSheet.Cell.make(undefined, undefined, undefined, value));",;,yes,step 31,yes,no
+quick-translate,features/target_import.feature,25,src/DataSheet.res.mjs:16,no,let expr = exprOpt !== undefined ? Primitive_option.valFromOption(exprOpt) : undefined;,;,yes,step 31,yes,no
+quick-translate,features/target_import.feature,25,src/Source.res.mjs:39,no,return [header].concat(body);,;,yes,step 31,yes,no
+quick-translate,features/target_import.feature,67,src/Source.res.mjs:91,yes,return row;,;,yes,step 73,no (the line does not run),yes
+quick-translate,features/target_import.feature,67,src/Source.res.mjs:90,yes,if (rowIndex === 0) {,if (false) {,yes,step 73,no (the line does not run),yes
+quick-translate,features/target_import.feature,67,src/Source.res.mjs:98,yes,if (idCell !== undefined) {,if (false) {,yes,step 73,no (the line does not run),yes
+quick-translate,features/target_import.feature,67,src/Source.res.mjs:37,no,return b.concat([value]);,;,yes,step 73,yes,no
+quick-translate,features/target_import.feature,67,src/FileUtils.res.mjs:9,no,"return fileNameArray.slice(0, fileNameArray.length - 1 | 0).join("""");",;,yes,step 73,yes,no
+quick-translate,features/target_import.feature,67,src/Source.res.mjs:82,no,let column = FileUtils.fileNameWithoutExt(fileName);,;,yes,step 73,yes,no

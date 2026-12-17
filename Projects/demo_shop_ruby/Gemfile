@@ -1,0 +1,7 @@
+# The demo shop of bdd-tool.py, written for Cucumber-Ruby. Same feature files, same right answers as
+# Projects/demo_shop (Behave), demo_shop_js (Cucumber.js) and demo_shop_java (Cucumber-JVM).
+# The gems are installed in vendor/bundle (bundle config set --local path vendor/bundle; bundle install).
+source "https://rubygems.org"
+
+gem "cucumber", "12.0.1"
+gem "rspec-expectations", "3.13.6"

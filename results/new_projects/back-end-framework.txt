@@ -1,0 +1,287 @@
+Project:   C:\gh\cand_11_Dec\back-end-framework
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/features
+Maven compiled the copy once in 76.6 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/features/accountsDelete.feature:11  Delete blocked account
+  line   4  not redundant  Given the system is ready and i log with email "admin@admin.com" and password "1234"
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.getAccountById(java.lang.Integer)" because "this.bankService"   [step breaks]
+  line  12  not redundant  Given a customer has an account with id 170
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "java.lang.Integer.intValue()" because "accountId" is null  [step breaks]
+  line  13  not redundant  When the customer tries to delete the account
+            without it, line 14 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  removable together: none
+  cost: 3 runs 86.3 s baseline, 3 runs 75.0 s alone, 4 runs 105.9 s groups
+
+src/test/resources/features/accountsDelete.feature:16  Delete account in debt
+  line   4  not redundant  Given the system is ready and i log with email "admin@admin.com" and password "1234"
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.getAccountById(java.lang.Integer)" because "this.bankService"   [step breaks]
+  line  17  not redundant  Given a customer has an account with id 171
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "java.lang.Integer.intValue()" because "accountId" is null  [step breaks]
+  line  18  not redundant  When the customer tries to delete the account
+            without it, line 19 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  removable together: none
+  cost: 3 runs 83.8 s baseline, 3 runs 74.6 s alone, 4 runs 104.4 s groups
+
+src/test/resources/features/accountsDelete.feature:21  Delete account in debt and blocked
+  line   4  not redundant  Given the system is ready and i log with email "admin@admin.com" and password "1234"
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.getAccountById(java.lang.Integer)" because "this.bankService"   [step breaks]
+  line  22  not redundant  Given a customer has an account with id 172
+            without it, line 23 crashes: java.lang.NullPointerException: Cannot invoke "java.lang.Integer.intValue()" because "accountId" is null  [step breaks]
+  line  23  not redundant  When the customer tries to delete the account
+            without it, line 24 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  removable together: none
+  cost: 3 runs 87.6 s baseline, 3 runs 74.3 s alone, 4 runs 110.3 s groups
+
+src/test/resources/features/accountsLogin.feature:6  Logged account information
+  line   4  not redundant  Given the system is ready and i log with email "john.doe@example.com" and password "password123"
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.getLoggedUserAccounts()" because "this.bankService" is null  [step breaks]
+  line   7  redundant      When i request this users account information
+            coverage: weak, 12 product lines run only because of it: src/main/java/org/example/api/data/controllers/AccountController.java:56, 57, 60, 65, 68, 69, 74, 75, 77, src/main/java/org/example/api/service/AccountService.java:38 and 2 more
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  removable together: line 7
+  cost: 3 runs 76.0 s baseline, 2 runs 57.5 s alone, 1 runs 28.6 s groups, 2 runs 64.6 s coverage, 8 runs 277.8 s mutation
+
+src/test/resources/features/accountsLogin.feature:10  Logged account amount
+  line   4  not redundant  Given the system is ready and i log with email "john.doe@example.com" and password "password123"
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.getLoggedUserAmount()" because "this.bankService" is null  [step breaks]
+  line  11  redundant      When i request this users account amount
+            coverage: weak, 16 product lines run only because of it: src/main/java/org/example/api/data/controllers/AccountController.java:83, 84, 87, 92, 95, 96, 101, 102, 105, 106 and 6 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  removable together: line 11
+  cost: 3 runs 65.9 s baseline, 2 runs 38.5 s alone, 1 runs 20.5 s groups, 2 runs 49.6 s coverage, 7 runs 228.3 s mutation
+
+src/test/resources/features/createCards.feature:3  A customer registers, creates N Accounts and M cards associated to those accounts.
+  line   4  not redundant  Given The customer registers with <naccounts> accounts, <ncards> cards and an initial amount of <amount>
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "org.example.api.data.entity.Customer.getEmail()" because the return value of "org.example.context.TestC  [step breaks]
+  line   5  not redundant  When The customer logs in with their register credentials
+            without it, line 6 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.doGetLoggedUserCards()" because "this.bankService" is null  [step breaks]
+  line   6  redundant      And The customer checks their cards
+            coverage: weak, 13 product lines run only because of it: src/main/java/org/example/api/data/controllers/CardController.java:127, 129, 130, 131, 132, 133, src/main/java/org/example/api/service/CardService.java:41, src/main/java/org/example/apicalls/service/BankService.java:292, src/main/java/org/example/apicalls/utils/JsonConverter.java:14, 16 and 3 more
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  removable together: line 6
+  cost: 3 runs 73.5 s baseline, 3 runs 66.2 s alone, 4 runs 99.6 s groups, 2 runs 61.3 s coverage, 8 runs 244.5 s mutation
+
+src/test/resources/features/createCards.feature:16  Creating a card to your own account
+  line  17  not redundant  Given I have logged in with email "john.doe@example.com" and password "password123"
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.doNewCard(java.lang.Integer, org.example.api.data.entity.Card$  [step breaks]
+  line  18  not redundant  When I create a card to the account: 1
+            without it, line 19 crashes: org.junit.ComparisonFailure: expected:<C[ard created successfully]> but was:<C[orrect authentication]>  [check crashes]
+  removable together: none
+  cost: 3 runs 67.8 s baseline, 2 runs 45.4 s alone, 1 runs 22.7 s groups
+
+src/test/resources/features/createCards.feature:22  Creating a card to other one account
+  line  23  not redundant  Given I have logged in with email "john.doe@example.com" and password "password123"
+            without it, line 24 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.doNewCard(java.lang.Integer, org.example.api.data.entity.Card$  [step breaks]
+  line  24  not redundant  When I create a card to the account: 2
+            without it, line 25 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  removable together: none
+  cost: 3 runs 76.6 s baseline, 2 runs 40.1 s alone, 1 runs 22.4 s groups
+
+src/test/resources/features/customerRegistrationUpdate.feature:3  A customer registers with a new account, updates their name and credentials, and verifies the changes
+  line   5  not redundant  Given The customer registers with random email, name, surname and password
+            without it, line 6 crashes: java.lang.NullPointerException: Cannot invoke "org.example.api.data.entity.Customer.getEmail()" because the return value of "org.example.context.TestC  [step breaks]
+  line   6  not redundant  And The customer logs in with their register credentials
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.doUpdateNameAndSurname(String, String)" because "this.bankServ  [step breaks]
+  line   7  redundant      When The customer updates their name to "Rafa" and surname "Laguna"
+            coverage: weak, 18 product lines run only because of it: src/main/java/org/example/api/data/controllers/CustomerController.java:119, 120, 124, 125, 126, src/main/java/org/example/api/service/CustomerService.java:33, 71, 72, 73, 74 and 8 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   8  redundant      And The customer updates their email to "rafa.laguna6@example.com" and password to "newPassword123"
+            coverage: weak, 16 product lines run only because of it: src/main/java/org/example/api/data/controllers/CustomerController.java:88, 89, 97, 98, src/main/java/org/example/api/service/CustomerService.java:38, 55, 56, src/main/java/org/example/apicalls/service/BankService.java:189, 190, 191 and 6 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 7 and 8
+  together: coverage weak, 38 product lines run only because of the group: src/main/java/org/example/api/data/controllers/CustomerController.java:88, 89, 97, 98, 119, 120, 124, 125, 126, src/main/java/org/example/api/service/CustomerService.java:33 and 28 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 68.2 s baseline, 4 runs 102.7 s alone, 11 runs 233.8 s groups, 4 runs 112.9 s coverage, 10 runs 302.5 s mutation
+
+src/test/resources/features/deleteCustomer.feature:7  Register a new customer with a new account and delete his customer registration by id
+  line   4  redundant      Given the system is ready for user authentication
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 6 it finds (6 made)
+  line   8  not redundant  Given I have registered with name "paula", surname "Calvente", email "paula@example.com" and password "password"
+            without it, line 10 crashes: jakarta.ws.rs.ProcessingException: RESTEASY003145: Unable to find a MessageBodyReader of content-type */* and type class org.example.api.data.entity.C  [step breaks]
+  line   9  not redundant  And I login with email "admin@admin.com" and password "1234"
+            without it, line 10 crashes: jakarta.ws.rs.ProcessingException: RESTEASY003145: Unable to find a MessageBodyReader of content-type */* and type class org.example.api.data.entity.C  [step breaks]
+  line  10  redundant      When The customer deletes his customer registration by id
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 3 of the 6 it finds (6 made)
+  removable together: lines 4, 8 and 10
+  together: coverage weak, 43 product lines run only because of the group: src/main/java/org/example/api/data/controllers/AccountController.java:250, 251, 254, 257, 258, 259, src/main/java/org/example/api/data/controllers/AuthenticationController.java:40, 41, 42, 43 and 33 more
+  together: mutants: without the group the scenario misses 3 of the 6 it finds
+  cost: 3 runs 76.2 s baseline, 4 runs 102.5 s alone, 3 runs 67.4 s groups, 4 runs 111.4 s coverage, 21 runs 567.4 s mutation
+
+src/test/resources/features/feature1.feature:7  Register a new customer
+  line   5  redundant      Given the system is ready for user authentication
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line   8  not redundant  When I register with name "John", surname "Doe", email "probando5@example.com" and password "password123"
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "jakarta.ws.rs.core.Response.readEntity(java.lang.Class)" because "response" is null  [check crashes]
+  removable together: line 5
+  cost: 3 runs 81.8 s baseline, 2 runs 50.5 s alone, 1 runs 20.9 s groups, 2 runs 57.0 s coverage, 11 runs 308.8 s mutation
+
+src/test/resources/features/feature1.feature:11  Login with valid credentials
+  line   5  redundant      Given the system is ready for user authentication
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  12  not redundant  Given I have registered with name "John", surname "Doe", email "probando6@example.com" and password "password123"
+            without it, line 14 crashes: org.junit.ComparisonFailure: expected:<[Correct authentication]> but was:<[Invalid credentials]>  [check crashes]
+  line  13  not redundant  When I login with email "probando6@example.com" and password "password123"
+            without it, line 14 crashes: org.junit.ComparisonFailure: expected:<[Correct authentication]> but was:<[You have registered successfully.]>  [check crashes]
+  removable together: line 5
+  cost: 3 runs 79.3 s baseline, 3 runs 74.5 s alone, 4 runs 91.1 s groups, 2 runs 57.0 s coverage, 9 runs 297.3 s mutation
+
+src/test/resources/features/feature1.feature:16  Login with invalid credentials
+  line   5  redundant      Given the system is ready for user authentication
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  17  not redundant  When I login with email "invalid@example.com" and password "wrongpassword"
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "jakarta.ws.rs.core.Response.readEntity(java.lang.Class)" because "response" is null  [check crashes]
+  removable together: line 5
+  cost: 3 runs 72.1 s baseline, 2 runs 45.3 s alone, 1 runs 23.1 s groups, 2 runs 53.5 s coverage, 7 runs 234.1 s mutation
+
+src/test/resources/features/feature1.feature:20  Logout after logging in
+  line   5  redundant      Given the system is ready for user authentication
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  21  not redundant  Given I have logged in with email "probando3@example.com" and password "password123"
+            without it, line 23 crashes: org.junit.ComparisonFailure: expected:<[Logged out successfully. Cookies cleared.]> but was:<[You have to log in first]>  [check crashes]
+  line  22  not redundant  When I log out
+            without it, line 23 crashes: org.junit.ComparisonFailure: expected:<[Logged out successfully. Cookies cleared.]> but was:<[Correct authentication]>  [check crashes]
+  removable together: line 5
+  cost: 3 runs 75.0 s baseline, 3 runs 74.1 s alone, 4 runs 83.4 s groups, 2 runs 51.4 s coverage, 8 runs 233.9 s mutation
+
+src/test/resources/features/getTransfers.feature:6  Logged customer accounts
+  line   4  not redundant  Given the system is ready and i log with email "john.doe@example.com" and password "password123"
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.getLoggedUserAccounts()" because "this.bankService" is null  [step breaks]
+  line   7  redundant      When i request this users account information
+            coverage: weak, 12 product lines run only because of it: src/main/java/org/example/api/data/controllers/AccountController.java:56, 57, 60, 65, 68, 69, 74, 75, 77, src/main/java/org/example/api/service/AccountService.java:38 and 2 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  removable together: line 7
+  cost: 3 runs 67.4 s baseline, 2 runs 42.6 s alone, 1 runs 19.2 s groups, 2 runs 50.5 s coverage, 7 runs 214.3 s mutation
+
+src/test/resources/features/getTransfers.feature:11  All logged customer main account Transfers
+  line   4  not redundant  Given the system is ready and i log with email "john.doe@example.com" and password "password123"
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.getTransferHistory(int)" because "this.bankService" is null  [step breaks]
+  line  12  not redundant  When i request all transfers with accountId <accId>
+            without it, line 14 crashes: jakarta.ws.rs.ProcessingException: RESTEASY003145: Unable to find a MessageBodyReader of content-type text/plain;charset=UTF-8 and type interface java  [check crashes]
+  removable together: none
+  cost: 3 runs 66.7 s baseline, 2 runs 42.5 s alone, 1 runs 21.4 s groups
+
+src/test/resources/features/lessThan1kTransfer.feature:3  A customer with an account with less than 1000€ does a transfer to another user of 1500€
+  line   4  not redundant  Given The customer registers with <numberOfAccounts> accounts, <ncards> cards and an initial amount of <money>
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "org.example.api.data.entity.Customer.getEmail()" because the return value of "org.example.context.TestC  [step breaks]
+  line   5  not redundant  And The customer logs in with their register credentials
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.doNewTransfer(org.example.api.data.request.TransferRequest, ja  [step breaks]
+  line   7  not redundant  When The customer make a transfer with their main account and transferAmount <transferAmount> to an account with id <receiverAccountId>
+            without it, line 8 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  removable together: none
+  cost: 3 runs 68.4 s baseline, 3 runs 68.6 s alone, 4 runs 86.4 s groups
+
+src/test/resources/features/loginTest.feature:3  The customer logins with a user to test GenericSteps
+  line   4  not redundant  When The customer logins with  email "<email>" and  password "<password>"
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "jakarta.ws.rs.core.Response.getStatus()" because "response" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 69.6 s baseline, 1 runs 21.2 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/rolesCustomer.feature:3  Obtain Customer list
+  line   4  not redundant  Given the system is ready and i log with email "<email>" and password "<pwd>"
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "org.example.apicalls.service.BankService.getAllCustomersList()" because "this.bankService" is null  [step breaks]
+  line   5  not redundant  When i request all Customers list
+            without it, line 6 fails: java.lang.AssertionError: expected:<403> but was:<200>  [check fails]
+  removable together: none
+  cost: 3 runs 66.7 s baseline, 2 runs 42.3 s alone, 1 runs 21.7 s groups
+
+src/test/resources/features/rolesCustomer.feature:15  Delete Customer's account
+  line  16  not redundant  Given the system is ready and i log with email "<email>" and password "<pwd>"
+            without it, line 18 fails: org.opentest4j.AssertionFailedError  [check fails]
+  line  17  not redundant  When i try to delete an another customer's account
+            without it, line 18 fails: org.opentest4j.AssertionFailedError  [check fails]
+  removable together: none
+  cost: 3 runs 70.6 s baseline, 2 runs 46.3 s alone, 1 runs 24.0 s groups
+
+src/test/resources/features/withdraw.feature:8  Create a withdrawal within the daily and monthly limit
+  line   4  not redundant  Given The customer registers with 1 accounts, 1 cards and an initial amount of 2000.0
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "org.example.api.data.entity.Customer.getEmail()" because the return value of "org.example.context.TestC  [step breaks]
+  line   5  not redundant  And The customer logs in with their register credentials
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot read field "proxy" because "this.bankService" is null  [step breaks]
+  line   6  not redundant  And I set the test cardId to my first registered card
+            without it, line 9 fails: java.lang.AssertionError: No hay cardId en contexto (usa 'I set the test cardId ...')  [step breaks]
+  line   9  redundant      When I update the daily limit to 1000.0 for the current card
+            coverage: weak, 16 product lines run only because of it: src/main/java/org/example/api/data/controllers/CardController.java:139, 140, 144, 145, 148, 149, 150, 152, 153, 157 and 6 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  10  redundant      And I update the monthly limit to 5000.0 for the current card
+            coverage: weak, 16 product lines run only because of it: src/main/java/org/example/api/data/controllers/CardController.java:174, 175, 179, 180, 183, 184, 185, 187, 188, 192 and 6 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  11  redundant      And I create a withdraw of 50.0 EUR with the current card
+            coverage: weak, 49 product lines run only because of it: src/main/java/org/example/api/data/controllers/WithdrawController.java:56, 57, 60, 61, 62, 65, 68, 73, 74, 77 and 39 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 6, 9, 10 and 11
+  together: coverage weak, 81 product lines run only because of the group: src/main/java/org/example/api/data/controllers/CardController.java:139, 140, 144, 145, 148, 149, 150, 152, 153, 157 and 71 more
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 68.1 s baseline, 6 runs 135.7 s alone, 8 runs 173.1 s groups, 5 runs 127.6 s coverage, 16 runs 375.0 s mutation
+
+src/test/resources/features/withdraw.feature:14  Surpass the daily limit
+  line   4  not redundant  Given The customer registers with 1 accounts, 1 cards and an initial amount of 2000.0
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "org.example.api.data.entity.Customer.getEmail()" because the return value of "org.example.context.TestC  [step breaks]
+  line   5  not redundant  And The customer logs in with their register credentials
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot read field "proxy" because "this.bankService" is null  [step breaks]
+  line   6  not redundant  And I set the test cardId to my first registered card
+            without it, line 15 fails: java.lang.AssertionError: No hay cardId en contexto (usa 'I set the test cardId ...')  [step breaks]
+  line  15  not redundant  When I update the daily limit to 300.0 for the current card
+            without it, line 19 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  line  16  not redundant  And I create a withdraw of 250.0 EUR with the current card
+            without it, line 19 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  line  18  not redundant  When I create a withdraw of 100.0 EUR with the current card
+            without it, line 19 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  removable together: none
+  cost: 3 runs 69.0 s baseline, 6 runs 133.4 s alone, 26 runs 552.1 s groups
+
+src/test/resources/features/withdraw.feature:21  Surpass the monthly limit
+  line   4  not redundant  Given The customer registers with 1 accounts, 1 cards and an initial amount of 2000.0
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "org.example.api.data.entity.Customer.getEmail()" because the return value of "org.example.context.TestC  [step breaks]
+  line   5  not redundant  And The customer logs in with their register credentials
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot read field "proxy" because "this.bankService" is null  [step breaks]
+  line   6  not redundant  And I set the test cardId to my first registered card
+            without it, line 22 fails: java.lang.AssertionError: No hay cardId en contexto (usa 'I set the test cardId ...')  [step breaks]
+  line  22  not redundant  When I update the daily limit to 10000.0 for the current card
+            without it, line 25 crashes: org.junit.ComparisonFailure: expected:<Saldo [mensual insuficiente, saldo restante mensual]: 100.0> but was:<Saldo [diario insuficiente, saldo restant  [check crashes]
+  line  23  not redundant  And I update the monthly limit to 1500.0 for the current card
+            without it, line 25 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  line  24  not redundant  And I repeatedly create withdraws summing to 1600.0 EUR with the current card
+            without it, line 25 fails: java.lang.AssertionError: expected:<400> but was:<200>  [check fails]
+  removable together: none
+  cost: 3 runs 70.2 s baseline, 6 runs 137.8 s alone, 26 runs 562.8 s groups
+
+src/test/resources/features/withdraw.feature:27  Update limits and try again
+  line   4  not redundant  Given The customer registers with 1 accounts, 1 cards and an initial amount of 2000.0
+            without it, line 5 crashes: java.lang.NullPointerException: Cannot invoke "org.example.api.data.entity.Customer.getEmail()" because the return value of "org.example.context.TestC  [step breaks]
+  line   5  not redundant  And The customer logs in with their register credentials
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot read field "proxy" because "this.bankService" is null  [step breaks]
+  line   6  not redundant  And I set the test cardId to my first registered card
+            without it, line 28 fails: java.lang.AssertionError: No hay cardId en contexto (usa 'I set the test cardId ...')  [step breaks]
+  line  28  redundant      When I update the daily limit to 500.0 for the current card
+            coverage: weak, 16 product lines run only because of it: src/main/java/org/example/api/data/controllers/CardController.java:139, 140, 144, 145, 148, 149, 150, 152, 153, 157 and 6 more
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  29  redundant      And I update the monthly limit to 2000.0 for the current card
+            coverage: weak, 16 product lines run only because of it: src/main/java/org/example/api/data/controllers/CardController.java:174, 175, 179, 180, 183, 184, 185, 187, 188, 192 and 6 more
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  30  redundant      And I create a withdraw of 400.0 EUR with the current card
+            coverage: weak, 49 product lines run only because of it: src/main/java/org/example/api/data/controllers/WithdrawController.java:56, 57, 60, 61, 62, 65, 68, 73, 74, 77 and 39 more
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  removable together: lines 6, 28, 29 and 30
+  together: coverage weak, 81 product lines run only because of the group: src/main/java/org/example/api/data/controllers/CardController.java:139, 140, 144, 145, 148, 149, 150, 152, 153, 157 and 71 more
+  together: mutants: without the group the scenario misses 1 of the 4 it finds
+  cost: 3 runs 70.7 s baseline, 6 runs 134.5 s alone, 8 runs 175.0 s groups, 5 runs 133.4 s coverage, 20 runs 512.5 s mutation
+
+=== 24 scenarios, 24 analysed, 0 left out
+74 steps checked, 18 redundant alone, 56 not redundant, 21 removable together
+why the needed steps are needed: 33 step breaks, 13 check fails, 10 check crashes
+group search: 20 scenarios with the exact search (every set tried: the largest group), 4 with ddmin + pair check (more Given/When steps)
+coverage: 18 redundant steps: 6 strong, 12 weak; 4 groups: 4 weak
+mutation: 72 mutants, 41 found by the unchanged scenario; finds lost without a redundant step: 16 of 63, without the group: 6 of 15
+
+cost: 72 runs 1757.4 s baseline, 74 runs 1726.2 s alone, 120 runs 2669.8 s groups, 34 runs 930.2 s coverage, 132 runs 3796.3 s mutation
+total: 432 runs of Cucumber-JVM in 10879.9 s

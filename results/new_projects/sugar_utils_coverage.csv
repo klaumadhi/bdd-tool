@@ -1,0 +1,7 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+sugar_utils,features/change_file_access.feature,6,step 7,not measurable,0,0,
+sugar_utils,features/change_file_access.feature,6,step 8,not measurable,0,0,
+sugar_utils,features/lock_file.feature,4,step 6,not measurable,0,0,
+sugar_utils,features/lock_file.feature,16,step 18,not measurable,0,0,
+sugar_utils,features/read_file.feature,22,step 23,not measurable,0,0,
+sugar_utils,features/write_file.feature,14,step 15,not measurable,0,0,

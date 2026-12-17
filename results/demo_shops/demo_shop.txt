@@ -1,0 +1,317 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects\demo_shop
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_ir\Scripts\python.exe
+Features:  features
+Note:      --mutation is only for Cucumber-JVM: this run measures the coverage only
+Coverage:  coverage.py 7.16.2
+
+features/cache.feature:3  First visit
+  line   4  redundant      Given the cache is warmed up
+            coverage: weak, 1 product line runs only because of it: shop/page_cache.py:6
+  line   5  redundant      When a visitor opens the start page
+            coverage: weak, 1 product line runs only because of it: shop/page_cache.py:10
+  removable together: lines 4 and 5
+  together: coverage weak, 2 product lines run only because of the group: shop/page_cache.py:6, 10
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 4.3 s baseline, 2 runs 3.3 s alone, 1 runs 1.8 s groups, 4 runs 11.0 s coverage
+
+features/cache.feature:8  Second visit is served from the cache
+  left out: does not pass when run alone ('failed',)
+
+features/cart.feature:3  Totals for different items
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  redundant      And the customer database is loaded
+            coverage: weak, 1 product line runs only because of it: shop/accounts.py:3
+  line   6  not redundant  When a guest puts "<item>" in the cart
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'cart'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 2.4 s baseline, 3 runs 2.6 s alone, 4 runs 4.0 s groups, 2 runs 6.6 s coverage
+
+features/coupon_codes.feature:3  Prices with and without a coupon
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line   6  not redundant  And a registered customer "Ann"
+            without it, line 7 crashes: KeyError: 'unknown customer Ann'  [step breaks]
+  line   7  not redundant  And Ann is logged in
+            without it, line 10 crashes: PermissionError: coupons need a logged in customer  [step breaks]
+  line   8  redundant      And the shop is open
+            coverage: weak, 4 product lines run only because of it: shop/store.py:3, 4, 8, 9
+  line   9  not redundant  When Ann adds "<item>" to the cart
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  10  not redundant  And Ann uses the coupon "<code>"
+            without it, line 11 fails: the total is 10.00  [check fails]
+  removable together: line 8
+  cost: 3 runs 2.8 s baseline, 7 runs 6.7 s alone, 36 runs 37.3 s groups, 2 runs 6.3 s coverage
+
+features/coupons.feature:8  Customer pays with a coupon
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 11 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  redundant      And the shop is open
+            coverage: weak, 4 product lines run only because of it: shop/store.py:3, 4, 8, 9
+  line   6  not redundant  And the customer database is loaded
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line   9  not redundant  Given a registered customer "Ann"
+            without it, line 10 crashes: KeyError: 'unknown customer Ann'  [step breaks]
+  line  10  not redundant  And Ann is logged in
+            without it, line 13 crashes: PermissionError: coupons need a logged in customer  [step breaks]
+  line  11  redundant      And Ann has an empty cart
+            coverage: strong, no product line runs only because of it
+  line  12  not redundant  When Ann adds "pen" to the cart
+            without it, line 14 fails: the total is 0.00  [check fails]
+  line  13  not redundant  And Ann applies the coupon "SAVE10"
+            without it, line 14 fails: the total is 10.00  [check fails]
+  removable together: lines 5 and 11
+  together: coverage weak, 4 product lines run only because of the group: shop/store.py:3, 4, 8, 9
+  cost: 3 runs 2.8 s baseline, 8 runs 9.5 s alone, 44 runs 49.6 s groups, 4 runs 10.7 s coverage
+
+features/coupons.feature:16  Guest sees the full price
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  redundant      And the shop is open
+            coverage: weak, 4 product lines run only because of it: shop/store.py:3, 4, 8, 9
+  line   6  redundant      And the customer database is loaded
+            coverage: weak, 1 product line runs only because of it: shop/accounts.py:3
+  line  17  not redundant  When a guest puts "book" in the cart
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'cart'  [check crashes]
+  removable together: lines 5 and 6
+  together: coverage weak, 5 product lines run only because of the group: shop/accounts.py:3, shop/store.py:3, 4, 8, 9
+  cost: 3 runs 2.4 s baseline, 4 runs 3.6 s alone, 9 runs 9.7 s groups, 4 runs 10.6 s coverage
+
+features/coupons.feature:20  Customer logs in twice by copy and paste
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  redundant      And the shop is open
+            coverage: weak, 4 product lines run only because of it: shop/store.py:3, 4, 8, 9
+  line   6  not redundant  And the customer database is loaded
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line  21  not redundant  Given a registered customer "Bob"
+            without it, line 22 crashes: KeyError: 'unknown customer Bob'  [step breaks]
+  line  22  redundant      And Bob is logged in
+            coverage: strong, no product line runs only because of it
+  line  23  redundant      And Bob is logged in
+            coverage: strong, no product line runs only because of it
+  line  24  not redundant  When Bob adds "book" to the cart
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  25  not redundant  And Bob applies the coupon "SAVE10"
+            without it, line 26 fails: the total is 20.00  [check fails]
+  removable together: lines 5 and 22
+  together: coverage weak, 4 product lines run only because of the group: shop/store.py:3, 4, 8, 9
+  note: line 23 is redundant alone, but not together with the others
+  cost: 3 runs 2.7 s baseline, 8 runs 7.4 s alone, 43 runs 47.8 s groups, 5 runs 15.4 s coverage
+
+features/delivery.feature:8  A delivery fee that is set twice
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 11 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line   6  redundant      And a registered customer "Ann"
+            coverage: weak, 1 product line runs only because of it: shop/accounts.py:6
+  line   9  redundant      Given the delivery fee is 4.00
+            coverage: strong, no product line runs only because of it
+  line  10  not redundant  And the delivery fee is 2.50
+            without it, line 12 fails: the order total is 14.00  [check fails]
+  line  11  not redundant  When Ann adds "pen" to the cart
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'cart'  [check crashes]
+  removable together: lines 5, 6 and 9
+  together: coverage weak, 2 product lines run only because of the group: shop/accounts.py:3, 6
+  cost: 3 runs 3.4 s baseline, 6 runs 6.9 s alone, 13 runs 14.4 s groups, 4 runs 14.1 s coverage
+
+features/delivery.feature:16  Looking at a product changes nothing
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line   6  not redundant  And a registered customer "Ann"
+            without it, line 17 crashes: KeyError: 'unknown customer Ann'  [step breaks]
+  line  17  redundant      Given Ann is logged in
+            coverage: weak, 2 product lines run only because of it: shop/accounts.py:9, 11
+  line  18  not redundant  And the delivery fee is 0.00
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'delivery_fee'  [check crashes]
+  line  19  redundant      When Ann looks at the product page of "book"
+            coverage: strong, no product line runs only because of it
+  line  20  not redundant  And Ann adds "pen" to the cart
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'cart'  [check crashes]
+  removable together: lines 5, 6, 17 and 19
+  together: coverage weak, 4 product lines run only because of the group: shop/accounts.py:3, 6, 9, 11
+  cost: 3 runs 3.8 s baseline, 7 runs 9.4 s alone, 27 runs 25.2 s groups, 4 runs 11.0 s coverage
+
+features/delivery.feature:23  A book that is added and removed again
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line   6  redundant      And a registered customer "Ann"
+            coverage: weak, 1 product line runs only because of it: shop/accounts.py:6
+  line  24  not redundant  Given the delivery fee is 0.00
+            without it, line 28 crashes: AttributeError: 'Context' object has no attribute 'delivery_fee'  [check crashes]
+  line  25  not redundant  When Ann adds "pen" to the cart
+            without it, line 28 fails: the order total is 0.00  [check fails]
+  line  26  not redundant  And Ann adds "book" to the cart
+            without it, line 27 crashes: ValueError: list.remove(x): x not in list  [step breaks]
+  line  27  not redundant  And Ann removes "book" from the cart
+            without it, line 28 fails: the order total is 30.00  [check fails]
+  removable together: lines 5, 6, 26 and 27
+  together: coverage weak, 3 product lines run only because of the group: shop/accounts.py:3, 6, shop/cart.py:13
+  cost: 3 runs 3.3 s baseline, 7 runs 6.5 s alone, 14 runs 15.6 s groups, 3 runs 10.6 s coverage
+
+features/more_kinds.feature:3  Customer logs in twice in other words
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  not redundant  And the customer database is loaded
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line   6  not redundant  And a registered customer "Bob"
+            without it, line 7 crashes: KeyError: 'unknown customer Bob'  [step breaks]
+  line   7  redundant      And Bob is logged in
+            coverage: strong, no product line runs only because of it
+  line   8  redundant      And Bob signs in
+            coverage: strong, no product line runs only because of it
+  line   9  not redundant  When Bob adds "book" to the cart
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  10  not redundant  And Bob applies the coupon "SAVE10"
+            without it, line 11 fails: the total is 20.00  [check fails]
+  removable together: line 7
+  note: line 8 is redundant alone, but not together with the others
+  cost: 3 runs 2.8 s baseline, 7 runs 8.1 s alone, 36 runs 42.5 s groups, 3 runs 10.3 s coverage
+
+features/more_kinds.feature:13  A step that does nothing
+  line  14  redundant      Given the shop has a logo
+            coverage: strong, no product line runs only because of it
+  line  15  not redundant  And the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  16  not redundant  When a guest puts "pen" in the cart
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'cart'  [check crashes]
+  removable together: line 14
+  cost: 3 runs 2.8 s baseline, 3 runs 4.3 s alone, 4 runs 3.6 s groups, 2 runs 6.2 s coverage
+
+features/more_kinds.feature:20  A hook that loads the customer database
+  line  21  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  22  redundant      And the customer database is loaded
+            coverage: strong, no product line runs only because of it
+  line  23  not redundant  And a registered customer "Ann"
+            without it, line 24 crashes: KeyError: 'unknown customer Ann'  [step breaks]
+  line  24  not redundant  And Ann is logged in
+            without it, line 26 crashes: PermissionError: coupons need a logged in customer  [step breaks]
+  line  25  not redundant  When Ann adds "pen" to the cart
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  26  not redundant  And Ann applies the coupon "SAVE10"
+            without it, line 27 fails: the total is 10.00  [check fails]
+  removable together: line 22
+  cost: 3 runs 3.6 s baseline, 6 runs 6.0 s alone, 26 runs 32.5 s groups, 2 runs 5.5 s coverage
+
+features/more_kinds.feature:29  Two books that are added and removed again
+  line  30  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  31  not redundant  And the delivery fee is 0.00
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'delivery_fee'  [check crashes]
+  line  32  not redundant  When Ann adds "book" to the cart
+            without it, line 35 crashes: ValueError: list.remove(x): x not in list  [step breaks]
+  line  33  not redundant  And Ann adds "pen" to the cart
+            without it, line 36 fails: the order total is 0.00  [check fails]
+  line  34  not redundant  And Ann adds "book" to the cart
+            without it, line 35 crashes: ValueError: list.remove(x): x not in list  [step breaks]
+  line  35  not redundant  And Ann removes 2 "book" from the cart
+            without it, line 36 fails: the order total is 50.00  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 6 runs 5.1 s alone, 26 runs 26.7 s groups
+
+features/more_kinds.feature:38  An order that is confirmed a moment later
+  line  39  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  40  not redundant  When Ann adds "pen" to the cart
+            without it, line 41 crashes: ValueError: an order needs a cart with items  [step breaks]
+  line  41  not redundant  And Ann places the order
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'order'  [check crashes]
+  line  42  not redundant  And Ann waits 1 second
+            without it, line 43 fails: the order is not confirmed yet  [check fails]
+  removable together: none
+  cost: 3 runs 6.0 s baseline, 4 runs 6.0 s alone, 11 runs 13.7 s groups
+
+features/shop_info.feature:3  The price list comes from a table
+  line   4  not redundant  Given the shop sells these items:
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   8  redundant      And the opening hours are:
+            coverage: strong, no product line runs only because of it
+  line  12  not redundant  When a guest puts "pencil" in the cart
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'cart'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 4.1 s baseline, 3 runs 2.8 s alone, 4 runs 5.0 s groups, 2 runs 6.6 s coverage
+
+features/shop_info.feature:15  A welcome text that nobody reads
+  line  16  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  17  redundant      And the welcome text is:
+            coverage: strong, no product line runs only because of it
+  line  21  not redundant  When a guest puts "pen" in the cart
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'cart'  [check crashes]
+  removable together: line 17
+  cost: 3 runs 2.9 s baseline, 3 runs 4.2 s alone, 4 runs 3.6 s groups, 2 runs 6.1 s coverage
+
+features/shop_info.feature:24  A review is written
+  line  25  redundant      Given the shop is open
+            coverage: weak, 4 product lines run only because of it: shop/store.py:3, 4, 8, 9
+  line  26  not redundant  When a guest writes a review:
+            without it, line 30 fails: the shop has no review  [check fails]
+  removable together: line 25
+  cost: 3 runs 4.2 s baseline, 2 runs 1.7 s alone, 1 runs 1.4 s groups, 2 runs 7.0 s coverage
+
+features/shop_info.feature:32  The shop opens in the morning
+  line  33  not redundant  Given the shop is open
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'store'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.3 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/weak_checks.feature:3  A guest's coupon gives no discount
+  line   4  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 5 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line   5  not redundant  When a guest puts "pen" in the cart
+            without it, line 6 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line   6  redundant      And the guest tries the coupon "SAVE10"
+            coverage: weak, 2 product lines run only because of it: shop/cart.py:16, 17
+  removable together: line 6
+  cost: 3 runs 2.8 s baseline, 3 runs 3.9 s alone, 4 runs 5.8 s groups, 2 runs 7.3 s coverage
+
+features/weak_checks.feature:9  An unknown coupon is refused
+  line  10  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  11  not redundant  And the customer database is loaded
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'accounts'  [step breaks]
+  line  12  not redundant  And a registered customer "Ann"
+            without it, line 13 crashes: KeyError: 'unknown customer Ann'  [step breaks]
+  line  13  redundant      And Ann is logged in
+            coverage: weak, 4 product lines run only because of it: shop/accounts.py:9, 11, shop/cart.py:18, 19
+  line  14  not redundant  When Ann adds "pen" to the cart
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  15  not redundant  And Ann tries the coupon "WINTER"
+            without it, line 16 fails: the coupon was not refused  [check fails]
+  removable together: lines 12 and 13
+  together: coverage weak, 5 product lines run only because of the group: shop/accounts.py:6, 9, 11, shop/cart.py:18, 19
+  cost: 3 runs 3.8 s baseline, 6 runs 6.5 s alone, 24 runs 22.6 s groups, 3 runs 9.5 s coverage
+
+features/weak_checks.feature:18  Checks written as Given and When steps
+  line  19  not redundant  Given the shop sells "pen" for 10.00 and "book" for 20.00
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'catalog'  [step breaks]
+  line  20  not redundant  And the shop is open
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'store'  [step breaks]
+  line  21  redundant      And the shop is open for business
+            coverage: strong, no product line runs only because of it
+  line  22  not redundant  When a guest puts "pen" in the cart
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'cart'  [step breaks]
+  line  23  redundant      And the cart total is 10.00
+            coverage: weak, 1 product line runs only because of it: shop/cart.py:23
+  removable together: lines 20, 21 and 23
+  together: coverage weak, 5 product lines run only because of the group: shop/cart.py:23, shop/store.py:3, 4, 8, 9
+  cost: 3 runs 3.8 s baseline, 5 runs 5.2 s alone, 13 runs 13.5 s groups, 4 runs 10.7 s coverage
+
+=== 22 scenarios, 21 analysed, 1 left out
+101 steps checked, 27 redundant alone, 74 not redundant, 33 removable together
+why the needed steps are needed: 48 step breaks, 14 check fails, 12 check crashes
+group search: 10 scenarios with the exact search (every set tried: the largest group), 11 with ddmin + pair check (more Given/When steps)
+1 scenario still passes with every Given and When hidden (a weak check, or no Then step)
+coverage: 27 redundant steps: 12 strong, 15 weak; 9 groups: 9 weak
+
+cost: 66 runs 76.2 s baseline, 101 runs 110.4 s alone, 344 runs 376.3 s groups, 54 runs 165.5 s coverage
+total: 565 runs of Behave in 728.4 s

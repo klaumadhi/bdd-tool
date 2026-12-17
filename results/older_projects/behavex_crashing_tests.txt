@@ -1,0 +1,173 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/crashing_tests.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/crashing_tests.feature:4  Crashing tests should be reported
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   6  not redundant  When I run the behavex command with a crashing test
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 9.2 s baseline, 2 runs 4.3 s alone, 1 runs 1.5 s groups, 2 runs 11.5 s coverage, 8 runs 16.9 s mutation
+
+tests/features/crashing_tests.feature:14  Crashing tests with parallel processes and parallel scheme set as "scenario" should be reported
+  line  15  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  16  redundant      When I setup the behavex command with "2" parallel processes and parallel scheme set as "scenario"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  17  not redundant  And I run the behavex command with a crashing test
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: lines 15 and 16
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 9.1 s baseline, 3 runs 7.3 s alone, 2 runs 4.5 s groups, 4 runs 23.3 s coverage, 9 runs 21.7 s mutation
+
+tests/features/crashing_tests.feature:25  Crashing tests with parallel processes and parallel scheme set as "feature" should be reported
+  line  26  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  27  redundant      When I setup the behavex command with "2" parallel processes and parallel scheme set as "feature"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  28  not redundant  And I run the behavex command with a crashing test
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: lines 26 and 27
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 11.1 s baseline, 3 runs 8.4 s alone, 2 runs 4.4 s groups, 4 runs 26.1 s coverage, 15 runs 23.8 s mutation
+
+tests/features/crashing_tests.feature:36  Exit code should be 1 when step loading fails due to an ImportError
+  line  37  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  38  not redundant  When I run the behavex command targeting the "import_error_features/import_error_tests.feature" feature
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 37
+  cost: 3 runs 9.0 s baseline, 2 runs 4.5 s alone, 1 runs 1.7 s groups, 2 runs 11.6 s coverage, 8 runs 16.8 s mutation
+
+tests/features/crashing_tests.feature:45  XML report should be generated successfully when a step has no matching definition
+  line  46  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  47  not redundant  When I run the behavex command targeting the "xml_report_features/undefined_step_tests.feature" feature
+            without it, line 48 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 46
+  cost: 3 runs 8.8 s baseline, 2 runs 4.4 s alone, 1 runs 1.5 s groups, 2 runs 11.6 s coverage, 7 runs 18.8 s mutation
+
+tests/features/crashing_tests.feature:53  Crashing tests in "<behave_hook>" hook should be reported
+  line  54  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  55  not redundant  When I run the behavex command with a test that crashes in "<behave_hook>" hook with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+            without it, line 56 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 54
+  cost: 3 runs 97.6 s baseline, 2 runs 34.1 s alone, 1 runs 1.6 s groups, 2 runs 71.0 s coverage, 6 runs 199.6 s mutation
+
+tests/features/crashing_tests.feature:85  A crash in "<behave_hook>" hook on "<target>" reports the same statuses in parallel as with a single process
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+tests/features/crashing_tests.feature:124  An interrupted run after a hook failure must leave the feature it never reached untested
+  line 125  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 126  not redundant  When I run the behavex command on "interrupted_run_features" with arguments "--parallel-processes 1"
+            without it, line 127 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 125
+  cost: 3 runs 9.6 s baseline, 2 runs 4.5 s alone, 1 runs 1.5 s groups, 2 runs 12.7 s coverage, 7 runs 19.1 s mutation
+
+tests/features/crashing_tests.feature:134  A crash in "<behave_hook>" hook must be reported with valid allure statuses with "<parallel_processes>" parallel processes
+  line 135  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 136  not redundant  When I run the behavex command on "crashing_features/crashing_environment_tests.feature" with arguments "--formatter=behavex.outputs.formatters.allure_behavex_formatter:AllureBehaveXFormatter --parallel-processes <parallel_processes> -D crashing_behave_hook=<behave_hook>"
+            without it, line 137 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: line 135
+  cost: 3 runs 22.6 s baseline, 2 runs 9.1 s alone, 1 runs 1.5 s groups, 2 runs 20.4 s coverage, 8 runs 34.3 s mutation
+
+tests/features/crashing_tests.feature:147  A crash in "<behave_hook>" hook should only report valid statuses
+  line 148  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 149  not redundant  When I run the behavex command with a test that crashes in "<behave_hook>" hook
+            without it, line 150 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 148
+  cost: 3 runs 23.6 s baseline, 2 runs 9.0 s alone, 1 runs 1.5 s groups, 2 runs 21.5 s coverage, 8 runs 36.0 s mutation
+
+tests/features/crashing_tests.feature:163  A crash in "<behave_hook>" hook must not be reported as passed or skipped
+  line 164  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 165  not redundant  When I run the behavex command with a test that crashes in "<behave_hook>" hook with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+            without it, line 166 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 164
+  cost: 3 runs 37.2 s baseline, 2 runs 14.5 s alone, 1 runs 1.5 s groups, 2 runs 30.5 s coverage, 8 runs 77.0 s mutation
+
+tests/features/crashing_tests.feature:182  A crash in "after_all" hook must not leave the overall status passed with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+  line 183  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 184  not redundant  When I run the behavex command with a test that crashes in "after_all" hook with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+            without it, line 185 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 183
+  cost: 3 runs 20.8 s baseline, 2 runs 9.0 s alone, 1 runs 1.6 s groups, 2 runs 19.3 s coverage, 6 runs 44.6 s mutation
+
+tests/features/crashing_tests.feature:197  A crash in a root cleanup must fail the run with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+  line 198  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 199  not redundant  When I run the behavex command with a test that crashes in "root_cleanup" hook with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+            without it, line 200 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 198
+  cost: 3 runs 21.4 s baseline, 2 runs 14.2 s alone, 1 runs 1.6 s groups, 2 runs 20.1 s coverage, 7 runs 39.1 s mutation
+
+tests/features/crashing_tests.feature:211  A crashing cleanup must set the exit code with "<behave_hook>" hook, "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+  line 212  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 213  not redundant  When I run the behavex command with a test that crashes in "<behave_hook>" hook with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+            without it, line 214 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 212
+  cost: 3 runs 72.1 s baseline, 2 runs 24.8 s alone, 1 runs 1.5 s groups, 2 runs 52.2 s coverage, 7 runs 164.9 s mutation
+
+tests/features/crashing_tests.feature:233  A crashing cleanup must set the exit code of a muted failing scenario with "<behave_hook>" hook, "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+  line 234  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 235  not redundant  When I run the behavex command with a muted failing test that crashes in "<behave_hook>" hook with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+            without it, line 236 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 234
+  cost: 3 runs 53.5 s baseline, 2 runs 18.8 s alone, 1 runs 1.5 s groups, 2 runs 46.4 s coverage, 8 runs 119.2 s mutation
+
+tests/features/crashing_tests.feature:252  A crashing rule cleanup must fail the run even when its only scenario is muted, with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+  line 253  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 254  not redundant  When I run the behavex command with a muted rule test that crashes in "rule_cleanup" hook with "<parallel_processes>" parallel processes and "<parallel_scheme>" parallel scheme
+            without it, line 255 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 253
+  cost: 3 runs 20.7 s baseline, 2 runs 8.4 s alone, 1 runs 1.5 s groups, 2 runs 19.4 s coverage, 9 runs 29.2 s mutation
+
+tests/features/crashing_tests.feature:265  A hook crash message with a CDATA terminator must be kept in the JUnit XML report with "<parallel_processes>" parallel processes
+  line 266  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 267  not redundant  When I run the behavex command with a test that crashes in "before_scenario,cdata_terminator" hook with "<parallel_processes>" parallel processes and "scenario" parallel scheme
+            without it, line 268 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: line 266
+  cost: 3 runs 14.9 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 15.1 s coverage, 7 runs 27.0 s mutation
+
+=== 17 scenarios, 16 analysed, 1 left out
+34 steps checked, 18 redundant alone, 16 not redundant, 18 removable together
+why the needed steps are needed: 16 check crashes
+group search: 16 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 18 redundant steps: 18 strong; 2 groups: 2 strong
+mutation: 96 mutants, 24 found by the unchanged scenario; finds lost without a redundant step: 0 of 28, without the group: 0 of 4
+
+cost: 51 runs 621.2 s baseline, 34 runs 181.4 s alone, 18 runs 30.6 s groups, 36 runs 412.8 s coverage, 128 runs 888.0 s mutation
+total: 267 runs of Behave in 2134.0 s

@@ -1,0 +1,4 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behave-restful,features/features_lang/when/the_request_sends.feature,16,step 7,weak,230,2,behave_restful/_lang_imp/request_builder.py:15 behave_restful/_lang_imp/request_builder.py:16
+behave-restful,features/features_lang/when/the_request_sends.feature,36,step 7,weak,230,2,behave_restful/_lang_imp/request_builder.py:15 behave_restful/_lang_imp/request_builder.py:16
+behave-restful,features/project_creation.feature,24,step 28,weak,226,9,behave_restful/app.py:73 behave_restful/app.py:74 behave_restful/app.py:75 behave_restful/app.py:76 behave_restful/app.py:81 behave_restful/app.py:82 behave_restful/app.py:90 behave_restful/app.py:102 behave_restful/app.py:103

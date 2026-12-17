@@ -1,0 +1,372 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/tag_expressions_v2.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/tag_expressions_v2.feature:11  Basic NOT operation with v2 expressions (should match most scenarios)
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  12  not redundant  When I run behavex with v2 tag expression "not @NONEXISTENT_TAG"
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 15.8 s baseline, 2 runs 8.5 s alone, 1 runs 1.8 s groups, 2 runs 15.5 s coverage, 8 runs 31.7 s mutation
+
+tests/features/tag_expressions_v2.feature:17  Basic OR operation with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  18  not redundant  When I run behavex with v2 tag expression "@PASSING_TAG_1 or @PASSING_TAG_2"
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 12.7 s baseline, 2 runs 5.3 s alone, 1 runs 1.9 s groups, 2 runs 14.9 s coverage, 8 runs 29.3 s mutation
+
+tests/features/tag_expressions_v2.feature:23  Basic AND operation with v2 expressions (existing combination)
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  24  not redundant  When I run behavex with v2 tag expression "@PASSING_TAG_3 and @PASSING_TAG_3_1"
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 10.8 s baseline, 2 runs 5.7 s alone, 1 runs 1.9 s groups, 2 runs 12.9 s coverage, 8 runs 27.3 s mutation
+
+tests/features/tag_expressions_v2.feature:29  Complex AND/OR combination with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  30  not redundant  When I run behavex with v2 tag expression "@AUTORETRY_3 or @AUTORETRY_5"
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 11.4 s baseline, 2 runs 5.4 s alone, 1 runs 1.8 s groups, 2 runs 13.3 s coverage, 9 runs 28.7 s mutation
+
+tests/features/tag_expressions_v2.feature:35  Complex NOT with AND operation using v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  36  not redundant  When I run behavex with v2 tag expression "@ORDERED_TEST and not @ORDER_001"
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 11.0 s baseline, 2 runs 5.1 s alone, 1 runs 1.7 s groups, 2 runs 15.5 s coverage, 11 runs 30.2 s mutation
+
+tests/features/tag_expressions_v2.feature:41  Nested parentheses with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  42  not redundant  When I run behavex with v2 tag expression "(@AUTORETRY or @PRIORITY_TEST) and not @AUTORETRY_PERMANENT_FAILURE"
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 14.8 s baseline, 2 runs 4.9 s alone, 1 runs 1.6 s groups, 2 runs 14.6 s coverage, 10 runs 32.8 s mutation
+
+tests/features/tag_expressions_v2.feature:47  Multiple AND operations with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  48  not redundant  When I run behavex with v2 tag expression "@PRIORITY_TEST and @PRIORITY_001"
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 15.7 s baseline, 2 runs 5.9 s alone, 1 runs 2.1 s groups, 2 runs 15.7 s coverage, 10 runs 33.3 s mutation
+
+tests/features/tag_expressions_v2.feature:53  Case insensitive operations with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  54  not redundant  When I run behavex with v2 tag expression "@AUTORETRY AND @AUTORETRY_RECOVERABLE"
+            without it, line 55 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 12.6 s baseline, 2 runs 4.9 s alone, 1 runs 2.2 s groups, 2 runs 12.9 s coverage, 9 runs 24.1 s mutation
+
+tests/features/tag_expressions_v2.feature:59  Mixed case operations with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  60  not redundant  When I run behavex with v2 tag expression "@AUTORETRY Or @PRIORITY_TEST"
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 13.2 s baseline, 2 runs 6.8 s alone, 1 runs 2.0 s groups, 2 runs 13.3 s coverage, 8 runs 33.1 s mutation
+
+tests/features/tag_expressions_v2.feature:65  NOT at beginning with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  66  not redundant  When I run behavex with v2 tag expression "NOT @AUTORETRY_PERMANENT_FAILURE and @AUTORETRY"
+            without it, line 67 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 12.3 s baseline, 2 runs 5.2 s alone, 1 runs 1.7 s groups, 2 runs 13.7 s coverage, 11 runs 29.3 s mutation
+
+tests/features/tag_expressions_v2.feature:71  Complex expression with multiple parentheses levels
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  72  not redundant  When I run behavex with v2 tag expression "(@PRIORITY_TEST and @PRIORITY_001) or (@ORDERED_TEST and @ORDER_001)"
+            without it, line 73 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 11.6 s baseline, 2 runs 5.4 s alone, 1 runs 1.4 s groups, 2 runs 14.1 s coverage, 11 runs 32.3 s mutation
+
+tests/features/tag_expressions_v2.feature:77  Expression with special characters in tag names
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  78  not redundant  When I run behavex with v2 tag expression "@IMAGE_ATTACHMENT and @HTML_REPORT"
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 15.3 s baseline, 2 runs 8.0 s alone, 1 runs 2.6 s groups, 2 runs 27.2 s coverage, 9 runs 42.9 s mutation
+
+tests/features/tag_expressions_v2.feature:83  Invalid v2 expression syntax should fail gracefully
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  84  not redundant  When I run behavex with invalid v2 tag expression "@PASSING_TAG_1 and"
+            without it, line 85 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 11.4 s baseline, 2 runs 5.9 s alone, 1 runs 3.3 s groups, 2 runs 13.8 s coverage, 7 runs 23.7 s mutation
+
+tests/features/tag_expressions_v2.feature:89  Unbalanced parentheses should fail gracefully
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  90  not redundant  When I run behavex with invalid v2 tag expression "(@PASSING_TAG_1 and @PASSING_TAG_2"
+            without it, line 91 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 11.7 s baseline, 2 runs 5.8 s alone, 1 runs 1.6 s groups, 2 runs 13.7 s coverage, 8 runs 23.0 s mutation
+
+tests/features/tag_expressions_v2.feature:95  Empty expression should pass all scenarios
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  96  not redundant  When I run behavex with empty tag expression ""
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 18.1 s baseline, 2 runs 8.0 s alone, 1 runs 2.5 s groups, 2 runs 15.3 s coverage, 9 runs 36.6 s mutation
+
+tests/features/tag_expressions_v2.feature:101  v1 expressions should still work (backward compatibility)
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 102  not redundant  When I run behavex with v1 tag expression "~@NONEXISTENT,@PASSING_TAG_1"
+            without it, line 103 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 17.1 s baseline, 2 runs 8.5 s alone, 1 runs 1.9 s groups, 2 runs 19.0 s coverage, 11 runs 35.4 s mutation
+
+tests/features/tag_expressions_v2.feature:108  Mixed v1 and v2 detection should work correctly
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 109  not redundant  When I run behavex with v1 tag expression "@PASSING_TAG_1,@PASSING_TAG_2"
+            without it, line 110 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  line 112  redundant      When I run behavex with v2 tag expression "@PASSING_TAG_1 or @PASSING_TAG_2"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  removable together: lines 8 and 112
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 23.9 s baseline, 3 runs 11.7 s alone, 3 runs 9.6 s groups, 4 runs 52.4 s coverage, 18 runs 63.0 s mutation
+
+tests/features/tag_expressions_v2.feature:117  Large complex v2 expression should perform well
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 118  not redundant  When I run behavex with complex v2 tag expression "(@AUTORETRY or @PRIORITY_TEST or @ORDERED_TEST) and not @AUTORETRY_PERMANENT_FAILURE"
+            without it, line 119 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 14.4 s baseline, 2 runs 6.6 s alone, 1 runs 3.7 s groups, 2 runs 15.3 s coverage, 9 runs 36.9 s mutation
+
+tests/features/tag_expressions_v2.feature:123  Multiple v2 tag arguments should be merged with AND
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 124  not redundant  When I run behavex with multiple v2 tag arguments "@AUTORETRY" and "@AUTORETRY_RECOVERABLE"
+            without it, line 125 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 15.1 s baseline, 2 runs 7.9 s alone, 1 runs 2.4 s groups, 2 runs 19.1 s coverage, 10 runs 38.0 s mutation
+
+tests/features/tag_expressions_v2.feature:129  Multiple v2 tag arguments with complex expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 130  not redundant  When I run behavex with multiple v2 tag arguments "@AUTORETRY" and "not @AUTORETRY_PERMANENT_FAILURE"
+            without it, line 131 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 14.2 s baseline, 2 runs 5.8 s alone, 1 runs 1.6 s groups, 2 runs 15.3 s coverage, 10 runs 34.8 s mutation
+
+tests/features/tag_expressions_v2.feature:135  Multiple v2 tag arguments with parentheses
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 136  not redundant  When I run behavex with multiple v2 tag arguments "@PRIORITY_TEST" and "not @PRIORITY_001"
+            without it, line 137 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 14.5 s baseline, 2 runs 6.6 s alone, 1 runs 1.5 s groups, 2 runs 14.3 s coverage, 8 runs 33.7 s mutation
+
+tests/features/tag_expressions_v2.feature:141  Three v2 tag arguments should be merged properly
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 142  not redundant  When I run behavex with three v2 tag arguments "@AUTORETRY" and "not @AUTORETRY_PERMANENT_FAILURE" and "not @SKIP"
+            without it, line 143 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 15.2 s baseline, 2 runs 7.1 s alone, 1 runs 3.8 s groups, 2 runs 17.0 s coverage, 8 runs 33.3 s mutation
+
+tests/features/tag_expressions_v2.feature:147  Mixed v1 and v2 multiple arguments should use v1 processing
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 148  not redundant  When I run behavex with mixed tag arguments "~@NONEXISTENT" and "@PASSING_TAG_1"
+            without it, line 149 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 15.0 s baseline, 2 runs 7.5 s alone, 1 runs 2.4 s groups, 2 runs 13.9 s coverage, 10 runs 37.0 s mutation
+
+tests/features/tag_expressions_v2.feature:153  Multiple v1 tag arguments should work as before
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 154  not redundant  When I run behavex with multiple v1 tag arguments "~@NONEXISTENT" and "@PASSING_TAG_1"
+            without it, line 155 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 10.4 s baseline, 2 runs 7.3 s alone, 1 runs 2.2 s groups, 2 runs 16.5 s coverage, 10 runs 41.0 s mutation
+
+tests/features/tag_expressions_v2.feature:159  Wildcard prefix matching with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 160  not redundant  When I run behavex with v2 tag expression "@AUTORETRY*"
+            without it, line 161 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 12.5 s baseline, 2 runs 6.7 s alone, 1 runs 3.4 s groups, 2 runs 16.2 s coverage, 9 runs 36.9 s mutation
+
+tests/features/tag_expressions_v2.feature:165  Wildcard suffix matching with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 166  not redundant  When I run behavex with v2 tag expression "@*_TEST"
+            without it, line 167 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 12.6 s baseline, 2 runs 5.6 s alone, 1 runs 1.7 s groups, 2 runs 16.1 s coverage, 9 runs 29.5 s mutation
+
+tests/features/tag_expressions_v2.feature:171  Wildcard substring matching with v2 expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 172  not redundant  When I run behavex with v2 tag expression "@*PRIORITY*"
+            without it, line 173 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 15.1 s baseline, 2 runs 6.4 s alone, 1 runs 1.8 s groups, 2 runs 13.4 s coverage, 9 runs 33.2 s mutation
+
+tests/features/tag_expressions_v2.feature:177  Complex wildcard with boolean operations
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 178  not redundant  When I run behavex with v2 tag expression "@AUTORETRY* and not @*PERMANENT*"
+            without it, line 179 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 12.5 s baseline, 2 runs 5.5 s alone, 1 runs 2.3 s groups, 2 runs 15.0 s coverage, 9 runs 25.4 s mutation
+
+tests/features/tag_expressions_v2.feature:183  Multiple wildcards with OR operation
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 184  not redundant  When I run behavex with v2 tag expression "@ORDER* or @PRIORITY*"
+            without it, line 185 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 12.5 s baseline, 2 runs 5.7 s alone, 1 runs 2.2 s groups, 2 runs 13.3 s coverage, 7 runs 30.6 s mutation
+
+tests/features/tag_expressions_v2.feature:189  Wildcard with parentheses and complex logic
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 190  not redundant  When I run behavex with v2 tag expression "(@PASSING* or @IMAGE*) and not @*FAILING*"
+            without it, line 191 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 13.7 s baseline, 2 runs 5.7 s alone, 1 runs 1.6 s groups, 2 runs 15.1 s coverage, 9 runs 31.8 s mutation
+
+tests/features/tag_expressions_v2.feature:195  Deeply nested parentheses with multiple levels
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 196  not redundant  When I run behavex with v2 tag expression "(((@AUTORETRY or @PRIORITY_TEST) and not @AUTORETRY_PERMANENT_FAILURE) or (@ORDER_001 and @ORDERED_TEST))"
+            without it, line 197 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 16.7 s baseline, 2 runs 7.7 s alone, 1 runs 2.8 s groups, 2 runs 22.6 s coverage, 8 runs 44.2 s mutation
+
+tests/features/tag_expressions_v2.feature:201  Complex expressions with numeric tag suffixes
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 202  not redundant  When I run behavex with v2 tag expression "(@PRIORITY_001 or @PRIORITY_002 or @PRIORITY_003) and @PRIORITY_TEST"
+            without it, line 203 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 19.3 s baseline, 2 runs 10.1 s alone, 1 runs 2.5 s groups, 2 runs 17.1 s coverage, 10 runs 50.1 s mutation
+
+tests/features/tag_expressions_v2.feature:207  Mixed wildcards and specific tags in complex expression
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 208  not redundant  When I run behavex with v2 tag expression "(@AUTORETRY* and @*RECOVERABLE) or (@ORDER_001 and @ORDERED_TEST)"
+            without it, line 209 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 24.4 s baseline, 2 runs 9.5 s alone, 1 runs 2.9 s groups, 2 runs 19.8 s coverage, 10 runs 41.7 s mutation
+
+tests/features/tag_expressions_v2.feature:213  Multiple wildcard patterns in single expression
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 214  not redundant  When I run behavex with v2 tag expression "@*RETRY* and @*_RECOVERABLE"
+            without it, line 215 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 17.3 s baseline, 2 runs 8.7 s alone, 1 runs 4.2 s groups, 2 runs 20.1 s coverage, 9 runs 67.5 s mutation
+
+tests/features/tag_expressions_v2.feature:219  Tags with underscores and numbers in complex expressions
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 220  not redundant  When I run behavex with v2 tag expression "@PASSING_TAG_3 and (@PASSING_TAG_3_1 or @PASSING_TAG_3_2)"
+            without it, line 221 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 18.3 s baseline, 2 runs 10.4 s alone, 1 runs 3.5 s groups, 2 runs 21.6 s coverage, 8 runs 52.9 s mutation
+
+tests/features/tag_expressions_v2.feature:225  Very long complex expression with multiple operators
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 226  not redundant  When I run behavex with v2 tag expression "(@AUTORETRY or @PRIORITY_TEST or @ORDERED_TEST or @MIXED_TEST) and not (@AUTORETRY_PERMANENT_FAILURE or @SKIP) and (@*_001 or @*_002 or @*_003)"
+            without it, line 227 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 23.5 s baseline, 2 runs 11.3 s alone, 1 runs 2.7 s groups, 2 runs 25.0 s coverage, 10 runs 58.6 s mutation
+
+tests/features/tag_expressions_v2.feature:231  Wildcard matching with NOT operations
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 6 it finds (6 made)
+  line 232  not redundant  When I run behavex with v2 tag expression "@AUTORETRY* and not @*PERMANENT* and not @*_3 and not @*_5"
+            without it, line 233 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 22.3 s baseline, 2 runs 9.5 s alone, 1 runs 3.6 s groups, 2 runs 26.8 s coverage, 12 runs 48.5 s mutation
+
+tests/features/tag_expressions_v2.feature:237  Complex expressions with subject-style tags
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line 238  not redundant  When I run behavex with v2 tag expression "@*ALLURE* and not @MALFORMED*"
+            without it, line 239 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 19.3 s baseline, 2 runs 10.3 s alone, 1 runs 2.2 s groups, 2 runs 20.2 s coverage, 10 runs 46.4 s mutation
+
+tests/features/tag_expressions_v2.feature:243  Production filtering with complex logic
+  line   8  redundant      Given I have Behave 1.3.0 or newer installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 244  not redundant  When I run behavex with v2 tag expression "(@IMAGE_ATTACHMENT or @AUTORETRY) and not @NON_PRODUCTION"
+            without it, line 245 crashes: AttributeError: 'Context' object has no attribute 'returncode'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 18.4 s baseline, 2 runs 8.6 s alone, 1 runs 3.8 s groups, 2 runs 24.0 s coverage, 11 runs 62.3 s mutation
+
+=== 39 scenarios, 39 analysed, 0 left out
+79 steps checked, 40 redundant alone, 39 not redundant, 40 removable together
+why the needed steps are needed: 39 check crashes
+group search: 39 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 40 redundant steps: 40 strong; 1 groups: 1 strong
+mutation: 234 mutants, 128 found by the unchanged scenario; finds lost without a redundant step: 0 of 132, without the group: 0 of 4
+
+cost: 117 runs 596.8 s baseline, 79 runs 281.5 s alone, 41 runs 100.7 s groups, 80 runs 695.5 s coverage, 370 runs 1470.8 s mutation
+total: 687 runs of Behave in 3145.4 s

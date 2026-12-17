@@ -1,0 +1,295 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+finitio.js,features/finitio/hierarchy/tuple.feature,41,dist/finitio.js:47,no,importResolver: r(w.importResolver),;,no,step 51,,no
+finitio.js,features/finitio/hierarchy/tuple.feature,41,dist/finitio.js:25,no,"const ss: Record<string, FinitioTypes.SystemAst> = JSONDATA;",;,no,step 51,,no
+finitio.js,features/finitio/hierarchy/tuple.feature,41,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,step 51,,no
+finitio.js,features/finitio/hierarchy/tuple.feature,41,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,step 51,,no
+finitio.js,features/finitio/hierarchy/tuple.feature,41,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 51,yes,no
+finitio.js,features/finitio/hierarchy/tuple.feature,41,dist/finitio.js:29,no,if (s) {,if (false) {,no,step 51,,no
+finitio.js,features/finitio/language/scoping.feature,3,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 16,,no
+finitio.js,features/finitio/language/scoping.feature,3,dist/finitio.js:45,no,): FinitioTypes.System<System0> => {,;,no,step 16,,no
+finitio.js,features/finitio/language/scoping.feature,3,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 16,yes,no
+finitio.js,features/finitio/language/scoping.feature,3,dist/finitio.js:74,no,"w = w.Finitio.world(w, {",;,no,step 16,,no
+finitio.js,features/finitio/language/scoping.feature,3,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 16,yes,no
+finitio.js,features/finitio/language/scoping.feature,3,dist/finitio.js:72,no,"return function(w, options){",;,no,step 16,,no
+finitio.js,features/finitio/language/spacing/commas.feature,3,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 5,yes,no
+finitio.js,features/finitio/language/spacing/commas.feature,3,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 5,yes,no
+finitio.js,features/finitio/language/spacing/commas.feature,3,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,step 5,,no
+finitio.js,features/finitio/language/spacing/commas.feature,3,dist/finitio.js:22,no,TYPEDEFS,;,no,step 5,,no
+finitio.js,features/finitio/language/spacing/commas.feature,3,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,step 5,,no
+finitio.js,features/finitio/language/spacing/commas.feature,3,dist/finitio.js:75,no,importResolver: r(w.importResolver),;,no,step 5,,no
+finitio.js,features/finitio/language/spacing/commas.feature,17,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 19,yes,no
+finitio.js,features/finitio/language/spacing/commas.feature,17,dist/finitio.js:46,no,"const world = FinitioRuntime.world(w, {",;,no,step 19,,no
+finitio.js,features/finitio/language/spacing/commas.feature,17,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,step 19,,no
+finitio.js,features/finitio/language/spacing/commas.feature,17,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 19,,no
+finitio.js,features/finitio/language/spacing/commas.feature,17,dist/finitio.js:49,no,"return world.importResolver!('URL', world, options) as unknown as FinitioTypes.System<System0>;",;,no,step 19,,no
+finitio.js,features/finitio/language/spacing/commas.feature,17,dist/finitio.js:25,no,"const ss: Record<string, FinitioTypes.SystemAst> = JSONDATA;",;,no,step 19,,no
+finitio.js,features/finitio/language/spacing/commas.feature,31,dist/finitio.js:25,no,"const ss: Record<string, FinitioTypes.SystemAst> = JSONDATA;",;,no,step 33,,no
+finitio.js,features/finitio/language/spacing/commas.feature,31,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 33,,no
+finitio.js,features/finitio/language/spacing/commas.feature,31,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 33,,no
+finitio.js,features/finitio/language/spacing/commas.feature,31,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 33,yes,no
+finitio.js,features/finitio/language/spacing/commas.feature,31,dist/finitio.js:28,no,const s = ss[path];,;,no,step 33,,no
+finitio.js,features/finitio/language/spacing/commas.feature,31,dist/finitio.js:66,no,"return fallback(path, w, options);",;,no,step 33,,no
+finitio.js,features/finitio/language/spacing/commas.feature,42,dist/finitio.js:29,no,if (s) {,if (false) {,no,step 44,,no
+finitio.js,features/finitio/language/spacing/commas.feature,42,dist/finitio.js:58,no,const s = ss[path];,;,no,step 44,,no
+finitio.js,features/finitio/language/spacing/commas.feature,42,dist/finitio.js:55,no,const ss = JSONDATA;,;,no,step 44,,no
+finitio.js,features/finitio/language/spacing/commas.feature,42,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 44,,no
+finitio.js,features/finitio/language/spacing/commas.feature,42,dist/finitio.js:22,no,TYPEDEFS,;,no,step 44,,no
+finitio.js,features/finitio/language/spacing/commas.feature,42,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,step 44,,no
+finitio.js,features/finitio/language/spacing/commas.feature,55,dist/finitio.js:22,no,TYPEDEFS,;,no,step 57,,no
+finitio.js,features/finitio/language/spacing/commas.feature,55,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 57,,no
+finitio.js,features/finitio/language/spacing/commas.feature,55,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,step 57,,no
+finitio.js,features/finitio/language/spacing/commas.feature,55,dist/finitio.js:46,no,"const world = FinitioRuntime.world(w, {",;,no,step 57,,no
+finitio.js,features/finitio/language/spacing/commas.feature,55,dist/finitio.js:28,no,const s = ss[path];,;,no,step 57,,no
+finitio.js,features/finitio/language/spacing/commas.feature,55,dist/finitio.js:29,no,if (s) {,if (false) {,no,step 57,,no
+finitio.js,features/finitio/language/spacing/commas.feature,66,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,step 68,,no
+finitio.js,features/finitio/language/spacing/commas.feature,66,dist/finitio.js:28,no,const s = ss[path];,;,no,step 68,,no
+finitio.js,features/finitio/language/spacing/commas.feature,66,dist/finitio.js:75,no,importResolver: r(w.importResolver),;,no,step 68,,no
+finitio.js,features/finitio/language/spacing/commas.feature,66,dist/finitio.js:74,no,"w = w.Finitio.world(w, {",;,no,step 68,,no
+finitio.js,features/finitio/language/spacing/commas.feature,66,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 68,,no
+finitio.js,features/finitio/language/spacing/commas.feature,66,dist/finitio.js:8,no,"`],!1,!1,!1),on=M(["" "",""	"",`",;,yes,step 68,yes,no
+finitio.js,features/finitio/language/spacing/commas.feature,79,dist/finitio.js:55,no,const ss = JSONDATA;,;,no,step 81,,no
+finitio.js,features/finitio/language/spacing/commas.feature,79,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 81,,no
+finitio.js,features/finitio/language/spacing/commas.feature,79,dist/finitio.js:75,no,importResolver: r(w.importResolver),;,no,step 81,,no
+finitio.js,features/finitio/language/spacing/commas.feature,79,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 81,yes,no
+finitio.js,features/finitio/language/spacing/commas.feature,79,dist/finitio.js:66,no,"return fallback(path, w, options);",;,no,step 81,,no
+finitio.js,features/finitio/language/spacing/commas.feature,79,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,step 81,,no
+finitio.js,features/finitio/language/spacing/commas.feature,89,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,step 91,,no
+finitio.js,features/finitio/language/spacing/commas.feature,89,dist/finitio.js:22,no,TYPEDEFS,;,no,step 91,,no
+finitio.js,features/finitio/language/spacing/commas.feature,89,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 91,,no
+finitio.js,features/finitio/language/spacing/commas.feature,89,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,step 91,,no
+finitio.js,features/finitio/language/spacing/commas.feature,89,dist/finitio.js:74,no,"w = w.Finitio.world(w, {",;,no,step 91,,no
+finitio.js,features/finitio/language/spacing/commas.feature,89,dist/finitio.js:8,no,"`],!1,!1,!1),on=M(["" "",""	"",`",;,yes,step 91,yes,no
+finitio.js,features/finitio/language/spacing/spacing.feature,3,dist/finitio.js:49,no,"return world.importResolver!('URL', world, options) as unknown as FinitioTypes.System<System0>;",;,no,step 5,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,3,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 5,yes,no
+finitio.js,features/finitio/language/spacing/spacing.feature,3,dist/finitio.js:59,no,if (s) {,if (false) {,no,step 5,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,3,dist/finitio.js:61,no,"return [ path, s ];",;,no,step 5,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,3,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 5,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,3,dist/finitio.js:55,no,const ss = JSONDATA;,;,no,step 5,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,11,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 13,yes,no
+finitio.js,features/finitio/language/spacing/spacing.feature,11,dist/finitio.js:25,no,"const ss: Record<string, FinitioTypes.SystemAst> = JSONDATA;",;,no,step 13,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,11,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 13,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,11,dist/finitio.js:75,no,importResolver: r(w.importResolver),;,no,step 13,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,11,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 13,,no
+finitio.js,features/finitio/language/spacing/spacing.feature,11,dist/finitio.js:61,no,"return [ path, s ];",;,no,step 13,,no
+finitio.js,features/finitio/language/types/namespaced_types.feature,3,dist/finitio.js:28,no,const s = ss[path];,;,no,step 5,,no
+finitio.js,features/finitio/language/types/namespaced_types.feature,3,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 5,,no
+finitio.js,features/finitio/language/types/namespaced_types.feature,3,dist/finitio.js:45,no,): FinitioTypes.System<System0> => {,;,no,step 5,,no
+finitio.js,features/finitio/language/types/namespaced_types.feature,3,dist/finitio.js:8,no,"`],!1,!1,!1),on=M(["" "",""	"",`",;,yes,step 5,yes,no
+finitio.js,features/finitio/language/types/namespaced_types.feature,3,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,step 5,,no
+finitio.js,features/finitio/language/types/namespaced_types.feature,3,dist/finitio.js:46,no,"const world = FinitioRuntime.world(w, {",;,no,step 5,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,3,dist/finitio.js:44,no,options?: unknown,;,no,step 5,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,3,dist/finitio.js:55,no,const ss = JSONDATA;,;,no,step 5,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,3,dist/finitio.js:22,no,TYPEDEFS,;,no,step 5,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,3,dist/finitio.js:49,no,"return world.importResolver!('URL', world, options) as unknown as FinitioTypes.System<System0>;",;,no,step 5,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,3,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 5,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,3,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,step 5,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,12,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 14,yes,no
+finitio.js,features/finitio/language/types/type_aliases.feature,12,dist/finitio.js:77,no,"return w.importResolver('URL', w, options);",;,no,step 14,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,12,dist/finitio.js:74,no,"w = w.Finitio.world(w, {",;,no,step 14,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,12,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 14,yes,no
+finitio.js,features/finitio/language/types/type_aliases.feature,12,dist/finitio.js:72,no,"return function(w, options){",;,no,step 14,,no
+finitio.js,features/finitio/language/types/type_aliases.feature,12,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 14,,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 8,,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:56,no,const r = (fallback) => {,;,no,group 4 8,,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:8,no,"`],!1,!1,!1),on=M(["" "",""	"",`",;,yes,step 8,yes,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:8,no,"`],!1,!1,!1),on=M(["" "",""	"",`",;,yes,group 4 8,yes,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 8,yes,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,group 4 8,yes,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 8,,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:57,no,"return function(path, w, options){",;,no,group 4 8,,no
+finitio.js,features/finitio/test-system/any.feature,6,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 8,yes,no
+finitio.js,features/finitio/test-system/any.feature,6,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,group 4 8,yes,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:59,no,if (s) {,if (false) {,no,step 8,,no
+finitio.js,features/finitio/test-system/any.feature,6,dist/finitio.js:59,no,if (s) {,if (false) {,no,group 4 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:36,no,"return fallback(path, w, options);",;,no,step 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:36,no,"return fallback(path, w, options);",;,no,group 4 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 8,yes,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,group 4 8,yes,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:28,no,const s = ss[path];,;,no,step 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:28,no,const s = ss[path];,;,no,group 4 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:72,no,"return function(w, options){",;,no,step 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:72,no,"return function(w, options){",;,no,group 4 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,step 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,group 4 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:42,no,return (,;,no,step 8,,no
+finitio.js,features/finitio/test-system/nil.feature,6,dist/finitio.js:42,no,return (,;,no,group 4 8,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 21,yes,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,group 15 20 21,yes,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 21,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,group 15 20 21,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:58,no,const s = ss[path];,;,no,step 21,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:58,no,const s = ss[path];,;,no,group 15 20 21,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:31,no,"return [ path, s ];",;,no,step 21,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:31,no,"return [ path, s ];",;,no,group 15 20 21,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:55,no,const ss = JSONDATA;,;,no,step 21,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:55,no,const ss = JSONDATA;,;,no,group 15 20 21,,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 21,yes,no
+finitio.js,features/finitio/undressing/from-adt-type.feature,13,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,group 15 20 21,yes,no
+finitio.js,features/finitio/undressing/from-relation-type.feature,23,dist/finitio.js:31,no,"return [ path, s ];",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-relation-type.feature,23,dist/finitio.js:8,no,"`],!1,!1,!1),on=M(["" "",""	"",`",;,yes,step 25,yes,no
+finitio.js,features/finitio/undressing/from-relation-type.feature,23,dist/finitio.js:29,no,if (s) {,if (false) {,no,step 25,,no
+finitio.js,features/finitio/undressing/from-relation-type.feature,23,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-relation-type.feature,23,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-relation-type.feature,23,dist/finitio.js:36,no,"return fallback(path, w, options);",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,13,dist/finitio.js:43,no,"w: FinitioTypes.World = FinitioRuntime.World,",;,no,step 15,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,13,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 15,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,13,dist/finitio.js:47,no,importResolver: r(w.importResolver),;,no,step 15,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,13,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 15,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,13,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 15,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,13,dist/finitio.js:74,no,"w = w.Finitio.world(w, {",;,no,step 15,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,23,dist/finitio.js:28,no,const s = ss[path];,;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,23,dist/finitio.js:31,no,"return [ path, s ];",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,23,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,23,dist/finitio.js:47,no,importResolver: r(w.importResolver),;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,23,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-seq-type.feature,23,dist/finitio.js:42,no,return (,;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-set-type.feature,23,dist/finitio.js:36,no,"return fallback(path, w, options);",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-set-type.feature,23,dist/finitio.js:47,no,importResolver: r(w.importResolver),;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-set-type.feature,23,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 25,yes,no
+finitio.js,features/finitio/undressing/from-set-type.feature,23,dist/finitio.js:22,no,TYPEDEFS,;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-set-type.feature,23,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-set-type.feature,23,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,23,dist/finitio.js:72,no,"return function(w, options){",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,23,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,step 25,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,23,dist/finitio.js:66,no,"return fallback(path, w, options);",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,23,dist/finitio.js:44,no,options?: unknown,;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,23,dist/finitio.js:46,no,"const world = FinitioRuntime.world(w, {",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,23,dist/finitio.js:43,no,"w: FinitioTypes.World = FinitioRuntime.World,",;,no,step 25,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,33,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,step 35,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,33,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 35,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,33,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,step 35,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,33,dist/finitio.js:42,no,return (,;,no,step 35,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,33,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 35,,no
+finitio.js,features/finitio/undressing/from-struct-type.feature,33,dist/finitio.js:43,no,"w: FinitioTypes.World = FinitioRuntime.World,",;,no,step 35,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,24,dist/finitio.js:72,no,"return function(w, options){",;,no,step 26,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,24,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,step 26,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,24,dist/finitio.js:49,no,"return world.importResolver!('URL', world, options) as unknown as FinitioTypes.System<System0>;",;,no,step 26,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,24,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 26,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,24,dist/finitio.js:29,no,if (s) {,if (false) {,no,step 26,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,24,dist/finitio.js:74,no,"w = w.Finitio.world(w, {",;,no,step 26,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,34,dist/finitio.js:61,no,"return [ path, s ];",;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,34,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,step 36,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,34,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,34,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,34,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,34,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,44,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,step 46,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,44,dist/finitio.js:8,no,"`],!1,!1,!1),on=M(["" "",""	"",`",;,yes,step 46,yes,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,44,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 46,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,44,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,step 46,,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,44,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 46,yes,no
+finitio.js,features/finitio/undressing/from-tuple-type.feature,44,dist/finitio.js:61,no,"return [ path, s ];",;,no,step 46,,no
+finitio.js,features/finitio/undressing/from-union-type.feature,34,dist/finitio.js:42,no,return (,;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-union-type.feature,34,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-union-type.feature,34,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-union-type.feature,34,dist/finitio.js:61,no,"return [ path, s ];",;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-union-type.feature,34,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 36,,no
+finitio.js,features/finitio/undressing/from-union-type.feature,34,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,step 36,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,group 5 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:49,no,"return world.importResolver!('URL', world, options) as unknown as FinitioTypes.System<System0>;",;,no,step 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:49,no,"return world.importResolver!('URL', world, options) as unknown as FinitioTypes.System<System0>;",;,no,group 5 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:74,no,"w = w.Finitio.world(w, {",;,no,step 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:74,no,"w = w.Finitio.world(w, {",;,no,group 5 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:56,no,const r = (fallback) => {,;,no,group 5 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 18,yes,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,group 5 18,yes,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 18,,no
+finitio.js,features/finitio/use-cases/documents/tuple-document.feature,16,dist/finitio.js:57,no,"return function(path, w, options){",;,no,group 5 18,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,10,dist/finitio.js:36,no,"return fallback(path, w, options);",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,10,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 5,yes,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,10,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,10,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,10,dist/finitio.js:43,no,"w: FinitioTypes.World = FinitioRuntime.World,",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,10,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,16,dist/finitio.js:46,no,"const world = FinitioRuntime.world(w, {",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,16,dist/finitio.js:43,no,"w: FinitioTypes.World = FinitioRuntime.World,",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,16,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,16,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,16,dist/finitio.js:72,no,"return function(w, options){",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,16,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 5,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,group 5 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,step 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,group 5 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:44,no,options?: unknown,;,no,step 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:44,no,options?: unknown,;,no,group 5 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:72,no,"return function(w, options){",;,no,step 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:72,no,"return function(w, options){",;,no,group 5 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,group 5 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:42,no,return (,;,no,step 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-nil.feature,23,dist/finitio.js:42,no,return (,;,no,group 5 25,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:47,no,importResolver: r(w.importResolver),;,no,step 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:47,no,importResolver: r(w.importResolver),;,no,group 5 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:58,no,const s = ss[path];,;,no,step 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:58,no,const s = ss[path];,;,no,group 5 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,group 5 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:28,no,const s = ss[path];,;,no,step 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:28,no,const s = ss[path];,;,no,group 5 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,step 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,group 5 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:43,no,"w: FinitioTypes.World = FinitioRuntime.World,",;,no,step 12,,no
+finitio.js,features/finitio/use-cases/missing-information/with-optional-attributes.feature,10,dist/finitio.js:43,no,"w: FinitioTypes.World = FinitioRuntime.World,",;,no,group 5 12,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:68,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,group 5 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:61,no,"return [ path, s ];",;,no,step 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:61,no,"return [ path, s ];",;,no,group 5 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:58,no,const s = ss[path];,;,no,step 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:58,no,const s = ss[path];,;,no,group 5 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,step 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,group 5 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:28,no,const s = ss[path];,;,no,step 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:28,no,const s = ss[path];,;,no,group 5 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,33,dist/finitio.js:56,no,const r = (fallback) => {,;,no,group 5 35,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:28,no,const s = ss[path];,;,no,step 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:28,no,const s = ss[path];,;,no,group 5 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,step 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:73,no,if (!w) { w = require('finit' + 'io').World; },;,no,group 5 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,step 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:30,no,if (options?.raw){,if (false) {,no,group 5 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:77,no,"return w.importResolver('URL', w, options);",;,no,step 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:77,no,"return w.importResolver('URL', w, options);",;,no,group 5 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,step 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,group 5 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,step 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,52,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,group 5 54,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,83,dist/finitio.js:42,no,return (,;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,83,dist/finitio.js:7,no,"`,""	""],!1,!1,!1),Hi=q("","",!1),Li=q(""#"",!1),Gs=M([`",;,yes,step 5,yes,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,83,dist/finitio.js:31,no,"return [ path, s ];",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,83,dist/finitio.js:25,no,"const ss: Record<string, FinitioTypes.SystemAst> = JSONDATA;",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,83,dist/finitio.js:49,no,"return world.importResolver!('URL', world, options) as unknown as FinitioTypes.System<System0>;",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,83,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,102,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,102,dist/finitio.js:29,no,if (s) {,if (false) {,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,102,dist/finitio.js:27,no,"return function(path: string, w: FinitioTypes.World, options?: { raw?: boolean }){",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,102,dist/finitio.js:8,no,"`],!1,!1,!1),on=M(["" "",""	"",`",;,yes,step 5,yes,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,102,dist/finitio.js:52,no,"`;var kt=Ss;var vs=class vs extends Ie{flush(){return $s(vs.TEMPLATE.replace(/^[ ]{4}/,""""),{JSONDATA:JSON.stringify(this.systems),URL:this.world.sourceUrl})}};vs.TEMPLATE=`",;,yes,step 5,yes,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,102,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 5,yes,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,121,dist/finitio.js:63,no,"return w.Finitio.system(s, w);",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,121,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,121,dist/finitio.js:47,no,importResolver: r(w.importResolver),;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,121,dist/finitio.js:60,no,if (options && options.raw){,if (false) {,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,121,dist/finitio.js:61,no,"return [ path, s ];",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,121,dist/finitio.js:75,no,importResolver: r(w.importResolver),;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,140,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,140,dist/finitio.js:26,no,const r = (fallback?: FinitioTypes.World['importResolver']) => {,;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,140,dist/finitio.js:31,no,"return [ path, s ];",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,140,dist/finitio.js:61,no,"return [ path, s ];",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,140,dist/finitio.js:33,no,"return FinitioRuntime.system(s, w);",;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/high-order-types.feature,140,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 5,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:57,no,"return function(path, w, options){",;,no,step 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:57,no,"return function(path, w, options){",;,no,group 5 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:72,no,"return function(w, options){",;,no,step 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:72,no,"return function(w, options){",;,no,group 5 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:66,no,"return fallback(path, w, options);",;,no,step 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:66,no,"return fallback(path, w, options);",;,no,group 5 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:45,no,): FinitioTypes.System<System0> => {,;,no,step 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:45,no,): FinitioTypes.System<System0> => {,;,no,group 5 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,step 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:38,no,throw new Error('Unable to resolve: \`' + path + '\`');,;,no,group 5 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:56,no,const r = (fallback) => {,;,no,step 16,,no
+finitio.js,features/finitio/use-cases/types/recursive-type.feature,14,dist/finitio.js:56,no,const r = (fallback) => {,;,no,group 5 16,,no

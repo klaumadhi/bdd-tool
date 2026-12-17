@@ -1,0 +1,212 @@
+Project:   C:\gh\cand_11_Dec\odm_sl
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/clmrcd.feature:7  Print the command line options
+  line   8  not redundant  When I run `clmrcd -?`
+            without it, line 9 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 43.3 s baseline, 1 runs 11.2 s alone, 0 runs 0.0 s groups
+
+features/clmrcd.feature:15  No input filename given
+  line  16  not redundant  When I run `clmrcd -l consistent`
+            without it, line 18 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 41.6 s baseline, 1 runs 9.9 s alone, 0 runs 0.0 s groups
+
+features/clmrcd.feature:24  No loser selection type given
+  line  25  not redundant  When I run `clmrcd -c competitions.csv -w winners.csv`
+            without it, line 27 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 42.4 s baseline, 1 runs 11.9 s alone, 0 runs 0.0 s groups
+
+features/clmrcd.feature:32  A single competition with two candidates
+  line  33  not redundant  Given a file named "competitions.csv" with:
+            without it, line 45 fails: expected true  [check fails]
+  line  39  not redundant  Given a file named "winners.csv" with:
+            without it, line 45 fails: expected true  [check fails]
+  line  44  not redundant  When I run `clmrcd -c competitions.csv -w winners.csv -l consistent`
+            without it, line 45 fails: expected true  [check fails]
+  line  51  redundant      When I run `clmrcd -c competitions.csv -w winners.csv -l pool -b fl`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  58  redundant      When I run `clmrcd -c competitions.csv -w winners.csv -l ctie -b fl`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 51 and 58
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 58.3 s baseline, 5 runs 82.0 s alone, 10 runs 124.2 s groups, 1 runs 18.8 s coverage
+
+features/clmrcd.feature:66  Two competitions and two winners
+  line  67  not redundant  Given a file named "competitions.csv" with:
+            without it, line 82 fails: expected true  [check fails]
+  line  75  not redundant  Given a file named "winners.csv" with:
+            without it, line 82 fails: expected true  [check fails]
+  line  81  not redundant  When I run `clmrcd -c competitions.csv -w winners.csv -l ctie -b fl`
+            without it, line 82 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 46.0 s baseline, 3 runs 39.9 s alone, 4 runs 53.0 s groups
+
+features/clmrcd.feature:89  A specified output file
+  line  90  not redundant  Given a file named "competitions.csv" with:
+            without it, line 105 fails: expected true  [check fails]
+  line  98  not redundant  Given a file named "winners.csv" with:
+            without it, line 105 fails: expected true  [check fails]
+  line 104  not redundant  When I run `clmrcd -c competitions.csv -w winners.csv -l ctie -b fl -r report.csv`
+            without it, line 105 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 44.5 s baseline, 3 runs 44.8 s alone, 4 runs 49.1 s groups
+
+features/clrcd.feature:7  Print the command line options
+  line   8  not redundant  When I run `clrcd -?`
+            without it, line 9 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 41.5 s baseline, 1 runs 12.8 s alone, 0 runs 0.0 s groups
+
+features/clrcd.feature:15  No input filename given
+  line  16  not redundant  When I run `clrcd`
+            without it, line 18 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 44.8 s baseline, 1 runs 11.0 s alone, 0 runs 0.0 s groups
+
+features/clrcd.feature:24  Two constraints one ERC
+  line  25  not redundant  Given a file named "support1.csv" with:
+            without it, line 31 fails: expected true  [check fails]
+  line  30  not redundant  When I run `clrcd -e support1.csv`
+            without it, line 31 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 46.1 s baseline, 2 runs 26.2 s alone, 1 runs 11.1 s groups
+
+features/clrcd.feature:38  Empty support
+  line  39  not redundant  Given a file named "empty_support.csv" with:
+            without it, line 44 fails: expected true  [check fails]
+  line  43  not redundant  When I run `clrcd -e empty_support.csv`
+            without it, line 44 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 43.4 s baseline, 2 runs 25.7 s alone, 1 runs 13.5 s groups
+
+features/clrcd.feature:51  Inconsistent ERCs
+  line  52  not redundant  Given a file named "inconsistent_support.csv" with:
+            without it, line 59 fails: expected true  [check fails]
+  line  58  not redundant  When I run `clrcd -e inconsistent_support.csv`
+            without it, line 59 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 51.2 s baseline, 2 runs 27.8 s alone, 1 runs 11.1 s groups
+
+features/clrcd.feature:65  A faith-low ranking bias
+  line  66  not redundant  Given a file named "support2.csv" with:
+            without it, line 72 fails: expected true  [check fails]
+  line  71  not redundant  When I run `clrcd --bias fl -e support2.csv`
+            without it, line 72 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 39.3 s baseline, 2 runs 26.8 s alone, 1 runs 12.5 s groups
+
+features/clrcd.feature:79  An all-high ranking bias with faithfulness constraints
+  line  80  not redundant  Given a file named "support3.csv" with:
+            without it, line 86 fails: expected true  [check fails]
+  line  85  not redundant  When I run `clrcd -b ah -e support3.csv`
+            without it, line 86 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 44.0 s baseline, 2 runs 25.0 s alone, 1 runs 10.9 s groups
+
+features/clrcd.feature:93  A mark-low ranking bias
+  line  94  not redundant  Given a file named "support4.csv" with:
+            without it, line 100 fails: expected true  [check fails]
+  line  99  not redundant  When I run `clrcd -b ml -e support4.csv`
+            without it, line 100 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 47.4 s baseline, 2 runs 24.8 s alone, 1 runs 12.7 s groups
+
+features/odl.feature:7  Print the command line options
+  line   8  not redundant  When I run `odl -h`
+            without it, line 9 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 49.4 s baseline, 1 runs 10.6 s alone, 0 runs 0.0 s groups
+
+features/odl.feature:15  No linguistic system code provided
+  line  16  not redundant  When I run `odl`
+            without it, line 18 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 47.6 s baseline, 1 runs 11.3 s alone, 0 runs 0.0 s groups
+
+features/odl.feature:24  Invalid linguistic system code provided
+  line  25  not redundant  When I run `odl invalid_system`
+            without it, line 27 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 42.3 s baseline, 1 runs 12.6 s alone, 0 runs 0.0 s groups
+
+features/odl.feature:32  Invalid paradigmatic ranking bias given
+  line  33  not redundant  When I run `odl sl -p invalid_bias`
+            without it, line 35 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 46.1 s baseline, 1 runs 9.3 s alone, 0 runs 0.0 s groups
+
+features/odl.feature:40  Invalid learning compare type given
+  line  41  not redundant  When I run `odl sl -l invalid_type`
+            without it, line 43 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 47.0 s baseline, 1 runs 8.7 s alone, 0 runs 0.0 s groups
+
+features/odl.feature:48  Invalid testing compare type given
+  line  49  not redundant  When I run `odl sl -t invalid_type`
+            without it, line 51 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 37.4 s baseline, 1 runs 10.2 s alone, 0 runs 0.0 s groups
+
+features/odl.feature:57  Run on the SL typology with no specified options
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+features/odl.feature:72  Run on the SL typology with an output directory
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+features/odl.feature:90  Run on language L24
+  line  91  not redundant  When I run `odl sl -L L24 -o uno`
+            without it, line 92 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 72.7 s baseline, 1 runs 12.5 s alone, 0 runs 0.0 s groups
+
+features/odl.feature:114  Run with an invalid language label
+  line 115  not redundant  When I run `odl sl -L invalid`
+            without it, line 117 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 59.3 s baseline, 1 runs 13.2 s alone, 0 runs 0.0 s groups
+
+features/typology.feature:7  Print the command line options
+  line   8  not redundant  When I run `typology -h`
+            without it, line 9 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 50.9 s baseline, 1 runs 15.2 s alone, 0 runs 0.0 s groups
+
+features/typology.feature:15  No linguistic system code provided
+  line  16  not redundant  When I run `typology`
+            without it, line 18 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 46.5 s baseline, 1 runs 10.8 s alone, 0 runs 0.0 s groups
+
+features/typology.feature:23  Invalid linguistic system code provided
+  line  24  not redundant  When I run `odl invalid_system`
+            without it, line 26 crashes: No such file or directory @ rb_sysopen - cltester_STDOUT.txt (Errno::ENOENT)  [check crashes]
+  removable together: none
+  cost: 3 runs 53.2 s baseline, 1 runs 15.4 s alone, 0 runs 0.0 s groups
+
+features/typology.feature:31  Calculate the SL typology with no specified options
+  line  32  not redundant  When I run `typology sl`
+            without it, line 33 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 54.3 s baseline, 1 runs 9.9 s alone, 0 runs 0.0 s groups
+
+features/typology.feature:45  Calculate the SL typology with a specified output directory
+  line  46  not redundant  When I run `typology sl -o sl_folder`
+            without it, line 47 fails: expected true  [check fails]
+  removable together: none
+  cost: 3 runs 63.7 s baseline, 1 runs 12.3 s alone, 0 runs 0.0 s groups
+
+=== 29 scenarios, 27 analysed, 2 left out
+41 steps checked, 2 redundant alone, 39 not redundant, 2 removable together
+why the needed steps are needed: 28 check fails, 11 check crashes
+group search: 26 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+coverage: 2 redundant steps: 2 not measurable; 1 groups: 1 not measurable
+
+cost: 87 runs 1644.6 s baseline, 41 runs 531.5 s alone, 24 runs 298.2 s groups, 1 runs 18.8 s coverage
+total: 153 runs of Cucumber-Ruby in 2493.1 s

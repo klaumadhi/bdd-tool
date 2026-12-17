@@ -1,0 +1,115 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,10,lib/cuke_cataloger/unique_test_case_tagger.rb:512,yes,@results << result,nil,yes,step 14,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,10,lib/cuke_cataloger/unique_test_case_tagger.rb:510,yes,result[:problem] = issue if issue,nil,yes,step 14,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,10,lib/cuke_cataloger/unique_test_case_tagger.rb:509,yes,"result = { test: ""#{item.get_ancestor(:feature_file).path}:#{item.source_line}"", object: item }",nil,yes,step 14,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,10,lib/cuke_cataloger/unique_test_case_tagger.rb:208,no,"validate_rows(test, :duplicate_row_id, false, :duplicate_row_id?, id_column_name)",nil,no,step 14,,no
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,10,lib/cuke_cataloger/unique_test_case_tagger.rb:338,no,ids.collect! { |id| id.match(SUB_ID_MATCH_PATTERN)[1] },nil,no,step 14,,no
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,10,.simplecov:7,no,config.report_with_single_file = true,nil,no,step 14,,no
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,21,lib/cuke_cataloger/unique_test_case_tagger.rb:190,no,tags = test.tags.map(&:name),nil,yes,step 25,yes,no
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,21,lib/cuke_cataloger/rake_tasks.rb:18,no,id_column_name = args[:id_column_name] || 'test_case_id',nil,yes,step 25,yes,no
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,21,.simplecov:24,no,root __dir__,nil,no,step 25,,no
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,21,lib/cuke_cataloger/unique_test_case_tagger.rb:565,no,indentation,nil,yes,step 25,yes,no
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,21,.simplecov:29,no,add_filter 'cuke_cataloger_helper',nil,no,step 25,,no
+cuke_cataloger,testing/cucumber/features/cataloging_tasks.feature,21,lib/cuke_cataloger/unique_test_case_tagger.rb:63,no,next unless test.is_a?(CukeModeler::Outline),nil,yes,step 25,yes,no
+cuke_cataloger,testing/cucumber/features/executable.feature,6,lib/cuke_cataloger/unique_test_case_tagger.rb:510,yes,result[:problem] = issue if issue,nil,yes,step 11,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/executable.feature,6,lib/cuke_cataloger/unique_test_case_tagger.rb:509,yes,"result = { test: ""#{item.get_ancestor(:feature_file).path}:#{item.source_line}"", object: item }",nil,yes,step 11,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/executable.feature,6,lib/cuke_cataloger/unique_test_case_tagger.rb:512,yes,@results << result,nil,yes,step 11,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/executable.feature,6,testing/file_helper.rb:39,no,created_directories << new_dir,nil,no,step 11,,no
+cuke_cataloger,testing/cucumber/features/executable.feature,6,.simplecov:25,no,"coverage_dir ""#{ENV['CUKE_CATALOGER_REPORT_FOLDER']}/coverage""",nil,no,step 11,,no
+cuke_cataloger,testing/cucumber/features/executable.feature,6,lib/cuke_cataloger/unique_test_case_tagger.rb:131,no,if a.get_ancestor(:feature_file).path < b.get_ancestor(:feature_file).path # Earlier file,if false,no,step 11,,no
+cuke_cataloger,testing/cucumber/features/executable.feature,18,lib/cuke_cataloger/unique_test_case_tagger.rb:182,no,test_id_tag = static_id_tag_for(test),nil,yes,step 20,yes,no
+cuke_cataloger,testing/cucumber/features/executable.feature,18,lib/cuke_cataloger/unique_test_case_tagger.rb:117,no,"@tag_pattern = Regexp.new(""^#{@tag_prefix}\\d+$"")",nil,yes,step 20,yes,no
+cuke_cataloger,testing/cucumber/features/executable.feature,18,lib/cuke_cataloger/unique_test_case_tagger.rb:424,no,unless id,unless true,yes,step 20,yes,no
+cuke_cataloger,testing/cucumber/features/executable.feature,18,lib/cuke_cataloger/unique_test_case_tagger.rb:20,no,@file_line_increases = Hash.new(0),nil,yes,step 20,yes,no
+cuke_cataloger,testing/cucumber/features/executable.feature,18,.simplecov:12,no,formatters = [SimpleCov::Formatter::HTMLFormatter],nil,no,step 20,,no
+cuke_cataloger,testing/cucumber/features/executable.feature,18,lib/cuke_cataloger/unique_test_case_tagger.rb:216,no,"validate_rows(test, :mismatched_row_id, true, :matching_id?, id_column_name)",nil,no,step 20,,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,139,lib/cuke_cataloger/unique_test_case_tagger.rb:63,no,next unless test.is_a?(CukeModeler::Outline),nil,yes,step 151,yes,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,139,lib/cuke_cataloger/unique_test_case_tagger.rb:519,no,max_primary_id = primary_ids.map(&:to_i).max || 0,nil,yes,step 151,yes,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,139,testing/file_helper.rb:13,no,options[:name] ||= 'test_file',nil,no,step 151,,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,139,lib/cuke_cataloger/unique_test_case_tagger.rb:257,no,"tag = ""#{@tag_prefix}#{@next_index}""",nil,yes,step 151,yes,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,139,lib/cuke_cataloger/unique_test_case_tagger.rb:74,no,@results,nil,yes,step 151,yes,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,139,lib/cuke_cataloger/rake_tasks.rb:8,no,extend Rake::DSL,nil,no,step 151,,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,167,.simplecov:25,no,"coverage_dir ""#{ENV['CUKE_CATALOGER_REPORT_FOLDER']}/coverage""",nil,no,step 177,,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,167,lib/cuke_cataloger/unique_test_case_tagger.rb:559,no,index_adjustment = @file_line_increases[file_path],nil,yes,step 177,yes,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,167,testing/file_helper.rb:34,no,@created_directories ||= [],nil,yes,step 177,yes,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,167,lib/cuke_cataloger/unique_test_case_tagger.rb:413,no,return unless id_tag,nil,yes,step 177,yes,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,167,.simplecov:14,no,"major, minor = Gem.loaded_specs['simplecov'].version.version.match(/^(\d+)\.(\d+)/)[1..2].map(&:to_i)",nil,no,step 177,,no
+cuke_cataloger,testing/cucumber/features/formatting.feature,167,testing/file_helper.rb:28,no,"File.open(file_path, 'w') { |file| file.write(options[:text]) }",nil,yes,step 177,yes,no
+cuke_cataloger,testing/cucumber/features/tag_indexing.feature,262,lib/cuke_cataloger/unique_test_case_tagger.rb:100,no,"row_id = row_id_for(element, id_column_name)",nil,yes,step 290,yes,no
+cuke_cataloger,testing/cucumber/features/tag_indexing.feature,262,lib/cuke_cataloger/unique_test_case_tagger.rb:509,no,"result = { test: ""#{item.get_ancestor(:feature_file).path}:#{item.source_line}"", object: item }",nil,yes,step 290,yes,no
+cuke_cataloger,testing/cucumber/features/tag_indexing.feature,262,lib/cuke_cataloger/unique_test_case_tagger.rb:57,no,configure_id_tag(tag_prefix),nil,no,step 290,,no
+cuke_cataloger,testing/cucumber/features/tag_indexing.feature,262,lib/cuke_cataloger/unique_test_case_tagger.rb:131,no,if a.get_ancestor(:feature_file).path < b.get_ancestor(:feature_file).path # Earlier file,if false,no,step 290,,no
+cuke_cataloger,testing/cucumber/features/tag_indexing.feature,262,lib/cuke_cataloger/unique_test_case_tagger.rb:413,no,return unless id_tag,nil,yes,step 290,yes,no
+cuke_cataloger,testing/cucumber/features/tag_indexing.feature,262,.simplecov:31,no,merge_timeout 300,nil,no,step 290,,no
+cuke_cataloger,testing/cucumber/features/test_case_scanning.feature,6,testing/file_helper.rb:12,no,options[:text] ||= 'Feature:',nil,no,step 50,,no
+cuke_cataloger,testing/cucumber/features/test_case_scanning.feature,6,lib/cuke_cataloger/unique_test_case_tagger.rb:505,no,rows,nil,yes,step 50,yes,no
+cuke_cataloger,testing/cucumber/features/test_case_scanning.feature,6,lib/cuke_cataloger/unique_test_case_tagger.rb:429,no,id,nil,yes,step 50,yes,no
+cuke_cataloger,testing/cucumber/features/test_case_scanning.feature,6,cuke_cataloger_project_settings.rb:4,no,ENV['CUKE_CATALOGER_CUCUMBER_REPORT_NAME'] ||= 'cucumber_report',nil,no,step 50,,no
+cuke_cataloger,testing/cucumber/features/test_case_scanning.feature,6,lib/cuke_cataloger/unique_test_case_tagger.rb:12,no,SUB_ID_MATCH_PATTERN = /^\d+\-(\d+)$/ # Not a part of the public API. Subject to change at any time.,nil,no,step 50,,no
+cuke_cataloger,testing/cucumber/features/test_case_scanning.feature,6,cuke_cataloger_project_settings.rb:3,no,"ENV['CUKE_CATALOGER_RSPEC_REPORT_HTML_FILE'] ||= ""#{ENV['CUKE_CATALOGER_RSPEC_REPORT_NAME']}.html""",nil,no,step 50,,no
+cuke_cataloger,testing/cucumber/features/test_case_tagging.feature,48,lib/cuke_cataloger/unique_test_case_tagger.rb:135,yes,"elsif a.source_line < b.source_line # Same file, earlier line",elsif false,no,step 69,,no
+cuke_cataloger,testing/cucumber/features/test_case_tagging.feature,48,lib/cuke_cataloger/unique_test_case_tagger.rb:242,yes,apply_tag_if_needed(test),nil,no,step 69,,no
+cuke_cataloger,testing/cucumber/features/test_case_tagging.feature,48,lib/cuke_cataloger/unique_test_case_tagger.rb:31,yes,configure_test_suite_model(feature_directory),nil,no,step 69,,no
+cuke_cataloger,testing/cucumber/features/test_case_tagging.feature,48,testing/file_helper.rb:23,no,options[:name] ||= 'test_file',nil,no,step 69,,no
+cuke_cataloger,testing/cucumber/features/test_case_tagging.feature,48,.simplecov:29,no,add_filter 'cuke_cataloger_helper',nil,no,step 69,,no
+cuke_cataloger,testing/cucumber/features/test_case_tagging.feature,48,cuke_cataloger_project_settings.rb:5,no,"ENV['CUKE_CATALOGER_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CUKE_CATALOGER_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 69,yes,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,23,lib/cuke_cataloger/unique_test_case_tagger.rb:436,yes,id_key = thing.object_id,nil,yes,step 24,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,23,lib/cuke_cataloger/unique_test_case_tagger.rb:429,yes,id,nil,yes,step 24,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,23,lib/cuke_cataloger/unique_test_case_tagger.rb:198,yes,"add_to_results(test, :missing_tag) unless id_tag?(test)",nil,no,step 24,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,23,cuke_cataloger_project_settings.rb:4,no,ENV['CUKE_CATALOGER_CUCUMBER_REPORT_NAME'] ||= 'cucumber_report',nil,no,step 24,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,23,lib/cuke_cataloger/unique_test_case_tagger.rb:85,no,@features.each { |feature| validate_feature(feature) },nil,no,step 24,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,23,.simplecov:14,no,"major, minor = Gem.loaded_specs['simplecov'].version.version.match(/^(\d+)\.(\d+)/)[1..2].map(&:to_i)",nil,no,step 24,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,52,lib/cuke_cataloger/unique_test_case_tagger.rb:290,yes,"row_id = row_id_for(row, id_column_name)",nil,yes,step 53,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,52,testing/file_helper.rb:22,yes,options[:text] ||= '',nil,no,step 53,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,52,lib/cuke_cataloger/unique_test_case_tagger.rb:340,yes,ids,nil,yes,step 53,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,52,lib/cuke_cataloger/unique_test_case_tagger.rb:85,no,@features.each { |feature| validate_feature(feature) },nil,no,step 53,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,52,lib/cuke_cataloger/unique_test_case_tagger.rb:86,no,"@tests.each { |test| validate_test(test, tag_rows, id_column_name) }",nil,no,step 53,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,52,.simplecov:17,no,unless (major == 0) && (minor < 18),unless true,no,step 53,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,84,lib/cuke_cataloger/unique_test_case_tagger.rb:420,yes,@known_id_tags ||= {},nil,no,step 85,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,84,lib/cuke_cataloger/unique_test_case_tagger.rb:192,yes,id_tags_found = tags.select { |tag| tag =~ @tag_pattern },nil,yes,step 85,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,84,lib/cuke_cataloger/unique_test_case_tagger.rb:309,yes,return false unless row_id && well_formed_sub_id?(row_id),nil,no,step 85,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,84,cuke_cataloger_project_settings.rb:4,no,ENV['CUKE_CATALOGER_CUCUMBER_REPORT_NAME'] ||= 'cucumber_report',nil,no,step 85,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,84,.simplecov:28,no,add_filter '/environments/',nil,no,step 85,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,84,.simplecov:7,no,config.report_with_single_file = true,nil,no,step 85,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,117,lib/cuke_cataloger/unique_test_case_tagger.rb:151,yes,check_for_feature_level_test_tag(feature),nil,no,step 118,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,117,testing/file_helper.rb:30,yes,file_path,nil,no,step 118,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,117,lib/cuke_cataloger/unique_test_case_tagger.rb:190,yes,tags = test.tags.map(&:name),nil,yes,step 118,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,117,.simplecov:27,no,add_filter '/testing/',nil,no,step 118,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,117,lib/cuke_cataloger/unique_test_case_tagger.rb:145,no,select :self,nil,yes,step 118,yes,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,117,lib/cuke_cataloger/rake_tasks.rb:8,no,extend Rake::DSL,nil,no,step 118,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,156,lib/cuke_cataloger/unique_test_case_tagger.rb:425,yes,id = current_id_tag_for(thing),nil,yes,step 157,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,156,lib/cuke_cataloger/unique_test_case_tagger.rb:314,yes,matching_ids.count > 1,nil,yes,step 157,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,156,lib/cuke_cataloger/unique_test_case_tagger.rb:295,yes,parent_tag = static_id_tag_for(row.get_ancestor(:test)),nil,yes,step 157,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,156,.simplecov:7,no,config.report_with_single_file = true,nil,no,step 157,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,156,lib/cuke_cataloger/unique_test_case_tagger.rb:12,no,SUB_ID_MATCH_PATTERN = /^\d+\-(\d+)$/ # Not a part of the public API. Subject to change at any time.,nil,yes,step 157,no,yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,156,testing/file_helper.rb:38,no,new_dir = Dir.mktmpdir,nil,yes,step 157,yes,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,214,lib/cuke_cataloger/unique_test_case_tagger.rb:503,yes,rows.shift,nil,yes,step 215,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,214,lib/cuke_cataloger/unique_test_case_tagger.rb:429,yes,id,nil,yes,step 215,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,214,lib/cuke_cataloger/unique_test_case_tagger.rb:298,yes,"parent_id = parent_tag.sub(@tag_prefix, '')",nil,yes,step 215,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,214,.simplecov:31,no,merge_timeout 300,nil,no,step 215,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,214,lib/cuke_cataloger/unique_test_case_tagger.rb:82,no,configure_id_tag(tag_prefix),nil,yes,step 215,no,yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,214,.simplecov:25,no,"coverage_dir ""#{ENV['CUKE_CATALOGER_REPORT_FOLDER']}/coverage""",nil,no,step 215,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,243,lib/cuke_cataloger/unique_test_case_tagger.rb:173,yes,unless @existing_tags,unless true,yes,step 244,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,243,testing/file_helper.rb:27,yes,"file_path = ""#{options[:directory]}/#{options[:name]}#{options[:extension]}""",nil,yes,step 244,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,243,testing/file_helper.rb:24,yes,options[:extension] ||= '.txt',nil,no,step 244,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,243,.simplecov:7,no,config.report_with_single_file = true,nil,no,step 244,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,243,cuke_cataloger_project_settings.rb:2,no,ENV['CUKE_CATALOGER_RSPEC_REPORT_NAME'] ||= 'rspec_report',nil,no,step 244,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,243,lib/cuke_cataloger/unique_test_case_tagger.rb:21,no,@tag_location = :adjacent,nil,no,step 244,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,274,lib/cuke_cataloger/unique_test_case_tagger.rb:311,yes,"existing_ids = determine_used_sub_ids(row.get_ancestor(:test), id_column_name)",nil,yes,step 275,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,274,lib/cuke_cataloger/unique_test_case_tagger.rb:340,yes,ids,nil,yes,step 275,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,274,testing/file_helper.rb:30,yes,file_path,nil,no,step 275,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,274,.simplecov:8,no,config.lcov_file_name = 'lcov.info',nil,no,step 275,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,274,.simplecov:21,no,SimpleCov.formatter = SimpleCov::Formatter::MultiFormatter.new(formatters),nil,no,step 275,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,274,cuke_cataloger_project_settings.rb:5,no,"ENV['CUKE_CATALOGER_CUCUMBER_REPORT_HTML_FILE'] ||= ""#{ENV['CUKE_CATALOGER_CUCUMBER_REPORT_NAME']}.html""",nil,yes,step 275,yes,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,307,lib/cuke_cataloger/unique_test_case_tagger.rb:175,yes,select tags,nil,yes,step 308,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,307,testing/file_helper.rb:13,yes,options[:name] ||= 'test_file',nil,no,step 308,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,307,lib/cuke_cataloger/unique_test_case_tagger.rb:184,yes,matching_tags = @existing_tags.select { |tag| tag == test_id_tag },nil,yes,step 308,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,307,.simplecov:7,no,config.report_with_single_file = true,nil,no,step 308,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,307,lib/cuke_cataloger/unique_test_case_tagger.rb:20,no,@file_line_increases = Hash.new(0),nil,no,step 308,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,307,.simplecov:21,no,SimpleCov.formatter = SimpleCov::Formatter::MultiFormatter.new(formatters),nil,no,step 308,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,319,lib/cuke_cataloger/unique_test_case_tagger.rb:413,yes,return unless id_tag,nil,yes,step 320,no (the line does not run),yes
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,319,testing/file_helper.rb:22,yes,options[:text] ||= '',nil,no,step 320,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,319,lib/cuke_cataloger/unique_test_case_tagger.rb:426,yes,@known_id_tags[thing.object_id] = id,nil,no,step 320,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,319,.simplecov:21,no,SimpleCov.formatter = SimpleCov::Formatter::MultiFormatter.new(formatters),nil,no,step 320,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,319,.simplecov:27,no,add_filter '/testing/',nil,no,step 320,,no
+cuke_cataloger,testing/cucumber/features/test_case_validation.feature,319,lib/cuke_cataloger/unique_test_case_tagger.rb:121,no,@directory = CukeModeler::Directory.new(feature_directory),nil,yes,step 320,yes,no

@@ -1,0 +1,97 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,10,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,10,src/main/java/dev/openfeature/sdk/LayeredEvaluationContext.java:50,no,this.targetingKey = null;,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,10,src/main/java/dev/openfeature/sdk/SharedHookContext.java:25,no,this.providerMetadata = providerMetadata;,this.providerMetadata = null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,10,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:82,no,transactionContextPropagator = new NoOpTransactionContextPropagator();,;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,10,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:127,no,"return getClient(null, null);",return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,10,src/main/java/dev/openfeature/sdk/SharedHookContext.java:22,no,this.flagKey = flagKey;,this.flagKey = null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,14,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,14,src/main/java/dev/openfeature/sdk/ImmutableStructure.java:77,no,if (targetingKey != null) {,if (false) {,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,14,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:127,no,"return getClient(null, null);",return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,14,src/main/java/dev/openfeature/sdk/internal/AutoCloseableReentrantReadWriteLock.java:17,no,this.writeLock().lock();,;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,14,src/main/java/dev/openfeature/sdk/MutableStructure.java:27,no,super(attributes);,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,14,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:55,no,private final AtomicReference<EvaluationContext> evaluationContext = new AtomicReference<>();,private final AtomicReference<EvaluationContext> evaluationContext = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,18,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,18,src/main/java/dev/openfeature/sdk/LayeredEvaluationContext.java:36,no,this.apiContext = apiContext;,this.apiContext = null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,18,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:79,no,apiHooks = new ConcurrentLinkedQueue<>();,apiHooks = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,18,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:127,no,"return getClient(null, null);",return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,18,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:399,no,"GLOBAL_PROVIDER_REGISTRY.put(provider, this);",;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,18,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:373,no,return this.apiHooks;,return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,22,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,22,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:514,no,return providerRepository.getFeatureProviderStateManager(domain);,return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,22,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:176,no,return evaluationContext.get();,return null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,22,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:542,no,Set<String> allDomainNames = eventSupport.getAllDomainNames();,Set<String> allDomainNames = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,22,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:298,no,if (provider instanceof EventProvider) {,if (false) {,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,22,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:392,no,if (existing != null && existing != this) {,if (false) {,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,26,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,26,src/main/java/dev/openfeature/sdk/LayeredEvaluationContext.java:36,no,this.apiContext = apiContext;,this.apiContext = null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,26,src/main/java/dev/openfeature/sdk/LayeredEvaluationContext.java:39,no,this.invocationContext = invocationContext;,this.invocationContext = null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,26,src/main/java/dev/openfeature/sdk/internal/AutoCloseableReentrantReadWriteLock.java:18,no,return this.writeLock()::unlock;,return null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,26,src/main/java/dev/openfeature/sdk/internal/AutoCloseableReentrantReadWriteLock.java:17,no,this.writeLock().lock();,;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,26,src/main/java/dev/openfeature/sdk/Reason.java:14,no,ERROR,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,31,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,31,src/main/java/dev/openfeature/sdk/ImmutableStructure.java:40,no,"super(copyAttributes(attributes, null));",;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,31,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:543,no,Set<String> boundDomains = providerRepository.getAllBoundDomains();,Set<String> boundDomains = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,31,src/main/java/dev/openfeature/sdk/AbstractStructure.java:23,no,this.attributes = attributes;,this.attributes = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,31,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:540,no,if (providerRepository.isDefaultProvider(provider)) {,if (false) {,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,31,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:127,no,"return getClient(null, null);",return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,35,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,35,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:79,no,apiHooks = new ConcurrentLinkedQueue<>();,apiHooks = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,35,src/main/java/dev/openfeature/sdk/MutableStructure.java:27,no,super(attributes);,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,35,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:534,no,"eventSupport.runGlobalHandlers(event, EventDetails.fromProviderEventDetails(details, providerName));",;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,35,src/main/java/dev/openfeature/sdk/Reason.java:14,no,ERROR,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,35,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:373,no,return this.apiHooks;,return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,39,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,39,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:373,no,return this.apiHooks;,return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,39,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:209,no,return this.transactionContextPropagator.getTransactionContext();,return null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,39,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:127,no,"return getClient(null, null);",return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,39,src/main/java/dev/openfeature/sdk/LayeredEvaluationContext.java:39,no,this.invocationContext = invocationContext;,this.invocationContext = null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,39,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:176,no,return evaluationContext.get();,return null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,43,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,43,src/main/java/dev/openfeature/sdk/SharedHookContext.java:26,no,this.defaultValue = defaultValue;,this.defaultValue = null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,43,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:542,no,Set<String> allDomainNames = eventSupport.getAllDomainNames();,Set<String> allDomainNames = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,43,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:407,no,"GLOBAL_PROVIDER_REGISTRY.remove(provider, this);",;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,43,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:156,no,"return new OpenFeatureClient(this, domain, version);",return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,43,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:544,no,allDomainNames.removeAll(boundDomains);,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,47,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,47,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:407,no,"GLOBAL_PROVIDER_REGISTRY.remove(provider, this);",;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,47,src/main/java/dev/openfeature/sdk/MutableStructure.java:27,no,super(attributes);,;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,47,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:209,no,return this.transactionContextPropagator.getTransactionContext();,return null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,47,src/main/java/dev/openfeature/sdk/ImmutableStructure.java:75,no,if (in != null) {,if (false) {,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation.feature,47,src/main/java/dev/openfeature/sdk/FeatureProvider.java:202,no,initialize(evaluationContext);,;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,99,src/main/java/dev/openfeature/sdk/Structure.java:89,yes,return value.asString();,;,no,step 101,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,99,src/main/java/dev/openfeature/sdk/MutableStructure.java:89,yes,return new HashMap<>(attributes);,return null;,yes,step 101,no (the line does not run),yes
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,99,src/main/java/dev/openfeature/sdk/Structure.java:77,yes,if (value.isNumber() && !value.isNull()) {,if (false) {,no,step 101,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,99,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:514,no,return providerRepository.getFeatureProviderStateManager(domain);,return null;,yes,step 101,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,99,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:176,no,return evaluationContext.get();,return null;,no,step 101,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,99,src/main/java/dev/openfeature/sdk/internal/ConfigurableThreadFactory.java:32,no,this.namePrefix = namePrefix;,this.namePrefix = null;,no,step 101,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,196,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,196,src/main/java/dev/openfeature/sdk/SharedHookContext.java:26,no,this.defaultValue = defaultValue;,this.defaultValue = null;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,196,src/main/java/dev/openfeature/sdk/ImmutableStructure.java:93,no,return copy;,return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,196,src/main/java/dev/openfeature/sdk/internal/ConfigurableThreadFactory.java:39,no,thread.setDaemon(daemon);,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,196,src/main/java/dev/openfeature/sdk/MutableStructure.java:27,no,super(attributes);,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,196,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:95,no,return SingletonHolder.INSTANCE;,return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,229,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:312,yes,((EventProvider) provider).detach();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,229,src/main/java/dev/openfeature/sdk/LayeredEvaluationContext.java:23,no,private Set<String> keySet = null;,private Set<String> keySet;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,229,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:542,no,Set<String> allDomainNames = eventSupport.getAllDomainNames();,Set<String> allDomainNames = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,229,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:527,no,List<String> domainsForProvider = providerRepository.getDomainsForProvider(provider);,List<String> domainsForProvider = null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,229,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:540,no,if (providerRepository.isDefaultProvider(provider)) {,if (false) {,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,229,src/main/java/dev/openfeature/sdk/Reason.java:14,no,ERROR,;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,338,src/main/java/dev/openfeature/sdk/Structure.java:70,yes,return null;,;,no,step 340,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,338,src/main/java/dev/openfeature/sdk/MutableStructure.java:89,yes,return new HashMap<>(attributes);,return null;,yes,step 340,no (the line does not run),yes
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,338,src/main/java/dev/openfeature/sdk/Structure.java:69,yes,if (value == null || value.isNull()) {,if (false) {,no,step 340,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,338,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:391,no,OpenFeatureAPI existing = GLOBAL_PROVIDER_REGISTRY.get(provider);,OpenFeatureAPI existing = null;,no,step 340,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,338,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:407,no,"GLOBAL_PROVIDER_REGISTRY.remove(provider, this);",;,no,step 340,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,338,src/main/java/dev/openfeature/sdk/internal/AutoCloseableReentrantReadWriteLock.java:27,no,this.readLock().lock();,;,yes,step 340,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,370,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:95,no,return SingletonHolder.INSTANCE;,return null;,yes,step 373,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,370,src/main/java/dev/openfeature/sdk/internal/ConfigurableThreadFactory.java:41,no,return thread;,return null;,no,step 373,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,370,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:127,no,"return getClient(null, null);",return null;,yes,step 373,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,370,src/main/java/dev/openfeature/sdk/Reason.java:14,no,ERROR,;,no,step 373,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,370,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:311,no,if (provider instanceof EventProvider) {,if (false) {,no,step 373,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,370,src/main/java/dev/openfeature/sdk/LayeredEvaluationContext.java:41,no,if (invocationContext != null && invocationContext.getTargetingKey() != null) {,if (false) {,no,step 373,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,469,src/main/java/dev/openfeature/sdk/internal/ConfigurableThreadFactory.java:39,no,thread.setDaemon(daemon);,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,469,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:127,no,"return getClient(null, null);",return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,469,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:156,no,"return new OpenFeatureClient(this, domain, version);",return null;,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,469,src/main/java/dev/openfeature/sdk/Awaitable.java:28,no,while (!isDone) {,if (false) {,yes,step 7,yes,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,469,src/main/java/dev/openfeature/sdk/OpenFeatureAPI.java:82,no,transactionContextPropagator = new NoOpTransactionContextPropagator();,;,no,step 7,,no
+java-sdk,spec/specification/assets/gherkin/evaluation_v2.feature,469,src/main/java/dev/openfeature/sdk/internal/AutoCloseableReentrantReadWriteLock.java:27,no,this.readLock().lock();,;,yes,step 7,yes,no

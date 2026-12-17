@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/failing_scenarios.feature,4,behavex/conf_mgr.py:81,no,if CONFIG is None or CONFIG_PATH != os.environ.get('CONFIG'):,if False:,yes,step 5,yes,no
+behavex,tests/features/failing_scenarios.feature,4,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,step 5,,no
+behavex,tests/features/failing_scenarios.feature,4,behavex/conf_mgr.py:144,no,config_value = self.get_param_config(key_chain),pass,yes,step 5,yes,no
+behavex,tests/features/failing_scenarios.feature,4,behavex/global_vars.py:118,no,if self._behave_version is None:,if False:,no,step 5,,no
+behavex,tests/features/failing_scenarios.feature,4,behavex/global_vars.py:120,no,return self._behave_version,pass,no,step 5,,no
+behavex,tests/features/failing_scenarios.feature,4,behavex/global_vars.py:13,no,self._execution_path = os.environ.get('BEHAVEX_PATH'),pass,yes,step 5,yes,no
+behavex,tests/features/failing_scenarios.feature,16,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 17,,no
+behavex,tests/features/failing_scenarios.feature,16,behavex/utils.py:707,no,pattern = '^AUTORETRY(_(\\d+))*$',pass,no,step 17,,no
+behavex,tests/features/failing_scenarios.feature,16,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,step 17,,no
+behavex,tests/features/failing_scenarios.feature,16,behavex/global_vars.py:176,no,return 'v1'  # Default to v1 if no tags,pass,no,step 17,,no
+behavex,tests/features/failing_scenarios.feature,16,behavex/utils.py:536,no,scenario_tags = scenario.effective_tags,pass,no,step 17,,no
+behavex,tests/features/failing_scenarios.feature,16,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,no,step 17,,no

@@ -1,0 +1,2 @@
+# no "share your report" banner (Cucumber-JVM: cucumber.publish.quiet in cucumber.properties)
+default: --publish-quiet

@@ -1,0 +1,1332 @@
+Project:   C:\gh\cand_4_Dec\cucumber-jutils
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/features
+Maven compiled the copy once in 47.2 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/features/Common.feature:3  Test comment steps
+  line   4  redundant      * # This is a comment
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:11
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   5  redundant      * #>> Start of section
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:15
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   6  redundant      * #<<
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:19
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 4, 5 and 6
+  together: coverage weak, 38 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 62, 66, 67, src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:23, 28 and 28 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 14.0 s baseline, 3 runs 13.1 s alone, 1 runs 2.8 s groups, 5 runs 30.7 s coverage, 9 runs 74.1 s mutation
+
+src/test/resources/features/Common.feature:8  Test wait steps
+  line   9  redundant      * [util] Wait 0.147s
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:23, 24
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  10  redundant      * [util] Wait 0.01m
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:28, 29
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 9 and 10
+  together: coverage weak, 41 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 62, 66, 67, src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:23, 28 and 31 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 19.8 s baseline, 2 runs 10.3 s alone, 1 runs 2.5 s groups, 4 runs 29.8 s coverage, 8 runs 62.3 s mutation
+
+src/test/resources/features/Date.feature:3  Match two time dates
+  line   7  not redundant  Given var expected="116"
+            without it, line 8 crashes: java.lang.IllegalArgumentException: Cannot deserialize value of type `long` from String "#[expected]": not a valid `long` value  [check crashes]
+  line   9  not redundant  Given var expected="58"
+            without it, line 10 fails: java.lang.AssertionError: Seconds differ ==> expected: <116> but was: <58>  [check fails]
+  removable together: none
+  cost: 3 runs 15.8 s baseline, 2 runs 10.1 s alone, 1 runs 4.2 s groups
+
+src/test/resources/features/Date.feature:15  Match two dates
+  removable together: none
+  cost: 3 runs 15.6 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/Date.feature:23  Format date times from current date
+  line  24  not redundant  * var currentMillis="#[now]"
+            without it, line 25 crashes: java.lang.IllegalArgumentException: Cannot deserialize value of type `java.lang.Long` from String "#[currentMillis]": not a valid `java.lang.Long` val  [step breaks]
+  line  25  not redundant  And [time-util] date var years=from millis #[currentMillis] PLUS 15 YEARS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 32 crashes: java.time.format.DateTimeParseException: Text '#[years]' could not be parsed at index 0  [check crashes]
+  line  26  not redundant  And [time-util] date var days=from millis #[currentMillis] PLUS 15 DAYS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 33 crashes: java.time.format.DateTimeParseException: Text '#[days]' could not be parsed at index 0  [check crashes]
+  line  27  not redundant  And [time-util] date var daysBefore=from millis #[currentMillis] MINUS 15 DAYS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 34 crashes: java.time.format.DateTimeParseException: Text '#[daysBefore]' could not be parsed at index 0  [check crashes]
+  line  28  not redundant  And [time-util] date var months=from millis #[currentMillis] PLUS 15 MONTHS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 36 crashes: java.time.format.DateTimeParseException: Text '#[months]' could not be parsed at index 0  [check crashes]
+  line  29  not redundant  And [time-util] date var minutes=from millis #[currentMillis] PLUS 15 MINUTES with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 37 crashes: java.time.format.DateTimeParseException: Text '#[minutes]' could not be parsed at index 0  [check crashes]
+  line  30  not redundant  Given [time-util] date var currentTime=from millis #[currentMillis] PLUS 0 YEARS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 32 crashes: java.time.format.DateTimeParseException: Text '#[currentTime]' could not be parsed at index 0  [check crashes]
+  removable together: none
+  cost: 3 runs 15.5 s baseline, 7 runs 35.4 s alone, 34 runs 168.1 s groups
+
+src/test/resources/features/Date.feature:39  Format dates from current date
+  line  40  not redundant  * var currentMillis="#[now]"
+            without it, line 41 crashes: java.lang.IllegalArgumentException: Cannot deserialize value of type `java.lang.Long` from String "#[currentMillis]": not a valid `java.lang.Long` val  [step breaks]
+  line  41  not redundant  Given [time-util] date var currentDate=from millis #[currentMillis] PLUS 0 YEARS with format pattern=yyyy-MM-dd
+            without it, line 46 crashes: java.time.format.DateTimeParseException: Text '#[currentDate]' could not be parsed at index 0  [check crashes]
+  line  42  not redundant  And [time-util] date var futureDateYears=from millis #[currentMillis] PLUS 15 YEARS with format pattern=yyyy-MM-dd
+            without it, line 46 crashes: java.time.format.DateTimeParseException: Text '#[futureDateYears]' could not be parsed at index 0  [check crashes]
+  line  43  not redundant  And [time-util] date var futureDateDays=from millis #[currentMillis] PLUS 1 DAYS with format pattern=yyyy-MM-dd
+            without it, line 47 crashes: java.time.format.DateTimeParseException: Text '#[futureDateDays]' could not be parsed at index 0  [check crashes]
+  line  44  not redundant  And [time-util] date var pastDateDays=from millis #[currentMillis] MINUS 31 DAYS with format pattern=yyyy-MM-dd
+            without it, line 48 crashes: java.time.format.DateTimeParseException: Text '#[pastDateDays]' could not be parsed at index 0  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 5 runs 27.8 s alone, 18 runs 86.3 s groups
+
+src/test/resources/features/Date.feature:51  Format dates from custom date time
+  line  52  not redundant  Given [time-util] date var currentTime=from date 2020-04-28 18:05:58 PLUS 0 YEARS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 57 crashes: java.time.format.DateTimeParseException: Text '#[currentTime]' could not be parsed at index 0  [step breaks]
+  line  53  not redundant  And [time-util] date var years=from date 2020-04-28 18:05:58 PLUS 1 YEARS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 60 crashes: java.time.format.DateTimeParseException: Text '#[years]' could not be parsed at index 0  [check crashes]
+  line  54  not redundant  And [time-util] date var months=from date 2020-04-28 18:05:58 PLUS 1 MONTHS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 62 crashes: java.time.format.DateTimeParseException: Text '#[months]' could not be parsed at index 0  [check crashes]
+  line  55  not redundant  And [time-util] date var days=from date 2020-04-28 18:05:58 PLUS 1 DAYS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 61 crashes: java.time.format.DateTimeParseException: Text '#[days]' could not be parsed at index 0  [check crashes]
+  line  56  not redundant  And [time-util] date var minutes=from date 2020-04-28 18:05:58 PLUS 1 MINUTES with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 58 crashes: java.time.format.DateTimeParseException: Text '#[minutes]' could not be parsed at index 0  [step breaks]
+  line  57  not redundant  And [time-util] date var seconds=from date #[currentTime] PLUS 2 SECONDS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 64 crashes: java.time.format.DateTimeParseException: Text '#[seconds]' could not be parsed at index 0  [check crashes]
+  line  58  not redundant  And [time-util] date var secondsBefore=from date #[minutes] MINUS 61 SECONDS with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 66 crashes: java.time.format.DateTimeParseException: Text '#[secondsBefore]' could not be parsed at index 0  [check crashes]
+  removable together: none
+  cost: 3 runs 13.9 s baseline, 7 runs 34.7 s alone, 34 runs 206.7 s groups
+
+src/test/resources/features/Date.feature:70  Set date in millis param
+  line  71  not redundant  * [time-util] date millis var ts=from date 2021-03-07 18:44:27.345+0000 PLUS 1 HOURS with format pattern=yyyy-MM-dd HH:mm:ss.SSSZ
+            without it, line 72 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  72  redundant      * [util] Match #[ts] with 1615146267345
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  73  not redundant  * [time-util] date millis var ts=from date 2021-03-07 18:44:27.345+0200 PLUS 0 HOURS with format pattern=yyyy-MM-dd HH:mm:ss.SSSZ
+            without it, line 74 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  74  redundant      * [util] Match #[ts] with 1615135467345
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  75  not redundant  * [time-util] date millis var ts=from date 2021-03-07 18:44:27.345+0200 MINUS 1 HOURS with format pattern=yyyy-MM-dd HH:mm:ss.SSSZ
+            without it, line 76 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  76  redundant      * [util] Match #[ts] with 1615131867345
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 71, 72, 73, 74, 75 and 76
+  together: coverage weak, 87 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 77 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 21.8 s baseline, 6 runs 40.2 s alone, 1 runs 5.4 s groups, 5 runs 43.0 s coverage, 15 runs 127.5 s mutation
+
+src/test/resources/features/Disabled.feature:4  Test disabled
+  line   5  redundant      * var x="1"
+            coverage: weak, 61 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 51 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 5
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 15.9 s baseline, 1 runs 4.7 s alone, 0 runs 0.0 s groups, 2 runs 13.7 s coverage, 6 runs 65.5 s mutation
+
+src/test/resources/features/Disabled.feature:8  Test ignored
+  line   9  redundant      * var x="1"
+            coverage: weak, 61 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 51 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 9
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 16.1 s baseline, 1 runs 3.2 s alone, 0 runs 0.0 s groups, 2 runs 14.5 s coverage, 6 runs 60.0 s mutation
+
+src/test/resources/features/Disabled.feature:11  Test enabled
+  line  12  redundant      * var x="1"
+            coverage: weak, 61 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 51 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  removable together: line 12
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 15.9 s baseline, 1 runs 3.6 s alone, 0 runs 0.0 s groups, 2 runs 14.6 s coverage, 6 runs 54.8 s mutation
+
+src/test/resources/features/Empty.feature  not tested: it has no Feature
+
+src/test/resources/features/EmptyScenario.feature:5  Empty scenario
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 0 runs 0.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/Examples.feature:3  Examples with empty values
+  line   6  not redundant  Given var p="<emptyValue>"
+            without it, line 9 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line   7  not redundant  And var x="<nullValue>"
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line   8  not redundant  * var empty=""
+            without it, line 9 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 15.7 s baseline, 3 runs 17.1 s alone, 4 runs 21.6 s groups
+
+src/test/resources/features/FileVariables.feature:3  Test property files are successfully loaded from dir inside scenario variables
+  line   4  not redundant  When load vars from dir "props"
+            without it, line 5 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/FileVariables.feature:11  Test property files are successfully loaded from each file inside scenario variables
+  line  12  not redundant  When load vars from file "props/dir1/a.xml"
+            without it, line 20 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  13  not redundant  When load vars from file "props/dir1/b.json"
+            without it, line 21 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  14  not redundant  When load vars from file "props/dir1/c.txt"
+            without it, line 22 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  15  not redundant  When load vars from file "props/dir1/d.txt"
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  16  not redundant  When load vars from file "props/f.json"
+            without it, line 24 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  17  not redundant  When load vars from file "props/dir1/p.properties"
+            without it, line 25 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  18  not redundant  When load vars from file "props/dir1/y.yml"
+            without it, line 26 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 7 runs 40.9 s alone, 34 runs 195.0 s groups
+
+src/test/resources/features/FileVariables.feature:28  Test error when duplicated scenario variable files are detected
+  line  29  redundant      * Load duplicated scenario vars from dir duplicated_file_props and expect exception
+            coverage: weak, 80 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 62, 66, 67, src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:30, 49 and 70 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 29
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 16.4 s baseline, 1 runs 5.2 s alone, 0 runs 0.0 s groups, 2 runs 15.0 s coverage, 6 runs 75.6 s mutation
+
+src/test/resources/features/FileVariables.feature:31  Test error when duplicated scenario variables are detected when loading from dir
+  line  32  redundant      * Load duplicated scenario vars from dir duplicated_props/test1 and expect exception
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  33  redundant      * Load duplicated scenario vars from dir duplicated_props/test2 and expect exception
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  34  redundant      * Load duplicated scenario vars from dir duplicated_props/test3 and expect exception
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  35  redundant      * Load duplicated scenario vars from dir duplicated_props/test4 and expect exception
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 32, 33, 34 and 35
+  together: coverage weak, 93 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 62, 66, 67, src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:30, 49 and 83 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 16.9 s baseline, 4 runs 22.8 s alone, 1 runs 3.8 s groups, 6 runs 48.1 s coverage, 10 runs 100.3 s mutation
+
+src/test/resources/features/FileVariables.feature:37  Load scenario variable from invalid file type
+  line  38  redundant      * Load scenario variable from invalid file type=props/invalid.extension
+            coverage: weak, 4 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:90, src/main/java/com/cucumber/utils/exceptions/InvalidScenarioVarFileType.java:9, 12, 13
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  40  redundant      * Load scenario variable from unknown location=inexistent/test.json
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:105, 106
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  41  redundant      * Load scenario variables from unknown location=inexistent
+            coverage: weak, 3 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:49, 65, 66
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  removable together: lines 38, 40 and 41
+  together: coverage weak, 67 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 62, 66, 67, src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:30, 49 and 57 more
+  together: mutants: without the group the scenario misses 4 of the 4 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 17.7 s baseline, 3 runs 16.5 s alone, 1 runs 5.1 s groups, 5 runs 39.3 s coverage, 17 runs 141.8 s mutation
+
+src/test/resources/features/LogTransformer.feature:3  Every logged line goes through the transformer named in cucumber.properties
+  line   4  not redundant  * var testSecret="secret-value"
+            without it, line 5 fails: org.opentest4j.AssertionFailedError: Logged lines: [] ==> expected: <true> but was: <false>  [step breaks]
+  line   5  redundant      * the log transformer wrote "var testSecret = ***"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  removable together: lines 4 and 5
+  together: coverage weak, 61 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 51 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 17.1 s baseline, 2 runs 10.2 s alone, 1 runs 3.5 s groups, 3 runs 22.6 s coverage, 9 runs 88.1 s mutation
+
+src/test/resources/features/match/JsonMatch.feature:3  Match JSONs with jsonNonExtensibleObject
+  line   4  redundant      Given var a=
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   8  not redundant  And var b=
+            without it, line 17 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  13  not redundant  Given var a=
+            without it, line 17 fails: org.opentest4j.AssertionFailedError: FOUND 1 DIFFERENCE(S):  [check fails]
+  removable together: line 4
+  cost: 3 runs 16.5 s baseline, 3 runs 16.6 s alone, 4 runs 24.0 s groups, 2 runs 17.3 s coverage, 8 runs 71.8 s mutation
+
+src/test/resources/features/match/JsonMatch.feature:19  Match JSONs with jsonNonExtensibleArray
+  line  20  redundant      Given var a=
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  24  not redundant  And var b=
+            without it, line 33 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  29  redundant      Given var a=
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: line 20
+  note: line 29 is redundant alone, but not together with the others
+  cost: 3 runs 13.8 s baseline, 3 runs 14.5 s alone, 4 runs 18.1 s groups, 3 runs 51.4 s coverage, 12 runs 146.2 s mutation
+
+src/test/resources/features/match/JsonMatch.feature:35  Match JSONs with jsonArrayStrictOrder
+  line  36  redundant      Given var a=
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  40  not redundant  And var b=
+            without it, line 49 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  45  not redundant  Given var a=
+            without it, line 49 fails: org.opentest4j.AssertionFailedError: FOUND 2 DIFFERENCE(S):  [check fails]
+  removable together: line 36
+  cost: 3 runs 17.8 s baseline, 3 runs 16.2 s alone, 4 runs 26.4 s groups, 2 runs 19.4 s coverage, 8 runs 90.2 s mutation
+
+src/test/resources/features/match/JsonMatch.feature:52  Match JSONs with jsonNonExtensibleObject, jsonNonExtensibleArray and jsonArrayStrictOrder
+  line  53  redundant      Given var a=
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  57  not redundant  And var b=
+            without it, line 71 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  62  redundant      Given var a=
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  67  redundant      Given var a=
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 53 and 62
+  together: coverage weak, 1 product line runs only because of the group: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: line 67 is redundant alone, but not together with the others
+  cost: 3 runs 17.3 s baseline, 4 runs 28.2 s alone, 7 runs 43.3 s groups, 5 runs 45.5 s coverage, 14 runs 103.8 s mutation
+
+src/test/resources/features/match/JsonMatch.feature:73  Check unintentional regex chars at Json match
+  line  76  redundant      And [util] Negative match {"a":"foobar"} with {"a":"[0-9]"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  77  redundant      And [util] Negative match {"a":"foobar"} with {"[0-9]":"foobar"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  79  redundant      And [util] Negative match {"a":"[0-9]"} with {"a":"[0-9]"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  80  redundant      And [util] Negative match {"[0-9]":"foobar"} with {"[0-9]":"foobar"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 76, 77, 79 and 80
+  together: coverage weak, 58 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 48 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 19.1 s baseline, 4 runs 25.8 s alone, 1 runs 6.2 s groups, 6 runs 62.7 s coverage, 14 runs 150.0 s mutation
+
+src/test/resources/features/match/JsonMatch.feature:82  Match JSON with slashes against assign variable
+  line  83  not redundant  Given var a="{"path":"~[var]"}"
+            without it, line 85 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  84  not redundant  Given var b="{"ignore":false, "path":"/tmp/n-config.export._21389211_2020-10-14T09:44:40.110821_4b501ca4-c75d-4c29-8607-c176483c8e6f.xml"}"
+            without it, line 85 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 19.2 s baseline, 2 runs 12.4 s alone, 1 runs 6.8 s groups
+
+src/test/resources/features/match/JsonMatch.feature:89  Match JSONs by json paths also
+  line  90  not redundant  * var limit="10"
+            without it, line 135 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  91  not redundant  * var expected=
+            without it, line 135 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  95  not redundant  * var actual=
+            without it, line 135 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 135  not redundant  * [util] Match #[expected] with #[actual]
+            without it, line 136 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 136  redundant      * [util] Match Nigel Rees with #[author1]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 137  redundant      * [util] Match Herman Melville with #[author2]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 90, 91, 95, 135, 136 and 137
+  together: coverage weak, 76 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 66 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 20.9 s baseline, 6 runs 42.1 s alone, 1 runs 5.4 s groups, 4 runs 38.8 s coverage, 10 runs 105.6 s mutation
+
+src/test/resources/features/match/JsonMatch.feature:139  Capture a JSON object and reuse it
+  line 140  not redundant  * var expected="{"data":{"user":"~[user]"}}"
+            without it, line 142 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 141  not redundant  * var actual="{"data":{"user":{"name":"Ann","roles":["admin"]}}}"
+            without it, line 142 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 142  not redundant  * [util] Match #[expected] with #[actual]
+            without it, line 143 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 143  redundant      * [util] Match {"owner":{"name":"Ann","roles":["admin"]}} with {"owner":#[user]}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 140, 141, 142 and 143
+  together: coverage weak, 73 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 63 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 20.5 s baseline, 4 runs 28.6 s alone, 1 runs 3.8 s groups, 3 runs 30.7 s coverage, 8 runs 87.6 s mutation
+
+src/test/resources/features/match/Match.feature:3  Match with special characters
+  line   5  not redundant  Given var a="%"
+            without it, line 7 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line   6  not redundant  Given var b="%"
+            without it, line 7 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 23.0 s baseline, 2 runs 14.0 s alone, 1 runs 7.0 s groups
+
+src/test/resources/features/match/Match.feature:9  Match characters with slashes against assign variable
+  line  10  not redundant  Given var a="~[var]"
+            without it, line 12 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  11  not redundant  Given var b="/tmp/n-config.export._21389211_2020-10-14T09:44:40.110821_4b501ca4-c75d-4c29-8607-c176483c8e6f.xml"
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 17.6 s baseline, 2 runs 14.9 s alone, 1 runs 5.2 s groups
+
+src/test/resources/features/match/Match.feature:15  Match with new lines
+  line  16  not redundant  Given var a="test\n"
+            without it, line 22 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  17  not redundant  And var b=
+            without it, line 22 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  23  not redundant  When var b=
+            without it, line 28 fails: java.lang.AssertionError: Objects match  [check fails]
+  line  30  not redundant  When var a="test\n.*"
+            without it, line 31 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 4 runs 27.9 s alone, 11 runs 85.4 s groups
+
+src/test/resources/features/match/Match.feature:33  Match simple values
+  line  34  redundant      Given var a="1"
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  35  redundant      Given var a="1"
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  36  not redundant  And var b="1"
+            without it, line 37 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: line 34
+  note: line 35 is redundant alone, but not together with the others
+  cost: 3 runs 18.0 s baseline, 3 runs 20.2 s alone, 4 runs 24.2 s groups, 3 runs 32.2 s coverage, 10 runs 102.5 s mutation
+
+src/test/resources/features/match/Match.feature:40  Match values with inner quotes
+  line  41  not redundant  Given var expected="te"st"
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  42  not redundant  Given var actual=
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 23.1 s baseline, 2 runs 12.4 s alone, 1 runs 6.1 s groups
+
+src/test/resources/features/match/Match.feature:48  Match simple values negative
+  line  49  redundant      Given var a="1"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  50  redundant      And var b="2"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 49 and 50
+  together: coverage weak, 10 product lines run only because of the group: src/main/java/com/cucumber/utils/context/steps/VarSteps.java:16, 25, 26, 27, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:52, 53, 56, 59, 60, src/main/java/com/cucumber/utils/context/vars/internal/ScenarioVarsSubstitutor.java:31
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 23.8 s baseline, 2 runs 13.0 s alone, 1 runs 7.7 s groups, 4 runs 40.4 s coverage, 11 runs 107.3 s mutation
+
+src/test/resources/features/match/Match.feature:53  Match jsons
+  line  54  redundant      Given var a="da"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  55  redundant      And var b="oho"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  56  not redundant  Given var json1 =
+            without it, line 72 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  64  not redundant  And var json2=
+            without it, line 72 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: lines 54 and 55
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 23.6 s baseline, 4 runs 29.0 s alone, 6 runs 37.9 s groups, 4 runs 52.3 s coverage, 15 runs 174.4 s mutation
+
+src/test/resources/features/match/Match.feature:83  Match jsons with match conditions
+  line  84  redundant      Given var json1 =
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  92  redundant      And var json2=
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 84 and 92
+  together: coverage weak, 12 product lines run only because of the group: src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:63, src/main/java/com/cucumber/utils/context/steps/VarSteps.java:16, 25, 26, 27, 31, 32, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:52, 53, 56 and 2 more
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 17.2 s baseline, 2 runs 9.9 s alone, 1 runs 4.2 s groups, 4 runs 35.4 s coverage, 12 runs 121.6 s mutation
+
+src/test/resources/features/match/Match.feature:102  Match Jsons with escaped values
+  line 103  not redundant  Given var json1 =
+            without it, line 116 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 107  not redundant  And var json2=
+            without it, line 116 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 112  not redundant  And var expectedResultedJson=
+            without it, line 117 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 17.7 s baseline, 3 runs 18.5 s alone, 4 runs 30.9 s groups
+
+src/test/resources/features/match/Match.feature:120  Match jsons negative
+  line 121  redundant      Given var json1 =
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 129  redundant      And var json2=
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 121 and 129
+  together: coverage weak, 13 product lines run only because of the group: src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:63, src/main/java/com/cucumber/utils/context/steps/VarSteps.java:16, 25, 26, 27, 31, 32, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:52, 53, 56 and 3 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 22.2 s baseline, 2 runs 13.9 s alone, 1 runs 6.0 s groups, 4 runs 34.1 s coverage, 8 runs 90.7 s mutation
+
+src/test/resources/features/match/Match.feature:139  Match big JSONs
+  line 140  not redundant  When load vars from dir "props/bigJsons"
+            without it, line 141 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 37.7 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/match/Match.feature:144  Match data tables
+  line 145  not redundant  Given var a="replaced_value"
+            without it, line 152 fails: org.opentest4j.AssertionFailedError: FOUND 1 DIFFERENCE(S):  [check fails]
+  line 146  not redundant  And var expectedTable from table
+            without it, line 152 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 18.1 s baseline, 2 runs 14.0 s alone, 1 runs 5.7 s groups
+
+src/test/resources/features/match/Match.feature:159  Match data tables with empty string and null values against JSON
+  line 160  not redundant  Given var a="replaced_value"
+            without it, line 166 fails: org.opentest4j.AssertionFailedError: FOUND 1 DIFFERENCE(S):  [check fails]
+  line 161  not redundant  And var expectedTable from table
+            without it, line 166 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 21.5 s baseline, 2 runs 13.4 s alone, 1 runs 6.7 s groups
+
+src/test/resources/features/match/Match.feature:175  Match empty null value data tables
+  line 176  not redundant  Given var empty_table from table
+            without it, line 178 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/match/Match.feature:181  Match empty data tables
+  line 182  not redundant  Given var empty_table from table
+            without it, line 184 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 19.4 s baseline, 1 runs 7.3 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/match/Match.feature:187  Match lists
+  line 188  redundant      Given var a="cherries"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 189  not redundant  And var header="fruits"
+            without it, line 201 fails: org.opentest4j.AssertionFailedError: FOUND 4 DIFFERENCE(S):  [check fails]
+  line 190  not redundant  And var expectedTable1 from table
+            without it, line 199 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 192  not redundant  And var expectedTable2 from table
+            without it, line 201 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: line 188
+  cost: 3 runs 21.0 s baseline, 4 runs 25.9 s alone, 11 runs 70.6 s groups, 2 runs 18.5 s coverage, 6 runs 80.5 s mutation
+
+src/test/resources/features/match/Match.feature:208  Match resource content containing placeholders
+  line 209  not redundant  Given var status="200"
+            without it, line 221 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 210  not redundant  And var contentType="application/json"
+            without it, line 221 fails: org.opentest4j.AssertionFailedError: FOUND 1 DIFFERENCE(S):  [check fails]
+  line 211  not redundant  And var accept="application/json"
+            without it, line 221 fails: org.opentest4j.AssertionFailedError: FOUND 1 DIFFERENCE(S):  [check fails]
+  line 212  not redundant  And var orderType="KVM"
+            without it, line 221 fails: org.opentest4j.AssertionFailedError: FOUND 1 DIFFERENCE(S):  [check fails]
+  line 213  not redundant  And var body=
+            without it, line 221 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 220  not redundant  And var expected from file "placeholders/expected1.json"
+            without it, line 221 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 20.2 s baseline, 6 runs 39.2 s alone, 26 runs 174.3 s groups
+
+src/test/resources/features/match/Match.feature:236  Match empty values
+  line 237  not redundant  Given var a=""
+            without it, line 239 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 238  not redundant  Given var b=""
+            without it, line 239 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 22.2 s baseline, 2 runs 9.7 s alone, 1 runs 5.6 s groups
+
+src/test/resources/features/match/Match.feature:241  Match XMLs
+  line 242  not redundant  Given var expected=
+            without it, line 253 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 249  not redundant  And var actual=
+            without it, line 253 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 20.8 s baseline, 2 runs 14.6 s alone, 1 runs 6.2 s groups
+
+src/test/resources/features/match/Match.feature:256  Check unintentional regex chars at String match
+  line 259  redundant      And [util] Negative match abc with [0-9]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 261  redundant      And [util] Negative match [0-9] with [0-9]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 262  redundant      And [util] Match \Q[0-9]\E with [0-9]
+            coverage: weak, 5 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:54, 55, 56, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:63, 64
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 259, 261 and 262
+  together: coverage weak, 63 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 53 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 21.5 s baseline, 3 runs 18.3 s alone, 1 runs 5.0 s groups, 5 runs 44.4 s coverage, 12 runs 135.0 s mutation
+
+src/test/resources/features/match/Match.feature:264  Test negative match
+  line 265  redundant      * Test negative match
+            coverage: weak, 43 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 33 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 265
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 34.1 s baseline, 1 runs 5.7 s alone, 0 runs 0.0 s groups, 2 runs 20.7 s coverage, 6 runs 87.3 s mutation
+
+src/test/resources/features/match/XmlCompare.feature:3  Match XML with xmlChildListLength
+  line   4  not redundant  Given var a=
+            without it, line 39 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  21  not redundant  And var b=
+            without it, line 39 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 23.9 s baseline, 2 runs 14.9 s alone, 1 runs 6.2 s groups
+
+src/test/resources/features/match/XmlCompare.feature:42  Match XML with xmlChildListSequence
+  line  43  not redundant  Given var a=
+            without it, line 79 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line  61  not redundant  And var b=
+            without it, line 79 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 23.9 s baseline, 2 runs 13.2 s alone, 1 runs 5.6 s groups
+
+src/test/resources/features/match/XmlCompare.feature:82  Match XML with xmlElementNumAttributes
+  line  83  not redundant  Given var a=
+            without it, line 119 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 101  not redundant  And var b=
+            without it, line 119 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 21.5 s baseline, 2 runs 14.2 s alone, 1 runs 6.2 s groups
+
+src/test/resources/features/match/XmlCompare.feature:122  Match XML with extra expected attributes
+  line 123  redundant      Given var a=
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 141  redundant      And var b=
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 123 and 141
+  together: coverage weak, 12 product lines run only because of the group: src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:63, src/main/java/com/cucumber/utils/context/steps/VarSteps.java:16, 25, 26, 27, 31, 32, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:52, 53, 56 and 2 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 20.6 s baseline, 2 runs 15.9 s alone, 1 runs 6.6 s groups, 4 runs 41.3 s coverage, 11 runs 104.6 s mutation
+
+src/test/resources/features/match/XmlCompare.feature:161  Match XML with assign symbols
+  line 162  not redundant  Given var a=
+            without it, line 198 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  line 180  not redundant  And var b=
+            without it, line 198 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 21.8 s baseline, 2 runs 12.3 s alone, 1 runs 5.8 s groups
+
+src/test/resources/features/match/XmlCompare.feature:203  Check unintentional regex chars at XML match
+  line 205  redundant      * load vars from dir "xml/regex_chars"
+            coverage: weak, 51 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:30, 49, 51, 52, 54, 63, 64, 69, 70, 71 and 41 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 207  redundant      And [util] Negative match <xml><a>foobar</a></xml> with <xml><a>[0-9]</a></xml>
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 209  redundant      And [util] Negative match <xml><a>[0-9]</a></xml> with <xml><a>[0-9]</a></xml>
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 210  redundant      And [util] Negative match #[test1] with <xml><a>[0-9]</a></xml>
+            coverage: weak, 5 product lines run only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:71, src/main/java/com/cucumber/utils/context/vars/internal/ScenarioVarsSubstitutor.java:23, 24, 28, 29
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 205, 207, 209 and 210
+  together: coverage weak, 114 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 104 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 21.1 s baseline, 4 runs 27.6 s alone, 1 runs 3.7 s groups, 6 runs 56.7 s coverage, 16 runs 191.8 s mutation
+
+src/test/resources/features/match/XmlCompare.feature:212  Capture XML child elements and reuse them
+  line 213  not redundant  * var expected="<r><a>~[sub]</a></r>"
+            without it, line 218 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 214  not redundant  * var actual=
+            without it, line 218 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 218  not redundant  * [util] Match #[expected] with #[actual]
+            without it, line 223 fails: org.opentest4j.AssertionFailedError: XMLs do not match  [step breaks]
+  line 219  not redundant  * var copy=
+            without it, line 223 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 223  redundant      * [util] Match #[copy] with <copy>#[sub]</copy>
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 213, 214, 218, 219 and 223
+  together: coverage weak, 76 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 66 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 22.9 s baseline, 5 runs 33.6 s alone, 1 runs 6.2 s groups, 3 runs 27.8 s coverage, 9 runs 142.7 s mutation
+
+src/test/resources/features/PathVars.feature:3  Test path variables from defined variables
+  line   4  not redundant  * var x=
+            without it, line 34 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  34  redundant      * [util] Match #[x/a] with 1
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  35  redundant      * [util] Match \Q#[/x/a]\E with #[/x/a]
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:135
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  36  redundant      * [util] Match \Q#[x/a/]\E with #[x/a/]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  37  redundant      * [util] Match #[x/b] with true
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  38  redundant      * [util] Match #[x/c] with null
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  39  redundant      * [util] Match #[x/d] with test
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  40  redundant      * [util] Match \Q#[x/e]\E with \d+
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  41  not redundant  * [util] Match #[x/f] with Luna
+            without it, line 42 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  42  redundant      * [util] Match #[var1] with Luna
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  43  redundant      * [util] Match #[x/g/g1] with some value
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  44  redundant      * [util] Match #[x/g/g2/0] with val1
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  45  redundant      * [util] Match #[x/g/g2/1] with 1
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  46  redundant      * [util] Match #[x/g/g2/2] with val2
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  47  redundant      * [util] Match #[x/g/g2/3] with null
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  48  redundant      * [util] Match #[x/g/g2/4] with true
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  49  redundant      * [util] Match \Q#[x/g/g2/5]\E with #[x/g/g2/5]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  50  redundant      * [util] Match #[x/g/g3/g31] with google
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  51  redundant      * [util] Match #[x/g/g3/g32/g321/g3211/0] with {"ab.ra":"test"}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  52  redundant      * [util] Match #[x/g/g3/g32/g321/g3211/0/ab.ra] with test
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  53  redundant      * [util] Match #[x/g/g3/g32/g321/g3211/1] with false
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  54  redundant      * [util] Match #[x/g/g3/g32/g321/g3211~1x] with 1022
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  55  not redundant  * var empty=""
+            without it, line 56 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  56  redundant      * [util] Match #[x/g/g3/g32/g321/g3212] with #[empty]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  58  not redundant  * var x=
+            without it, line 65 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  65  redundant      * [util] Match #[x/book/details/title] with Moby Dick
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 4, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 58 and 65
+  together: coverage weak, 88 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 78 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 22.0 s baseline, 26 runs 211.6 s alone, 1 runs 6.5 s groups, 24 runs 316.0 s coverage, 72 runs 718.1 s mutation
+
+src/test/resources/features/PathVars.feature:68  Test path variables from matches
+  line  69  not redundant  * var x=
+            without it, line 73 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  73  not redundant  * [util] Match {"a1":~[var1]} with #[x/a]
+            without it, line 74 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  74  redundant      * [util] Match #[var1] with {"a11":1}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  75  redundant      * [util] Match #[var1/a11] with 1
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 69, 73, 74 and 75
+  together: coverage weak, 85 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 75 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 20.4 s baseline, 4 runs 32.8 s alone, 1 runs 6.3 s groups, 4 runs 54.5 s coverage, 12 runs 178.3 s mutation
+
+src/test/resources/features/PathVars.feature:77  Test path variables from dir loaded variables
+  line  78  not redundant  * load vars from dir "props"
+            without it, line 79 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  79  redundant      * [util] Match #[actualLargeJson/body/events/0/payload/type] with TEMPLATE_DONE
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:145
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  80  redundant      * [util] Match #[foo1/foo11] with foo11 test
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:146
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 78, 79 and 80
+  together: coverage weak, 138 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 128 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 31.6 s baseline, 3 runs 32.7 s alone, 1 runs 6.4 s groups, 4 runs 61.7 s coverage, 12 runs 178.1 s mutation
+
+src/test/resources/features/Poller.feature:4  Guess the number
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/features/Poller.feature:8  Polling with timeout 0 seconds
+  left out: does not pass when run alone ('failed',)
+
+src/test/resources/features/readme/Readme.feature:5  Say hello
+  line   7  not redundant  * var name="Ann"
+            without it, line 10 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  10  redundant      * [util] Match Hello Ann with Hello #[name]
+            coverage: weak, 12 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:17, 54, 55, 56, 106, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:63, 64, 71, src/main/java/com/cucumber/utils/context/vars/internal/ScenarioVarsSubstitutor.java:23, 24 and 2 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  removable together: lines 7 and 10
+  together: coverage weak, 73 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 63 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 20.1 s baseline, 2 runs 15.1 s alone, 1 runs 4.9 s groups, 3 runs 40.3 s coverage, 9 runs 136.2 s mutation
+
+src/test/resources/features/readme/Readme.feature:12  Save, reuse and check values
+  line  14  not redundant  * var name="Ann"
+            without it, line 16 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  16  redundant      * [util] Match Hello Ann with Hello #[name]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  19  not redundant  * var user=
+            without it, line 26 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  26  not redundant  * [util] Match {"name": "Ann", "id": "~[userId]"} with #[user]
+            without it, line 28 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  28  redundant      * [util] Match 42 with #[userId]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 14, 16, 19, 26 and 28
+  together: coverage weak, 76 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 66 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 26.2 s baseline, 5 runs 47.9 s alone, 1 runs 5.0 s groups, 4 runs 53.2 s coverage, 12 runs 131.1 s mutation
+
+src/test/resources/features/readme/Readme.feature:30  Save values
+  line  32  not redundant  * var animal="rabbit"
+            without it, line 34 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  34  redundant      * [util] Match rabbit with #[animal]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  37  not redundant  * var animals from table
+            without it, line 41 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  41  redundant      * [util] Match [{"feline": "lioness", "marsupial": "kangaroo"}] with #[animals]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 32, 34, 37 and 41
+  together: coverage weak, 83 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 73 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 24.0 s baseline, 4 runs 35.2 s alone, 1 runs 8.2 s groups, 4 runs 49.3 s coverage, 8 runs 142.2 s mutation
+
+src/test/resources/features/readme/Readme.feature:43  Load values from a folder
+  line  44  not redundant  * load vars from dir "placeholders/properties/drinks"
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  46  redundant      * [util] Match Bergenbier with #[beer]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line  48  redundant      * [util] Match Johnny Walker with #[whisky]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  removable together: lines 44, 46 and 48
+  together: coverage weak, 122 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 112 more
+  together: mutants: without the group the scenario misses 4 of the 4 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 22.3 s baseline, 3 runs 26.2 s alone, 1 runs 6.1 s groups, 4 runs 47.2 s coverage, 14 runs 209.1 s mutation
+
+src/test/resources/features/readme/Readme.feature:50  Check values
+  line  52  redundant      * [util] Match order-\d+ with order-42
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  54  not redundant  * var actual=
+            without it, line 59 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  59  redundant      * [util] Match {"name": "J.*n", "cars": ["Fiat", "BMW"]} with #[actual]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  62  redundant      * [util] Negative match {"name": "Ann"} with #[actual]
+            coverage: weak, 4 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:90, 93, 94, 95
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  66  redundant      * [util] Match {"cars": ["BMW", "Ford"]} against #[actual] using matchConditions=["JSON_NON_EXTENSIBLE_ARRAY", "DO_NOT_MATCH"]
+            coverage: weak, 6 product lines run only because of it: src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:50, 51, 53, src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:65, 66, 67
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 52, 54, 59, 62 and 66
+  together: coverage weak, 86 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 76 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 19.1 s baseline, 5 runs 28.5 s alone, 1 runs 4.9 s groups, 6 runs 62.7 s coverage, 14 runs 143.7 s mutation
+
+src/test/resources/features/readme/Readme.feature:68  Capture values
+  line  69  not redundant  * var response=
+            without it, line 75 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  75  not redundant  * [util] Match {"id": "~[id]", "status": "CREATED", "owner": "~[owner]"} with #[response]
+            without it, line 78 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  78  redundant      * [util] Match 7 with #[id]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  80  redundant      * [util] Match {"owner": #[owner]} with {"owner": {"name": "Ann"}}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 69, 75, 78 and 80
+  together: coverage weak, 76 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 66 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 16.9 s baseline, 4 runs 25.1 s alone, 1 runs 5.8 s groups, 4 runs 37.8 s coverage, 12 runs 126.9 s mutation
+
+src/test/resources/features/readme/Readme.feature:82  Read nested values
+  line  83  not redundant  * var book=
+            without it, line 89 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  89  redundant      * [util] Match Moby Dick with #[book/title]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  91  redundant      * [util] Match sea with #[book/tags/1]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  removable together: lines 83, 89 and 91
+  together: coverage weak, 85 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 75 more
+  together: mutants: without the group the scenario misses 5 of the 5 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 21.3 s baseline, 3 runs 23.2 s alone, 1 runs 5.6 s groups, 4 runs 44.2 s coverage, 16 runs 170.2 s mutation
+
+src/test/resources/features/readme/Readme.feature:93  Expressions
+  line  94  not redundant  * var number="5"
+            without it, line 99 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  97  not redundant  * var isOdd="#{ #[number] % 2 != 0 }"
+            without it, line 99 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  99  redundant      * [util] Match true with #[isOdd]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 102  not redundant  * var code="#{ T(java.lang.String).format('%03d', #[number]) }"
+            without it, line 104 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 104  redundant      * [util] Match 005 with #[code]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 94, 97, 99, 102 and 104
+  together: coverage weak, 84 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 37, 41, 42 and 74 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 24.2 s baseline, 5 runs 28.6 s alone, 1 runs 4.0 s groups, 4 runs 35.7 s coverage, 12 runs 116.2 s mutation
+
+src/test/resources/features/readme/Readme.feature:106  Built-in variables
+  line 108  not redundant  * var orderId="#[uid]"
+            without it, line 110 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 110  redundant      * [util] Match #[orderId] with #[orderId]
+            coverage: weak, 7 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:17, 54, 55, 56, 106, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:63, 64
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 108 and 110
+  together: coverage weak, 74 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 64 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 19.1 s baseline, 2 runs 12.5 s alone, 1 runs 5.8 s groups, 3 runs 29.4 s coverage, 8 runs 100.2 s mutation
+
+src/test/resources/features/readme/Readme.feature:112  Templates
+  line 114  not redundant  * var author="#[firstName] #[lastName]"
+            without it, line 120 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 116  not redundant  * var firstName="Herman"
+            without it, line 120 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 117  not redundant  * var lastName="Melville"
+            without it, line 120 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 120  redundant      * [util] Match Herman Melville with #[author]
+            coverage: weak, 7 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:17, 54, 55, 56, 106, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:63, 64
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 114, 116, 117 and 120
+  together: coverage weak, 73 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 63 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 19.4 s baseline, 4 runs 29.0 s alone, 1 runs 5.7 s groups, 3 runs 29.0 s coverage, 8 runs 90.4 s mutation
+
+src/test/resources/features/readme/Readme.feature:122  Dates
+  line 124  not redundant  * var millis="#[now]"
+            without it, line 125 crashes: java.lang.IllegalArgumentException: Cannot deserialize value of type `java.lang.Long` from String "#[millis]": not a valid `java.lang.Long` value  [step breaks]
+  line 125  not redundant  * [time-util] date var today=from millis #[millis] PLUS 0 DAYS with format pattern=yyyy-MM-dd
+            without it, line 128 crashes: java.time.format.DateTimeParseException: Text '#[today]' could not be parsed at index 0  [step breaks]
+  line 126  not redundant  * [time-util] date var nextYear=from millis #[millis] PLUS 1 YEARS with format pattern=yyyy-MM-dd
+            without it, line 128 crashes: java.time.format.DateTimeParseException: Text '#[nextYear]' could not be parsed at index 0  [step breaks]
+  line 128  redundant      * [time-util] Check period from #[today] to #[nextYear] is 1 YEARS using date pattern yyyy-MM-dd
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/DateTimeSteps.java:34, 35
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 131  not redundant  * [time-util] date var start=from date 2020-04-28 18:05:58 MINUS 15 MINUTES with format pattern=yyyy-MM-dd HH:mm:ss
+            without it, line 133 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 133  redundant      * [util] Match 2020-04-28 17:50:58 with #[start]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 136  not redundant  * [time-util] date millis var ts=from date 2021-03-07 18:44:27.345+0000 PLUS 1 HOURS with format pattern=yyyy-MM-dd HH:mm:ss.SSSZ
+            without it, line 138 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 138  redundant      * [util] Match 1615146267345 with #[ts]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 141  redundant      * [time-util] Check period from 2019-02-03 23:58:12+0200 to 2019-02-04 01:59:10+0300 is 1 HOURS using date time pattern yyyy-MM-dd HH:mm:ssZ
+            coverage: weak, 6 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/DateTimeSteps.java:39, 40, 41, 42, 43, 44
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 143  redundant      * [time-util] Check period from 2020-02-03 to 2021-02-03 doesn't match 36 DAYS using date pattern yyyy-MM-dd
+            coverage: weak, 5 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/DateTimeSteps.java:48, 51, 52, 53, 102
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  removable together: lines 124, 125, 126, 128, 131, 133, 136, 138, 141 and 143
+  together: coverage weak, 120 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 110 more
+  together: mutants: without the group the scenario misses 5 of the 5 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 17.7 s baseline, 10 runs 62.8 s alone, 1 runs 7.1 s groups, 7 runs 78.6 s coverage, 31 runs 278.1 s mutation
+
+src/test/resources/features/readme/Readme.feature:145  Other steps
+  line 147  redundant      * [util] Wait 0.5s
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:23, 24
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 148  redundant      * [util] Wait 0.01m
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:28, 29
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 152  redundant      * # Orders are created below
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:11
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 153  redundant      * #>> Create the orders
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:15
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 154  redundant      * [util] Match 1 with 1
+            coverage: weak, 25 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:29, 30, 41, 42, 44, 47, 50, 52, 53, 55 and 15 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line 155  redundant      * #<<
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/steps/CommonSteps.java:19
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 147, 148, 152, 153, 154 and 155
+  together: coverage weak, 70 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 60 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 21.0 s baseline, 6 runs 40.6 s alone, 1 runs 5.8 s groups, 8 runs 93.9 s coverage, 11 runs 168.7 s mutation
+
+src/test/resources/features/readme/Readme.feature:157  Writing your own steps
+  line 158  not redundant  * var quantity="3"
+            without it, line 160 crashes: java.lang.IllegalArgumentException: Cannot construct instance of `java.util.LinkedHashMap` (although at least one Creator exists): no String-argument   [step breaks]
+  line 160  not redundant  * I order {"id": "#[uid]", "quantity": #{ #[quantity] * 2 }}
+            without it, line 161 fails: org.opentest4j.AssertionFailedError: Unexpected exception thrown: java.lang.NullPointerException: Cannot invoke "java.util.Map.get(Object)" because "t  [step breaks]
+  line 161  redundant      * README check: the last order has a UUID id and quantity 6
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 158, 160 and 161
+  together: coverage weak, 87 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 37, 41, 42 and 77 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 20.2 s baseline, 3 runs 23.6 s alone, 1 runs 6.6 s groups, 3 runs 26.0 s coverage, 9 runs 112.1 s mutation
+
+src/test/resources/features/readme/Readme.feature:163  README check - ScenarioVars from Java
+  line 164  not redundant  * var location="forest"
+            without it, line 165 fails: org.opentest4j.AssertionFailedError: expected: <The wolf lives in null> but was: <The wolf lives in #[location]>  [step breaks]
+  line 165  not redundant  * the story is told
+            without it, line 166 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line 166  redundant      * [util] Match wolf with #[animal]
+            coverage: weak, 7 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:17, 54, 55, 56, 106, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:63, 64
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 164, 165 and 166
+  together: coverage weak, 77 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 67 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 17.0 s baseline, 3 runs 18.6 s alone, 1 runs 5.4 s groups, 3 runs 33.6 s coverage, 9 runs 94.5 s mutation
+
+src/test/resources/features/readme/Readme.feature:168  README check - what the default transformer resolves
+  line 169  redundant      * var animal="rabbit"
+            coverage: weak, 27 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:29, 30, 41, 42, 44, 47, 50, 52, 53, 55 and 17 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 171  redundant      * README check: string parameter "#[animal]" stays raw
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 172  redundant      * README check: doc string declared as String stays raw
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 177  redundant      * README check: [_null] is null
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:44
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 178  redundant      * README check: [_blank] stays the text [_blank]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 180  redundant      * README check: table cells
+            coverage: weak, 7 product lines run only because of it: src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:68, 69, 70, 71, 72, 73, 74
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 169, 171, 172, 177, 178 and 180
+  together: coverage weak, 69 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 59 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 23.7 s baseline, 6 runs 45.2 s alone, 1 runs 5.9 s groups, 8 runs 89.3 s coverage, 6 runs 115.3 s mutation
+
+src/test/resources/features/readme/Readme.feature:184  README check - Match against NULL
+  line 186  not redundant  * var nothing="[_null]"
+            without it, line 187 fails: java.lang.AssertionError: Expected null but was: #[nothing]  [step breaks]
+  line 187  redundant      * [util] Match #[nothing] against NULL
+            coverage: weak, 9 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:17, 82, 83, 86, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:71, src/main/java/com/cucumber/utils/context/vars/internal/ScenarioVarsSubstitutor.java:23, 24, 28, 29
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 186 and 187
+  together: coverage weak, 71 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 61 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 20.6 s baseline, 2 runs 11.7 s alone, 1 runs 4.7 s groups, 3 runs 32.3 s coverage, 8 runs 95.8 s mutation
+
+src/test/resources/features/ScenarioVariables.feature:3  Test scenario var assigned to itself
+  line   4  not redundant  Given var a="test"
+            without it, line 6 crashes: java.lang.StackOverflowError  [check crashes]
+  line   5  redundant      And var a="#[a]"
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 5
+  cost: 3 runs 17.7 s baseline, 2 runs 13.6 s alone, 1 runs 5.9 s groups, 2 runs 22.5 s coverage, 8 runs 97.1 s mutation
+
+src/test/resources/features/ScenarioVariables.feature:8  Test scenario variable from example table
+  line   9  redundant      * [util] Match <expected> with <withProperties>
+            coverage: weak, 65 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 55 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 9
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 24.7 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups, 2 runs 19.0 s coverage, 6 runs 102.4 s mutation
+
+src/test/resources/features/ScenarioVariables.feature:14  Test placeholder fill with global values
+  line  15  not redundant  Given load vars from file "scenario.properties"
+            without it, line 17 fails: org.opentest4j.AssertionFailedError: expected: <Username is jtravolta and password is swordfish> but was: <Username is #[username] and password is #[p  [check fails]
+  line  16  not redundant  Given The string with global placeholders "Username is #[username] and password is #[passWord]"
+            without it, line 17 fails: org.opentest4j.AssertionFailedError: expected: <Username is jtravolta and password is swordfish> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 22.5 s baseline, 2 runs 14.3 s alone, 1 runs 5.3 s groups
+
+src/test/resources/features/ScenarioVariables.feature:19  Test placeholder fill with scenario values
+  line  20  not redundant  Given var animal="r\"a$b\\"b[it"
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: expected: <The r\"a$b\\"b[it is running through the forest> but was: <The #[animal] is running through the forest  [check fails]
+  line  21  not redundant  And var location="forest"
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: expected: <The r\"a$b\\"b[it is running through the forest> but was: <The r\"a$b\\"b[it is running through the #[  [check fails]
+  line  22  not redundant  And The string with scenario placeholders "The #[animal] is running through the #[location]"
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: expected: <The r\"a$b\\"b[it is running through the forest> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 21.4 s baseline, 3 runs 21.0 s alone, 4 runs 29.6 s groups
+
+src/test/resources/features/ScenarioVariables.feature:25  Test placeholder fill with scenario variable file
+  line  26  not redundant  * load vars from file "placeholders/figure.text"
+            without it, line 28 fails: org.opentest4j.AssertionFailedError: expected: <This is a circle> but was: <This is a #[figure]>  [check fails]
+  line  27  not redundant  And The string with scenario placeholders "This is a #[figure]"
+            without it, line 28 fails: org.opentest4j.AssertionFailedError: expected: <This is a circle> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 23.9 s baseline, 2 runs 13.4 s alone, 1 runs 4.7 s groups
+
+src/test/resources/features/ScenarioVariables.feature:30  Test scenario variable loaded from file
+  line  31  not redundant  * var var from file "placeholders/figure.text"
+            without it, line 33 fails: org.opentest4j.AssertionFailedError: expected: <This is a circle> but was: <This is a #[var]>  [check fails]
+  line  32  not redundant  And The string with scenario placeholders "This is a #[var]"
+            without it, line 33 fails: org.opentest4j.AssertionFailedError: expected: <This is a circle> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 19.6 s baseline, 2 runs 10.6 s alone, 1 runs 8.0 s groups
+
+src/test/resources/features/ScenarioVariables.feature:35  Test placeholder fill with global and scenario values
+  line  36  not redundant  Given var animal="bear"
+            without it, line 39 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking jtravolta> but was: <The #[animal] is attacking jtravolta>  [check fails]
+  line  37  not redundant  And load vars from file "scenario.properties"
+            without it, line 39 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking jtravolta> but was: <The bear is attacking #[username]>  [check fails]
+  line  38  not redundant  Given The string with scenario placeholders "The #[animal] is attacking #[username]"
+            without it, line 39 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking jtravolta> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 17.6 s baseline, 3 runs 26.2 s alone, 4 runs 25.8 s groups
+
+src/test/resources/features/ScenarioVariables.feature:41  Test placeholder fill with scenario values from properties file
+  line  42  not redundant  Given var lastName="Jones"
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking David Jones> but was: <The bear is attacking David #[lastName]>  [check fails]
+  line  43  not redundant  Given load vars from file "placeholders/scenario.properties"
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking David Jones> but was: <The bear is attacking #[name]>  [check fails]
+  line  44  not redundant  Given var animal="bear"
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking David Jones> but was: <The #[animal] is attacking David Jones>  [check fails]
+  line  45  not redundant  Given The string with scenario placeholders "The #[animal] is attacking #[name]"
+            without it, line 46 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking David Jones> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 21.5 s baseline, 4 runs 28.5 s alone, 11 runs 80.8 s groups
+
+src/test/resources/features/ScenarioVariables.feature:48  Test placeholder fill from properties file and scenario params regardless of declaration order
+  line  49  not redundant  Given load vars from file "placeholders/scenario1.properties"
+            without it, line 60 fails: org.opentest4j.AssertionFailedError: expected: <Ben Solo is attacking Scavenger Rey> but was: <Ben Solo is attacking #[name]>  [check fails]
+  line  50  not redundant  Given var lastName="Rey"
+            without it, line 60 fails: org.opentest4j.AssertionFailedError: expected: <Ben Solo is attacking Scavenger Rey> but was: <Ben Solo is attacking Scavenger #[lastName]>  [check fails]
+  line  51  not redundant  Given var enemyName="#[enemyFirstName] #[enemyLastName]"
+            without it, line 60 fails: org.opentest4j.AssertionFailedError: expected: <Ben Solo is attacking Scavenger Rey> but was: <#[enemyName] is attacking Scavenger Rey>  [check fails]
+  line  52  not redundant  Given var enemyFirstName="Ben"
+            without it, line 60 fails: org.opentest4j.AssertionFailedError: expected: <Ben Solo is attacking Scavenger Rey> but was: <#[enemyFirstName] Solo is attacking Scavenger Rey>  [check fails]
+  line  53  not redundant  Given var enemyLastName=
+            without it, line 60 fails: org.opentest4j.AssertionFailedError: expected: <Ben Solo is attacking Scavenger Rey> but was: <Ben #[enemyLastName] is attacking Scavenger Rey>  [check fails]
+  line  57  not redundant  Given var a="S"
+            without it, line 60 fails: org.opentest4j.AssertionFailedError: expected: <Ben Solo is attacking Scavenger Rey> but was: <Ben #[a]olo is attacking Scavenger Rey>  [check fails]
+  line  58  not redundant  Given var b="olo"
+            without it, line 60 fails: org.opentest4j.AssertionFailedError: expected: <Ben Solo is attacking Scavenger Rey> but was: <Ben S#[b] is attacking Scavenger Rey>  [check fails]
+  line  59  not redundant  Given The string with scenario placeholders "#[enemyName] is attacking #[name]"
+            without it, line 60 fails: org.opentest4j.AssertionFailedError: expected: <Ben Solo is attacking Scavenger Rey> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 17.3 s baseline, 8 runs 54.9 s alone, 43 runs 307.9 s groups
+
+src/test/resources/features/ScenarioVariables.feature:62  Test placeholder fill with scenario values from yaml file
+  line  63  not redundant  Given load vars from file "placeholders/scenario.yaml"
+            without it, line 67 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking David Jones> but was: <The bear is attacking #[name]>  [check fails]
+  line  64  not redundant  Given var lastName="Jones"
+            without it, line 67 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking David Jones> but was: <The bear is attacking David #[lastName]>  [check fails]
+  line  65  not redundant  Given var animal="bear"
+            without it, line 67 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking David Jones> but was: <The #[animal] is attacking David Jones>  [check fails]
+  line  66  not redundant  Given The string with scenario placeholders "The #[animal] is attacking #[name]"
+            without it, line 67 fails: org.opentest4j.AssertionFailedError: expected: <The bear is attacking David Jones> but was: <null>  [check fails]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 4 runs 23.0 s alone, 11 runs 78.1 s groups
+
+src/test/resources/features/ScenarioVariables.feature:69  Test placeholder fill with all scenario values recursively loaded from directory
+  line  70  not redundant  Given load vars from dir "placeholders/properties"
+            without it, line 72 fails: org.opentest4j.AssertionFailedError: expected: <Soda=Coca-Cola, food=burger, whisky=Johnny Walker, burger=Cheeseburger, cheese=Mozzarela and ignore=#[  [check fails]
+  line  71  not redundant  Given The string with scenario placeholders "Soda=#[soda], food=#[food], whisky=#[whisky], burger=#[burger], cheese=#[cheese] and ignore=#[ignore]"
+            without it, line 72 fails: org.opentest4j.AssertionFailedError: expected: <Soda=Coca-Cola, food=burger, whisky=Johnny Walker, burger=Cheeseburger, cheese=Mozzarela and ignore=#[  [check fails]
+  removable together: none
+  cost: 3 runs 23.1 s baseline, 2 runs 14.5 s alone, 1 runs 8.1 s groups
+
+src/test/resources/features/ScenarioVariables.feature:74  Test dynamic scenario variables
+  line  78  not redundant  Given var a="unique1-#[uid]-and-unique2-#[uid]"
+            without it, line 79 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  79  redundant      When [util] Match unique1-~[val1]-and-unique2-~[val2] with #[a]
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  83  not redundant  Given load vars from file "placeholders/properties/jsonWithUids.json"
+            without it, line 85 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  85  redundant      When [util] Match {"a":"~[val1]", "b":"~[val2]"} with #[jsonWithUids]
+            coverage: weak, 1 product line runs only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:57
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  removable together: lines 78, 79, 83 and 85
+  together: coverage weak, 52 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:30, 81, 84, 87, 88, 95, 96, 100, 101, 102 and 42 more
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 18.8 s baseline, 4 runs 23.1 s alone, 1 runs 8.1 s groups, 4 runs 44.6 s coverage, 18 runs 174.8 s mutation
+
+src/test/resources/features/SpEL.feature:3  Check simple SpEL parsing
+  line   4  not redundant  And var c="#{T(java.lang.String).format('%d-%d', 1, 3)}"
+            without it, line 5 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line   5  redundant      And [util] Match 1-3 with #[c]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line   6  not redundant  Given var a="This is a random number: #{T(Math).random()}"
+            without it, line 7 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: lines 4 and 5
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 17.3 s baseline, 3 runs 24.1 s alone, 2 runs 11.4 s groups, 3 runs 33.9 s coverage, 14 runs 158.4 s mutation
+
+src/test/resources/features/SpEL.feature:9  Check SpEL parsing of values with braces
+  line  10  not redundant  * var var1="test}1"
+            without it, line 18 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  11  not redundant  * var var2=
+            without it, line 19 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  15  redundant      * [util] Match #{inva}lid} with #{inva}lid}
+            coverage: weak, 5 product lines run only because of it: src/main/java/com/cucumber/utils/context/vars/internal/SpELParser.java:40, 41, 49, 50, 76
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  16  redundant      * [util] Match \Qva\}lid\E with #{'va\}lid'}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  17  redundant      * [util] Match \Qva\\}lid\E with #{'va\\}lid'}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  18  redundant      * [util] Match test}1 with #{'#[var1]'}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  19  redundant      * [util] Match 1 with #{T(io.json.compare.util.JsonUtils).toJson('#[var2]').get('a').asInt()}
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 10, 11, 15, 16, 17, 18 and 19
+  together: coverage weak, 92 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 37, 41, 42 and 82 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 17.0 s baseline, 7 runs 48.2 s alone, 1 runs 6.9 s groups, 7 runs 82.3 s coverage, 21 runs 171.6 s mutation
+
+src/test/resources/features/SpEL.feature:21  Process and Match multiple String embedded SpELs
+  line  22  not redundant  * var car="Alfa Romeo Disco Volante"
+            without it, line 24 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  23  not redundant  And var spel="This is expression: #{T(java.lang.String).format('%d-%d', 1, 3)} and this is another expression: #{'#[car]'.toLowerCase()} car"
+            without it, line 24 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  24  redundant      And [util] Match This is expression: 1-3 and this is another expression: alfa romeo disco volante car with #[spel]
+            coverage: weak, 7 product lines run only because of it: src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:17, 54, 55, 56, 106, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:63, 64
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  removable together: lines 22, 23 and 24
+  together: coverage weak, 90 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 37, 41, 42 and 80 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 24.5 s baseline, 3 runs 27.3 s alone, 1 runs 7.0 s groups, 3 runs 31.5 s coverage, 9 runs 110.1 s mutation
+
+src/test/resources/features/SpEL.feature:26  Process standalone SpEL
+  line  27  not redundant  Given var myJson="#{new com.fasterxml.jackson.databind.ObjectMapper().createObjectNode().put("a",1).put("b",2)}"
+            without it, line 28 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 19.9 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/SpEL.feature:30  Process standalone SpEL inside docString
+  line  31  not redundant  Given var a=
+            without it, line 35 fails: org.opentest4j.AssertionFailedError: Strings do not match  [check fails]
+  removable together: none
+  cost: 3 runs 17.4 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+src/test/resources/features/SpEL.feature:37  Process SpEL from file
+  line  38  not redundant  * load vars from dir "spel_props"
+            without it, line 47 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  39  not redundant  Given var json=
+            without it, line 47 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  47  redundant      And [util] Match #[json] with #[expressionToBeParsed]
+            coverage: weak, 29 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:37, src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:17, 54, 55, 56, 106, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:63, 64, 71, src/main/java/com/cucumber/utils/context/vars/internal/ScenarioVarsSubstitutor.java:23 and 19 more
+            mutants: without it the scenario misses 4 of the 5 it finds (6 made)
+  removable together: lines 38, 39 and 47
+  together: coverage weak, 138 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 37, 41, 42 and 128 more
+  together: mutants: without the group the scenario misses 5 of the 5 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 19.1 s baseline, 3 runs 20.6 s alone, 1 runs 3.8 s groups, 3 runs 32.6 s coverage, 10 runs 134.5 s mutation
+
+src/test/resources/features/SpEL.feature:49  Process SpEL from table
+  line  50  redundant      * load vars from dir "spel_props"
+            coverage: weak, 45 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioVarsUtils.java:30, 49, 51, 52, 54, 63, 64, 69, 70, 71 and 35 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  51  not redundant  Given var expectedTable from table
+            without it, line 56 fails: org.opentest4j.AssertionFailedError: Strings do not match  [step breaks]
+  line  56  redundant      And [util] Match #[expectedTable] against table
+            coverage: weak, 22 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:37, src/main/java/com/cucumber/utils/context/steps/MatchSteps.java:17, 76, 77, 78, src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:63, 64, 71, src/main/java/com/cucumber/utils/context/vars/internal/ScenarioVarsSubstitutor.java:23, 24 and 12 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 50, 51 and 56
+  together: coverage weak, 135 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 37, 41, 42 and 125 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 21.3 s baseline, 3 runs 17.0 s alone, 1 runs 5.2 s groups, 4 runs 41.3 s coverage, 11 runs 168.3 s mutation
+
+src/test/resources/features/VarType.feature:3  Test Object conversion to String
+  line   5  redundant      When var a="[1,2,3]"
+            coverage: weak, 21 product lines run only because of it: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:29, 30, 41, 42, 44, 47, 50, 52, 53, 55 and 11 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: line 5
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 22.8 s baseline, 1 runs 8.2 s alone, 0 runs 0.0 s groups, 2 runs 22.7 s coverage, 8 runs 86.4 s mutation
+
+src/test/resources/features/VarType.feature:8  Test variable conversion to array of objects
+  line   9  redundant      * Array of strings: ["a","b"]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  10  redundant      * Array of enums: ["TEST","OK"]
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 9 and 10
+  together: coverage weak, 36 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 62, 66, 67, src/main/java/com/cucumber/utils/context/config/ParameterTypesConfig.java:23, 28 and 26 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 23.5 s baseline, 2 runs 15.4 s alone, 1 runs 6.4 s groups, 4 runs 46.3 s coverage, 10 runs 153.2 s mutation
+
+src/test/resources/features/VarType.feature:12  Test quoted String conversion to String
+  line  13  not redundant  When var a=""test me""
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: expected: <#[a]> but was: <"test me">  [step breaks]
+  line  14  redundant      * Check string #[a] equals string "\"test me\""
+            coverage: weak, 5 product lines run only because of it: src/main/java/com/cucumber/utils/context/vars/ScenarioVars.java:71, src/main/java/com/cucumber/utils/context/vars/internal/ScenarioVarsSubstitutor.java:23, 24, 28, 29
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line  15  redundant      * Check string "test me" equals string "\"test me\""
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  removable together: lines 13, 14 and 15
+  together: coverage weak, 66 product lines run only because of the group: src/main/java/com/cucumber/utils/context/ScenarioUtils.java:12, 14, 15, 25, 26, 29, 30, 41, 42, 44 and 56 more
+  together: mutants: without the group the scenario misses 4 of the 4 it finds
+  note: the scenario still passes with every Given and When hidden: it has no Then step
+  cost: 3 runs 18.2 s baseline, 3 runs 20.4 s alone, 1 runs 4.5 s groups, 4 runs 37.6 s coverage, 14 runs 176.8 s mutation
+
+=== 98 scenarios, 96 analysed, 2 left out
+319 steps checked, 140 redundant alone, 179 not redundant, 198 removable together
+why the needed steps are needed: 97 check fails, 65 step breaks, 17 check crashes
+group search: 77 scenarios with the exact search (every set tried: the largest group), 17 with ddmin + pair check (more Given/When steps)
+49 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 140 redundant steps: 85 strong, 55 weak; 45 groups: 2 strong, 43 weak
+mutation: 348 mutants, 137 found by the unchanged scenario; finds lost without a redundant step: 28 of 342, without the group: 105 of 120
+
+not tested, cannot be read: src/test/resources/features/Empty.feature
+
+cost: 294 runs 1972.9 s baseline, 319 runs 2146.8 s alone, 340 runs 2086.5 s groups, 243 runs 2569.9 s coverage, 694 runs 7782.2 s mutation
+total: 1890 runs of Cucumber-JVM in 16558.3 s

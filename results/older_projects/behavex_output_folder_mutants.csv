@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/output_folder.feature,3,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 4,,no
+behavex,tests/features/output_folder.feature,3,behavex/__init__.py:13,no,"os.environ['FEATURES_PATH'] = os.environ.get('FEATURES_PATH', 'features')",pass,no,step 4,,no
+behavex,tests/features/output_folder.feature,3,behavex/execution_singleton.py:10,no,return cls._instances[cls],pass,yes,step 4,yes,no
+behavex,tests/features/output_folder.feature,3,behavex/outputs/report_utils.py:327,no,tag_version = global_vars.tag_expression_version,pass,no,step 4,,no
+behavex,tests/features/output_folder.feature,3,behavex/conf_mgr.py:142,no,if not cli_is_unset:,if False:,no,step 4,,no
+behavex,tests/features/output_folder.feature,3,behavex/runner.py:76,no,EXIT_OK = 0,pass,no,step 4,,no
+behavex,tests/features/output_folder.feature,15,behavex/outputs/report_xml.py:75,no,scenarios = flatter_scenarios(get_all_feature_scenarios(feature_)) if isobject else feature_['scenarios'],pass,no,step 16,,no
+behavex,tests/features/output_folder.feature,15,behavex/conf_mgr.py:84,no,validator = Validator(),pass,yes,step 16,yes,no
+behavex,tests/features/output_folder.feature,15,behavex/outputs/report_xml.py:76,no,return scenarios,pass,no,step 16,,no
+behavex,tests/features/output_folder.feature,15,behavex/global_vars.py:132,no,if self._tag_expression_version is None:,if False:,no,step 16,,no
+behavex,tests/features/output_folder.feature,15,behavex/global_vars.py:13,no,self._execution_path = os.environ.get('BEHAVEX_PATH'),pass,yes,step 16,yes,no
+behavex,tests/features/output_folder.feature,15,behavex/outputs/report_utils.py:330,no,tags_filter = get_test_execution_tags(),pass,no,step 16,,no

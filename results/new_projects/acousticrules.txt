@@ -1,0 +1,397 @@
+Project:   C:\gh\cand_11_Dec\acousticrules
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/com/framstag/acousticrules
+Maven compiled the copy once in 85.0 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/com/framstag/acousticrules/filter/DropNotWithTypeFilter.feature:6  The DropNotWithType filter removes rules with one of the given types
+  line   7  not redundant  Given the filter DropNotWithType with types:
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line  10  redundant      And a rule definition ID1 of type BUG
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  11  not redundant  And a rule definition ID2 of type NO_BUG
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <1> but was: <0>  [check fails]
+  line  12  redundant      And a rule definition ID3 of type OTHER
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  13  not redundant  When I pass the rules to the filter
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <1> but was: <0>  [check fails]
+  removable together: lines 10 and 12
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 18.9 s baseline, 5 runs 29.9 s alone, 14 runs 78.6 s groups, 4 runs 36.9 s coverage, 12 runs 161.5 s mutation
+
+src/test/resources/com/framstag/acousticrules/filter/DropNotWithTypeFilter.feature:17  The DropNotWithType filter removes all rules if no type is given
+  line  18  not redundant  Given the filter DropNotWithType
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line  19  not redundant  And a rule definition ID1 of type 'BUG
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <3> but was: <2>  [check fails]
+  line  20  not redundant  And a rule definition ID2 of type NO_BUG
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <3> but was: <2>  [check fails]
+  line  21  not redundant  And a rule definition ID3 of type OTHER
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <3> but was: <2>  [check fails]
+  line  22  not redundant  When I pass the rules to the filter
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <3> but was: <0>  [check fails]
+  removable together: none
+  cost: 3 runs 17.9 s baseline, 5 runs 35.0 s alone, 18 runs 99.6 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropNotWithTypeFilter.feature:28  DropNotWithType filter has description as defined if no type is given
+  line  29  not redundant  Given the filter DropNotWithType
+            without it, line 30 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 20.1 s baseline, 1 runs 3.9 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropNotWithTypeFilter.feature:32  DropNotWithType filter has description as defined if one type is given
+  line  33  not redundant  Given the filter DropNotWithType with types:
+            without it, line 35 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 17.4 s baseline, 1 runs 5.3 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropNotWithTypeFilter.feature:37  DropNotWithType filter has description as defined if multiple types are given
+  line  38  not redundant  Given the filter DropNotWithType with types:
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 15.7 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropNotWithTypeFilter.feature:43  DropNotWithType filter description is stable for multiple unsorted types
+  line  44  not redundant  Given the filter DropNotWithType with types:
+            without it, line 49 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 15.4 s baseline, 1 runs 3.4 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithKeyFilter.feature:6  The DropWithKey filter removes rules with one of the given keys
+  line   7  not redundant  Given the filter DropWithKey with keys:
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line  10  not redundant  And a rule definition ID1
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <1>  [check fails]
+  line  11  redundant      And a rule definition ID2
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  12  not redundant  And a rule definition ID3
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <1>  [check fails]
+  line  13  not redundant  When I pass the rules to the filter
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <0>  [check fails]
+  removable together: line 11
+  cost: 3 runs 17.0 s baseline, 5 runs 28.5 s alone, 17 runs 100.4 s groups, 2 runs 15.2 s coverage, 8 runs 122.1 s mutation
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithKeyFilter.feature:18  DropWithKey filter has description as defined if no type is given
+  line  19  not redundant  Given the filter DropWithKey
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 16.7 s baseline, 1 runs 3.8 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithKeyFilter.feature:22  DropWithKey filter has description as defined if one type is given
+  line  23  not redundant  Given the filter DropWithKey with keys:
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 20.6 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithKeyFilter.feature:27  DropWithKey filter has description as defined if multiple types are given
+  line  28  not redundant  Given the filter DropWithKey with keys:
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 17.2 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithKeyFilter.feature:33  DropWithKey filter description is stable for multiple unsorted types
+  line  34  not redundant  Given the filter DropWithKey with keys:
+            without it, line 39 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 20.0 s baseline, 1 runs 5.9 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithLangFilter.feature:6  The DropWithLang filter removes rules with one of the given languages
+  line   7  not redundant  Given the filter DropWithLang with languages:
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line  10  not redundant  And a rule definition ID1 of language JAVA
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <1>  [check fails]
+  line  11  redundant      And a rule definition ID2 of language KOTLIN
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  12  not redundant  And a rule definition ID3 of language OTHER
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <1>  [check fails]
+  line  13  not redundant  When I pass the rules to the filter
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <0>  [check fails]
+  removable together: line 11
+  cost: 3 runs 16.5 s baseline, 5 runs 25.3 s alone, 17 runs 98.3 s groups, 2 runs 18.0 s coverage, 8 runs 117.5 s mutation
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithLangFilter.feature:18  DropWithLang filter has description as defined if no language is given
+  line  19  not redundant  Given the filter DropWithLang
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 20.7 s baseline, 1 runs 6.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithLangFilter.feature:22  DropWithLang filter has description as defined if one language is given
+  line  23  not redundant  Given the filter DropWithLang with languages:
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 1 runs 3.5 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithLangFilter.feature:27  DropWithLang filter has description as defined if multiple languages are given
+  line  28  not redundant  Given the filter DropWithLang with languages:
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 17.1 s baseline, 1 runs 5.0 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithLangFilter.feature:33  DropWithLang filter description is stable for multiple unsorted languages
+  line  34  not redundant  Given the filter DropWithLang with languages:
+            without it, line 39 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 17.8 s baseline, 1 runs 5.3 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:6  The DropWithTag filter removes rules with one of the given tags
+  line   7  not redundant  Given the filter DropWithTag with tags:
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line  10  not redundant  And a rule definition ID1 with tag BUG
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <1>  [check fails]
+  line  11  redundant      And a rule definition ID2 with tag NO_BUG
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/framstag/acousticrules/filter/DropWithTag.java:83, 85
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  12  not redundant  And a rule definition ID3 with tag OTHER
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <1>  [check fails]
+  line  13  not redundant  When I pass the rules to the filter
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <0>  [check fails]
+  removable together: line 11
+  cost: 3 runs 17.1 s baseline, 5 runs 29.8 s alone, 17 runs 102.0 s groups, 2 runs 17.0 s coverage, 9 runs 137.0 s mutation
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:18  The DropWithTag filter removes rules with one of the given tags, if not excluded via "but"
+  line  19  not redundant  Given the filter DropWithTag with tag BUG but keys:
+            without it, line 23 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line  21  redundant      And a rule definition ID1 with tag BUG
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  22  not redundant  And a rule definition ID2 with tag BUG
+            without it, line 24 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <1> but was: <0>  [check fails]
+  line  23  not redundant  When I pass the rules to the filter
+            without it, line 24 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <1> but was: <0>  [check fails]
+  removable together: line 21
+  cost: 3 runs 17.7 s baseline, 4 runs 24.7 s alone, 11 runs 57.6 s groups, 2 runs 16.9 s coverage, 9 runs 134.6 s mutation
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:27  DropWithTag filter has description as defined if no type is given
+  line  28  not redundant  Given the filter DropWithTag
+            without it, line 29 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 14.9 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:31  DropWithTag filter has description as defined if one type is given
+  line  32  not redundant  Given the filter DropWithTag with tags:
+            without it, line 34 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 15.2 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:36  DropWithTag filter has description as defined if multiple types are given
+  line  37  not redundant  Given the filter DropWithTag with tags:
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 20.8 s baseline, 1 runs 5.8 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:42  DropWithTag filter description is stable for multiple unsorted types
+  line  43  not redundant  Given the filter DropWithTag with tags:
+            without it, line 48 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 1 runs 4.6 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:50  DropWithTag filter description for one tag and one but
+  line  51  not redundant  Given the filter DropWithTag with tag BUG but keys:
+            without it, line 53 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 16.5 s baseline, 1 runs 6.9 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:55  DropWithTag filter description for one tag and multiple buts
+  line  56  not redundant  Given the filter DropWithTag with tag BUG but keys:
+            without it, line 59 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 15.7 s baseline, 1 runs 4.1 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTagFilter.feature:61  DropWithTag filter description is stable regarding but sort order
+  line  62  not redundant  Given the filter DropWithTag with tag BUG but keys:
+            without it, line 66 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 14.4 s baseline, 1 runs 7.2 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTypeFilter.feature:6  The DropWithType filter removes rules with one of the given types
+  line   7  not redundant  Given the filter DropWithType with types:
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line  10  not redundant  And a rule definition ID1 of type BUG
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <1>  [check fails]
+  line  11  redundant      And a rule definition ID2 of type CODE_SMELL
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  12  not redundant  And a rule definition ID3 of type OTHER
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <1>  [check fails]
+  line  13  not redundant  When I pass the rules to the filter
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <2> but was: <0>  [check fails]
+  removable together: line 11
+  cost: 3 runs 17.4 s baseline, 5 runs 27.7 s alone, 17 runs 91.8 s groups, 2 runs 18.6 s coverage, 9 runs 141.5 s mutation
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTypeFilter.feature:18  DropWithType filter has description as defined if no type is given
+  line  19  not redundant  Given the filter DropWithType
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTypeFilter.feature:22  DropWithType filter has description as defined if one type is given
+  line  23  not redundant  Given the filter DropWithType with types:
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 14.2 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTypeFilter.feature:27  DropWithType filter has description as defined if multiple types are given
+  line  28  not redundant  Given the filter DropWithType with types:
+            without it, line 31 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 18.4 s baseline, 1 runs 5.2 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/DropWithTypeFilter.feature:33  DropWithType filter description is stable for multiple unsorted types
+  line  34  not redundant  Given the filter DropWithType with types:
+            without it, line 39 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 16.6 s baseline, 1 runs 5.6 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/filter/RemoveDeprecatedFilter.feature:6  RemovedDeprecated filter removed deprecated rules
+  line   7  not redundant  Given the filter RemoveDeprecated
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line   8  not redundant  And a deprecated rule definition ID1
+            without it, line 11 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <1> but was: <0>  [check fails]
+  line   9  redundant      And a rule definition ID2
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  10  not redundant  When I pass the rules to the filter
+            without it, line 11 fails: org.opentest4j.AssertionFailedError: Filtered rules must exactly match ==> array lengths differ, expected: <1> but was: <0>  [check fails]
+  removable together: line 9
+  cost: 3 runs 16.1 s baseline, 4 runs 24.2 s alone, 11 runs 68.1 s groups, 2 runs 16.3 s coverage, 9 runs 142.2 s mutation
+
+src/test/resources/com/framstag/acousticrules/filter/RemoveDeprecatedFilter.feature:14  RemovedDeprecated filter keeps non-deprecated rules
+  line  15  not redundant  Given the filter RemoveDeprecated
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.filter(com.framstag.acousticrules.rules.Rule)" because "this.f  [step breaks]
+  line  16  redundant      Given a rule definition ID1
+            coverage: weak, 23 product lines run only because of it: src/main/java/com/framstag/acousticrules/filter/RemoveDeprecated.java:38, src/main/java/com/framstag/acousticrules/rules/Severity.java:19, 20, 21, 22, 23, 24, src/main/java/com/framstag/acousticrules/rules/Status.java:19, 20, 21 and 13 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  17  redundant      When I pass the rules to the filter
+            coverage: weak, 2 product lines run only because of it: src/main/java/com/framstag/acousticrules/filter/RemoveDeprecated.java:38, src/main/java/com/framstag/acousticrules/rules/definition/RuleDefinition.java:99
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 15, 16 and 17
+  together: coverage weak, 26 product lines run only because of the group: src/main/java/com/framstag/acousticrules/filter/AbstractFilter.java:19, src/main/java/com/framstag/acousticrules/filter/RemoveDeprecated.java:27, 29, 38, src/main/java/com/framstag/acousticrules/rules/Severity.java:19, 20, 21, 22, 23, 24 and 16 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 16.3 s baseline, 3 runs 15.0 s alone, 1 runs 3.7 s groups, 4 runs 32.4 s coverage, 8 runs 111.1 s mutation
+
+src/test/resources/com/framstag/acousticrules/filter/RemoveDeprecatedFilter.feature:20  RemovedDeprecated filter has description as defined
+  line  21  not redundant  Given the filter RemoveDeprecated
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.filter.Filter.getDescription()" because "this.filter" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 17.0 s baseline, 1 runs 5.5 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/ChangeSeverityModifier.feature:6  Changes severity for all customized rules matching severity `from` to `to`, but no other
+  line   7  not redundant  Given a customized rule ID1 with severity MINOR
+            without it, line 12 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line   8  not redundant  Given a customized rule ID2 with severity MINOR
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line   9  not redundant  Given a customized rule ID3 with severity BLOCKER
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line  10  not redundant  Given the modifier 'ChangeSeverity' with 'from' MINOR and 'to' MAJOR
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.modify(com.framstag.acousticrules.rules.CustomizedRule)" b  [step breaks]
+  line  11  not redundant  When the modifier is executed for all customized rules
+            without it, line 12 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 15.3 s baseline, 5 runs 30.4 s alone, 18 runs 97.3 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/ChangeSeverityModifier.feature:16  Changing severity sets reason
+  line  17  not redundant  Given a customized rule ID1 with severity MINOR
+            without it, line 20 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line  18  not redundant  Given the modifier 'ChangeSeverity' with 'from' MINOR and 'to' MAJOR and reason 'Let\'s change it'
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.modify(com.framstag.acousticrules.rules.CustomizedRule)" b  [step breaks]
+  line  19  not redundant  When the modifier is executed for all customized rules
+            without it, line 20 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 12.9 s baseline, 3 runs 15.8 s alone, 4 runs 24.3 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/ChangeSeverityModifier.feature:22  Modifier has a given description
+  line  23  not redundant  Given the modifier 'ChangeSeverity' with 'from' MINOR and 'to' MAJOR
+            without it, line 24 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.getDescription()" because "this.modifier" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 12.1 s baseline, 1 runs 5.1 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/DisableByKeyModifier.feature:4  Disables rules with one of the given keys
+  line   5  not redundant  Given a customized rule ID1
+            without it, line 12 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line   6  not redundant  Given a customized rule ID2
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line   7  not redundant  Given a customized rule ID3
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line   8  not redundant  Given the modifier 'DisableByKey' for keys:
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.modify(com.framstag.acousticrules.rules.CustomizedRule)" b  [step breaks]
+  line  11  not redundant  When the modifier is executed for all customized rules
+            without it, line 12 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 15.2 s baseline, 5 runs 25.6 s alone, 18 runs 101.7 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/DisableByKeyModifier.feature:16  Disabling a key sets reason
+  line  17  not redundant  Given a customized rule ID1
+            without it, line 21 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line  18  not redundant  Given the modifier 'DisableByKey' with reason 'Let\'s change it' for keys:
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.modify(com.framstag.acousticrules.rules.CustomizedRule)" b  [step breaks]
+  line  20  not redundant  When the modifier is executed for all customized rules
+            without it, line 21 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 3 runs 15.2 s alone, 4 runs 24.4 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/DisableByKeyModifier.feature:23  Modifier has a given description for one key
+  line  24  not redundant  Given the modifier 'DisableByKey' for keys:
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.getDescription()" because "this.modifier" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 1 runs 7.6 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/DisableByKeyModifier.feature:28  Modifier has a given description for multiple keys
+  line  29  not redundant  Given the modifier 'DisableByKey' for keys:
+            without it, line 32 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.getDescription()" because "this.modifier" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 19.4 s baseline, 1 runs 7.1 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/SetSeverityModifier.feature:5  Changes severity to `to` for rules referenced by key
+  line   6  not redundant  Given a customized rule ID1 with severity MINOR
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line   7  not redundant  Given a customized rule ID2 with severity MINOR
+            without it, line 14 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line   8  not redundant  Given a customized rule ID3 with severity BLOCKER
+            without it, line 15 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line   9  not redundant  Given the modifier 'SetSeverity' to MAJOR for keys:
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.modify(com.framstag.acousticrules.rules.CustomizedRule)" b  [step breaks]
+  line  12  not redundant  When the modifier is executed for all customized rules
+            without it, line 13 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 19.1 s baseline, 5 runs 33.2 s alone, 18 runs 106.8 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/SetSeverityModifier.feature:17  Changing severity sets reason
+  line  18  not redundant  Given a customized rule ID1 with severity MINOR
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  line  19  not redundant  Given the modifier 'SetSeverity' to MAJOR with reason 'Let\'s change it' for keys:
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.modify(com.framstag.acousticrules.rules.CustomizedRule)" b  [step breaks]
+  line  22  not redundant  When the modifier is executed for all customized rules
+            without it, line 23 fails: org.opentest4j.AssertionFailedError: Queried rule must exist ==> expected: not <null>  [check fails]
+  removable together: none
+  cost: 3 runs 17.8 s baseline, 3 runs 18.3 s alone, 4 runs 22.4 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/SetSeverityModifier.feature:25  Modifier has a given description for one key
+  line  26  not redundant  Given the modifier 'SetSeverity' to MAJOR for keys:
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.getDescription()" because "this.modifier" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 17.0 s baseline, 1 runs 4.4 s alone, 0 runs 0.0 s groups
+
+src/test/resources/com/framstag/acousticrules/modifier/SetSeverityModifier.feature:30  Modifier has a given description for multiple keys
+  line  31  not redundant  Given the modifier 'SetSeverity' to MAJOR for keys:
+            without it, line 34 crashes: java.lang.NullPointerException: Cannot invoke "com.framstag.acousticrules.modifier.Modifier.getDescription()" because "this.modifier" is null  [check crashes]
+  removable together: none
+  cost: 3 runs 22.2 s baseline, 1 runs 6.2 s alone, 0 runs 0.0 s groups
+
+=== 44 scenarios, 44 analysed, 0 left out
+94 steps checked, 10 redundant alone, 84 not redundant, 11 removable together
+why the needed steps are needed: 40 check fails, 29 check crashes, 15 step breaks
+group search: 35 scenarios with the exact search (every set tried: the largest group), 9 with ddmin + pair check (more Given/When steps)
+1 scenario still passes with every Given and When hidden (a weak check, or no Then step)
+coverage: 10 redundant steps: 7 strong, 3 weak; 2 groups: 1 strong, 1 weak
+mutation: 48 mutants, 20 found by the unchanged scenario; finds lost without a redundant step: 2 of 24, without the group: 2 of 4
+
+cost: 132 runs 748.9 s baseline, 94 runs 536.3 s alone, 189 runs 1076.9 s groups, 20 runs 171.1 s coverage, 72 runs 1067.3 s mutation
+total: 507 runs of Cucumber-JVM in 3600.6 s

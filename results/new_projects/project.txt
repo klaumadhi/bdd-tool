@@ -1,0 +1,225 @@
+Project:   C:\gh\cand_11_Dec\project
+Framework: cucumber-js (package.json has @cucumber/cucumber)
+Runner:    C:\Program Files\nodejs\node.EXE
+Features:  test/integration/features
+Coverage:  Node's own V8 coverage (NODE_V8_COVERAGE), node v22.14.0; only .js, .cjs and .mjs files
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+test/integration/features/lift/git/ignore.feature:3  no additional ignores
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/git/ignore.feature:9  additional directories and files
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/lift/license/badge.feature:3  no license file
+  line   4  redundant      Given no license file exists
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   5  not redundant  And the existing README uses modern badge zones
+            without it, line 8 crashes: TypeError: Cannot read properties of undefined (reading 'map')  [check crashes]
+  line   6  redundant      But the existing README has no badges
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line   7  not redundant  When the project is lifted
+            without it, line 8 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_6mn_080m\project/README.md'  [check crashes]
+  removable together: lines 4 and 6
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 151.4 s baseline, 4 runs 196.0 s alone, 7 runs 340.7 s groups, 4 runs 211.4 s coverage, 4 runs 21.9 s mutation
+
+test/integration/features/lift/license/badge.feature:10  licensed on github
+  line  11  not redundant  Given a license file exists
+            without it, line 16 fails: AssertionError: license-link not found in group badge group: expected undefined to not equal undefined  [check fails]
+  line  12  not redundant  And the repository is hosted on "GitHub"
+            without it, line 16 fails: AssertionError: license-link not found in group badge group: expected undefined to not equal undefined  [check fails]
+  line  13  not redundant  And the existing README uses modern badge zones
+            without it, line 16 crashes: TypeError: Cannot read properties of undefined (reading 'map')  [check crashes]
+  line  14  redundant      But the existing README has no badges
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  15  not redundant  When the project is lifted
+            without it, line 16 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_6mn_080m\project/README.md'  [check crashes]
+  removable together: line 14
+  cost: 3 runs 141.7 s baseline, 5 runs 246.5 s alone, 18 runs 917.0 s groups, 2 runs 106.9 s coverage, 2 runs 13.5 s mutation
+
+test/integration/features/lift/license/badge.feature:18  licensed, but not on github
+  line  19  redundant      Given a license file exists
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  20  redundant      And the repository is hosted on "foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  21  not redundant  And the existing README uses modern badge zones
+            without it, line 24 crashes: TypeError: Cannot read properties of undefined (reading 'map')  [check crashes]
+  line  22  redundant      But the existing README has no badges
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  23  not redundant  When the project is lifted
+            without it, line 24 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_6mn_080m\project/README.md'  [check crashes]
+  removable together: lines 19, 20 and 22
+  together: coverage not measured, the scenario gives another result with coverage on
+  cost: 3 runs 148.8 s baseline, 5 runs 249.5 s alone, 8 runs 396.3 s groups, 5 runs 275.4 s coverage, 4 runs 26.2 s mutation
+
+test/integration/features/lift/readme/badges.feature:3  Blank Documentation
+  line   4  redundant      Given the existing README has no section heading
+            coverage: not measured, the scenario gives another result with coverage on
+  line   5  not redundant  And the existing README has no badges
+            without it, line 9 fails: AssertionError  [check fails]
+  line   6  not redundant  And the existing README uses modern badge zones
+            without it, line 9 fails: AssertionError  [check fails]
+  line   7  not redundant  And the provided results include badges
+            without it, line 9 fails: AssertionError  [check fails]
+  line   8  not redundant  When the project is lifted
+            without it, the run hangs and was stopped after 60 s  [time out]
+  removable together: line 4
+  cost: 3 runs 168.7 s baseline, 5 runs 293.0 s alone, 17 runs 1004.6 s groups, 2 runs 114.8 s coverage, 0 runs 0.0 s mutation
+
+test/integration/features/lift/readme/badges.feature:11  Existing Badges
+  line  12  redundant      Given the existing README has no section heading
+            coverage: not measured, the scenario gives another result with coverage on
+  line  13  not redundant  And the existing README has existing badges
+            without it, line 17 fails: AssertionError  [check fails]
+  line  14  not redundant  And the existing README uses modern badge zones
+            without it, line 17 fails: AssertionError  [check fails]
+  line  15  not redundant  And the provided results include badges
+            without it, line 17 fails: AssertionError  [check fails]
+  line  16  not redundant  When the project is lifted
+            without it, line 17 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_6mn_080m\project/README.md'  [check crashes]
+  removable together: line 12
+  cost: 3 runs 176.3 s baseline, 5 runs 279.3 s alone, 17 runs 991.8 s groups, 1 runs 60.1 s coverage
+
+test/integration/features/lift/readme/badges.feature:19  No Badges Produced
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/readme/badges.feature:27  Legacy Badge Section Markers With No Badges
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/lift/readme/badges.feature:35  Legacy Badge Section Markers With Existing Badges
+  line  36  redundant      Given the existing README has no section heading
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  37  not redundant  And the existing README has existing badges
+            without it, line 41 fails: AssertionError  [check fails]
+  line  38  not redundant  And the existing README uses legacy badge section markers
+            without it, line 41 fails: AssertionError  [check fails]
+  line  39  not redundant  And the provided results include badges
+            without it, line 41 fails: AssertionError  [check fails]
+  line  40  not redundant  When the project is lifted
+            without it, line 41 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_6mn_080m\project/README.md'  [check crashes]
+  removable together: line 36
+  cost: 3 runs 167.8 s baseline, 5 runs 290.2 s alone, 17 runs 974.6 s groups, 2 runs 115.3 s coverage, 2 runs 13.4 s mutation
+
+test/integration/features/lift/readme/badges.feature:43  Badges produced by enhancers
+  line  44  not redundant  Given the existing README has existing badges
+            without it, line 48 fails: AssertionError  [check fails]
+  line  45  not redundant  And the existing README uses modern badge zones
+            without it, line 48 fails: AssertionError  [check fails]
+  line  46  not redundant  And the enhancers produce badges
+            without it, line 48 fails: AssertionError  [check fails]
+  line  47  not redundant  When the project is lifted
+            without it, line 48 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_6mn_080m\project/README.md'  [check crashes]
+  removable together: none
+  cost: 3 runs 163.5 s baseline, 4 runs 225.3 s alone, 11 runs 603.0 s groups
+
+test/integration/features/scaffold/dependency-updaters.feature:3  Registered updater
+  line   4  not redundant  Given the project should be versioned in git
+            without it, line 8 crashes: AssertError: expected stub to be called once but was called 0 times  [check crashes]
+  line   5  not redundant  And the git repository will be hosted
+            without it, line 7 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\project\node_modules\color-convert'  [step breaks]
+  line   6  not redundant  And a dependency updater can be chosen
+            without it, line 8 crashes: AssertError: expected stub to be called once but was called 0 times  [check crashes]
+  line   7  not redundant  When the project is scaffolded
+            without it, line 8 crashes: AssertError: expected stub to be called once but was called 0 times  [check crashes]
+  removable together: none
+  cost: 3 runs 175.7 s baseline, 4 runs 212.5 s alone, 11 runs 579.9 s groups
+
+test/integration/features/scaffold/dependency-updaters.feature:10  Registered updater but not a git repo
+  line  11  redundant      Given the project should not be versioned in git
+            coverage: not measured, the scenario gives another result with coverage on
+  line  12  redundant      And a dependency updater can be chosen
+            coverage: not measured, the scenario gives another result with coverage on
+  line  13  redundant      When the project is scaffolded
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: lines 11, 12 and 13
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 156.9 s baseline, 3 runs 158.2 s alone, 1 runs 45.1 s groups, 5 runs 290.4 s coverage, 3 runs 61.6 s mutation
+
+test/integration/features/scaffold/documentation.feature:3  Simple README
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/scaffold/documentation.feature:7  README for a Public Project
+  line   8  not redundant  Given the project is "Public"
+            without it, line 11 fails: AssertionError: PRs-link not found in group badge group: expected undefined to not equal undefined  [check fails]
+  line   9  not redundant  When the project is scaffolded
+            without it, line 10 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_6mn_080m\project/README.md'  [check crashes]
+  removable together: none
+  cost: 3 runs 161.9 s baseline, 2 runs 110.8 s alone, 1 runs 60.2 s groups
+
+test/integration/features/scaffold/documentation.feature:13  README for a Private Project
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/scaffold/documentation.feature:19  Language Content in README
+  line  20  redundant      Given the project is "Public"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  line  21  not redundant  And a language scaffolder is chosen
+            without it, line 25 crashes: TypeError: Cannot read properties of undefined (reading 'consumer')  [check crashes]
+  line  22  not redundant  And the language scaffolder defines documentation content
+            without it, line 25 fails: AssertionError: expected undefined to not equal undefined  [check fails]
+  line  23  not redundant  When the project is scaffolded
+            without it, line 24 crashes: Error: ENOENT, no such file or directory 'C:\gh\night_14_Dec\tool\temp\run_6mn_080m\project/README.md'  [check crashes]
+  removable together: line 20
+  cost: 3 runs 169.4 s baseline, 4 runs 234.6 s alone, 11 runs 627.4 s groups, 2 runs 116.3 s coverage, 2 runs 36.2 s mutation
+
+test/integration/features/scaffold/git.feature:3  not versioned
+  line   4  redundant      Given the project should not be versioned in git
+            coverage: not measured, the scenario gives another result with coverage on
+  line   5  redundant      When the project is scaffolded
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (1 made)
+  removable together: lines 4 and 5
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 170.6 s baseline, 2 runs 106.0 s alone, 1 runs 53.8 s groups, 4 runs 233.6 s coverage, 3 runs 52.9 s mutation
+
+test/integration/features/scaffold/git.feature:8  to be versioned
+  left out: does not pass when run alone ('failed',)
+
+test/integration/features/scaffold/git.feature:16  to be versioned and hosted
+  line  17  not redundant  Given the project should be versioned in git
+            without it, line 21 crashes: Error: Unsatisfied verification on test double `.addRemote`.  [check crashes]
+  line  18  not redundant  And the git repository will be hosted
+            without it, line 20 crashes: Error: ENOENT, no such file or directory 'C:\gh\cand_11_Dec\project\node_modules\color-convert'  [step breaks]
+  line  19  not redundant  And a language scaffolder is chosen
+            without it, line 22 fails: AssertionError: expected undefined to equal 'http://lehhiv.aw/aj'  [check fails]
+  line  20  not redundant  When the project is scaffolded
+            without it, line 21 crashes: Error: Unsatisfied verification on test double `.addRemote`.  [check crashes]
+  removable together: none
+  cost: 3 runs 164.4 s baseline, 4 runs 227.3 s alone, 11 runs 656.9 s groups
+
+test/integration/features/scaffold/git.feature:24  already versioned
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/scaffold/git.feature:31  already versioned without an existing gitignore
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/scaffold/language.feature:3  A language scaffolder is applied
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+test/integration/features/scaffold/scaffold.feature:3  simple project
+  left out: a run took longer than 60 s (use --timeout to allow more)
+
+=== 24 scenarios, 13 analysed, 11 left out
+52 steps checked, 15 redundant alone, 37 not redundant, 15 removable together
+why the needed steps are needed: 17 check crashes, 17 check fails, 2 step breaks, 1 time out
+group search: 8 scenarios with the exact search (every set tried: the largest group), 5 with ddmin + pair check (more Given/When steps)
+2 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 15 redundant steps: 10 strong, 5 not measured; 4 groups: 3 strong, 1 not measured
+mutation: 7 mutants, 7 found by the unchanged scenario; finds lost without a redundant step: 0 of 10, without the group: 0 of 3
+
+cost: 72 runs 4014.9 s baseline, 52 runs 2829.3 s alone, 131 runs 7251.2 s groups, 27 runs 1524.2 s coverage, 20 runs 225.8 s mutation
+total: 302 runs of Cucumber.js in 15845.3 s

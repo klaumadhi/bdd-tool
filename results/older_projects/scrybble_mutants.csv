@@ -1,0 +1,13 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+scrybble,features/Authentication.feature,3,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 8,yes,no
+scrybble,features/Authentication.feature,25,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 31,yes,no
+scrybble,features/Authentication.feature,54,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 56,yes,no
+scrybble,features/FileLinkVisibility.feature,12,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 8,yes,no
+scrybble,features/FileLinkVisibility.feature,12,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 13,yes,no
+scrybble,features/FileLinkVisibility.feature,12,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,group 8 13,yes,no
+scrybble,features/navigation.feature,2,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 3,yes,no
+scrybble,features/navigation.feature,2,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 6,yes,no
+scrybble,features/navigation.feature,2,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,group 3 6,yes,no
+scrybble,features/navigation.feature,15,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 17,yes,no
+scrybble,features/navigation.feature,15,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,step 19,yes,no
+scrybble,features/navigation.feature,15,bddtool.config.mjs:2,no,const profile = cfg && typeof cfg.default === 'object' && !Array.isArray(cfg.default) ? cfg.default : cfg;,;,yes,group 17 19,yes,no

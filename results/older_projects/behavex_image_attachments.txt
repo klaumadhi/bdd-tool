@@ -1,0 +1,78 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/image_attachments.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/image_attachments.feature:4  Validate image attachments appear in HTML report with gallery icon
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line   6  redundant      And image attachment functionality is required
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line   7  not redundant  When I run the behavex command with image attachments
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: lines 5 and 6
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 4 it finds
+  cost: 3 runs 9.9 s baseline, 3 runs 7.6 s alone, 2 runs 4.3 s groups, 4 runs 23.1 s coverage, 18 runs 22.8 s mutation
+
+tests/features/image_attachments.feature:17  Validate image attachments appear in Allure formatter output
+  line  18  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  19  redundant      And image attachment functionality is required
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  20  not redundant  When I run the behavex command with allure formatter and image attachments
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: lines 18 and 19
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 8.6 s baseline, 3 runs 7.3 s alone, 2 runs 4.3 s groups, 4 runs 23.3 s coverage, 12 runs 20.1 s mutation
+
+tests/features/image_attachments.feature:30  Validate image attachments appear for failed scenarios with ONLY_ON_FAILURE condition
+  line  31  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  32  redundant      And image attachment functionality is required
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  33  redundant      And image attachments are configured for ONLY_ON_FAILURE condition
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  34  not redundant  When I run the behavex command with failed scenario and image attachments
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: lines 31, 32 and 33
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 9.3 s baseline, 4 runs 10.7 s alone, 2 runs 4.3 s groups, 5 runs 30.0 s coverage, 10 runs 24.5 s mutation
+
+tests/features/image_attachments.feature:41  Validate image attachments behavior for error scenarios with ONLY_ON_FAILURE condition
+  line  42  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  43  redundant      And image attachment functionality is required
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  44  redundant      And image attachments are configured for ONLY_ON_FAILURE condition
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  45  not redundant  When I run the behavex command with error scenario and image attachments
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: lines 42, 43 and 44
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 9.4 s baseline, 4 runs 11.0 s alone, 2 runs 4.5 s groups, 5 runs 29.5 s coverage, 10 runs 22.3 s mutation
+
+=== 4 scenarios, 4 analysed, 0 left out
+14 steps checked, 10 redundant alone, 4 not redundant, 10 removable together
+why the needed steps are needed: 4 check crashes
+group search: 4 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 10 redundant steps: 10 strong; 4 groups: 4 strong
+mutation: 24 mutants, 8 found by the unchanged scenario; finds lost without a redundant step: 0 of 18, without the group: 0 of 8
+
+cost: 12 runs 37.2 s baseline, 14 runs 36.6 s alone, 8 runs 17.5 s groups, 18 runs 105.9 s coverage, 50 runs 89.7 s mutation
+total: 102 runs of Behave in 286.9 s

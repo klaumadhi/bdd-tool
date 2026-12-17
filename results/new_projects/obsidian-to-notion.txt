@@ -1,0 +1,568 @@
+Project:   C:\gh\cand_11_Dec\obsidian-to-notion
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_11_Dec\obsidian-to-notion\.venv\Scripts\python.exe
+Features:  tests/integration/features
+Coverage:  coverage.py 7.3.2
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/integration/features/error_logging.feature:10  Log error with file context during parsing
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/error_logging.feature:18  Log error with context during wikilink conversion
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/error_logging.feature:26  Log error with API context during Notion upload
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/error_logging.feature:34  Log error with full migration context
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/error_logging.feature:42  Log configuration errors with context
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/error_logging.feature:50  Log errors to configured file
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/error_logging.feature:58  Preserve error context through decorators
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:18  Map tags from list format
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:35  Map tags from string format
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:52  Map single tag
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:67  Map directory from file path
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:78  Map URL metadata
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:90  Map type metadata
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:102  Map modified date
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:114  Fall back to date field when modified is not present
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/metadata_mapping.feature:126  Handle all metadata fields together
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/migration_orchestrator.feature:10  Successful migration of simple vault
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/migration_orchestrator.feature:21  Dry run migration
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/migration_orchestrator.feature:31  Migration with duplicate detection
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/migration_orchestrator.feature:42  Migration with wikilink conversion
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/migration_orchestrator.feature:52  Handle migration errors gracefully
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/migration_orchestrator.feature:63  Empty vault migration
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/migration_orchestrator.feature:70  Migration with metadata preservation
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/migration_orchestrator.feature:88  Progress tracking during migration
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/notion_client.feature:10  Create a new page in Notion
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 11 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'database_id'  [step breaks]
+  line  11  not redundant  Given I have a NotionMigrationClient instance
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  12  not redundant  When I create a page with title "Test Page" and content "Test content"
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 4 runs 7.2 s alone, 11 runs 21.2 s groups
+
+tests/integration/features/notion_client.feature:16  Rate limiting prevents exceeding API limits
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'database_id'  [step breaks]
+  line  17  not redundant  Given I have a NotionMigrationClient with rate limit of 2 requests per second
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  18  not redundant  When I make 5 consecutive API requests
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'request_times'  [check crashes]
+  removable together: none
+  cost: 3 runs 13.5 s baseline, 4 runs 7.4 s alone, 11 runs 20.3 s groups
+
+tests/integration/features/notion_client.feature:22  Automatic retry on API errors
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'database_id'  [step breaks]
+  line  23  not redundant  Given I have a NotionMigrationClient instance
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  24  not redundant  And the API will fail with a transient error on first attempt
+            without it, line 26 fails: AssertionError  [check fails]
+  line  25  not redundant  When I create a page
+            without it, line 26 fails: AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 8.4 s baseline, 5 runs 9.7 s alone, 18 runs 32.8 s groups
+
+tests/integration/features/notion_client.feature:29  Handle rate limit errors from Notion API
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'database_id'  [step breaks]
+  line  30  not redundant  Given I have a NotionMigrationClient instance
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  31  not redundant  And the API will return a rate limit error with retry-after header
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'start_time'  [check crashes]
+  line  32  not redundant  When I create a page
+            without it, line 33 fails: Expected wait of at least 1 second, but only waited 0.002998828887939453  [check fails]
+  removable together: none
+  cost: 3 runs 8.3 s baseline, 5 runs 10.8 s alone, 18 runs 35.8 s groups
+
+tests/integration/features/notion_client.feature:36  Query database for existing pages
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'database_id'  [step breaks]
+  line  37  not redundant  Given I have a NotionMigrationClient instance
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  38  not redundant  And the database contains 3 existing pages
+            without it, line 39 crashes: TypeError: 'Mock' object is not iterable  [step breaks]
+  line  39  not redundant  When I query the database
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'results'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 5 runs 9.3 s alone, 18 runs 35.7 s groups
+
+tests/integration/features/notion_client.feature:43  Update existing page properties
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  redundant      And I have a target database ID
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  44  not redundant  Given I have a NotionMigrationClient instance
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  45  not redundant  And a page exists with ID "test-page-id"
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'existing_page_id'  [step breaks]
+  line  46  not redundant  When I update the page title to "Updated Title"
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 5.5 s baseline, 5 runs 10.5 s alone, 17 runs 32.2 s groups, 2 runs 12.1 s coverage, 7 runs 17.5 s mutation
+
+tests/integration/features/notion_client.feature:50  Deduplication prevents duplicate pages
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 51 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 51 crashes: AttributeError: 'Context' object has no attribute 'database_id'  [step breaks]
+  line  51  not redundant  Given I have a DeduplicationManager instance
+            without it, line 52 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  52  not redundant  And the database contains a page titled "Existing Page"
+            without it, line 54 fails: AssertionError  [check fails]
+  line  53  not redundant  When I check if "Existing Page" should be skipped
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'should_skip'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.2 s baseline, 5 runs 9.4 s alone, 18 runs 32.6 s groups
+
+tests/integration/features/notion_client.feature:57  Deduplication handles case-insensitive titles
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'database_id'  [step breaks]
+  line  58  not redundant  Given I have a DeduplicationManager instance
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  59  not redundant  And the database contains a page titled "Test Page"
+            without it, line 61 fails: AssertionError  [check fails]
+  line  60  not redundant  When I check if "test page" should be skipped
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'should_skip'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.7 s baseline, 5 runs 9.4 s alone, 18 runs 34.0 s groups
+
+tests/integration/features/notion_client.feature:63  Upload file attachment (not implemented)
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  redundant      And I have a target database ID
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  64  not redundant  Given I have a NotionMigrationClient instance
+            without it, line 66 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  65  not redundant  And I have a test file "test.png"
+            without it, line 66 crashes: AttributeError: 'Context' object has no attribute 'test_file'  [step breaks]
+  line  66  not redundant  When I upload the file
+            without it, line 67 crashes: AttributeError: 'Context' object has no attribute 'upload_result'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 5.5 s baseline, 5 runs 9.1 s alone, 17 runs 33.4 s groups, 2 runs 9.3 s coverage, 6 runs 14.4 s mutation
+
+tests/integration/features/notion_client.feature:70  Handle database not found error
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 71 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 74 fails: AssertionError  [check fails]
+  line  71  not redundant  Given I have a NotionMigrationClient instance
+            without it, line 72 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  72  not redundant  And the database ID "invalid-database-id" does not exist
+            without it, line 74 fails: AssertionError  [check fails]
+  line  73  not redundant  When I try to create a page
+            without it, line 74 crashes: AttributeError: 'Context' object has no attribute 'error'  [check crashes]
+  removable together: none
+  cost: 3 runs 16.3 s baseline, 5 runs 11.0 s alone, 18 runs 35.5 s groups
+
+tests/integration/features/notion_client.feature:77  Handle database not shared with integration
+  line   7  not redundant  Given I have a valid Notion API token
+            without it, line 78 crashes: AttributeError: 'Context' object has no attribute 'notion_token'  [step breaks]
+  line   8  not redundant  And I have a target database ID
+            without it, line 81 fails: AssertionError  [check fails]
+  line  78  not redundant  Given I have a NotionMigrationClient instance
+            without it, line 79 crashes: AttributeError: 'Context' object has no attribute 'client'  [step breaks]
+  line  79  not redundant  And the database exists but is not shared with the integration
+            without it, line 81 fails: AssertionError  [check fails]
+  line  80  not redundant  When I try to create a page
+            without it, line 81 crashes: AttributeError: 'Context' object has no attribute 'error'  [check crashes]
+  removable together: none
+  cost: 3 runs 15.5 s baseline, 5 runs 9.3 s alone, 18 runs 35.1 s groups
+
+tests/integration/features/obsidian_parser.feature:9  Process empty vault
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line  10  redundant      Given the vault is empty
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  11  not redundant  When I process the vault
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 10
+  cost: 3 runs 6.3 s baseline, 3 runs 6.5 s alone, 4 runs 8.4 s groups, 2 runs 10.4 s coverage, 7 runs 18.5 s mutation
+
+tests/integration/features/obsidian_parser.feature:16  Process vault with markdown files
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line  17  not redundant  Given the vault contains the following markdown files:
+            without it, line 23 fails: Expected 3 files, found 0  [check fails]
+  line  22  not redundant  When I process the vault
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.9 s baseline, 3 runs 5.7 s alone, 4 runs 7.9 s groups
+
+tests/integration/features/obsidian_parser.feature:26  Extract frontmatter metadata
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line  27  not redundant  Given a markdown file "test.md" with frontmatter:
+            without it, line 40 crashes: IndexError: list index out of range  [check crashes]
+  line  39  not redundant  When I process the vault
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.7 s baseline, 3 runs 6.2 s alone, 4 runs 8.6 s groups
+
+tests/integration/features/obsidian_parser.feature:47  Extract various wikilink formats
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 48 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line  48  not redundant  Given a markdown file with content:
+            without it, line 58 crashes: IndexError: list index out of range  [check crashes]
+  line  57  not redundant  When I process the vault
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.1 s baseline, 3 runs 5.7 s alone, 4 runs 8.8 s groups
+
+tests/integration/features/obsidian_parser.feature:67  Build wikilink map for cross-references
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/obsidian_parser.feature:80  Detect embedded attachments
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 81 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line  81  not redundant  Given a markdown file with content:
+            without it, line 93 crashes: IndexError: list index out of range  [check crashes]
+  line  92  not redundant  When I process the vault
+            without it, line 93 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.0 s baseline, 3 runs 5.7 s alone, 4 runs 7.8 s groups
+
+tests/integration/features/obsidian_parser.feature:100  Sanitize text for Notion compatibility
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 107 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 101  not redundant  Given I need to sanitize the following text:
+            without it, line 107 crashes: AttributeError: 'Context' object has no attribute 'sanitization_data'  [step breaks]
+  line 107  not redundant  When I sanitize each text
+            without it, line 108 crashes: AttributeError: 'Context' object has no attribute 'sanitized_results'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 3 runs 5.8 s alone, 4 runs 7.4 s groups
+
+tests/integration/features/obsidian_parser.feature:110  Handle file processing errors gracefully
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/obsidian_parser.feature:117  Process files with invalid YAML frontmatter
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 118 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 118  not redundant  Given the vault contains files with invalid YAML:
+            without it, line 125 fails: Expected 4 files, found 0  [check fails]
+  line 124  not redundant  When I process the vault
+            without it, line 125 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.8 s baseline, 3 runs 6.4 s alone, 4 runs 8.6 s groups
+
+tests/integration/features/obsidian_parser.feature:129  Handle template placeholders in frontmatter
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 130 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 130  not redundant  Given a markdown file with template placeholders:
+            without it, line 143 fails: AssertionError  [check fails]
+  line 142  not redundant  When I process the vault
+            without it, line 143 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.2 s baseline, 3 runs 5.8 s alone, 4 runs 9.5 s groups
+
+tests/integration/features/obsidian_parser.feature:147  Fix common YAML syntax errors
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 148 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 148  not redundant  Given the vault contains files with fixable YAML errors:
+            without it, line 154 crashes: AttributeError: 'Context' object has no attribute 'yaml_fix_data'  [check crashes]
+  line 153  not redundant  When I process the vault with error recovery
+            without it, line 154 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.2 s baseline, 3 runs 6.1 s alone, 4 runs 7.8 s groups
+
+tests/integration/features/obsidian_parser.feature:157  Continue processing when YAML parsing fails
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 158 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 158  not redundant  Given a vault with multiple files including invalid YAML
+            without it, line 160 crashes: AttributeError: 'Context' object has no attribute 'expected_valid_count'  [check crashes]
+  line 159  not redundant  When I process the vault
+            without it, line 160 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.8 s baseline, 3 runs 6.1 s alone, 4 runs 7.6 s groups
+
+tests/integration/features/obsidian_parser.feature:164  Handle template placeholder in nested YAML structure
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 165 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 165  not redundant  Given a markdown file "nested_template.md" with complex template frontmatter:
+            without it, line 184 fails: AssertionError  [check fails]
+  line 183  not redundant  When I process the vault
+            without it, line 184 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.1 s baseline, 3 runs 6.0 s alone, 4 runs 7.9 s groups
+
+tests/integration/features/obsidian_parser.feature:188  Handle multiple template placeholders on same line
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 189 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 189  not redundant  Given a markdown file "multiple_placeholders.md" with frontmatter:
+            without it, line 203 fails: AssertionError  [check fails]
+  line 202  not redundant  When I process the vault
+            without it, line 203 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.1 s baseline, 3 runs 6.2 s alone, 4 runs 8.7 s groups
+
+tests/integration/features/obsidian_parser.feature:207  Handle markdown links in YAML values
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 208 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 208  not redundant  Given a markdown file "markdown_in_yaml.md" with frontmatter:
+            without it, line 221 fails: AssertionError  [check fails]
+  line 220  not redundant  When I process the vault
+            without it, line 221 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.1 s baseline, 3 runs 6.6 s alone, 4 runs 8.9 s groups
+
+tests/integration/features/obsidian_parser.feature:224  Handle YAML with unquoted colon in values
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 225 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 225  not redundant  Given a markdown file "unquoted_colon.md" with frontmatter:
+            without it, line 236 fails: AssertionError  [check fails]
+  line 235  not redundant  When I process the vault
+            without it, line 236 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.3 s baseline, 3 runs 6.7 s alone, 4 runs 8.1 s groups
+
+tests/integration/features/obsidian_parser.feature:239  Handle missing spaces after colons in YAML
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 240 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 240  not redundant  Given a markdown file "missing_spaces.md" with frontmatter:
+            without it, line 251 fails: AssertionError  [check fails]
+  line 250  not redundant  When I process the vault
+            without it, line 251 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.0 s baseline, 3 runs 5.8 s alone, 4 runs 8.0 s groups
+
+tests/integration/features/obsidian_parser.feature:254  Handle tab characters in YAML
+  line   7  not redundant  Given I have an Obsidian vault at "test_vault"
+            without it, line 255 crashes: AttributeError: 'Context' object has no attribute 'vault_path'  [step breaks]
+  line 255  not redundant  Given a markdown file "tabs_in_yaml.md" with frontmatter:
+            without it, line 269 fails: AssertionError  [check fails]
+  line 268  not redundant  When I process the vault
+            without it, line 269 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.8 s baseline, 3 runs 6.5 s alone, 4 runs 8.6 s groups
+
+tests/integration/features/pre_commit_validation.feature:10  Pre-commit hooks run on commit attempt
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:16  Black formatting check
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:22  isort import sorting
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:28  Flake8 linting
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:34  Mypy type checking
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:40  Ruff linting and formatting
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:46  All hooks pass successfully
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:52  Pre-commit prevents commits with failures
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:58  Skip pre-commit with --no-verify
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/pre_commit_validation.feature:64  Pre-commit configuration is valid
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/readme_documentation.feature:6  README uses python3 command for virtual environment setup
+  line   7  not redundant  Given I have the README.md file
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'readme_lines'  [step breaks]
+  line   8  redundant      When I look for virtual environment setup instructions
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 7 and 8
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 6.8 s baseline, 2 runs 5.1 s alone, 1 runs 2.1 s groups, 3 runs 15.5 s coverage, 6 runs 20.2 s mutation
+
+tests/integration/features/readme_documentation.feature:11  README uses python3 command for dry-run example
+  line  12  not redundant  Given I have the README.md file
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'readme_lines'  [step breaks]
+  line  13  redundant      When I look for dry-run command examples
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 12 and 13
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.6 s baseline, 2 runs 4.5 s alone, 1 runs 2.3 s groups, 3 runs 18.2 s coverage, 6 runs 14.9 s mutation
+
+tests/integration/features/readme_documentation.feature:16  README uses python3 command for migration execution
+  line  17  not redundant  Given I have the README.md file
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'readme_lines'  [step breaks]
+  line  18  redundant      When I look for migration execution examples
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 17 and 18
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 6.0 s baseline, 2 runs 3.3 s alone, 1 runs 1.9 s groups, 3 runs 13.0 s coverage, 6 runs 13.7 s mutation
+
+tests/integration/features/readme_documentation.feature:21  All Python commands in README use python3
+  line  22  not redundant  Given I have the README.md file
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'readme_lines'  [step breaks]
+  line  23  not redundant  When I search for all Python command examples
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'python_commands'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.4 s alone, 1 runs 2.1 s groups
+
+tests/integration/features/text_splitting.feature:10  Short paragraph under limit
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/text_splitting.feature:25  Single paragraph exceeding 2000 characters
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/text_splitting.feature:40  Multiple paragraphs with one exceeding limit
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/text_splitting.feature:60  Very long paragraph requiring multiple splits
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/text_splitting.feature:75  Paragraph with exactly 2000 characters
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/text_splitting.feature:89  Multi-line paragraph exceeding limit
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/text_splitting.feature:107  Empty lines between paragraphs
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/text_splitting.feature:129  Text with special characters
+  left out: does not pass when run alone ('failed',)
+
+tests/integration/features/wikilink_converter.feature:6  Convert basic wikilinks
+  line   7  not redundant  Given I have a WikilinkConverter instance
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'converter'  [step breaks]
+  line   8  not redundant  When I add pages to the cache
+            without it, line 15 fails: No Notion links found in: Check out Test Page (link not found) for details  [check fails]
+  line  12  not redundant  And I convert content with wikilinks
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'results'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.3 s baseline, 3 runs 4.7 s alone, 4 runs 7.7 s groups
+
+tests/integration/features/wikilink_converter.feature:18  Convert wikilinks with aliases
+  line  19  not redundant  Given I have a WikilinkConverter instance
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'converter'  [step breaks]
+  line  20  not redundant  When I add pages to the cache
+            without it, line 26 fails: Expected '[my custom link](@page-123)' not found in: See my custom link (link not found) here  [check fails]
+  line  23  not redundant  And I convert content with wikilinks
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'results'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.2 s baseline, 3 runs 6.0 s alone, 4 runs 7.9 s groups
+
+tests/integration/features/wikilink_converter.feature:29  Handle broken wikilinks
+  line  30  not redundant  Given I have a WikilinkConverter instance
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'converter'  [step breaks]
+  line  31  not redundant  When I convert content with wikilinks
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'results'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.1 s baseline, 2 runs 4.0 s alone, 1 runs 1.9 s groups
+
+tests/integration/features/wikilink_converter.feature:37  Convert wikilinks with sections
+  line  38  not redundant  Given I have a WikilinkConverter instance
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'converter'  [step breaks]
+  line  39  not redundant  When I add pages to the cache
+            without it, line 45 fails: Expected '[Test Page#Introduction](@page-123)' not found in: See Test Page#Introduction (link not found) for details  [check fails]
+  line  42  not redundant  And I convert content with wikilinks
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'results'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.5 s baseline, 3 runs 5.8 s alone, 4 runs 8.5 s groups
+
+tests/integration/features/wikilink_converter.feature:48  Generate broken links report
+  line  49  not redundant  Given I have a WikilinkConverter instance
+            without it, line 50 crashes: AttributeError: 'Context' object has no attribute 'converter'  [step breaks]
+  line  50  not redundant  When I convert content with broken wikilinks
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'results'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.7 s baseline, 2 runs 3.3 s alone, 1 runs 2.0 s groups
+
+tests/integration/features/wikilink_converter.feature:56  Parse content with mixed links
+  line  57  not redundant  Given I have a WikilinkConverter instance with cached pages
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'converter'  [step breaks]
+  line  58  not redundant  When I parse content "[Valid Page](@page-123) and [Another](@page-456)"
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'parsed_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 3.6 s alone, 1 runs 1.6 s groups
+
+tests/integration/features/wikilink_converter.feature:61  Create Notion mention rich text
+  line  62  not redundant  Given I have a WikilinkConverter instance
+            without it, line 63 crashes: AttributeError: 'Context' object has no attribute 'converter'  [step breaks]
+  line  63  not redundant  When I create a mention for page "page-123" with text "Test Page"
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'mention_result'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.9 s baseline, 2 runs 3.0 s alone, 1 runs 2.0 s groups
+
+=== 82 scenarios, 38 analysed, 44 left out
+126 steps checked, 6 redundant alone, 120 not redundant, 9 removable together
+why the needed steps are needed: 60 step breaks, 39 check crashes, 21 check fails
+group search: 29 scenarios with the exact search (every set tried: the largest group), 9 with ddmin + pair check (more Given/When steps)
+3 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 6 redundant steps: 6 strong; 3 groups: 3 strong
+mutation: 36 mutants, 2 found by the unchanged scenario; finds lost without a redundant step: 0 of 2, without the group: 0 of 0
+
+cost: 246 runs 523.2 s baseline, 126 runs 247.6 s alone, 266 runs 521.2 s groups, 15 runs 78.4 s coverage, 38 runs 99.1 s mutation
+total: 691 runs of Behave in 1469.5 s

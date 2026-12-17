@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+citeproc-ruby,features/choose.feature,51,step 75,strong,499,0,
+citeproc-ruby,features/name_options.feature,6,step 23,weak,502,1,lib/citeproc/ruby/renderer/names.rb:327
+citeproc-ruby,features/name_options.feature,6,step 32,weak,502,1,lib/citeproc/ruby/renderer/names.rb:327
+citeproc-ruby,features/name_options.feature,6,group 23 32,weak,502,1,lib/citeproc/ruby/renderer/names.rb:327

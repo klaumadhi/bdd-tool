@@ -1,0 +1,433 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+EventPlanner,MyFeatures/Admin.feature,4,src/main/java/special/planner/User.java:39,yes,this.admin = true;,;,yes,step 5,no (the line does not run),yes
+EventPlanner,MyFeatures/Admin.feature,4,src/main/java/special/planner/Vendor.java:50,no,return this.email;,return null;,yes,step 5,yes,no
+EventPlanner,MyFeatures/Admin.feature,4,src/main/java/special/planner/Login.java:105,no,"Vendor newVendor = new Vendor(email, password, category, location, pricing, reviews, contractDescription);",Vendor newVendor = null;,yes,step 5,yes,no
+EventPlanner,MyFeatures/Admin.feature,4,src/main/java/special/planner/User.java:10,no,boolean admin = false;,boolean admin;,no,step 5,,no
+EventPlanner,MyFeatures/Admin.feature,4,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,step 5,,no
+EventPlanner,MyFeatures/Admin.feature,4,src/main/java/special/planner/Vendor.java:24,no,this.password = password;,;,no,step 5,,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:115,no,break;,;,yes,step 13,yes,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:115,yes,break;,;,yes,step 14,no (the line does not run),yes
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:115,yes,break;,;,yes,group 13 14,no (the line does not run),yes
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:112,no,if(i.email.equals(email)){,if (false) {,yes,step 13,yes,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:112,yes,if(i.email.equals(email)){,if (false) {,yes,step 14,no (the line does not run),yes
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:112,yes,if(i.email.equals(email)){,if (false) {,yes,group 13 14,no (the line does not run),yes
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:39,yes,this.admin = true;,;,yes,step 13,no (the line does not run),yes
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:39,no,this.admin = true;,;,yes,step 14,yes,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:39,yes,this.admin = true;,;,yes,group 13 14,no (the line does not run),yes
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 13,,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 14,,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,group 13 14,,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:13,no,List<User> users=new ArrayList<>();,List<User> users;,yes,step 13,yes,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:13,no,List<User> users=new ArrayList<>();,List<User> users;,yes,step 14,yes,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/Login.java:13,no,List<User> users=new ArrayList<>();,List<User> users;,yes,group 13 14,yes,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:10,no,boolean admin = false;,boolean admin;,no,step 13,,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:10,no,boolean admin = false;,boolean admin;,no,step 14,,no
+EventPlanner,MyFeatures/Admin.feature,12,src/main/java/special/planner/User.java:10,no,boolean admin = false;,boolean admin;,no,group 13 14,,no
+EventPlanner,MyFeatures/budget.feature,4,src/main/java/special/planner/Event.java:154,yes,"venuePricing = ""N/A"";",venuePricing = null;,no,step 6,,no
+EventPlanner,MyFeatures/budget.feature,4,src/main/java/special/planner/Event.java:131,yes,this.vendorPackages = null;,;,no,step 6,,no
+EventPlanner,MyFeatures/budget.feature,4,src/main/java/special/planner/Event.java:134,yes,this.eventVenue = null;,;,no,step 6,,no
+EventPlanner,MyFeatures/budget.feature,4,src/main/java/special/planner/Vendor.java:9,no,private static final Logger LOGGER = Logger.getLogger(Vendor.class.getName());,private static final Logger LOGGER = null;,no,step 6,,no
+EventPlanner,MyFeatures/budget.feature,4,src/main/java/special/planner/User.java:36,no,return organizer;,return false;,yes,step 6,yes,no
+EventPlanner,MyFeatures/budget.feature,4,src/main/java/special/planner/Event.java:114,no,return this.eventVenue != null;,return false;,no,step 6,,no
+EventPlanner,MyFeatures/budget.feature,9,src/main/java/special/planner/Event.java:123,yes,"LOGGER.info(""Venue associated successfully!"");",;,no,step 10,,no
+EventPlanner,MyFeatures/budget.feature,9,src/main/java/special/planner/Event.java:118,yes,"LOGGER.info(""Venue already booked!"");",;,no,step 10,,no
+EventPlanner,MyFeatures/budget.feature,9,src/main/java/special/planner/Event.java:122,yes,this.organizer.budget -= venueToBeAssociated.pricing;,;,no,step 10,,no
+EventPlanner,MyFeatures/budget.feature,9,src/main/java/special/planner/User.java:30,no,this.organizer = true;,;,yes,step 10,no,yes
+EventPlanner,MyFeatures/budget.feature,9,src/main/java/special/planner/Event.java:29,no,this.eventLocation = location;,;,no,step 10,,no
+EventPlanner,MyFeatures/budget.feature,9,src/main/java/special/planner/Vendor.java:29,no,this.reviews=reviews;,;,no,step 10,,no
+EventPlanner,MyFeatures/budget.feature,15,src/main/java/special/planner/Event.java:105,yes,this.eventVendor = selectedVendor;,;,no,step 16,,no
+EventPlanner,MyFeatures/budget.feature,15,src/main/java/special/planner/Event.java:118,yes,"LOGGER.info(""Venue already booked!"");",;,no,step 16,,no
+EventPlanner,MyFeatures/budget.feature,15,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 16,no (the line does not run),yes
+EventPlanner,MyFeatures/budget.feature,15,src/main/java/special/planner/Vendor.java:26,no,this.location=location;,;,no,step 16,,no
+EventPlanner,MyFeatures/budget.feature,15,src/main/java/special/planner/Event.java:29,no,this.eventLocation = location;,;,no,step 16,,no
+EventPlanner,MyFeatures/budget.feature,15,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,step 16,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:168,no,this.organizer = organizer;,;,no,step 22,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:168,no,this.organizer = organizer;,;,no,step 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:168,yes,this.organizer = organizer;,;,no,group 22 23 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:134,no,this.eventVenue = null;,;,no,step 22,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:134,no,this.eventVenue = null;,;,no,step 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:134,yes,this.eventVenue = null;,;,no,group 22 23 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 22,no (the line does not run),yes
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/User.java:36,no,return organizer;,return false;,yes,step 24,yes,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,group 22 23 24,no (the line does not run),yes
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:140,no,if (!this.hasVendor() && this.hasVenue()){,if (false) {,no,step 22,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:140,no,if (!this.hasVendor() && this.hasVenue()){,if (false) {,no,step 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:140,no,if (!this.hasVendor() && this.hasVenue()){,if (false) {,no,group 22 23 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Vendor.java:31,no,this.vendorEvent=null;,;,no,step 22,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Vendor.java:31,no,this.vendorEvent=null;,;,no,step 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Vendor.java:31,no,this.vendorEvent=null;,;,no,group 22 23 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:35,no,eventVendor = null;,;,no,step 22,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:35,no,eventVendor = null;,;,no,step 24,,no
+EventPlanner,MyFeatures/budget.feature,21,src/main/java/special/planner/Event.java:35,no,eventVendor = null;,;,no,group 22 23 24,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 4,no (the line does not run),yes
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/User.java:36,no,return organizer;,return false;,yes,step 5,yes,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,group 4 5,no (the line does not run),yes
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/EventManagement.java:98,no,"LOGGER.log(Level.INFO, ""Event No.{0}"", index);",;,no,step 4,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/EventManagement.java:98,no,"LOGGER.log(Level.INFO, ""Event No.{0}"", index);",;,no,step 5,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/EventManagement.java:98,no,"LOGGER.log(Level.INFO, ""Event No.{0}"", index);",;,no,group 4 5,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:73,no,vendorName = NOT_SET_MESSAGE;,vendorName = null;,no,step 4,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:73,no,vendorName = NOT_SET_MESSAGE;,vendorName = null;,no,step 5,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:73,no,vendorName = NOT_SET_MESSAGE;,vendorName = null;,no,group 4 5,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:34,no,vendorPackages = NOT_SET_MESSAGE;,;,no,step 4,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:34,no,vendorPackages = NOT_SET_MESSAGE;,;,no,step 5,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:34,no,vendorPackages = NOT_SET_MESSAGE;,;,no,group 4 5,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 4,yes,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 5,yes,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,group 4 5,yes,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:28,no,this.eventDescription = description;,;,no,step 4,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:28,no,this.eventDescription = description;,;,no,step 5,,no
+EventPlanner,MyFeatures/Calendar.feature,3,src/main/java/special/planner/Event.java:28,no,this.eventDescription = description;,;,no,group 4 5,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 9,no (the line does not run),yes
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:36,no,return organizer;,return false;,yes,step 10,yes,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,group 9 10,no (the line does not run),yes
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 9,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,group 9 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/Event.java:31,no,this.attendeeCount = attendeeCount;,;,no,step 9,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/Event.java:31,no,this.attendeeCount = attendeeCount;,;,no,step 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/Event.java:31,no,this.attendeeCount = attendeeCount;,;,no,group 9 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/CalendarUtil.java:28,no,return WITHIN_3_OR_MORE;,return 0;,no,step 9,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/CalendarUtil.java:28,no,return WITHIN_3_OR_MORE;,return 0;,no,step 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/CalendarUtil.java:28,no,return WITHIN_3_OR_MORE;,return 0;,no,group 9 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:10,no,boolean admin = false;,boolean admin;,no,step 9,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:10,no,boolean admin = false;,boolean admin;,no,step 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:10,no,boolean admin = false;,boolean admin;,no,group 9 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 9,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 10,,no
+EventPlanner,MyFeatures/Calendar.feature,8,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,group 9 10,,no
+EventPlanner,MyFeatures/EventManagement.feature,4,src/main/java/special/planner/EventManagement.java:49,yes,if (i.organizer.equals(organizer)) return true;,;,yes,step 5,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,4,src/main/java/special/planner/User.java:30,yes,this.organizer = true;,;,yes,step 5,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,4,src/main/java/special/planner/Event.java:24,no,private static final Logger LOGGER = Logger.getLogger(Event.class.getName());,private static final Logger LOGGER = null;,yes,step 5,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,4,src/main/java/special/planner/Event.java:28,no,this.eventDescription = description;,;,no,step 5,,no
+EventPlanner,MyFeatures/EventManagement.feature,4,src/main/java/special/planner/Event.java:43,no,"LOGGER.info(""already registered!"");",;,no,step 5,,no
+EventPlanner,MyFeatures/EventManagement.feature,4,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,step 5,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:46,no,this.guestList.add(attendee);,;,no,step 14,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:46,yes,this.guestList.add(attendee);,;,no,step 18,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:46,yes,this.guestList.add(attendee);,;,no,group 14 18,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/EventManagement.java:49,yes,if (i.organizer.equals(organizer)) return true;,;,yes,step 14,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/EventManagement.java:49,no,if (i.organizer.equals(organizer)) return true;,;,yes,step 18,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/EventManagement.java:49,yes,if (i.organizer.equals(organizer)) return true;,;,yes,group 14 18,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/User.java:30,yes,this.organizer = true;,;,yes,step 14,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/User.java:30,no,this.organizer = true;,;,yes,step 18,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/User.java:30,yes,this.organizer = true;,;,yes,group 14 18,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,step 14,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,step 18,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,group 14 18,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:63,no,this.eventTheme = theme;,;,yes,step 14,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:63,no,this.eventTheme = theme;,;,yes,step 18,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:63,no,this.eventTheme = theme;,;,yes,group 14 18,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 14,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 18,,no
+EventPlanner,MyFeatures/EventManagement.feature,13,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,group 14 18,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/EventManagement.java:17,no,events.remove(deleteEvent);,;,yes,step 23,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/EventManagement.java:17,yes,events.remove(deleteEvent);,;,yes,step 24,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/EventManagement.java:17,yes,events.remove(deleteEvent);,;,yes,group 23 24,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/EventManagement.java:49,yes,if (i.organizer.equals(organizer)) return true;,;,yes,step 23,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/EventManagement.java:49,no,if (i.organizer.equals(organizer)) return true;,;,yes,step 24,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/EventManagement.java:49,yes,if (i.organizer.equals(organizer)) return true;,;,yes,group 23 24,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/User.java:30,yes,this.organizer = true;,;,yes,step 23,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/User.java:30,no,this.organizer = true;,;,yes,step 24,yes,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/User.java:30,yes,this.organizer = true;,;,yes,group 23 24,no (the line does not run),yes
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 23,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 24,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,group 23 24,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:26,no,this.eventDate = date;,;,no,step 23,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:26,no,this.eventDate = date;,;,no,step 24,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:26,no,this.eventDate = date;,;,no,group 23 24,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:79,no,venueName = NOT_SET_MESSAGE;,venueName = null;,no,step 23,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:79,no,venueName = NOT_SET_MESSAGE;,venueName = null;,no,step 24,,no
+EventPlanner,MyFeatures/EventManagement.feature,22,src/main/java/special/planner/Event.java:79,no,venueName = NOT_SET_MESSAGE;,venueName = null;,no,group 23 24,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:19,yes,"User u2 = new User(""a2y2m2a2n@gmail.com"",""123"", user);",User u2 = null;,yes,step 15,no (the line does not run),yes
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:19,no,"User u2 = new User(""a2y2m2a2n@gmail.com"",""123"", user);",User u2 = null;,yes,step 16,no,yes
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:19,yes,"User u2 = new User(""a2y2m2a2n@gmail.com"",""123"", user);",User u2 = null;,yes,group 15 16,no (the line does not run),yes
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:24,yes,"v.addPackage(""Wedding Package"");",;,no,step 15,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:24,no,"v.addPackage(""Wedding Package"");",;,no,step 16,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:24,yes,"v.addPackage(""Wedding Package"");",;,no,group 15 16,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Vendor.java:30,yes,this.contractDescription = contractDescription;,;,no,step 15,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Vendor.java:30,no,this.contractDescription = contractDescription;,;,no,step 16,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Vendor.java:30,yes,this.contractDescription = contractDescription;,;,no,group 15 16,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:14,no,List<Vendor> vendors = new ArrayList<>();,List<Vendor> vendors;,yes,step 15,yes,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:14,no,List<Vendor> vendors = new ArrayList<>();,List<Vendor> vendors;,yes,step 16,yes,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:14,no,List<Vendor> vendors = new ArrayList<>();,List<Vendor> vendors;,yes,group 15 16,no,yes
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:11,no,"String user = ""User"";",String user;,no,step 15,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:11,no,"String user = ""User"";",String user;,no,step 16,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/Login.java:11,no,"String user = ""User"";",String user;,no,group 15 16,,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/User.java:13,no,this.email = email;,;,yes,step 15,yes,no
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/User.java:13,no,this.email = email;,;,yes,step 16,no,yes
+EventPlanner,MyFeatures/login.feature,14,src/main/java/special/planner/User.java:13,no,this.email = email;,;,yes,group 15 16,no,yes
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:32,no,if(email.isEmpty() || password.isEmpty()) return 0;,;,no,step 26,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:32,yes,if(email.isEmpty() || password.isEmpty()) return 0;,;,no,step 27,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:32,yes,if(email.isEmpty() || password.isEmpty()) return 0;,;,no,group 26 27,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/User.java:18,no,return email;,return null;,yes,step 26,yes,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/User.java:18,yes,return email;,return null;,yes,step 27,no (the line does not run),yes
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/User.java:18,yes,return email;,return null;,yes,group 26 27,no (the line does not run),yes
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:23,yes,"v.addPackage(""Party Package"");",;,no,step 26,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:23,no,"v.addPackage(""Party Package"");",;,no,step 27,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:23,yes,"v.addPackage(""Party Package"");",;,no,group 26 27,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:57,no,return this.logInStatus;,return false;,no,step 26,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:57,no,return this.logInStatus;,return false;,no,step 27,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:57,no,return this.logInStatus;,return false;,no,group 26 27,,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:13,no,List<User> users=new ArrayList<>();,List<User> users;,yes,step 26,yes,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:13,no,List<User> users=new ArrayList<>();,List<User> users;,yes,step 27,yes,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/Login.java:13,no,List<User> users=new ArrayList<>();,List<User> users;,yes,group 26 27,yes,no
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/User.java:14,no,this.password = password;,;,yes,step 26,no,yes
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/User.java:14,no,this.password = password;,;,yes,step 27,no,yes
+EventPlanner,MyFeatures/login.feature,25,src/main/java/special/planner/User.java:14,no,this.password = password;,;,yes,group 26 27,no,yes
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:28,yes,vendors.add(v);,;,no,step 38,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:28,no,vendors.add(v);,;,no,step 39,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:28,yes,vendors.add(v);,;,no,group 38 39,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Vendor.java:26,yes,this.location=location;,;,no,step 38,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Vendor.java:26,no,this.location=location;,;,no,step 39,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Vendor.java:26,yes,this.location=location;,;,no,group 38 39,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/User.java:18,no,return email;,return null;,yes,step 38,yes,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/User.java:18,yes,return email;,return null;,yes,step 39,no (the line does not run),yes
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/User.java:18,yes,return email;,return null;,yes,group 38 39,no (the line does not run),yes
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:14,no,List<Vendor> vendors = new ArrayList<>();,List<Vendor> vendors;,yes,step 38,yes,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:14,no,List<Vendor> vendors = new ArrayList<>();,List<Vendor> vendors;,yes,step 39,yes,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:14,no,List<Vendor> vendors = new ArrayList<>();,List<Vendor> vendors;,yes,group 38 39,no,yes
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 38,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 39,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,group 38 39,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 38,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 39,,no
+EventPlanner,MyFeatures/login.feature,37,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,group 38 39,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,3,src/main/java/special/planner/Mailing.java:13,yes,"from = ""alaraed2003@gmail.com"";",;,yes,step 4,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,3,src/main/java/special/planner/Login.java:95,yes,return i;,;,yes,step 4,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,3,src/main/java/special/planner/Main.java:17,yes,static Login login = new Login();,static Login login;,no,step 4,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,3,src/main/java/special/planner/Vendor.java:44,no,vendorPackages.add(p);,;,no,step 4,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,3,src/main/java/special/planner/Event.java:32,no,this.organizer = organizer;,;,no,step 4,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,3,src/main/java/special/planner/User.java:14,no,this.password = password;,;,no,step 4,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,8,src/main/java/special/planner/Main.java:23,yes,private static int whichType = 0;,private static int whichType;,no,step 9,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,8,src/main/java/special/planner/Main.java:704,yes,"LOGGER.info(""Nothing"");",;,no,step 9,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,8,src/main/java/special/planner/Login.java:47,yes,logInStatus = true;,;,no,step 9,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,8,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 9,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,8,src/main/java/special/planner/Vendor.java:27,no,this.availability=true;,;,no,step 9,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,8,src/main/java/special/planner/Vendor.java:84,no,break;,;,no,step 9,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Login.java:48,yes,return 2;,;,yes,step 14,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Login.java:48,no,return 2;,;,yes,step 15,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Login.java:48,yes,return 2;,;,yes,group 14 15,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Mailing.java:32,yes,MimeMessage message = new MimeMessage(session);,MimeMessage message = null;,yes,step 14,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Mailing.java:32,no,MimeMessage message = new MimeMessage(session);,MimeMessage message = null;,yes,step 15,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Mailing.java:32,yes,MimeMessage message = new MimeMessage(session);,MimeMessage message = null;,yes,group 14 15,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Mailing.java:15,yes,verificationCode = 10000 + random.nextInt(90000);,;,no,step 14,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Mailing.java:15,no,verificationCode = 10000 + random.nextInt(90000);,;,no,step 15,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Mailing.java:15,yes,verificationCode = 10000 + random.nextInt(90000);,;,no,group 14 15,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:33,no,this.guestList.add(organizer);,;,no,step 14,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:33,no,this.guestList.add(organizer);,;,no,step 15,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:33,no,this.guestList.add(organizer);,;,no,group 14 15,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:27,no,this.eventTheme = theme;,;,no,step 14,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:27,no,this.eventTheme = theme;,;,no,step 15,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:27,no,this.eventTheme = theme;,;,no,group 14 15,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:30,no,this.eventTime = time;,;,no,step 14,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:30,no,this.eventTime = time;,;,no,step 15,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,13,src/main/java/special/planner/Event.java:30,no,this.eventTime = time;,;,no,group 14 15,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,18,src/main/java/special/planner/Mailing.java:32,yes,MimeMessage message = new MimeMessage(session);,MimeMessage message = null;,yes,step 19,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,18,src/main/java/special/planner/Mailing.java:19,yes,Properties properties = System.getProperties();,Properties properties = null;,yes,step 19,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,18,src/main/java/special/planner/Mailing.java:14,yes,random = new SecureRandom();,;,yes,step 19,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,18,src/main/java/special/planner/Event.java:31,no,this.attendeeCount = attendeeCount;,;,no,step 19,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,18,src/main/java/special/planner/Vendor.java:23,no,this.email = email;,;,yes,step 19,no,yes
+EventPlanner,MyFeatures/ServiceProvider.feature,18,src/main/java/special/planner/Event.java:26,no,this.eventDate = date;,;,no,step 19,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Main.java:26,yes,private static final Logger LOGGER = Logger.getLogger(Main.class.getName());,private static final Logger LOGGER = null;,yes,step 24,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Main.java:26,no,private static final Logger LOGGER = Logger.getLogger(Main.class.getName());,private static final Logger LOGGER = null;,yes,step 25,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Main.java:26,yes,private static final Logger LOGGER = Logger.getLogger(Main.class.getName());,private static final Logger LOGGER = null;,yes,group 24 25,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Main.java:704,yes,"LOGGER.info(""Nothing"");",;,no,step 24,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Main.java:704,no,"LOGGER.info(""Nothing"");",;,no,step 25,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Main.java:704,yes,"LOGGER.info(""Nothing"");",;,no,group 24 25,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Mailing.java:19,yes,Properties properties = System.getProperties();,Properties properties = null;,yes,step 24,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Mailing.java:19,no,Properties properties = System.getProperties();,Properties properties = null;,yes,step 25,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Mailing.java:19,yes,Properties properties = System.getProperties();,Properties properties = null;,yes,group 24 25,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Vendor.java:26,no,this.location=location;,;,no,step 24,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Vendor.java:26,no,this.location=location;,;,no,step 25,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Vendor.java:26,no,this.location=location;,;,no,group 24 25,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Vendor.java:17,no,List<String> vendorPackages = new ArrayList<>();,List<String> vendorPackages;,yes,step 24,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Vendor.java:17,no,List<String> vendorPackages = new ArrayList<>();,List<String> vendorPackages;,yes,step 25,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Vendor.java:17,no,List<String> vendorPackages = new ArrayList<>();,List<String> vendorPackages;,yes,group 24 25,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 24,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 25,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,23,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,group 24 25,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Mailing.java:28,yes,"return new PasswordAuthentication(""alaraed2003@gmail.com"",""ivsc ircf uewu zfml"");",return null;,no,step 29,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Mailing.java:28,no,"return new PasswordAuthentication(""alaraed2003@gmail.com"",""ivsc ircf uewu zfml"");",return null;,no,step 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Mailing.java:28,yes,"return new PasswordAuthentication(""alaraed2003@gmail.com"",""ivsc ircf uewu zfml"");",return null;,no,group 29 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Login.java:46,yes,mail.sendVerificationCode();,;,no,step 29,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Login.java:46,no,mail.sendVerificationCode();,;,no,step 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Login.java:46,yes,mail.sendVerificationCode();,;,no,group 29 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Mailing.java:46,yes,"String text = ""Your code is ""+verificationCode +""\n""+""Please don't share this code with anyone"";",String text = null;,yes,step 29,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Mailing.java:46,no,"String text = ""Your code is ""+verificationCode +""\n""+""Please don't share this code with anyone"";",String text = null;,yes,step 30,yes,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Mailing.java:46,yes,"String text = ""Your code is ""+verificationCode +""\n""+""Please don't share this code with anyone"";",String text = null;,yes,group 29 30,no (the line does not run),yes
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:35,no,eventVendor = null;,;,no,step 29,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:35,no,eventVendor = null;,;,no,step 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:35,no,eventVendor = null;,;,no,group 29 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:102,no,"LOGGER.info(""Vendor already booked!"");",;,no,step 29,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:102,no,"LOGGER.info(""Vendor already booked!"");",;,no,step 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:102,no,"LOGGER.info(""Vendor already booked!"");",;,no,group 29 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:72,no,if(this.eventVendor == null){,if (false) {,no,step 29,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:72,no,if(this.eventVendor == null){,if (false) {,no,step 30,,no
+EventPlanner,MyFeatures/ServiceProvider.feature,28,src/main/java/special/planner/Event.java:72,no,if(this.eventVendor == null){,if (false) {,no,group 29 30,,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Vendor.java:28,no,this.pricing=pricing;,;,no,step 5,,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Vendor.java:28,yes,this.pricing=pricing;,;,no,group 4 5,,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Login.java:28,no,vendors.add(v);,;,no,step 5,,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Login.java:28,yes,vendors.add(v);,;,no,group 4 5,,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Vendor.java:17,no,List<String> vendorPackages = new ArrayList<>();,List<String> vendorPackages;,yes,step 5,yes,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Vendor.java:17,yes,List<String> vendorPackages = new ArrayList<>();,List<String> vendorPackages;,yes,group 4 5,no (the line does not run),yes
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Login.java:13,no,List<User> users=new ArrayList<>();,List<User> users;,yes,step 5,yes,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Login.java:13,no,List<User> users=new ArrayList<>();,List<User> users;,yes,group 4 5,yes,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Login.java:10,no,"String admin = ""Admin"";",String admin;,no,step 5,,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Login.java:10,no,"String admin = ""Admin"";",String admin;,no,group 4 5,,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Login.java:11,no,"String user = ""User"";",String user;,no,step 5,,no
+EventPlanner,MyFeatures/signUp.feature,3,src/main/java/special/planner/Login.java:11,no,"String user = ""User"";",String user;,no,group 4 5,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:19,yes,"User u2 = new User(""a2y2m2a2n@gmail.com"",""123"", user);",User u2 = null;,no,step 16,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:19,no,"User u2 = new User(""a2y2m2a2n@gmail.com"",""123"", user);",User u2 = null;,no,step 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:19,yes,"User u2 = new User(""a2y2m2a2n@gmail.com"",""123"", user);",User u2 = null;,no,group 16 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:28,yes,vendors.add(v);,;,no,step 16,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:28,no,vendors.add(v);,;,no,step 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:28,yes,vendors.add(v);,;,no,group 16 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:29,yes,logInStatus = false;,;,no,step 16,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:29,no,logInStatus = false;,;,no,step 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:29,yes,logInStatus = false;,;,no,group 16 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:10,no,"String admin = ""Admin"";",String admin;,no,step 16,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:10,no,"String admin = ""Admin"";",String admin;,no,step 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:10,no,"String admin = ""Admin"";",String admin;,no,group 16 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/User.java:14,no,this.password = password;,;,no,step 16,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/User.java:14,no,this.password = password;,;,no,step 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/User.java:14,no,this.password = password;,;,no,group 16 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 16,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 17,,no
+EventPlanner,MyFeatures/signUp.feature,15,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,group 16 17,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:30,yes,this.contractDescription = contractDescription;,;,no,step 22,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:30,no,this.contractDescription = contractDescription;,;,no,step 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:30,yes,this.contractDescription = contractDescription;,;,no,group 22 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:29,yes,this.reviews=reviews;,;,no,step 22,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:29,no,this.reviews=reviews;,;,no,step 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:29,yes,this.reviews=reviews;,;,no,group 22 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:44,yes,vendorPackages.add(p);,;,no,step 22,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:44,no,vendorPackages.add(p);,;,no,step 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Vendor.java:44,yes,vendorPackages.add(p);,;,no,group 22 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/User.java:14,no,this.password = password;,;,no,step 22,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/User.java:14,no,this.password = password;,;,no,step 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/User.java:14,no,this.password = password;,;,no,group 22 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Login.java:10,no,"String admin = ""Admin"";",String admin;,no,step 22,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Login.java:10,no,"String admin = ""Admin"";",String admin;,no,step 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/Login.java:10,no,"String admin = ""Admin"";",String admin;,no,group 22 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 22,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 23,,no
+EventPlanner,MyFeatures/signUp.feature,21,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,group 22 23,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 4,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/User.java:36,no,return organizer;,return false;,yes,step 5,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,group 4 5,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:33,no,this.guestList.add(organizer);,;,no,step 4,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:33,no,this.guestList.add(organizer);,;,no,step 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:33,no,this.guestList.add(organizer);,;,no,group 4 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 4,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,group 4 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:31,no,this.attendeeCount = attendeeCount;,;,no,step 4,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:31,no,this.attendeeCount = attendeeCount;,;,no,step 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:31,no,this.attendeeCount = attendeeCount;,;,no,group 4 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,step 4,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,step 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,group 4 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:32,no,this.organizer = organizer;,;,no,step 4,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:32,no,this.organizer = organizer;,;,no,step 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,3,src/main/java/special/planner/Event.java:32,no,this.organizer = organizer;,;,no,group 4 5,,no
+EventPlanner,MyFeatures/VendorManagement.feature,8,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 9,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,8,src/main/java/special/planner/Event.java:24,no,private static final Logger LOGGER = Logger.getLogger(Event.class.getName());,private static final Logger LOGGER = null;,no,step 9,,no
+EventPlanner,MyFeatures/VendorManagement.feature,8,src/main/java/special/planner/Login.java:14,no,List<Vendor> vendors = new ArrayList<>();,List<Vendor> vendors;,yes,step 9,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,8,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 9,,no
+EventPlanner,MyFeatures/VendorManagement.feature,8,src/main/java/special/planner/User.java:13,no,this.email = email;,;,no,step 9,,no
+EventPlanner,MyFeatures/VendorManagement.feature,8,src/main/java/special/planner/Vendor.java:29,no,this.reviews=reviews;,;,no,step 9,,no
+EventPlanner,MyFeatures/VendorManagement.feature,13,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 14,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,13,src/main/java/special/planner/User.java:10,no,boolean admin = false;,boolean admin;,no,step 14,,no
+EventPlanner,MyFeatures/VendorManagement.feature,13,src/main/java/special/planner/User.java:45,no,this.budget = budgetValue;,;,no,step 14,,no
+EventPlanner,MyFeatures/VendorManagement.feature,13,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,yes,step 14,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,13,src/main/java/special/planner/Event.java:36,no,eventVenue = null;,;,no,step 14,,no
+EventPlanner,MyFeatures/VendorManagement.feature,13,src/main/java/special/planner/Vendor.java:41,no,this.availability = availability;,;,no,step 14,,no
+EventPlanner,MyFeatures/VendorManagement.feature,18,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 19,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,18,src/main/java/special/planner/Event.java:34,no,vendorPackages = NOT_SET_MESSAGE;,;,no,step 19,,no
+EventPlanner,MyFeatures/VendorManagement.feature,18,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,yes,step 19,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,18,src/main/java/special/planner/Vendor.java:28,no,this.pricing=pricing;,;,no,step 19,,no
+EventPlanner,MyFeatures/VendorManagement.feature,18,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 19,,no
+EventPlanner,MyFeatures/VendorManagement.feature,18,src/main/java/special/planner/Event.java:27,no,this.eventTheme = theme;,;,no,step 19,,no
+EventPlanner,MyFeatures/VendorManagement.feature,23,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 24,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,23,src/main/java/special/planner/Vendor.java:30,no,this.contractDescription = contractDescription;,;,no,step 24,,no
+EventPlanner,MyFeatures/VendorManagement.feature,23,src/main/java/special/planner/Vendor.java:31,no,this.vendorEvent=null;,;,no,step 24,,no
+EventPlanner,MyFeatures/VendorManagement.feature,23,src/main/java/special/planner/Event.java:35,no,eventVendor = null;,;,no,step 24,,no
+EventPlanner,MyFeatures/VendorManagement.feature,23,src/main/java/special/planner/User.java:15,no,this.type = type;,;,no,step 24,,no
+EventPlanner,MyFeatures/VendorManagement.feature,23,src/main/java/special/planner/Login.java:170,no,"String email = """";",String email = null;,no,step 24,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Vendor.java:38,no,return this.contractDescription;,return null;,no,step 31,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Vendor.java:38,yes,return this.contractDescription;,return null;,no,step 32,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Vendor.java:38,no,return this.contractDescription;,return null;,no,step 34,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Vendor.java:38,yes,return this.contractDescription;,return null;,no,group 31 32 34,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Vendor.java:56,no,return this.availability;,return false;,no,step 31,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Vendor.java:56,no,return this.availability;,return false;,no,step 32,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Vendor.java:56,yes,return this.availability;,return false;,no,step 34,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Vendor.java:56,yes,return this.availability;,return false;,no,group 31 32 34,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 31,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/User.java:36,no,return organizer;,return false;,yes,step 32,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/User.java:36,no,return organizer;,return false;,yes,step 34,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,group 31 32 34,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Event.java:32,no,this.organizer = organizer;,;,yes,step 31,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Event.java:32,no,this.organizer = organizer;,;,yes,step 32,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Event.java:32,no,this.organizer = organizer;,;,yes,step 34,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Event.java:32,no,this.organizer = organizer;,;,yes,group 31 32 34,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 31,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 32,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 34,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,group 31 32 34,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Event.java:29,no,this.eventLocation = location;,;,no,step 31,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Event.java:29,no,this.eventLocation = location;,;,no,step 32,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Event.java:29,no,this.eventLocation = location;,;,no,step 34,,no
+EventPlanner,MyFeatures/VendorManagement.feature,30,src/main/java/special/planner/Event.java:29,no,this.eventLocation = location;,;,no,group 31 32 34,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:107,no,"LOGGER.info(""Vendor associated successfully!"");",;,no,step 40,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:107,yes,"LOGGER.info(""Vendor associated successfully!"");",;,no,step 41,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:107,yes,"LOGGER.info(""Vendor associated successfully!"");",;,no,group 40 41,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:131,no,this.vendorPackages = null;,;,no,step 40,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:131,yes,this.vendorPackages = null;,;,no,step 41,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:131,yes,this.vendorPackages = null;,;,no,group 40 41,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:130,no,this.eventVendor = null;,;,yes,step 40,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:130,yes,this.eventVendor = null;,;,yes,step 41,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:130,yes,this.eventVendor = null;,;,yes,group 40 41,no (the line does not run),yes
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Vendor.java:27,no,this.availability=true;,;,no,step 40,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Vendor.java:27,no,this.availability=true;,;,no,step 41,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Vendor.java:27,no,this.availability=true;,;,no,group 40 41,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 40,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 41,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,group 40 41,yes,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 40,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,step 41,,no
+EventPlanner,MyFeatures/VendorManagement.feature,39,src/main/java/special/planner/Login.java:16,no,private static final Logger LOGGER = Logger.getLogger(Login.class.getName());,private static final Logger LOGGER = null;,no,group 40 41,,no
+EventPlanner,MyFeatures/VenueManagement.feature,4,src/main/java/special/planner/User.java:33,yes,"return Objects.equals(this.getType(), ""Admin"");",return false;,yes,step 5,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,4,src/main/java/special/planner/User.java:27,yes,return type;,return null;,yes,step 5,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,4,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 5,yes,no
+EventPlanner,MyFeatures/VenueManagement.feature,4,src/main/java/special/planner/Event.java:28,no,this.eventDescription = description;,;,no,step 5,,no
+EventPlanner,MyFeatures/VenueManagement.feature,4,src/main/java/special/planner/Venue.java:14,no,this.venueName = venueName;,;,no,step 5,,no
+EventPlanner,MyFeatures/VenueManagement.feature,4,src/main/java/special/planner/VenueManagement.java:10,no,"Venue v1 = new Venue(""hello1"", 200, ""am1"", 1500);",Venue v1 = null;,yes,step 5,yes,no
+EventPlanner,MyFeatures/VenueManagement.feature,12,src/main/java/special/planner/User.java:33,yes,"return Objects.equals(this.getType(), ""Admin"");",return false;,yes,step 13,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,12,src/main/java/special/planner/User.java:27,yes,return type;,return null;,yes,step 13,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,12,src/main/java/special/planner/User.java:15,no,this.type = type;,;,yes,step 13,no,yes
+EventPlanner,MyFeatures/VenueManagement.feature,12,src/main/java/special/planner/Event.java:31,no,this.attendeeCount = attendeeCount;,;,no,step 13,,no
+EventPlanner,MyFeatures/VenueManagement.feature,12,src/main/java/special/planner/VenueManagement.java:11,no,"Venue v2 = new Venue(""hello2"", 220, ""am2"", 2500);",Venue v2 = null;,no,step 13,,no
+EventPlanner,MyFeatures/VenueManagement.feature,12,src/main/java/special/planner/Event.java:27,no,this.eventTheme = theme;,;,no,step 13,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:19,no,venues.add(newVenue);,;,no,step 21,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:19,yes,venues.add(newVenue);,;,no,step 22,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:19,yes,venues.add(newVenue);,;,no,group 21 22,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:25,no,this.venues.remove(venueToBeDeleted);,;,yes,step 21,yes,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:25,yes,this.venues.remove(venueToBeDeleted);,;,yes,step 22,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:25,yes,this.venues.remove(venueToBeDeleted);,;,yes,group 21 22,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/User.java:33,yes,"return Objects.equals(this.getType(), ""Admin"");",return false;,yes,step 21,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/User.java:33,no,"return Objects.equals(this.getType(), ""Admin"");",return false;,yes,step 22,yes,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/User.java:33,yes,"return Objects.equals(this.getType(), ""Admin"");",return false;,yes,group 21 22,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:15,no,venues.add(v3);,;,no,step 21,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:15,no,venues.add(v3);,;,no,step 22,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:15,no,venues.add(v3);,;,no,group 21 22,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:8,no,private static final Logger LOGGER = Logger.getLogger(VenueManagement.class.getName());,private static final Logger LOGGER = null;,no,step 21,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:8,no,private static final Logger LOGGER = Logger.getLogger(VenueManagement.class.getName());,private static final Logger LOGGER = null;,no,step 22,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/VenueManagement.java:8,no,private static final Logger LOGGER = Logger.getLogger(VenueManagement.class.getName());,private static final Logger LOGGER = null;,no,group 21 22,,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 21,yes,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,step 22,yes,no
+EventPlanner,MyFeatures/VenueManagement.feature,20,src/main/java/special/planner/Event.java:22,no,List<User> guestList=new ArrayList<>();,List<User> guestList;,yes,group 21 22,yes,no
+EventPlanner,MyFeatures/VenueManagement.feature,26,src/main/java/special/planner/User.java:30,yes,this.organizer = true;,;,yes,step 27,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,26,src/main/java/special/planner/User.java:36,yes,return organizer;,return false;,yes,step 27,no (the line does not run),yes
+EventPlanner,MyFeatures/VenueManagement.feature,26,src/main/java/special/planner/User.java:14,no,this.password = password;,;,no,step 27,,no
+EventPlanner,MyFeatures/VenueManagement.feature,26,src/main/java/special/planner/VenueManagement.java:17,no,List<Venue> venues = new ArrayList<>();,List<Venue> venues;,yes,step 27,yes,no
+EventPlanner,MyFeatures/VenueManagement.feature,26,src/main/java/special/planner/VenueManagement.java:13,no,venues.add(v1);,;,no,step 27,,no
+EventPlanner,MyFeatures/VenueManagement.feature,26,src/main/java/special/planner/Venue.java:28,no,booked = true;,;,no,step 27,,no

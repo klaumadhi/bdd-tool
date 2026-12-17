@@ -1,0 +1,470 @@
+Project:   C:\gh\cand_11_Dec\lopata
+Framework: cucumber-ruby (Gemfile.lock has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/action.feature:7  Setup test data before validation
+  line   8  not redundant  Given a file named "scenario.rb" with:
+            without it, line 26 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  25  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 26 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 54.2 s baseline, 2 runs 29.6 s alone, 1 runs 11.3 s groups
+
+features/common_setup_and_teardown.feature:18  Using common setup and teardown
+  line   6  not redundant  Given a file named "env.rb" with:
+            without it, line 38 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/tmp/aruba/scenario.rb:1:in 'Kernel#require_relativ...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  19  not redundant  Given a file named "scenario.rb" with:
+            without it, line 38 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  37  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 38 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 53.0 s baseline, 3 runs 42.2 s alone, 4 runs 43.5 s groups
+
+features/conditional_actions.feature:5  Positive conditions in action
+  line   6  not redundant  Given a file named "scenario.rb" with:
+            without it, line 26 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  25  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 26 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 42.2 s baseline, 2 runs 22.3 s alone, 1 runs 8.8 s groups
+
+features/conditional_actions.feature:28  Boolean values in conditional actions
+  line  29  not redundant  Given a file named "scenario.rb" with:
+            without it, line 52 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  51  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 52 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 45.3 s baseline, 2 runs 24.3 s alone, 1 runs 8.2 s groups
+
+features/conditional_actions.feature:54  Multiple conditions
+  line  55  not redundant  Given a file named "scenario.rb" with:
+            without it, line 74 fails: expected "0 scenarios " to string includes: "4 scenarios (2 passed, 2 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  73  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 74 fails: expected "" to string includes: "4 scenarios (2 passed, 2 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 45.0 s baseline, 2 runs 24.0 s alone, 1 runs 9.0 s groups
+
+features/context.feature:3  Context override metadata
+  line   4  not redundant  Given a file named "scenario.rb" with:
+            without it, line 30 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  29  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 30 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 47.7 s baseline, 2 runs 22.6 s alone, 1 runs 8.8 s groups
+
+features/context.feature:32  Context output in steps
+  line  33  not redundant  Given a file named "scenario.rb" with:
+            without it, line 85 fails: expected "0 scenarios " to string includes: "  [+] passed\n  [+] nested group\n  [!] in group: failed"  [check fails]
+  line  84  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 85 fails: expected "" to string includes: "  [+] passed\n  [+] nested group\n  [!] in group: failed"  [check fails]
+  removable together: none
+  cost: 3 runs 44.7 s baseline, 2 runs 23.9 s alone, 1 runs 9.0 s groups
+
+features/default_output.feature:3  Output test names
+  line   4  not redundant  Given a file named "scenario.rb" with:
+            without it, line 17 fails: expected "0 scenarios " to string includes: "Multi-level metadata as a method one PASSED\nMulti-level metadata as a method two PASSED"  [check fails]
+  line  16  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 17 fails: expected "" to string includes: "Multi-level metadata as a method one PASSED\nMulti-level metadata as a method two PASSED"  [check fails]
+  removable together: none
+  cost: 3 runs 46.4 s baseline, 2 runs 22.6 s alone, 1 runs 10.0 s groups
+
+features/default_output.feature:23  Backtrace filtering
+  left out: does not pass when run alone ('failed',)
+
+features/default_output.feature:38  Display failed source code line
+  left out: does not pass when run alone ('failed',)
+
+features/default_output.feature:50  Display steps status on scenario failure
+  line  51  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 80 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  62  not redundant  And a file named "scenario.rb" with:
+            without it, line 80 fails: expected "0 scenarios " to string includes: "  [+] Setup empty data array\n  [+] Untitled action\n  [!] works"  [check fails]
+  line  79  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 80 fails: expected "" to string includes: "  [+] Setup empty data array\n  [+] Untitled action\n  [!] works"  [check fails]
+  removable together: none
+  cost: 3 runs 45.3 s baseline, 3 runs 42.5 s alone, 4 runs 44.5 s groups
+
+features/diagonal.feature:6  Multiple tests from one scenario
+  line   7  not redundant  Given a file named "scenario.rb" with:
+            without it, line 18 fails: expected "0 scenarios " to string includes: "3 scenarios (2 passed, 1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  17  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 18 fails: expected "" to string includes: "3 scenarios (2 passed, 1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 44.6 s baseline, 2 runs 24.3 s alone, 1 runs 8.8 s groups
+
+features/dynamic_conditions.feature:6  Dynamic condition
+  line   7  not redundant  Given a file named "scenario.rb" with:
+            without it, line 27 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  26  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 27 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 45.2 s baseline, 2 runs 23.6 s alone, 1 runs 9.8 s groups
+
+features/dynamic_conditions.feature:29  Dynamic condition in context
+  line  30  not redundant  Given a file named "scenario.rb" with:
+            without it, line 67 fails: expected "0 scenarios " to string includes: "2 scenarios (1 failed, 1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  66  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 67 fails: expected "" to string includes: "2 scenarios (1 failed, 1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 45.7 s baseline, 2 runs 25.4 s alone, 1 runs 9.5 s groups
+
+features/dynamic_conditions.feature:69  Dynamic condition for shared steps
+  line  70  not redundant  Given a file named "shared_steps/validations.rb" with:
+            without it, line 99 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  84  not redundant  And a file named "scenario.rb" with:
+            without it, line 99 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  98  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 99 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 57.9 s baseline, 3 runs 46.4 s alone, 4 runs 43.5 s groups
+
+features/dynamic_conditions.feature:101  Failure in dynamic condition
+  line 102  not redundant  Given a file named "scenario.rb" with:
+            without it, line 111 fails: expected "0 scenarios " to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 110  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 111 fails: expected "" to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 48.8 s baseline, 2 runs 27.4 s alone, 1 runs 9.9 s groups
+
+features/dynamic_conditions.feature:114  Failure in dynamic condition
+  line 115  not redundant  Given a file named "scenario.rb" with:
+            without it, line 126 fails: expected "0 scenarios " to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 125  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 126 fails: expected "" to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 55.0 s baseline, 2 runs 29.4 s alone, 1 runs 10.6 s groups
+
+features/expectations.feature:3  Passing scenario matching the expectation
+  line   4  not redundant  Given a file named "scenario.rb" with:
+            without it, line 13 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  12  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 13 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 49.2 s baseline, 2 runs 27.7 s alone, 1 runs 10.4 s groups
+
+features/expectations.feature:15  Failing scenario not matching the expectation
+  line  16  not redundant  Given a file named "scenario.rb" with:
+            without it, line 25 fails: expected "0 scenarios " to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  24  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 25 fails: expected "" to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 49.1 s baseline, 2 runs 28.2 s alone, 1 runs 10.3 s groups
+
+features/filters.feature:5  Fitler by scenario title
+  line   6  not redundant  Given a file named "scenarios/scenario.rb" with:
+            without it, line 17 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  16  not redundant  When I run `bundle exec lopata -t "Scenario one"`
+            without it, line 17 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 48.4 s baseline, 2 runs 25.2 s alone, 1 runs 9.5 s groups
+
+features/filters.feature:23  Fitler by scenario title when file given
+  line  24  not redundant  Given a file named "scenario.rb" with:
+            without it, line 35 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  34  not redundant  When I run `bundle exec lopata scenario.rb -t "Scenario one"`
+            without it, line 35 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 46.5 s baseline, 2 runs 24.5 s alone, 1 runs 9.7 s groups
+
+features/let.feature:3  Use #let to define methods
+  line   4  not redundant  Given a file named "scenario.rb" with:
+            without it, line 18 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  17  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 18 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 44.2 s baseline, 2 runs 23.4 s alone, 1 runs 8.8 s groups
+
+features/let.feature:20  Methods are available in setup running
+  line  21  not redundant  Given a file named "scenario.rb" with:
+            without it, line 38 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  37  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 38 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 44.3 s baseline, 2 runs 26.1 s alone, 1 runs 9.9 s groups
+
+features/let.feature:40  Methods may be defined in shared step
+  line  41  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 59 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  48  not redundant  Given a file named "scenario.rb" with:
+            without it, line 59 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  58  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 59 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 55.6 s baseline, 3 runs 40.8 s alone, 4 runs 47.3 s groups
+
+features/let.feature:61  Let methods are not included in output
+  line  62  not redundant  Given a file named "scenario.rb" with:
+            without it, line 74 fails: expected "0 scenarios " to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  73  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 74 fails: expected "" to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 45.3 s baseline, 2 runs 27.2 s alone, 1 runs 9.2 s groups
+
+features/let.feature:81  Memorized methods with let!
+  line  82  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 100 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  89  not redundant  Given a file named "scenario.rb" with:
+            without it, line 100 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  99  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 100 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 44.5 s baseline, 3 runs 37.9 s alone, 4 runs 40.6 s groups
+
+features/list.feature:5  List scenarios with filter by title
+  line   6  not redundant  Given a file named "scenarios/scenario.rb" with:
+            without it, line 17 fails: expected "" to output string is eq: "Scenario one" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  16  not redundant  When I run `bundle exec lopata -t "Scenario one" -l`
+            without it, line 17 fails: expected "" to output string is eq: "Scenario one" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 44.4 s baseline, 2 runs 23.4 s alone, 1 runs 8.9 s groups
+
+features/list.feature:22  List all scenarios
+  line  23  not redundant  Given a file named "scenario.rb" with:
+            without it, line 34 fails: expected "" to output string is eq: "Scenario one\nScenario two"  [check fails]
+  line  33  not redundant  When I run `bundle exec lopata scenario.rb -l`
+            without it, line 34 fails: expected "" to output string is eq: "Scenario one\nScenario two"  [check fails]
+  removable together: none
+  cost: 3 runs 41.5 s baseline, 2 runs 23.0 s alone, 1 runs 8.6 s groups
+
+features/metadata.feature:3  Using metadata to define variable steps
+  line   4  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 31 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  16  not redundant  And a file named "scenario.rb" with:
+            without it, line 31 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  30  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 31 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 44.8 s baseline, 3 runs 39.3 s alone, 4 runs 42.0 s groups
+
+features/metadata.feature:33  Metadata available in steps as a method
+  line  34  not redundant  Given a file named "scenario.rb" with:
+            without it, line 47 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  46  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 47 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 43.1 s baseline, 2 runs 30.1 s alone, 1 runs 9.4 s groups
+
+features/metadata.feature:49  Multi-level metadata in steps
+  line  50  not redundant  Given a file named "scenario.rb" with:
+            without it, line 67 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  66  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 67 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 43.9 s baseline, 2 runs 23.9 s alone, 1 runs 9.0 s groups
+
+features/metadata.feature:69  Using multi-level metadata to define variable steps
+  line  70  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 97 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  82  not redundant  And a file named "scenario.rb" with:
+            without it, line 97 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  96  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 97 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 41.5 s baseline, 3 runs 36.0 s alone, 4 runs 59.5 s groups
+
+features/pending_steps.feature:7  Pending step don't fail scenario.
+  line   8  not redundant  Given a file named "scenario.rb" with:
+            without it, line 18 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  17  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 18 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 64.4 s baseline, 2 runs 33.9 s alone, 1 runs 10.8 s groups
+
+features/pending_steps.feature:20  Pending step fails when not raise error.
+  line  21  not redundant  Given a file named "scenario.rb" with:
+            without it, line 31 fails: expected "0 scenarios " to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  30  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 31 fails: expected "" to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 71.5 s baseline, 2 runs 34.2 s alone, 1 runs 12.1 s groups
+
+features/roles.feature:38  Run scenario with different roles
+  line  11  not redundant  Given a file named "env.rb" with:
+            without it, line 53 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/tmp/aruba/scenario.rb:1:in 'Kernel#require_relativ...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  39  not redundant  Given a file named "scenario.rb" with:
+            without it, line 53 fails: expected "0 scenarios " to string includes: "3 scenarios (3 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  52  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 53 fails: expected "" to string includes: "3 scenarios (3 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 76.5 s baseline, 3 runs 64.9 s alone, 4 runs 54.2 s groups
+
+features/roles.feature:56  By default all scenarios run with default role
+  line  11  not redundant  Given a file named "env.rb" with:
+            without it, line 69 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/tmp/aruba/scenario.rb:1:in 'Kernel#require_relativ...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  57  not redundant  Given a file named "scenario.rb" with:
+            without it, line 69 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  68  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 69 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 64.0 s baseline, 3 runs 57.5 s alone, 4 runs 57.6 s groups
+
+features/roles.feature:72  Awoid test user generation for certan scenarios
+  line  11  not redundant  Given a file named "env.rb" with:
+            without it, line 87 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/tmp/aruba/scenario.rb:1:in 'Kernel#require_relativ...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  73  not redundant  Given a file named "scenario.rb" with:
+            without it, line 87 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  86  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 87 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 64.3 s baseline, 3 runs 54.9 s alone, 4 runs 59.4 s groups
+
+features/roles.feature:90  Run scenario with some roles
+  line  11  not redundant  Given a file named "env.rb" with:
+            without it, line 114 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/tmp/aruba/scenario.rb:1:in 'Kernel#require_relativ...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  91  not redundant  Given a file named "scenario.rb" with:
+            without it, line 114 fails: expected "0 scenarios " to string includes: "3 scenarios (3 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 113  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 114 fails: expected "" to string includes: "3 scenarios (3 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 67.8 s baseline, 3 runs 55.1 s alone, 4 runs 58.3 s groups
+
+features/roles.feature:118  Role groups with own variants
+  line  11  not redundant  Given a file named "env.rb" with:
+            without it, line 142 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/tmp/aruba/scenario.rb:1:in 'Kernel#require_relativ...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line 119  not redundant  Given a file named "scenario.rb" with:
+            without it, line 142 fails: expected "0 scenarios " to string includes: "4 scenarios (4 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 141  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 142 fails: expected "" to string includes: "4 scenarios (4 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 74.0 s baseline, 3 runs 55.2 s alone, 4 runs 58.4 s groups
+
+features/roles.feature:144  Variant keys of other role groups are defined as nil
+  line  11  not redundant  Given a file named "env.rb" with:
+            without it, line 164 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/tmp/aruba/scenario.rb:1:in 'Kernel#require_relativ...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line 145  not redundant  Given a file named "scenario.rb" with:
+            without it, line 164 fails: expected "0 scenarios " to string includes: "3 scenarios (3 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 163  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 164 fails: expected "" to string includes: "3 scenarios (3 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 66.0 s baseline, 3 runs 55.4 s alone, 4 runs 58.7 s groups
+
+features/runner.feature:3  Run without tests
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/runner.feature:7  Run test from file via argument
+  line   8  not redundant  Given a file named "scenario.rb" with:
+            without it, line 15 fails: expected "0 scenarios " to string includes: "1 scenario" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  14  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 15 fails: expected "" to string includes: "1 scenario" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 68.7 s baseline, 2 runs 32.8 s alone, 1 runs 14.3 s groups
+
+features/runner.feature:17  Run tests from predefined path when no arguments passed
+  line  18  not redundant  Given a file named "scenarios/scenario.rb" with:
+            without it, line 25 fails: expected "0 scenarios " to string includes: "1 scenario" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  24  not redundant  When I run `bundle exec lopata`
+            without it, line 25 fails: expected "" to string includes: "1 scenario" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 66.9 s baseline, 2 runs 31.8 s alone, 1 runs 10.7 s groups
+
+features/runner.feature:27  Run test from file via argument by mask
+  line  28  not redundant  Given a file named "scenarios1/scenario1.rb" with:
+            without it, line 53 fails: expected "Empty scenario PASSED\nEmpty scenario PASSED\n2 scenarios (2 passed)" to string includes: "3 scenarios (3 passed)"  [check fails]
+  line  34  not redundant  Given a file named "scenarios1/with_subfolder/scenario2.rb" with:
+            without it, line 53 fails: expected "Empty scenario PASSED\nEmpty scenario PASSED\n2 scenarios (2 passed)" to string includes: "3 scenarios (3 passed)"  [check fails]
+  line  40  not redundant  Given a file named "scenarios2/scenario3.rb" with:
+            without it, line 53 fails: expected "Empty scenario PASSED\nEmpty scenario PASSED\n2 scenarios (2 passed)" to string includes: "3 scenarios (3 passed)"  [check fails]
+  line  46  redundant      Given a file named "scenarios3/scenario.rb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  52  not redundant  When I run `bundle exec lopata scenarios1/**/*.rb scenarios2/**/*.rb`
+            without it, line 53 fails: expected "" to string includes: "3 scenarios (3 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 46
+  cost: 3 runs 64.1 s baseline, 5 runs 95.3 s alone, 18 runs 306.1 s groups, 1 runs 21.6 s coverage
+
+features/setup_and_teardown.feature:9  Setup test data before validation
+  line  10  not redundant  Given a file named "scenario.rb" with:
+            without it, line 23 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  22  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 23 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 59.5 s baseline, 2 runs 33.5 s alone, 1 runs 10.4 s groups
+
+features/setup_and_teardown.feature:25  Teardown test data after run
+  line  26  not redundant  Given a file named "scenario.rb" with:
+            without it, line 38 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  37  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 38 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 68.8 s baseline, 2 runs 35.3 s alone, 1 runs 10.8 s groups
+
+features/setup_and_teardown.feature:40  Teardown order with shared steps
+  line  41  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 59 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  48  not redundant  And a file named "scenario.rb" with:
+            without it, line 59 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  58  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 59 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 68.7 s baseline, 3 runs 55.1 s alone, 4 runs 60.2 s groups
+
+features/shared_steps.feature:3  Setup test data before validation
+  line   4  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 22 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  10  not redundant  And a file named "scenario.rb" with:
+            without it, line 22 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  21  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 22 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 62.7 s baseline, 3 runs 61.8 s alone, 4 runs 55.7 s groups
+
+features/shared_steps.feature:25  Shared steps may used other shared steps
+  line  26  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 49 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  38  not redundant  And a file named "scenario.rb" with:
+            without it, line 49 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  48  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 49 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 58.6 s baseline, 3 runs 55.3 s alone, 4 runs 55.2 s groups
+
+features/shared_steps.feature:52  Shared steps may be included in single setup/action
+  line  53  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 82 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  63  not redundant  And a file named "scenario.rb" with:
+            without it, line 82 fails: expected "0 scenarios " to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  81  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 82 fails: expected "" to string includes: "2 scenarios (2 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 62.0 s baseline, 3 runs 54.9 s alone, 4 runs 55.2 s groups
+
+features/shared_steps.feature:85  Comma is not allowed in shared step name
+  line  86  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 103 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line  92  redundant      And a file named "scenario.rb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 102  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 103 fails: expected "" to string includes: "Comma is not allowed in shared step name" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 92
+  cost: 3 runs 63.6 s baseline, 3 runs 55.4 s alone, 4 runs 56.4 s groups, 1 runs 25.7 s coverage
+
+features/shared_steps.feature:106  Shared setup - shortcat for shared_step { setup { ... } }
+  line 107  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 125 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line 113  not redundant  And a file named "scenario.rb" with:
+            without it, line 125 fails: expected "0 scenarios " to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 124  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 125 fails: expected "" to string includes: "1 scenario (1 passed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 65.5 s baseline, 3 runs 59.9 s alone, 4 runs 60.4 s groups
+
+features/shared_steps.feature:128  Shared context - shortcat for shared_step 'name' { context 'name' { ... } }
+  line 129  not redundant  Given a file named "shared_steps/scenario.rb" with:
+            without it, line 143 fails: expected "C:/gh/night_14_Dec/tool/temp/run_23ajydx3/project/lib/lopata/shared_step.rb:15:in 'Lopata::SharedSte...bin/lopata:25:in 'Kernel#load'\n\tfro  [check fails]
+  line 136  not redundant  And a file named "scenario.rb" with:
+            without it, line 143 fails: expected "0 scenarios " to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 142  not redundant  When I run `bundle exec lopata scenario.rb`
+            without it, line 143 fails: expected "" to string includes: "1 scenario (1 failed)" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 71.5 s baseline, 3 runs 59.0 s alone, 4 runs 65.0 s groups
+
+=== 53 scenarios, 50 analysed, 3 left out
+123 steps checked, 2 redundant alone, 121 not redundant, 2 removable together
+why the needed steps are needed: 121 check fails
+group search: 49 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+coverage: 2 redundant steps: 2 not measurable; 0 groups: -
+
+cost: 159 runs 2900.3 s baseline, 123 runs 1908.5 s alone, 127 runs 1667.9 s groups, 2 runs 47.3 s coverage
+total: 411 runs of Cucumber-Ruby in 6524.1 s

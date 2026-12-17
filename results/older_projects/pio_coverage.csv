@@ -1,0 +1,7 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+pio,features/open_flow13/hello_failed.feature,6,step 11,weak,3037,6,lib/pio/open_flow/hello_failed_code.rb:15 lib/pio/open_flow/message.rb:50 lib/pio/open_flow/message.rb:51 lib/pio/open_flow/message.rb:54 lib/pio/open_flow13/error/error_type13.rb:30 lib/pio/open_flow13/error/hello_failed.rb:15
+pio,features/open_flow13/hello_failed.feature,20,step 25,weak,3037,6,lib/pio/open_flow/hello_failed_code.rb:15 lib/pio/open_flow/message.rb:50 lib/pio/open_flow/message.rb:51 lib/pio/open_flow/message.rb:54 lib/pio/open_flow13/error/error_type13.rb:30 lib/pio/open_flow13/error/hello_failed.rb:15
+pio,features/open_flow13/hello_failed.feature,34,step 39,weak,3038,5,lib/pio/open_flow/message.rb:50 lib/pio/open_flow/message.rb:51 lib/pio/open_flow/message.rb:54 lib/pio/open_flow13/error/error_type13.rb:30 lib/pio/open_flow13/error/hello_failed.rb:15
+pio,features/open_flow_read.feature,2,step 3,strong,3065,0,
+pio,features/open_flow_read.feature,28,step 29,strong,3085,0,
+pio,features/open_flow_version.feature,2,step 3,strong,3018,0,

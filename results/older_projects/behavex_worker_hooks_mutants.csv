@@ -1,0 +1,67 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/worker_hooks.feature,4,behavex/outputs/report_xml.py:75,no,scenarios = flatter_scenarios(get_all_feature_scenarios(feature_)) if isobject else feature_['scenarios'],pass,no,step 5,,no
+behavex,tests/features/worker_hooks.feature,4,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,step 5,yes,no
+behavex,tests/features/worker_hooks.feature,4,behavex/conf_mgr.py:160,no,"return ConfigRun().get_env(key, optional)",pass,no,step 5,,no
+behavex,tests/features/worker_hooks.feature,4,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,step 5,,no
+behavex,tests/features/worker_hooks.feature,4,behavex/conf_mgr.py:149,no,return config_value,pass,no,step 5,,no
+behavex,tests/features/worker_hooks.feature,4,behavex/global_vars.py:150,no,patch = int(version_parts[2]) if len(version_parts) > 2 else 0,pass,yes,step 5,yes,no
+behavex,tests/features/worker_hooks.feature,21,behavex/conf_mgr.py:122,no,for key in keys:,for key in []:,no,step 22,,no
+behavex,tests/features/worker_hooks.feature,21,behavex/global_vars.py:132,no,if self._tag_expression_version is None:,if False:,no,step 22,,no
+behavex,tests/features/worker_hooks.feature,21,behavex/conf_mgr.py:88,no,return CONFIG,pass,yes,step 22,yes,no
+behavex,tests/features/worker_hooks.feature,21,behavex/conf_mgr.py:95,no,self.environ = {},pass,no,step 22,,no
+behavex,tests/features/worker_hooks.feature,21,behavex/__init__.py:13,no,"os.environ['FEATURES_PATH'] = os.environ.get('FEATURES_PATH', 'features')",pass,no,step 22,,no
+behavex,tests/features/worker_hooks.feature,21,behavex/utils.py:547,no,result = list(scenario_tags_set),pass,no,step 22,,no
+behavex,tests/features/worker_hooks.feature,32,behavex/conf_mgr.py:85,no,"CONFIG = ConfigObj(CONFIG_PATH, configspec=spec)",pass,yes,step 33,yes,no
+behavex,tests/features/worker_hooks.feature,32,behavex/utils.py:711,no,if result:,if False:,no,step 33,,no
+behavex,tests/features/worker_hooks.feature,32,behavex/global_vars.py:30,no,self._retried_scenarios = {},pass,no,step 33,,no
+behavex,tests/features/worker_hooks.feature,32,behavex/conf_mgr.py:93,no,self.config = get_config(),pass,yes,step 33,yes,no
+behavex,tests/features/worker_hooks.feature,32,behavex/utils.py:541,no,"if isinstance(scenario_tags, set):",if False:,no,step 33,,no
+behavex,tests/features/worker_hooks.feature,32,behavex/global_vars.py:33,no,self._progress_bar_instance = None,pass,no,step 33,,no
+behavex,tests/features/worker_hooks.feature,57,behavex/execution_singleton.py:6,no,if cls not in cls._instances:,if False:,yes,step 58,yes,no
+behavex,tests/features/worker_hooks.feature,57,behavex/utils.py:543,no,"if include_outline_example_tags and isinstance(scenario, ScenarioOutline):",if False:,no,step 58,,no
+behavex,tests/features/worker_hooks.feature,57,behavex/outputs/report_utils.py:283,no,if not get_env('behave_tags'):,if False:,no,step 58,,no
+behavex,tests/features/worker_hooks.feature,57,behavex/outputs/formatters/allure_behavex_formatter.py:855,no,"if __name__ == ""__main__"":",if False:,no,step 58,,no
+behavex,tests/features/worker_hooks.feature,57,behavex/utils.py:606,no,"return object.__getattribute__(self, key)",pass,yes,step 58,yes,no
+behavex,tests/features/worker_hooks.feature,57,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,step 58,,no
+behavex,tests/features/worker_hooks.feature,73,behavex/conf_mgr.py:152,no,"return self.environ.get(key.lower(), optional)",pass,no,step 74,,no
+behavex,tests/features/worker_hooks.feature,73,behavex/outputs/report_utils.py:330,no,tags_filter = get_test_execution_tags(),pass,no,step 74,,no
+behavex,tests/features/worker_hooks.feature,73,behavex/utils.py:708,no,attempts = 0,pass,no,step 74,,no
+behavex,tests/features/worker_hooks.feature,73,behavex/utils.py:536,no,scenario_tags = scenario.effective_tags,pass,no,step 74,,no
+behavex,tests/features/worker_hooks.feature,73,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,no,step 74,,no
+behavex,tests/features/worker_hooks.feature,73,behavex/conf_mgr.py:141,no,cli_is_unset = cli_value is None or cli_value == '' or cli_value == [],pass,yes,step 74,yes,no
+behavex,tests/features/worker_hooks.feature,92,behavex/utils.py:710,no,"result = re.search(pattern, tag, re.IGNORECASE)",pass,no,step 93,,no
+behavex,tests/features/worker_hooks.feature,92,behavex/conf_mgr.py:149,no,return config_value,pass,no,step 93,,no
+behavex,tests/features/worker_hooks.feature,92,behavex/global_vars.py:38,no,self._behave_version = None,pass,yes,step 93,yes,no
+behavex,tests/features/worker_hooks.feature,92,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,yes,step 93,yes,no
+behavex,tests/features/worker_hooks.feature,92,behavex/runner.py:85,no,match_include = None,pass,no,step 93,,no
+behavex,tests/features/worker_hooks.feature,92,behavex/__init__.py:13,no,"os.environ['FEATURES_PATH'] = os.environ.get('FEATURES_PATH', 'features')",pass,no,step 93,,no
+behavex,tests/features/worker_hooks.feature,107,behavex/execution_singleton.py:3,no,_instances = {},pass,yes,step 108,yes,no
+behavex,tests/features/worker_hooks.feature,107,behavex/global_vars.py:175,no,if not tags_env:,if False:,no,step 108,,no
+behavex,tests/features/worker_hooks.feature,107,behavex/conf_mgr.py:129,no,return result,pass,no,step 108,,no
+behavex,tests/features/worker_hooks.feature,107,behavex/outputs/report_utils.py:330,no,tags_filter = get_test_execution_tags(),pass,yes,step 108,yes,no
+behavex,tests/features/worker_hooks.feature,107,behavex/utils.py:543,no,"if include_outline_example_tags and isinstance(scenario, ScenarioOutline):",if False:,no,step 108,,no
+behavex,tests/features/worker_hooks.feature,107,behavex/runner.py:87,no,include_name_match = None,pass,no,step 108,,no
+behavex,tests/features/worker_hooks.feature,124,behavex/runner.py:77,no,EXIT_ERROR = 1,pass,no,step 125,,no
+behavex,tests/features/worker_hooks.feature,124,behavex/global_vars.py:38,no,self._behave_version = None,pass,no,step 125,,no
+behavex,tests/features/worker_hooks.feature,124,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 125,yes,no
+behavex,tests/features/worker_hooks.feature,124,behavex/utils.py:711,no,if result:,if False:,no,step 125,,no
+behavex,tests/features/worker_hooks.feature,124,behavex/runner.py:1329,no,_bhx_worker_hooks_runner = None,pass,no,step 125,,no
+behavex,tests/features/worker_hooks.feature,124,behavex/utils.py:606,no,"return object.__getattribute__(self, key)",pass,yes,step 125,yes,no
+behavex,tests/features/worker_hooks.feature,135,behavex/global_vars.py:31,no,self._steps_definitions = {},pass,yes,step 136,yes,no
+behavex,tests/features/worker_hooks.feature,135,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 136,yes,no
+behavex,tests/features/worker_hooks.feature,135,behavex/conf_mgr.py:129,no,return result,pass,no,step 136,,no
+behavex,tests/features/worker_hooks.feature,135,behavex/utils.py:531,no,if type(scenario) is dict:,if False:,no,step 136,,no
+behavex,tests/features/worker_hooks.feature,135,behavex/runner.py:1330,no,_bhx_worker_hooks_looked_up = False,pass,no,step 136,,no
+behavex,tests/features/worker_hooks.feature,135,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,yes,step 136,yes,no
+behavex,tests/features/worker_hooks.feature,145,behavex/conf_mgr.py:146,no,return config_value,pass,no,step 146,,no
+behavex,tests/features/worker_hooks.feature,145,behavex/conf_mgr.py:86,no,"CONFIG.validate(validator, copy=True)",pass,no,step 146,,no
+behavex,tests/features/worker_hooks.feature,145,behavex/global_vars.py:38,no,self._behave_version = None,pass,no,step 146,,no
+behavex,tests/features/worker_hooks.feature,145,behavex/global_vars.py:118,no,if self._behave_version is None:,if False:,no,step 146,,no
+behavex,tests/features/worker_hooks.feature,145,behavex/global_vars.py:120,no,return self._behave_version,pass,no,step 146,,no
+behavex,tests/features/worker_hooks.feature,145,behavex/conf_mgr.py:82,no,CONFIG_PATH = os.environ.get('CONFIG'),pass,no,step 146,,no
+behavex,tests/features/worker_hooks.feature,154,behavex/runner.py:87,no,include_name_match = None,pass,no,step 155,,no
+behavex,tests/features/worker_hooks.feature,154,behavex/runner.py:1697,no,if __name__ == '__main__':,if False:,no,step 155,,no
+behavex,tests/features/worker_hooks.feature,154,behavex/outputs/formatters/allure_behavex_formatter.py:855,no,"if __name__ == ""__main__"":",if False:,no,step 155,,no
+behavex,tests/features/worker_hooks.feature,154,behavex/conf_mgr.py:142,no,if not cli_is_unset:,if False:,no,step 155,,no
+behavex,tests/features/worker_hooks.feature,154,behavex/global_vars.py:120,no,return self._behave_version,pass,no,step 155,,no
+behavex,tests/features/worker_hooks.feature,154,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 155,,no

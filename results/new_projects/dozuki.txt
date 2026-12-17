@@ -1,0 +1,265 @@
+Project:   C:\gh\cand_11_Dec\dozuki
+Framework: cucumber-ruby (Gemfile.lock has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/boolean_accessor.feature:22  getting the boolean of a 1 single node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 24 fails: expected: true  [check fails]
+  line  23  not redundant  When I call "boolean('/root/open')" on the document
+            without it, line 24 fails: expected: true  [check fails]
+  removable together: none
+  cost: 3 runs 50.4 s baseline, 2 runs 30.0 s alone, 1 runs 15.0 s groups
+
+features/boolean_accessor.feature:26  getting the boolean of a 0 single node with whitespace
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 28 fails: expected: false  [check fails]
+  line  27  not redundant  When I call "boolean('/root/licensed')" on the document
+            without it, line 28 fails: expected: false  [check fails]
+  removable together: none
+  cost: 3 runs 45.7 s baseline, 2 runs 33.6 s alone, 1 runs 17.9 s groups
+
+features/boolean_accessor.feature:30  getting the boolean of a true single node with whitespace
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 32 fails: expected: true  [check fails]
+  line  31  not redundant  When I call "boolean('/root/clean')" on the document
+            without it, line 32 fails: expected: true  [check fails]
+  removable together: none
+  cost: 3 runs 51.3 s baseline, 2 runs 30.4 s alone, 1 runs 16.0 s groups
+
+features/boolean_accessor.feature:34  getting the boolean of a false single node with whitespace
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 36 fails: expected: false  [check fails]
+  line  35  not redundant  When I call "boolean('/root/worth_visiting')" on the document
+            without it, line 36 fails: expected: false  [check fails]
+  removable together: none
+  cost: 3 runs 50.1 s baseline, 2 runs 28.1 s alone, 1 runs 15.6 s groups
+
+features/boolean_accessor.feature:38  getting a non-existent node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 40 fails: expected #<NoMethodError: undefined method 'float' for nil> to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  39  not redundant  When I call "float('//something/missing')" on the document
+            without it, line 40 fails: expected nil to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 47.8 s baseline, 2 runs 32.7 s alone, 1 runs 13.7 s groups
+
+features/date_accessor.feature:18  getting the date of a single node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 20 fails: expected: #<Date: 2011-12-02 ((2455898j,0s,0n),+0s,2299161j)>  [check fails]
+  line  19  not redundant  When I call "date('/root/previous_event')" on the document
+            without it, line 20 fails: expected: #<Date: 2011-12-02 ((2455898j,0s,0n),+0s,2299161j)>  [check fails]
+  removable together: none
+  cost: 3 runs 43.6 s baseline, 2 runs 38.1 s alone, 1 runs 14.0 s groups
+
+features/date_accessor.feature:22  getting the  of a single node with whitespace
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 24 fails: expected: #<Date: 2013-01-12 ((2456305j,0s,0n),+0s,2299161j)>  [check fails]
+  line  23  not redundant  When I call "date('/root/next_event')" on the document
+            without it, line 24 fails: expected: #<Date: 2013-01-12 ((2456305j,0s,0n),+0s,2299161j)>  [check fails]
+  removable together: none
+  cost: 3 runs 41.8 s baseline, 2 runs 32.0 s alone, 1 runs 15.8 s groups
+
+features/date_accessor.feature:26  getting the int of a node that doesn't contain a date
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 28 fails: expected #<NoMethodError: undefined method 'date' for nil> to be a kind of Dozuki::InvalidFormat (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  27  not redundant  When I call "date('/root/name')" on the document
+            without it, line 28 fails: expected nil to be a kind of Dozuki::InvalidFormat (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 48.9 s baseline, 2 runs 29.8 s alone, 1 runs 16.6 s groups
+
+features/date_accessor.feature:32  getting the date of a non-existent node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 34 fails: expected #<NoMethodError: undefined method 'date' for nil> to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  33  not redundant  When I call "date('//something/missing')" on the document
+            without it, line 34 fails: expected nil to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 38.3 s baseline, 2 runs 22.9 s alone, 1 runs 12.7 s groups
+
+features/each_accessor.feature:34  using each to traverse a document
+  left out: does not pass when run alone ('failed',)
+
+features/each_accessor.feature:39  using each to traverse a document and getting the string elements
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 40 crashes: undefined method 'each' for nil (NoMethodError)  [step breaks]
+  line  40  not redundant  When I call "each('/root/rooms/room').as_string" on the document and collect the results
+            without it, line 41 fails: expected nil to include "SINGLE", but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 37.7 s baseline, 2 runs 23.7 s alone, 1 runs 12.7 s groups
+
+features/each_accessor.feature:44  using each to traverse a document and getting the integer elements
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 45 crashes: undefined method 'each' for nil (NoMethodError)  [step breaks]
+  line  45  not redundant  When I call "each('/root/room_numbers/number').as_int" on the document and collect the results
+            without it, line 46 fails: expected nil to include 5, but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 41.5 s baseline, 2 runs 23.0 s alone, 1 runs 11.2 s groups
+
+features/each_accessor.feature:49  using each to traverse a document and getting the float elements
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 50 crashes: undefined method 'each' for nil (NoMethodError)  [step breaks]
+  line  50  not redundant  When I call "each('/root/prices/price').as_float" on the document and collect the results
+            without it, line 51 fails: expected nil to include 53.5, but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 50.5 s baseline, 2 runs 23.9 s alone, 1 runs 12.6 s groups
+
+features/each_accessor.feature:54  using each to traverse a document and getting the date elements
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 55 crashes: undefined method 'each' for nil (NoMethodError)  [step breaks]
+  line  55  not redundant  When I call "each('/root/available/day').as_date" on the document and collect the results
+            without it, line 56 fails: expected nil to include #<Date: 2011-05-03 ((2455685j,0s,0n),+0s,2299161j)>, but it does not respond to `include?` (RSpec::Expectations::ExpectationNo  [check fails]
+  removable together: none
+  cost: 3 runs 38.1 s baseline, 2 runs 27.6 s alone, 1 runs 13.1 s groups
+
+features/each_accessor.feature:59  using each to traverse a document and getting the boolean elements
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 60 crashes: undefined method 'each' for nil (NoMethodError)  [step breaks]
+  line  60  not redundant  When I call "each('/root/open/day').as_boolean" on the document and collect the results
+            without it, line 61 fails: expected nil to include true, but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 36.0 s baseline, 2 runs 23.3 s alone, 1 runs 13.6 s groups
+
+features/exists_accessor.feature:6  the node exists
+  line   7  not redundant  When I parse the XML:
+            without it, line 16 fails: expected: true  [check fails]
+  line  15  not redundant  And I call "exists?('/root/number_of_beers')" on the document
+            without it, line 16 fails: expected: true  [check fails]
+  removable together: none
+  cost: 3 runs 41.0 s baseline, 2 runs 25.6 s alone, 1 runs 13.0 s groups
+
+features/exists_accessor.feature:18  the node doesn't exist
+  line  19  not redundant  When I parse the XML:
+            without it, line 28 fails: expected: false  [check fails]
+  line  27  not redundant  And I call "exists?('/root/food')" on the document
+            without it, line 28 fails: expected: false  [check fails]
+  removable together: none
+  cost: 3 runs 41.6 s baseline, 2 runs 26.2 s alone, 1 runs 12.5 s groups
+
+features/float_accessor.feature:19  getting the float of a single node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 21 fails: expected: 20.32  [check fails]
+  line  20  not redundant  When I call "float('/root/average_price')" on the document
+            without it, line 21 fails: expected: 20.32  [check fails]
+  removable together: none
+  cost: 3 runs 42.7 s baseline, 2 runs 27.4 s alone, 1 runs 12.2 s groups
+
+features/float_accessor.feature:23  getting the float of a single node with whitespace
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 25 fails: expected: 30.33  [check fails]
+  line  24  not redundant  When I call "float('/root/highest_price')" on the document
+            without it, line 25 fails: expected: 30.33  [check fails]
+  removable together: none
+  cost: 3 runs 40.9 s baseline, 2 runs 24.5 s alone, 1 runs 12.8 s groups
+
+features/float_accessor.feature:27  getting the int of a node that doesn't contain a float
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 29 fails: expected #<NoMethodError: undefined method 'float' for nil> to be a kind of Dozuki::InvalidFormat (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  28  not redundant  When I call "float('/root/name')" on the document
+            without it, line 29 fails: expected nil to be a kind of Dozuki::InvalidFormat (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 41.0 s baseline, 2 runs 26.8 s alone, 1 runs 15.7 s groups
+
+features/float_accessor.feature:33  getting a non-existent node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 35 fails: expected #<NoMethodError: undefined method 'float' for nil> to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  34  not redundant  When I call "float('//something/missing')" on the document
+            without it, line 35 fails: expected nil to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 37.7 s baseline, 2 runs 27.6 s alone, 1 runs 15.0 s groups
+
+features/get_accessor.feature:20  getting a single node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 22 fails: expected: "Dozuki::Node"  [check fails]
+  line  21  not redundant  When I call "get('//rooms')" on the document
+            without it, line 22 fails: expected: "Dozuki::Node"  [check fails]
+  removable together: none
+  cost: 3 runs 37.2 s baseline, 2 runs 27.7 s alone, 1 runs 15.0 s groups
+
+features/get_accessor.feature:25  getting the first of multiple nodes
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 27 crashes: undefined method 'text' for nil (NoMethodError)  [check crashes]
+  line  26  not redundant  When I call "get('//rooms/room')" on the document
+            without it, line 27 crashes: undefined method 'text' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 35.9 s baseline, 2 runs 27.4 s alone, 1 runs 11.6 s groups
+
+features/get_accessor.feature:29  getting a single node but accessing it with a block
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 30 crashes: undefined method 'get' for nil (NoMethodError)  [step breaks]
+  line  30  not redundant  When I call "get('//rooms')" on the document with a block
+            without it, line 31 fails: expected: "Dozuki::Node"  [check fails]
+  removable together: none
+  cost: 3 runs 35.4 s baseline, 2 runs 27.6 s alone, 1 runs 14.4 s groups
+
+features/get_accessor.feature:34  getting a non-existent node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 36 fails: expected #<NoMethodError: undefined method 'get' for nil> to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  35  not redundant  When I call "get('//something/missing')" on the document
+            without it, line 36 fails: expected nil to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 41.4 s baseline, 2 runs 25.6 s alone, 1 runs 12.6 s groups
+
+features/int_accessor.feature:19  getting the int of a single node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 21 fails: expected: 2  [check fails]
+  line  20  not redundant  When I call "int('/root/number_of_beers')" on the document
+            without it, line 21 fails: expected: 2  [check fails]
+  removable together: none
+  cost: 3 runs 39.3 s baseline, 2 runs 27.1 s alone, 1 runs 13.1 s groups
+
+features/int_accessor.feature:23  getting the int of a single node with whitespace
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 25 fails: expected: 5  [check fails]
+  line  24  not redundant  When I call "int('/root/number_of_ciders')" on the document
+            without it, line 25 fails: expected: 5  [check fails]
+  removable together: none
+  cost: 3 runs 41.6 s baseline, 2 runs 26.0 s alone, 1 runs 13.2 s groups
+
+features/int_accessor.feature:27  getting the int of a node that doesn't contain an int
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 29 fails: expected #<NoMethodError: undefined method 'int' for nil> to be a kind of Dozuki::InvalidFormat (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  28  not redundant  When I call "int('/root/name')" on the document
+            without it, line 29 fails: expected nil to be a kind of Dozuki::InvalidFormat (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 41.3 s baseline, 2 runs 24.2 s alone, 1 runs 13.4 s groups
+
+features/int_accessor.feature:33  getting the int of a non-existent node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 35 fails: expected #<NoMethodError: undefined method 'int' for nil> to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  34  not redundant  When I call "int('//something/missing')" on the document
+            without it, line 35 fails: expected nil to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 42.3 s baseline, 2 runs 23.9 s alone, 1 runs 11.6 s groups
+
+features/string_accessor.feature:18  getting the string of a single node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 20 fails: expected: "St. George's Arms"  [check fails]
+  line  19  not redundant  When I call "string('/root/name')" on the document
+            without it, line 20 fails: expected: "St. George's Arms"  [check fails]
+  removable together: none
+  cost: 3 runs 40.8 s baseline, 2 runs 21.5 s alone, 1 runs 11.4 s groups
+
+features/string_accessor.feature:22  getting the text of a single node with whitespace
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 24 fails: expected: "1 Main Street"  [check fails]
+  line  23  not redundant  When I call "string('/root/address')" on the document
+            without it, line 24 fails: expected: "1 Main Street"  [check fails]
+  removable together: none
+  cost: 3 runs 33.7 s baseline, 2 runs 23.1 s alone, 1 runs 12.8 s groups
+
+features/string_accessor.feature:26  getting a non-existent node
+  line   7  not redundant  Given I have parsed the XML:
+            without it, line 28 fails: expected #<NoMethodError: undefined method 'string' for nil> to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  27  not redundant  When I call "string('//something/missing')" on the document
+            without it, line 28 fails: expected nil to be a kind of Dozuki::NotFound (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 35.5 s baseline, 2 runs 22.9 s alone, 1 runs 13.4 s groups
+
+=== 32 scenarios, 31 analysed, 1 left out
+62 steps checked, 0 redundant alone, 62 not redundant, 0 removable together
+why the needed steps are needed: 54 check fails, 6 step breaks, 2 check crashes
+group search: 31 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+
+cost: 96 runs 1330.5 s baseline, 62 runs 833.9 s alone, 31 runs 424.4 s groups
+total: 189 runs of Cucumber-Ruby in 2588.8 s

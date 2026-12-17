@@ -1,0 +1,802 @@
+Project:   C:\gh\cand_11_Dec\PokeRally
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  src/test/resources/featureFiles
+Maven compiled the copy once in 18.6 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+src/test/resources/featureFiles/BoardGameplay.feature:5  element on board
+  line   6  redundant      Given a board
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   7  not redundant  And a robot on a board
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setStart(int, int)" because "robot" is null  [step breaks]
+  line   8  redundant      And the board is set up
+            coverage: weak, 12 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, src/main/java/Elements/Robot.java:32 and 2 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  And a checkpoint
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.setCoordinates(Elements.Coordinates)" because "this.e" is null  [step breaks]
+  line  10  not redundant  And coordinates 3 and 4
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.getx()" because "c" is null  [step breaks]
+  line  11  not redundant  And element at coordinates
+            without it, line 14 fails: java.lang.AssertionError  [check fails]
+  line  12  not redundant  And element on board
+            without it, line 14 fails: java.lang.AssertionError  [check fails]
+  line  13  redundant      When coordinates are checked
+            coverage: weak, 5 product lines run only because of it: src/main/java/Board/Board.java:106, src/main/java/Elements/Coordinates.java:24, 29, 51, src/main/java/Elements/Element.java:28
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 6, 7, 8, 9, 10, 11, 12 and 13
+  together: coverage weak, 37 product lines run only because of the group: src/main/java/Board/Board.java:26, 45, 46, 47, 48, 51, 52, 56, 62, 66 and 27 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 8.6 s baseline, 8 runs 25.4 s alone, 1 runs 4.1 s groups, 5 runs 27.7 s coverage, 10 runs 39.2 s mutation
+
+src/test/resources/featureFiles/BoardGameplay.feature:17  element at random spot on board
+  line  18  redundant      Given a board
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  19  not redundant  And a robot on a board
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setStart(int, int)" because "robot" is null  [step breaks]
+  line  20  redundant      And the board is set up
+            coverage: weak, 15 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, src/main/java/Elements/Coordinates.java:24 and 5 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  21  not redundant  And a checkpoint
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.setCoordinates(Elements.Coordinates)" because "e" is null  [step breaks]
+  line  22  not redundant  And element on random spot on board
+            without it, line 24 fails: java.lang.AssertionError  [check fails]
+  line  23  not redundant  When check if element is on board
+            without it, line 24 fails: java.lang.AssertionError  [check fails]
+  removable together: line 18
+  note: line 20 is redundant alone, but not together with the others
+  cost: 3 runs 10.2 s baseline, 6 runs 19.0 s alone, 26 runs 82.7 s groups, 3 runs 16.6 s coverage, 11 runs 49.8 s mutation
+
+src/test/resources/featureFiles/BoardGameplay.feature:27  robot on the board
+  line  28  redundant      Given a board
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  29  not redundant  And a robot on a board
+            without it, line 30 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setStart(int, int)" because "robot" is null  [step breaks]
+  line  30  not redundant  When the board is set up
+            without it, line 31 fails: java.lang.AssertionError  [check fails]
+  removable together: line 28
+  cost: 3 runs 10.3 s baseline, 3 runs 8.8 s alone, 4 runs 12.7 s groups, 2 runs 11.1 s coverage, 6 runs 28.7 s mutation
+
+src/test/resources/featureFiles/BoardGameplay.feature:36  initializing with n checkpoints
+  line  37  not redundant  Given a board
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "Board.Board.setUp(Elements.Robot, int, int, Board.ObstacleFactory)" because "this.b" is null  [step breaks]
+  line  38  redundant      And 3 checkpoints
+            coverage: weak, 19 product lines run only because of it: src/main/java/Board/Board.java:57, 58, 106, 119, 120, 121, 122, 127, 128, 129 and 9 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  39  not redundant  And a robot on a board
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setStart(int, int)" because "robot" is null  [step breaks]
+  line  40  not redundant  When board is set up with checkpoints
+            without it, line 41 fails: java.lang.AssertionError: expected:<3> but was:<0>  [check fails]
+  removable together: line 38
+  cost: 3 runs 10.2 s baseline, 4 runs 12.6 s alone, 11 runs 34.4 s groups, 2 runs 11.0 s coverage, 6 runs 93.6 s mutation
+
+src/test/resources/featureFiles/CardGameplay.feature:5  Add card to deck
+  line   6  not redundant  Given a deck
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.getNumCards()" because "this.deck" is null  [step breaks]
+  line   7  redundant      And number of cards in deck
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   8  redundant      And a card with a title "title"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   9  not redundant  When card is added to deck
+            without it, line 10 fails: java.lang.AssertionError: expected:<1> but was:<0>  [check fails]
+  removable together: lines 7 and 8
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 10.8 s baseline, 4 runs 13.8 s alone, 9 runs 30.8 s groups, 4 runs 24.2 s coverage, 12 runs 51.8 s mutation
+
+src/test/resources/featureFiles/CardGameplay.feature:14  Draw card from deck
+  line  15  not redundant  Given a deck
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.add(Player.Card)" because "this.deck" is null  [step breaks]
+  line  16  not redundant  And three cards "title1" "title2" "title3" in deck
+            without it, line 17 crashes: java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0  [step breaks]
+  line  17  not redundant  When card is drawn from deck
+            without it, line 18 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 3 runs 10.3 s alone, 4 runs 13.9 s groups
+
+src/test/resources/featureFiles/CardGameplay.feature:22  Add card to deck that already exists
+  line  23  not redundant  Given a deck
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.add(Player.Card)" because "this.deck" is null  [step breaks]
+  line  24  redundant      And a card with a title "title"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  25  not redundant  And card is added to deck
+            without it, line 27 fails: java.lang.AssertionError  [step breaks]
+  line  26  not redundant  And number of cards in deck
+            without it, line 30 fails: java.lang.AssertionError: expected:<0> but was:<1>  [check fails]
+  line  27  redundant      And card is in deck
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  28  redundant      When card is added to deck
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: lines 24, 27 and 28
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 10.4 s baseline, 6 runs 20.4 s alone, 16 runs 54.5 s groups, 5 runs 30.5 s coverage, 18 runs 76.6 s mutation
+
+src/test/resources/featureFiles/CardGameplay.feature:33  Add action to card
+  line  34  not redundant  Given a card with a title "title"
+            without it, line 36 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.setAction(java.util.List)" because "this.card" is null  [step breaks]
+  line  35  redundant      And an sequence of actions
+            coverage: weak, 4 product lines run only because of it: src/main/java/Player/Card.java:17, 19, 21, 23
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  36  not redundant  When add action
+            without it, line 37 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.toArray()" because "this.actions" is null  [check crashes]
+  removable together: line 35
+  cost: 3 runs 10.1 s baseline, 3 runs 10.1 s alone, 4 runs 13.7 s groups, 2 runs 12.1 s coverage, 7 runs 40.6 s mutation
+
+src/test/resources/featureFiles/CardGameplay.feature:40  card moves robot by one
+  line  41  not redundant  Given a board with one robot
+            without it, line 47 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setCoordinates(int, int)" because "this.robot" is null  [step breaks]
+  line  42  redundant      And board set up with elements
+            coverage: weak, 17 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 7 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  43  not redundant  And a card with a title "title"
+            without it, line 46 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.setAction(java.util.List)" because "this.card" is null  [step breaks]
+  line  44  not redundant  And the action move
+            without it, line 50 fails: java.lang.AssertionError  [check fails]
+  line  45  not redundant  And action is added to card
+            without it, line 50 fails: java.lang.AssertionError  [check fails]
+  line  46  not redundant  And add action
+            without it, line 48 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because "this.actions" is null  [step breaks]
+  line  47  not redundant  And robot at coordinates 3 and 4
+            without it, line 50 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.diffx(Elements.Coordinates)" because "this.initial" is null  [check crashes]
+  line  48  not redundant  When card is played
+            without it, line 50 fails: java.lang.AssertionError  [check fails]
+  removable together: line 42
+  cost: 3 runs 9.9 s baseline, 8 runs 27.4 s alone, 46 runs 166.8 s groups, 2 runs 12.3 s coverage, 6 runs 34.0 s mutation
+
+src/test/resources/featureFiles/CardGameplay.feature:53  card turns robot
+  line  54  not redundant  Given a board with one robot
+            without it, line 56 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getOrientation()" because "this.robot" is null  [step breaks]
+  line  55  redundant      And board set up with elements
+            coverage: weak, 16 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 6 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  56  redundant      And orientation of the robot
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  57  not redundant  And a card with a title "title"
+            without it, line 60 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.setAction(java.util.List)" because "this.card" is null  [step breaks]
+  line  58  not redundant  And the action <action>
+            without it, line 63 fails: java.lang.AssertionError: expected:<0> but was:<1>  [check fails]
+  line  59  not redundant  And action is added to card
+            without it, line 63 fails: java.lang.AssertionError: expected:<0> but was:<1>  [check fails]
+  line  60  not redundant  And add action
+            without it, line 62 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.iterator()" because "this.actions" is null  [step breaks]
+  line  61  redundant      And robot at coordinates 3 and 4
+            coverage: weak, 5 product lines run only because of it: src/main/java/Elements/Coordinates.java:18, 19, 20, src/main/java/Elements/Robot.java:62, 63
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  62  not redundant  When card is played
+            without it, line 63 fails: java.lang.AssertionError: expected:<0> but was:<1>  [check fails]
+  removable together: lines 55, 56 and 61
+  together: coverage weak, 24 product lines run only because of the group: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 14 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 10.4 s baseline, 9 runs 33.3 s alone, 49 runs 172.3 s groups, 5 runs 31.4 s coverage, 10 runs 45.6 s mutation
+
+src/test/resources/featureFiles/factory.feature:5  Factory with obstacles
+  line   6  redundant      Given a <obstacle>
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   7  not redundant  And a factory
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "Board.ObstacleFactory.add(Elements.Obstacle)" because "this.factory" is null  [step breaks]
+  line   8  not redundant  When obstacle is added to factory
+            without it, line 9 fails: java.lang.AssertionError  [check fails]
+  removable together: line 6
+  cost: 3 runs 10.4 s baseline, 3 runs 10.7 s alone, 4 runs 14.4 s groups, 2 runs 11.7 s coverage, 7 runs 39.2 s mutation
+
+src/test/resources/featureFiles/factory.feature:19  build board with obstacles
+  line  20  not redundant  Given a factory with obstacles
+            without it, line 24 crashes: java.lang.NullPointerException: Cannot invoke "Board.ObstacleFactory.pick()" because "factory" is null  [step breaks]
+  line  21  not redundant  And a board with <robots>
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "Board.Board.getElements()" because "this.b" is null  [check crashes]
+  line  22  redundant      And <numObstacles> obstacles
+            coverage: weak, 12 product lines run only because of it: src/main/java/Board/Board.java:63, 64, 89, 90, src/main/java/Board/ObstacleFactory.java:16, 17, 18, 19, src/main/java/Elements/Conveyer.java:40, src/main/java/Elements/Gear.java:31 and 2 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  23  redundant      And <numCheckpoints> checkpoints
+            coverage: weak, 8 product lines run only because of it: src/main/java/Board/Board.java:57, 58, 83, 84, src/main/java/Elements/Checkpoint.java:6, 7, 8, src/main/java/Elements/Gear.java:31
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  24  not redundant  When board set up with elements
+            without it, line 25 fails: java.lang.AssertionError: expected:<0> but was:<7>  [check fails]
+  removable together: lines 20, 22 and 23
+  together: coverage weak, 35 product lines run only because of the group: src/main/java/Board/Board.java:57, 58, 63, 64, 83, 84, 89, 90, 106, 119 and 25 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  cost: 3 runs 11.3 s baseline, 5 runs 17.7 s alone, 11 runs 38.7 s groups, 4 runs 24.9 s coverage, 9 runs 54.3 s mutation
+
+src/test/resources/featureFiles/Game.feature:5  when a player wins the game
+  line   6  not redundant  Given a board with <robots>
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setCheckCount(int)" because "this.robot" is null  [step breaks]
+  line   7  not redundant  And robots checkpoint counter <counter>
+            without it, line 13 fails: java.lang.AssertionError  [check fails]
+  line   8  not redundant  And add checkpoint with <checkpoints> checkID
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.effect(int)" because "e" is null  [step breaks]
+  line   9  not redundant  And board set up with elements
+            without it, line 13 fails: java.lang.AssertionError  [check fails]
+  line  10  redundant      And a player with the robot
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  11  not redundant  And game is initiated
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "Gameplay.Game.isFinished()" because "this.game" is null  [check crashes]
+  line  12  redundant      When robot hits last checkpoint
+            coverage: weak, 11 product lines run only because of it: src/main/java/Elements/Checkpoint.java:12, 18, 23, 25, 29, src/main/java/Elements/Robot.java:77, 78, 79, 84, 89 and 1 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 10 and 12
+  together: coverage weak, 11 product lines run only because of the group: src/main/java/Elements/Checkpoint.java:12, 18, 23, 25, 29, src/main/java/Elements/Robot.java:77, 78, 79, 84, 89 and 1 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 11.4 s baseline, 7 runs 25.1 s alone, 35 runs 126.1 s groups, 4 runs 24.2 s coverage, 6 runs 46.5 s mutation
+
+src/test/resources/featureFiles/Game.feature:22  player gets cards twice in gameplay
+  line  23  not redundant  Given a factory with obstacles
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "Board.ObstacleFactory.pick()" because "factory" is null  [step breaks]
+  line  24  not redundant  And a board with <robots>
+            without it, line 29 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.turnL()" because "robot" is null  [step breaks]
+  line  25  redundant      And <numObstacles> obstacles
+            coverage: weak, 15 product lines run only because of it: src/main/java/Board/Board.java:63, 64, 119, 120, 121, 122, 127, 128, 129, src/main/java/Board/ObstacleFactory.java:16 and 5 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  26  redundant      And <numCheckpoints> checkpoints
+            coverage: weak, 1 product line runs only because of it: src/main/java/Elements/Pit.java:24
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  27  redundant      When board set up with elements
+            coverage: weak, 32 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 63, 64 and 22 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  28  not redundant  And game is started for <mode>
+            without it, line 29 crashes: java.lang.NullPointerException: Cannot invoke "Gameplay.Game.getCards()" because "this.game" is null  [step breaks]
+  line  29  redundant      And game is played and cards are given twice
+            coverage: weak, 103 product lines run only because of it: src/main/java/Board/Board.java:39, src/main/java/Elements/Pit.java:24, src/main/java/Elements/Robot.java:43, 44, 49, 50, 55, 56, 95, 105 and 93 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: lines 23, 25, 26, 27 and 29
+  together: coverage weak, 145 product lines run only because of the group: src/main/java/Board/Board.java:39, 45, 46, 47, 48, 51, 52, 56, 62, 63 and 135 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 10.6 s baseline, 7 runs 25.2 s alone, 18 runs 63.7 s groups, 6 runs 37.7 s coverage, 9 runs 292.8 s mutation
+
+src/test/resources/featureFiles/GameStart.feature:5  Select game mode
+  line   6  not redundant  Given the game difficulty is set <difficulty>
+            without it, line 10 fails: java.lang.AssertionError  [check fails]
+  line   7  not redundant  And the names are set <name1> <name2>
+            without it, line 9 crashes: java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0  [step breaks]
+  line   8  not redundant  And amount of players is <players>
+            without it, line 11 fails: java.lang.AssertionError: expected:<0> but was:<1>  [check fails]
+  line   9  redundant      When the game starts
+            coverage: weak, 126 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 57, 58, 62 and 116 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  removable together: line 9
+  cost: 3 runs 9.9 s baseline, 4 runs 15.0 s alone, 11 runs 44.3 s groups, 2 runs 14.1 s coverage, 8 runs 57.4 s mutation
+
+src/test/resources/featureFiles/Loading.feature:5  load all information
+  line   6  not redundant  Given all paths of game
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "LoadSave.LoadGame.tryLoad()" because "this.loadgame" is null  [step breaks]
+  line   7  redundant      When information is used to resume game
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 7
+  cost: 3 runs 11.5 s baseline, 2 runs 7.0 s alone, 1 runs 3.2 s groups, 2 runs 12.3 s coverage, 8 runs 69.3 s mutation
+
+src/test/resources/featureFiles/Loading.feature:11  test for no files
+  line  12  not redundant  Given no files
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "LoadSave.LoadGame.tryLoad()" because "this.loadgame" is null  [step breaks]
+  line  13  redundant      When information is used to resume game
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 13
+  cost: 3 runs 11.3 s baseline, 2 runs 8.0 s alone, 1 runs 2.4 s groups, 2 runs 12.1 s coverage, 6 runs 50.4 s mutation
+
+src/test/resources/featureFiles/Loading.feature:17  test for some files
+  line  18  not redundant  Given some files <files>
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "LoadSave.LoadGame.tryLoad()" because "this.loadgame" is null  [step breaks]
+  line  19  redundant      When information is used to resume game
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 19
+  cost: 3 runs 9.8 s baseline, 2 runs 7.5 s alone, 1 runs 6.5 s groups, 2 runs 14.3 s coverage, 8 runs 60.9 s mutation
+
+src/test/resources/featureFiles/player.feature:5  Empty hand
+  line   6  not redundant  Given a hand of cards with capacity 5
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "Player.Hand.empty()" because "this.hand" is null  [step breaks]
+  line   7  redundant      When hand is emptied
+            coverage: weak, 2 product lines run only because of it: src/main/java/Player/Hand.java:24, 25
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 7
+  cost: 3 runs 12.3 s baseline, 2 runs 5.5 s alone, 1 runs 4.3 s groups, 2 runs 10.1 s coverage, 6 runs 43.7 s mutation
+
+src/test/resources/featureFiles/player.feature:11  Draw card to hand
+  line  12  not redundant  Given a hand of cards with capacity 5
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "Player.Hand.getSpaces()" because "this.hand" is null  [step breaks]
+  line  13  not redundant  And a deck
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.add(Player.Card)" because "this.deck" is null  [step breaks]
+  line  14  redundant      And a card with a title and an action
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  15  not redundant  And card is added to deck
+            without it, line 18 crashes: java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0  [step breaks]
+  line  16  redundant      And space on hand
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  17  not redundant  And number of free spaces
+            without it, line 20 fails: java.lang.AssertionError: expected:<0> but was:<5>  [check fails]
+  line  18  not redundant  When card is drawn
+            without it, line 19 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 14 and 16
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 12.3 s baseline, 7 runs 29.3 s alone, 34 runs 142.4 s groups, 4 runs 26.5 s coverage, 12 runs 68.5 s mutation
+
+src/test/resources/featureFiles/player.feature:23  Draw multiple cards to hands
+  line  24  not redundant  Given a hand of cards with capacity 2
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "Player.Hand.getSpaces()" because "this.hand" is null  [step breaks]
+  line  25  not redundant  And a deck
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.add(Player.Card)" because "this.deck" is null  [step breaks]
+  line  26  redundant      And a card with a title and an action
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  27  not redundant  And card is added to deck
+            without it, line 30 crashes: java.lang.IndexOutOfBoundsException: Index 0 out of bounds for length 0  [step breaks]
+  line  28  redundant      And space on hand
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  29  not redundant  And number of free spaces
+            without it, line 33 fails: java.lang.AssertionError  [check fails]
+  line  30  redundant      When card is drawn
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  31  redundant      And card is drawn
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  removable together: lines 26, 28 and 30
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: line 31 is redundant alone, but not together with the others
+  cost: 3 runs 10.6 s baseline, 8 runs 27.3 s alone, 42 runs 173.4 s groups, 6 runs 39.1 s coverage, 11 runs 67.5 s mutation
+
+src/test/resources/featureFiles/player.feature:36  Draw cards to empty hand until full
+  line  37  not redundant  Given a hand of cards with capacity 5
+            without it, line 38 crashes: java.lang.NullPointerException: Cannot invoke "Player.Hand.empty()" because "this.hand" is null  [step breaks]
+  line  38  redundant      And hand is emptied
+            coverage: weak, 2 product lines run only because of it: src/main/java/Player/Hand.java:24, 25
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  39  not redundant  And a deck of cards
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.draw()" because "deck" is null  [step breaks]
+  line  40  not redundant  When hand is filled
+            without it, line 41 fails: java.lang.AssertionError: expected:<5> but was:<0>  [check fails]
+  removable together: line 38
+  cost: 3 runs 13.2 s baseline, 4 runs 14.5 s alone, 11 runs 44.1 s groups, 2 runs 15.5 s coverage, 8 runs 47.3 s mutation
+
+src/test/resources/featureFiles/player.feature:44  Draw cards to hand until full
+  line  45  not redundant  Given a hand of cards with capacity 5
+            without it, line 48 crashes: java.lang.NullPointerException: Cannot invoke "Player.Hand.fill(Player.Deck)" because "this.hand" is null  [step breaks]
+  line  46  redundant      And a card with a title and an action
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  47  not redundant  And a deck of cards
+            without it, line 48 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.draw()" because "deck" is null  [step breaks]
+  line  48  not redundant  When hand is filled
+            without it, line 49 fails: java.lang.AssertionError: expected:<5> but was:<0>  [check fails]
+  removable together: line 46
+  cost: 3 runs 10.3 s baseline, 4 runs 15.5 s alone, 11 runs 38.6 s groups, 2 runs 15.5 s coverage, 7 runs 46.9 s mutation
+
+src/test/resources/featureFiles/player.feature:52  player plays cards
+  line  53  not redundant  Given a board with one robot
+            without it, line 59 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getCoordinates()" because "this.robot" is null  [step breaks]
+  line  54  redundant      And board set up with elements
+            coverage: weak, 22 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 12 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  55  not redundant  And a player with the robot
+            without it, line 57 crashes: java.lang.NullPointerException: Cannot invoke "Player.Player.fillHand(Player.Deck)" because "this.player" is null  [step breaks]
+  line  56  not redundant  And a deck of cards
+            without it, line 57 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.draw()" because "deck" is null  [step breaks]
+  line  57  not redundant  And player fills hand
+            without it, line 60 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.getTitle()" because "this.order[i]" is null  [step breaks]
+  line  58  redundant      And cards are not ordered
+            coverage: weak, 19 product lines run only because of it: src/main/java/Board/Board.java:39, 106, src/main/java/Elements/Coordinates.java:51, src/main/java/Elements/Element.java:22, 23, src/main/java/Elements/Robot.java:43, 44, 49, 50, 55 and 9 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  59  redundant      And initial coordinates
+            coverage: weak, 5 product lines run only because of it: src/main/java/Elements/Robot.java:105, 106, 107, src/main/java/Player/Card.java:55, 56
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  60  not redundant  When cards on hand are ordered
+            without it, line 61 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.getTitle()" because "this.order[0]" is null  [step breaks]
+  line  61  not redundant  And player plays hand
+            without it, line 63 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 54, 56, 57, 58, 59, 60 and 61
+  together: coverage weak, 89 product lines run only because of the group: src/main/java/Board/Board.java:39, 45, 46, 47, 48, 51, 52, 56, 62, 66 and 79 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 11.9 s baseline, 9 runs 54.5 s alone, 12 runs 52.2 s groups, 5 runs 36.7 s coverage, 9 runs 76.7 s mutation
+
+src/test/resources/featureFiles/player.feature:66  player order cards twice
+  line  67  not redundant  Given a board with one robot
+            without it, line 73 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getCoordinates()" because "this.robot" is null  [step breaks]
+  line  68  redundant      And board set up with elements
+            coverage: weak, 22 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 12 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  69  not redundant  And a player with the robot
+            without it, line 71 crashes: java.lang.NullPointerException: Cannot invoke "Player.Player.fillHand(Player.Deck)" because "this.player" is null  [step breaks]
+  line  70  not redundant  And a deck of cards
+            without it, line 71 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.draw()" because "deck" is null  [step breaks]
+  line  71  not redundant  And player fills hand and orders twice
+            without it, line 74 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.getTitle()" because "this.order[i]" is null  [step breaks]
+  line  72  redundant      And cards are not ordered
+            coverage: weak, 7 product lines run only because of it: src/main/java/Elements/Robot.java:105, 106, 107, src/main/java/Player/Card.java:55, 56, src/main/java/Player/Player.java:36, 38
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  73  redundant      And initial coordinates
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  74  not redundant  When cards on hand are ordered
+            without it, line 75 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.getTitle()" because "this.order[0]" is null  [step breaks]
+  line  75  not redundant  And player plays hand
+            without it, line 77 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 68, 70, 71, 72, 73, 74 and 75
+  together: coverage weak, 92 product lines run only because of the group: src/main/java/Board/Board.java:39, 45, 46, 47, 48, 51, 52, 56, 62, 66 and 82 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 15.9 s baseline, 9 runs 32.3 s alone, 12 runs 43.8 s groups, 5 runs 29.6 s coverage, 6 runs 57.7 s mutation
+
+src/test/resources/featureFiles/player.feature:80  player order more cards than they have
+  line  81  not redundant  Given a board with one robot
+            without it, line 87 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getCoordinates()" because "this.robot" is null  [step breaks]
+  line  82  redundant      And board set up with elements
+            coverage: weak, 17 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 7 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  83  not redundant  And a player with the robot
+            without it, line 85 crashes: java.lang.NullPointerException: Cannot invoke "Player.Player.fillHand(Player.Deck)" because "this.player" is null  [step breaks]
+  line  84  not redundant  And a deck of cards
+            without it, line 85 crashes: java.lang.NullPointerException: Cannot invoke "Player.Deck.draw()" because "deck" is null  [step breaks]
+  line  85  not redundant  And player fills hand and try to order out of bounds
+            without it, line 88 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.getTitle()" because "this.order[i]" is null  [step breaks]
+  line  86  redundant      And cards are not ordered
+            coverage: weak, 19 product lines run only because of it: src/main/java/Board/Board.java:39, 106, src/main/java/Elements/Coordinates.java:51, src/main/java/Elements/Element.java:22, 23, src/main/java/Elements/Robot.java:43, 44, 49, 50, 55 and 9 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  87  redundant      And initial coordinates
+            coverage: weak, 5 product lines run only because of it: src/main/java/Elements/Robot.java:105, 106, 107, src/main/java/Player/Card.java:55, 56
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  88  not redundant  When cards on hand are ordered
+            without it, line 89 crashes: java.lang.NullPointerException: Cannot invoke "Player.Card.getTitle()" because "this.order[0]" is null  [step breaks]
+  line  89  not redundant  And player plays hand
+            without it, line 91 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 82, 84, 85, 86, 87, 88 and 89
+  together: coverage weak, 92 product lines run only because of the group: src/main/java/Board/Board.java:39, 45, 46, 47, 48, 51, 52, 56, 62, 66 and 82 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 9.1 s baseline, 9 runs 33.2 s alone, 12 runs 51.6 s groups, 5 runs 30.9 s coverage, 10 runs 62.9 s mutation
+
+src/test/resources/featureFiles/Robot.feature:6  Initiate Robot
+  line   7  redundant      Given a board
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   8  redundant      And a name "Robby"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  When robot is initiated
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setStart(int, int)" because "robot" is null  [step breaks]
+  line  10  not redundant  And the board is set up
+            without it, line 11 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 7 and 8
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 10.1 s baseline, 4 runs 16.7 s alone, 6 runs 20.5 s groups, 4 runs 21.9 s coverage, 9 runs 54.7 s mutation
+
+src/test/resources/featureFiles/Robot.feature:14  Move across the board without orientation
+  line  15  not redundant  Given a board with one robot
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getCoordinates()" because "this.robot" is null  [step breaks]
+  line  16  not redundant  And board set up with elements
+            without it, line 19 fails: java.lang.AssertionError: Values should be different. Actual: 0  [check fails]
+  line  17  not redundant  And initial coordinates
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.diff(Elements.Coordinates)" because "this.initial" is null  [check crashes]
+  line  18  not redundant  When the robot moves
+            without it, line 19 fails: java.lang.AssertionError: Values should be different. Actual: 0  [check fails]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 4 runs 14.6 s alone, 11 runs 40.1 s groups
+
+src/test/resources/featureFiles/Robot.feature:22  turning
+  line  23  not redundant  Given a board with one robot
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getOrientation()" because "this.robot" is null  [step breaks]
+  line  24  redundant      And board set up with elements
+            coverage: weak, 19 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 9 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  25  redundant      And initial orientation
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  26  not redundant  When robot turns <direction>
+            without it, line 27 fails: java.lang.AssertionError: expected:<0> but was:<3>  [check fails]
+  removable together: lines 24 and 25
+  together: coverage weak, 19 product lines run only because of the group: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 9 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 9.9 s baseline, 4 runs 15.5 s alone, 9 runs 46.6 s groups, 4 runs 26.6 s coverage, 9 runs 54.8 s mutation
+
+src/test/resources/featureFiles/Robot.feature:35  Move across the board
+  line  36  not redundant  Given a board with one robot
+            without it, line 38 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getCoordinates()" because "this.robot" is null  [step breaks]
+  line  37  not redundant  And board set up with elements
+            without it, line 41 fails: java.lang.AssertionError: Values should be different. Actual: 0  [check fails]
+  line  38  not redundant  And initial coordinates
+            without it, line 41 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.diff(Elements.Coordinates)" because "this.initial" is null  [check crashes]
+  line  39  redundant      And the initial orientation is <orientation>
+            coverage: weak, 2 product lines run only because of it: src/main/java/Elements/Robot.java:135, 136
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  40  not redundant  When the robot moves
+            without it, line 41 fails: java.lang.AssertionError: Values should be different. Actual: 0  [check fails]
+  removable together: line 39
+  cost: 3 runs 9.8 s baseline, 5 runs 18.7 s alone, 18 runs 70.6 s groups, 2 runs 14.3 s coverage, 7 runs 48.3 s mutation
+
+src/test/resources/featureFiles/Robot.feature:52  hit conveyer
+  line  53  not redundant  Given a board with one robot
+            without it, line 55 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getCoordinates()" because "this.robot" is null  [step breaks]
+  line  54  redundant      And board set up with elements
+            coverage: weak, 31 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 21 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  55  not redundant  And initial coordinates
+            without it, line 59 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.diff(Elements.Coordinates)" because "this.initial" is null  [check crashes]
+  line  56  redundant      And the robot score is <score>
+            coverage: weak, 2 product lines run only because of it: src/main/java/Elements/Robot.java:89, 90
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  57  not redundant  And a conveyer
+            without it, line 58 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.effect(int)" because "e" is null  [step breaks]
+  line  58  not redundant  When robot hits element
+            without it, line 59 fails: java.lang.AssertionError: Values should be different. Actual: 0  [check fails]
+  removable together: lines 54 and 56
+  together: coverage weak, 33 product lines run only because of the group: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 23 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 9.9 s baseline, 6 runs 23.4 s alone, 23 runs 93.6 s groups, 4 runs 24.5 s coverage, 7 runs 47.8 s mutation
+
+src/test/resources/featureFiles/Robot.feature:75  hit pit
+  line  76  not redundant  Given a board with one robot
+            without it, line 78 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setScore(int)" because "this.robot" is null  [step breaks]
+  line  77  not redundant  And board set up with elements
+            without it, line 81 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.getx()" because "coordinates" is null  [step breaks]
+  line  78  redundant      And the robot score is 10
+            coverage: weak, 2 product lines run only because of it: src/main/java/Elements/Robot.java:89, 90
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  79  not redundant  And a pit
+            without it, line 81 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.effect(int)" because "e" is null  [step breaks]
+  line  80  not redundant  When the robot moves
+            without it, line 82 fails: java.lang.AssertionError: expected:<8> but was:<4>  [check fails]
+  line  81  not redundant  And robot hits element
+            without it, line 82 fails: java.lang.AssertionError: expected:<3> but was:<4>  [check fails]
+  removable together: lines 78, 79, 80 and 81
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/Board/Board.java:39, 106, src/main/java/Elements/Coordinates.java:51, src/main/java/Elements/Element.java:22, 23, src/main/java/Elements/Pit.java:6, 7, 12, 18, 19 and 20 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 12.4 s baseline, 6 runs 26.6 s alone, 29 runs 112.0 s groups, 3 runs 17.6 s coverage, 10 runs 87.9 s mutation
+
+src/test/resources/featureFiles/Robot.feature:86  hit gear
+  line  87  not redundant  Given a board with one robot
+            without it, line 89 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setOrientation(int)" because "this.robot" is null  [step breaks]
+  line  88  redundant      And board set up with elements
+            coverage: weak, 16 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 6 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  89  redundant      And the initial orientation is <orientation>
+            coverage: weak, 2 product lines run only because of it: src/main/java/Elements/Robot.java:135, 136
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  90  redundant      And initial coordinates
+            coverage: weak, 3 product lines run only because of it: src/main/java/Elements/Coordinates.java:24, 29, src/main/java/Elements/Element.java:28
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  91  not redundant  And a gear that turns <direction>
+            without it, line 92 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.effect(int)" because "e" is null  [step breaks]
+  line  92  not redundant  When robot hits element
+            without it, line 93 fails: java.lang.AssertionError: expected:<0> but was:<3>  [check fails]
+  removable together: lines 88, 89 and 90
+  together: coverage weak, 24 product lines run only because of the group: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 14 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 10.5 s baseline, 6 runs 22.5 s alone, 13 runs 49.6 s groups, 5 runs 29.3 s coverage, 12 runs 68.6 s mutation
+
+src/test/resources/featureFiles/Robot.feature:107  hit another robot
+  line 108  not redundant  Given a board with one robot
+            without it, line 110 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getCoordinates()" because "this.robot" is null  [step breaks]
+  line 109  not redundant  And board set up with elements
+            without it, line 116 fails: java.lang.AssertionError: Values should be different. Actual: 0  [check fails]
+  line 110  not redundant  And initial coordinates
+            without it, line 116 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.diff(Elements.Coordinates)" because "this.initial" is null  [check crashes]
+  line 111  redundant      And robot score
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 112  not redundant  And the initial orientation is <orientation>
+            without it, line 117 fails: java.lang.AssertionError  [check fails]
+  line 113  not redundant  And an opponent
+            without it, line 114 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.setCoordinates(int, int)" because "this.e" is null  [step breaks]
+  line 114  not redundant  And opponent has coordinates <x1> and <y1>
+            without it, line 117 fails: java.lang.AssertionError  [check fails]
+  line 115  not redundant  When the robot moves
+            without it, line 116 fails: java.lang.AssertionError: Values should be different. Actual: 0  [check fails]
+  removable together: line 111
+  cost: 3 runs 12.3 s baseline, 8 runs 29.3 s alone, 46 runs 189.2 s groups, 2 runs 15.1 s coverage, 8 runs 63.5 s mutation
+
+src/test/resources/featureFiles/Robot.feature:128  Trampoline
+  line 129  not redundant  Given a board with one robot
+            without it, line 132 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.getCoordinates()" because "this.robot" is null  [step breaks]
+  line 130  redundant      And board set up with elements
+            coverage: weak, 17 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 7 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 131  not redundant  And a trampoline
+            without it, line 133 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.effect(int)" because "e" is null  [step breaks]
+  line 132  not redundant  And initial coordinates
+            without it, line 134 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.diff(Elements.Coordinates)" because "this.initial" is null  [check crashes]
+  line 133  not redundant  When robot hits element
+            without it, line 134 fails: java.lang.AssertionError: Values should be different. Actual: 0  [check fails]
+  removable together: line 130
+  cost: 3 runs 16.1 s baseline, 5 runs 30.2 s alone, 17 runs 72.9 s groups, 2 runs 12.5 s coverage, 6 runs 50.1 s mutation
+
+src/test/resources/featureFiles/Robot.feature:159  stay inside borders
+  line 160  not redundant  Given a board with one robot
+            without it, line 162 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setOrientation(int)" because "this.robot" is null  [step breaks]
+  line 161  redundant      And board set up with elements
+            coverage: weak, 16 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 111 and 6 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 162  not redundant  And the initial orientation is <orientation>
+            without it, line 165 fails: java.lang.AssertionError: expected:<3> but was:<2>  [check fails]
+  line 163  not redundant  And robot at coordinates <x> <y>
+            without it, line 165 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Coordinates.getx()" because "this.initial" is null  [check crashes]
+  line 164  redundant      When robot tries to move
+            coverage: weak, 10 product lines run only because of it: src/main/java/Board/Board.java:39, src/main/java/Elements/Robot.java:43, 44, 49, 50, 55, 56, 95, 156, 165
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 161, 162 and 164
+  together: coverage weak, 28 product lines run only because of the group: src/main/java/Board/Board.java:39, 45, 46, 47, 48, 51, 52, 56, 62, 66 and 18 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 9.4 s baseline, 5 runs 19.2 s alone, 15 runs 54.3 s groups, 4 runs 25.1 s coverage, 6 runs 49.6 s mutation
+
+src/test/resources/featureFiles/Robot.feature:176  Robot hits Checkpoint on the board
+  line 177  not redundant  Given a board with one robot
+            without it, line 179 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setCheckCount(int)" because "this.robot" is null  [step breaks]
+  line 178  redundant      And board set up with elements
+            coverage: weak, 22 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 106 and 12 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line 179  redundant      And robots checkpoint counter <checkpoint counter>
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 180  not redundant  And checkpoint id is equal to counter
+            without it, line 185 fails: java.lang.AssertionError: expected:<5> but was:<10>  [check fails]
+  line 181  not redundant  And a checkpoint
+            without it, line 184 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.effect(int)" because "e" is null  [step breaks]
+  line 182  redundant      And robot score
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 183  redundant      When the robot moves
+            coverage: weak, 19 product lines run only because of it: src/main/java/Board/Board.java:39, 106, src/main/java/Elements/Coordinates.java:24, 29, 51, src/main/java/Elements/Element.java:22, 23, 28, src/main/java/Elements/Robot.java:43, 44 and 9 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line 184  not redundant  And robot hits element
+            without it, line 185 fails: java.lang.AssertionError: expected:<0> but was:<10>  [check fails]
+  removable together: lines 178, 179, 180, 182 and 183
+  together: coverage weak, 38 product lines run only because of the group: src/main/java/Board/Board.java:39, 45, 46, 47, 48, 51, 52, 56, 62, 66 and 28 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 12.0 s baseline, 8 runs 30.9 s alone, 27 runs 101.3 s groups, 6 runs 35.4 s coverage, 9 runs 62.6 s mutation
+
+src/test/resources/featureFiles/Robot.feature:194  Robot hits same checkpoint
+  line 195  not redundant  Given a board with one robot
+            without it, line 197 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Robot.setCheckCount(int)" because "this.robot" is null  [step breaks]
+  line 196  redundant      And board set up with elements
+            coverage: weak, 22 product lines run only because of it: src/main/java/Board/Board.java:45, 46, 47, 48, 51, 52, 56, 62, 66, 106 and 12 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line 197  redundant      And robots checkpoint counter 2
+            coverage: weak, 2 product lines run only because of it: src/main/java/Elements/Robot.java:72, 73
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 198  redundant      And checkpoint id is equal to counter minus one
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 199  not redundant  And a checkpoint
+            without it, line 202 crashes: java.lang.NullPointerException: Cannot invoke "Elements.Element.effect(int)" because "e" is null  [step breaks]
+  line 200  redundant      And robot score
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 201  redundant      When the robot moves
+            coverage: weak, 19 product lines run only because of it: src/main/java/Board/Board.java:39, 106, src/main/java/Elements/Coordinates.java:24, 29, 51, src/main/java/Elements/Element.java:22, 23, 28, src/main/java/Elements/Robot.java:43, 44 and 9 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line 202  not redundant  And robot hits element
+            without it, line 203 fails: java.lang.AssertionError: expected:<0> but was:<5>  [check fails]
+  removable together: lines 196, 197, 200 and 201
+  together: coverage weak, 40 product lines run only because of the group: src/main/java/Board/Board.java:39, 45, 46, 47, 48, 51, 52, 56, 62, 66 and 30 more
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: line 198 is redundant alone, but not together with the others
+  cost: 3 runs 9.8 s baseline, 8 runs 34.6 s alone, 38 runs 146.7 s groups, 7 runs 45.5 s coverage, 9 runs 49.4 s mutation
+
+src/test/resources/featureFiles/Saving.feature:5  save robot information
+  line   6  not redundant  Given a factory with obstacles
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "Board.ObstacleFactory.pick()" because "factory" is null  [step breaks]
+  line   7  not redundant  And a board with <robots>
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot invoke "Board.Board.getElements()" because "this.b" is null  [check crashes]
+  line   8  redundant      And <numObstacles> obstacles
+            coverage: weak, 19 product lines run only because of it: src/main/java/Board/Board.java:89, 90, 123, 124, 125, src/main/java/Board/ObstacleFactory.java:16, 17, 18, 19, src/main/java/Elements/Coordinates.java:18 and 9 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   9  redundant      And <numCheckpoints> checkpoints
+            coverage: weak, 20 product lines run only because of it: src/main/java/Board/Board.java:83, 84, 123, 124, 125, src/main/java/Elements/Checkpoint.java:6, 7, 8, 29, src/main/java/Elements/Coordinates.java:18 and 10 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  10  not redundant  When board set up with elements
+            without it, line 12 fails: java.lang.AssertionError: expected:<0> but was:<6>  [check fails]
+  line  11  not redundant  And game is saved
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "LoadSave.SaveGame.savingElements(java.util.ArrayList)" because "this.savingFile" is null  [check crashes]
+  removable together: lines 6, 8 and 9
+  together: coverage weak, 45 product lines run only because of the group: src/main/java/Board/Board.java:83, 84, 89, 90, 106, 119, 120, 121, 122, 123 and 35 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 11.5 s baseline, 6 runs 19.5 s alone, 19 runs 65.4 s groups, 4 runs 21.8 s coverage, 10 runs 67.8 s mutation
+
+src/test/resources/featureFiles/Saving.feature:21  save obstacle information
+  line  22  not redundant  Given a factory with obstacles
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "Board.ObstacleFactory.pick()" because "factory" is null  [step breaks]
+  line  23  not redundant  And a board with <robots>
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "Board.Board.getElements()" because "this.b" is null  [check crashes]
+  line  24  redundant      And <numObstacles> obstacles
+            coverage: weak, 13 product lines run only because of it: src/main/java/Board/Board.java:89, 90, src/main/java/Board/ObstacleFactory.java:16, 17, 18, 19, src/main/java/Elements/Conveyer.java:35, 40, src/main/java/Elements/Gear.java:21, 31 and 3 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  25  redundant      And <numCheckpoints> checkpoints
+            coverage: weak, 14 product lines run only because of it: src/main/java/Board/Board.java:83, 84, src/main/java/Elements/Checkpoint.java:6, 7, 8, 29, src/main/java/Elements/Conveyer.java:35, 40, src/main/java/Elements/Element.java:39, src/main/java/LoadSave/SaveGame.java:64 and 4 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  26  not redundant  When board set up with elements
+            without it, line 28 fails: java.lang.AssertionError: expected:<0> but was:<6>  [check fails]
+  line  27  not redundant  And game is saved
+            without it, line 29 crashes: java.lang.NullPointerException: Cannot invoke "LoadSave.SaveGame.savingElements(java.util.ArrayList)" because "this.savingFile" is null  [check crashes]
+  removable together: lines 22, 24 and 25
+  together: coverage weak, 39 product lines run only because of the group: src/main/java/Board/Board.java:83, 84, 89, 90, 106, 119, 120, 121, 122, 127 and 29 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 9.7 s baseline, 6 runs 21.2 s alone, 19 runs 63.8 s groups, 4 runs 25.0 s coverage, 9 runs 66.8 s mutation
+
+src/test/resources/featureFiles/Saving.feature:38  save checkpoint information
+  line  39  not redundant  Given a factory with obstacles
+            without it, line 43 crashes: java.lang.NullPointerException: Cannot invoke "Board.ObstacleFactory.pick()" because "factory" is null  [step breaks]
+  line  40  not redundant  And a board with <robots>
+            without it, line 45 crashes: java.lang.NullPointerException: Cannot invoke "Board.Board.getElements()" because "this.b" is null  [check crashes]
+  line  41  redundant      And <numObstacles> obstacles
+            coverage: weak, 23 product lines run only because of it: src/main/java/Board/Board.java:89, 90, 123, 124, 125, src/main/java/Board/ObstacleFactory.java:16, 17, 18, 19, src/main/java/Elements/Conveyer.java:35 and 13 more
+            mutants: without it the scenario misses 1 of the 5 it finds (6 made)
+  line  42  redundant      And <numCheckpoints> checkpoints
+            coverage: weak, 12 product lines run only because of it: src/main/java/Board/Board.java:83, 84, src/main/java/Elements/Checkpoint.java:6, 7, 8, 29, src/main/java/Elements/Element.java:39, src/main/java/LoadSave/SaveGame.java:64, 65, 80 and 2 more
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  43  not redundant  When board set up with elements
+            without it, line 45 fails: java.lang.AssertionError: expected:<0> but was:<24>  [check fails]
+  line  44  not redundant  And game is saved
+            without it, line 46 crashes: java.lang.NullPointerException: Cannot invoke "LoadSave.SaveGame.savingElements(java.util.ArrayList)" because "this.savingFile" is null  [check crashes]
+  removable together: lines 39, 41 and 42
+  together: coverage weak, 49 product lines run only because of the group: src/main/java/Board/Board.java:83, 84, 89, 90, 106, 119, 120, 121, 122, 123 and 39 more
+  together: mutants: without the group the scenario misses 2 of the 5 it finds
+  cost: 3 runs 12.6 s baseline, 6 runs 21.5 s alone, 19 runs 72.8 s groups, 4 runs 23.5 s coverage, 18 runs 278.7 s mutation
+
+src/test/resources/featureFiles/Saving.feature:54  save board information
+  line  55  not redundant  Given a factory with obstacles
+            without it, line 59 crashes: java.lang.NullPointerException: Cannot invoke "Board.ObstacleFactory.pick()" because "factory" is null  [step breaks]
+  line  56  not redundant  And a board with <robots>
+            without it, line 61 crashes: java.lang.NullPointerException: Cannot invoke "Board.Board.getElements()" because "this.b" is null  [check crashes]
+  line  57  redundant      And <numObstacles> obstacles
+            coverage: weak, 17 product lines run only because of it: src/main/java/Board/Board.java:89, 90, 123, 124, 125, src/main/java/Board/ObstacleFactory.java:16, 17, 18, 19, src/main/java/Elements/Conveyer.java:40 and 7 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  58  redundant      And <numCheckpoints> checkpoints
+            coverage: weak, 5 product lines run only because of it: src/main/java/Board/Board.java:83, 84, src/main/java/Elements/Checkpoint.java:6, 7, 8
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  59  not redundant  When board set up with elements
+            without it, line 61 fails: java.lang.AssertionError: expected:<0> but was:<24>  [check fails]
+  line  60  not redundant  And game is saved
+            without it, line 62 crashes: java.lang.NullPointerException: Cannot invoke "LoadSave.SaveGame.savingBoard(Board.Board)" because "this.savingFile" is null  [check crashes]
+  removable together: lines 55, 57 and 58
+  together: coverage weak, 37 product lines run only because of the group: src/main/java/Board/Board.java:83, 84, 89, 90, 106, 119, 120, 121, 122, 123 and 27 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 9.8 s baseline, 6 runs 20.0 s alone, 19 runs 65.1 s groups, 4 runs 21.1 s coverage, 10 runs 55.1 s mutation
+
+src/test/resources/featureFiles/Saving.feature:70  saving game without any elements on board
+  line  71  not redundant  Given a factory with obstacles
+            without it, line 75 crashes: java.lang.NullPointerException: Cannot invoke "Board.ObstacleFactory.pick()" because "factory" is null  [step breaks]
+  line  72  not redundant  And a board with <robots>
+            without it, line 77 crashes: java.lang.NullPointerException: Cannot invoke "Board.Board.getElementsOnBoard()" because the return value of "Gameplay.Game.getBoard()" is null  [step breaks]
+  line  73  redundant      And <numObstacles> obstacles
+            coverage: weak, 23 product lines run only because of it: src/main/java/Board/Board.java:89, 90, 123, 124, 125, src/main/java/Board/ObstacleFactory.java:16, 17, 18, 19, src/main/java/Elements/Conveyer.java:35 and 13 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  74  redundant      And <numCheckpoints> checkpoints
+            coverage: weak, 12 product lines run only because of it: src/main/java/Board/Board.java:83, 84, src/main/java/Elements/Checkpoint.java:6, 7, 8, 29, src/main/java/Elements/Element.java:39, src/main/java/LoadSave/SaveGame.java:64, 65, 80 and 2 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  75  not redundant  When board set up with elements
+            without it, line 78 fails: java.lang.AssertionError: expected:<0> but was:<34>  [check fails]
+  line  76  not redundant  And game is started for multiplayer
+            without it, line 77 crashes: java.lang.NullPointerException: Cannot invoke "Gameplay.Game.getBoard()" because "this.game" is null  [step breaks]
+  line  77  not redundant  And game saved in the middle
+            without it, line 79 crashes: java.lang.NullPointerException: Cannot invoke "LoadSave.SaveGame.save()" because "this.savingFile" is null  [check crashes]
+  removable together: lines 71, 73 and 74
+  together: coverage weak, 49 product lines run only because of the group: src/main/java/Board/Board.java:83, 84, 89, 90, 106, 119, 120, 121, 122, 123 and 39 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 9.7 s baseline, 7 runs 22.4 s alone, 27 runs 94.4 s groups, 4 runs 21.0 s coverage, 9 runs 53.1 s mutation
+
+=== 43 scenarios, 43 analysed, 0 left out
+238 steps checked, 82 redundant alone, 156 not redundant, 108 removable together
+why the needed steps are needed: 84 step breaks, 53 check fails, 19 check crashes
+group search: 16 scenarios with the exact search (every set tried: the largest group), 27 with ddmin + pair check (more Given/When steps)
+1 scenario still passes with every Given and When hidden (a weak check, or no Then step)
+coverage: 82 redundant steps: 30 strong, 52 weak; 25 groups: 5 strong, 20 weak
+mutation: 246 mutants, 59 found by the unchanged scenario; finds lost without a redundant step: 20 of 115, without the group: 18 of 38
+
+cost: 129 runs 470.1 s baseline, 238 runs 896.2 s alone, 742 runs 2794.2 s groups, 148 runs 912.2 s coverage, 364 runs 2760.6 s mutation
+total: 1621 runs of Cucumber-JVM in 7833.4 s

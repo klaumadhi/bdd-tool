@@ -1,0 +1,245 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,3,src/main/java/models/Posts.java:31,no,return title;,return null;,yes,step 6,yes,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,3,src/main/java/models/Posts.java:14,no,this.tag = tag;,;,no,step 6,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,3,src/main/java/models/Posts.java:15,no,this.description = description;,;,no,step 6,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,3,src/main/java/models/Posts.java:13,no,this.title = title;,;,yes,step 6,yes,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,3,src/main/java/models/Posts.java:11,no,this.id = id;,;,no,step 6,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,3,src/main/java/models/Posts.java:12,no,this.normalUserId = normalUserId;,;,no,step 6,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:14,yes,this.tag = tag;,;,no,step 10,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:14,yes,this.tag = tag;,;,no,step 11,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:14,yes,this.tag = tag;,;,no,group 10 11 12,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:31,yes,return title;,return null;,yes,step 10,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:31,yes,return title;,return null;,yes,step 11,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:31,yes,return title;,return null;,yes,group 10 11 12,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:15,yes,this.description = description;,;,no,step 10,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:15,yes,this.description = description;,;,no,step 11,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:15,yes,this.description = description;,;,no,group 10 11 12,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:12,yes,this.normalUserId = normalUserId;,;,no,step 10,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:12,yes,this.normalUserId = normalUserId;,;,no,step 11,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:12,yes,this.normalUserId = normalUserId;,;,no,group 10 11 12,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:13,yes,this.title = title;,;,yes,step 10,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:13,yes,this.title = title;,;,yes,step 11,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:13,yes,this.title = title;,;,yes,group 10 11 12,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:11,yes,this.id = id;,;,no,step 10,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:11,yes,this.id = id;,;,no,step 11,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,9,src/main/java/models/Posts.java:11,yes,this.id = id;,;,no,group 10 11 12,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,16,src/main/java/models/Feedback.java:24,no,this.reviewed = reviewed;,;,no,step 19,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,16,src/main/java/models/Feedback.java:46,no,return message;,return null;,yes,step 19,yes,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,16,src/main/java/models/Feedback.java:22,no,this.id = id;,;,no,step 19,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,16,src/main/java/models/Feedback.java:23,no,this.message = message;,;,yes,step 19,yes,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:22,yes,this.id = id;,;,no,step 23,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:22,yes,this.id = id;,;,no,step 24,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:22,yes,this.id = id;,;,no,group 23 24 25,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:46,yes,return message;,return null;,yes,step 23,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:46,yes,return message;,return null;,yes,step 24,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:46,yes,return message;,return null;,yes,group 23 24 25,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:24,yes,this.reviewed = reviewed;,;,no,step 23,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:24,yes,this.reviewed = reviewed;,;,no,step 24,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:24,yes,this.reviewed = reviewed;,;,no,group 23 24 25,,no
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:23,yes,this.message = message;,;,yes,step 23,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:23,yes,this.message = message;,;,yes,step 24,no (the line does not run),yes
+Sweet_Management,Features/ Posts_and_Feedback_Management.feature,22,src/main/java/models/Feedback.java:23,yes,this.message = message;,;,yes,group 23 24 25,no (the line does not run),yes
+Sweet_Management,Features/gather_statistics_by_city.feature,3,src/main/java/services/UserService.java:15,no,"usersByCity.get(city).put(normalUser.getUsername(), normalUser);",;,yes,step 4,yes,no
+Sweet_Management,Features/gather_statistics_by_city.feature,3,src/main/java/models/NormalUser.java:42,no,return allUsers;,return null;,yes,step 4,yes,no
+Sweet_Management,Features/gather_statistics_by_city.feature,3,src/main/java/models/GeneralUser.java:9,no,this.username = username;,;,yes,step 4,yes,no
+Sweet_Management,Features/gather_statistics_by_city.feature,3,src/main/java/models/NormalUser.java:31,no,this.id = id;,;,no,step 4,,no
+Sweet_Management,Features/gather_statistics_by_city.feature,3,src/main/java/models/NormalUser.java:38,no,getAllUsers().add(this);,;,no,step 4,,no
+Sweet_Management,Features/gather_statistics_by_city.feature,3,src/main/java/models/GeneralUser.java:10,no,this.password = password;,;,no,step 4,,no
+Sweet_Management,Features/messaging_feature.feature,3,src/main/java/services/MessagingService.java:8,no,"private Map<String, LinkedList<String>> storeOwnerMessages = new HashMap<>();","private Map<String, LinkedList<String>> storeOwnerMessages;",no,step 4,,no
+Sweet_Management,Features/messaging_feature.feature,3,src/main/java/services/MessagingService.java:28,no,"return supplierMessages.getOrDefault(supplierId, new LinkedList<>());",return null;,yes,step 4,yes,no
+Sweet_Management,Features/messaging_feature.feature,3,src/main/java/services/MessagingService.java:18,no,"supplierMessages.computeIfAbsent(supplierId, k -> new LinkedList<>()).add(messageBody);",;,yes,step 4,yes,no
+Sweet_Management,Features/messaging_feature.feature,3,src/main/java/services/MessagingService.java:9,no,"private Map<String, LinkedList<String>> supplierMessages = new HashMap<>();","private Map<String, LinkedList<String>> supplierMessages;",yes,step 4,yes,no
+Sweet_Management,Features/messaging_feature.feature,8,src/main/java/services/MessagingService.java:13,no,"storeOwnerMessages.computeIfAbsent(storeOwnerId, k -> new LinkedList<>()).add(messageBody);",;,yes,step 9,yes,no
+Sweet_Management,Features/messaging_feature.feature,8,src/main/java/services/MessagingService.java:23,no,"return storeOwnerMessages.getOrDefault(storeOwnerId, new LinkedList<>());",return null;,yes,step 9,yes,no
+Sweet_Management,Features/messaging_feature.feature,8,src/main/java/services/MessagingService.java:8,no,"private Map<String, LinkedList<String>> storeOwnerMessages = new HashMap<>();","private Map<String, LinkedList<String>> storeOwnerMessages;",yes,step 9,yes,no
+Sweet_Management,Features/messaging_feature.feature,8,src/main/java/services/MessagingService.java:9,no,"private Map<String, LinkedList<String>> supplierMessages = new HashMap<>();","private Map<String, LinkedList<String>> supplierMessages;",no,step 9,,no
+Sweet_Management,Features/messaging_feature.feature,13,src/main/java/services/MessagingService.java:9,no,"private Map<String, LinkedList<String>> supplierMessages = new HashMap<>();","private Map<String, LinkedList<String>> supplierMessages;",yes,step 14,yes,no
+Sweet_Management,Features/messaging_feature.feature,13,src/main/java/services/MessagingService.java:28,no,"return supplierMessages.getOrDefault(supplierId, new LinkedList<>());",return null;,yes,step 14,yes,no
+Sweet_Management,Features/messaging_feature.feature,13,src/main/java/services/MessagingService.java:18,no,"supplierMessages.computeIfAbsent(supplierId, k -> new LinkedList<>()).add(messageBody);",;,yes,step 14,yes,no
+Sweet_Management,Features/messaging_feature.feature,13,src/main/java/services/MessagingService.java:8,no,"private Map<String, LinkedList<String>> storeOwnerMessages = new HashMap<>();","private Map<String, LinkedList<String>> storeOwnerMessages;",no,step 14,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/services/SalesService.java:17,no,total += product.getPrice() * product.getTotalSold();,;,no,step 4,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/services/SalesService.java:17,yes,total += product.getPrice() * product.getTotalSold();,;,no,step 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/services/SalesService.java:17,yes,total += product.getPrice() * product.getTotalSold();,;,no,group 4 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:64,no,return totalSold;,return 0;,no,step 4,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:64,yes,return totalSold;,return 0;,no,step 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:64,yes,return totalSold;,return 0;,no,group 4 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:53,no,if (totalSold > 100) {,if (false) {,no,step 4,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:53,yes,if (totalSold > 100) {,if (false) {,no,step 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:53,yes,if (totalSold > 100) {,if (false) {,no,group 4 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/services/SalesService.java:11,no,this.products = products;,;,yes,step 4,yes,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/services/SalesService.java:11,no,this.products = products;,;,yes,step 5,no,yes
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/services/SalesService.java:11,no,this.products = products;,;,yes,group 4 5,no,yes
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:18,no,this.price = price;,;,no,step 4,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:18,no,this.price = price;,;,no,step 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:18,no,this.price = price;,;,no,group 4 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:19,no,this.totalSold = totalSold;,;,no,step 4,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:19,no,this.totalSold = totalSold;,;,no,step 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,3,src/main/java/models/Products.java:19,no,this.totalSold = totalSold;,;,no,group 4 5,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,8,src/main/java/models/Products.java:20,no,this.dietaryInfo = dietaryInfo;,;,no,step 9,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,8,src/main/java/models/Products.java:21,no,this.feedback = new LinkedList<>();,;,no,step 9,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,8,src/main/java/models/Products.java:15,no,this.id = id;,;,no,step 9,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,8,src/main/java/services/SalesService.java:11,no,this.products = products;,;,yes,step 9,yes,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,8,src/main/java/models/Products.java:16,no,this.storeOrSupplierId = storeOrSupplierId;,;,no,step 9,,no
+Sweet_Management,Features/monitor_and_best_selling_product.feature,8,src/main/java/services/SalesService.java:23,no,if (products.isEmpty()) {,if (false) {,no,step 9,,no
+Sweet_Management,Features/monitor_and_report.feature,3,src/main/java/services/UserService.java:10,yes,"private Map<String, Map<String, NormalUser>> usersByCity = new HashMap<>();","private Map<String, Map<String, NormalUser>> usersByCity;",no,step 4,,no
+Sweet_Management,Features/monitor_and_report.feature,3,src/main/java/services/ReportService.java:23,no,"report.put(""totalStores"", stores.size());",;,no,step 4,,no
+Sweet_Management,Features/monitor_and_report.feature,3,src/main/java/services/ReportService.java:27,no,return report;,return null;,yes,step 4,yes,no
+Sweet_Management,Features/monitor_and_report.feature,3,src/main/java/models/GeneralUser.java:11,no,this.role = role;,;,no,step 4,,no
+Sweet_Management,Features/monitor_and_report.feature,3,src/main/java/models/Store.java:22,no,this.message = new LinkedList<>();,;,no,step 4,,no
+Sweet_Management,Features/monitor_and_report.feature,3,src/main/java/models/Store.java:17,no,this.id = id;,;,no,step 4,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/GeneralUser.java:9,no,this.username = username;,;,no,step 11,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/GeneralUser.java:9,yes,this.username = username;,;,no,step 12,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/GeneralUser.java:9,yes,this.username = username;,;,no,group 11 12,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/StoreBuilder.java:34,no,this.name = name;,;,no,step 11,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/StoreBuilder.java:34,yes,this.name = name;,;,no,step 12,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/StoreBuilder.java:34,yes,this.name = name;,;,no,group 11 12,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/Products.java:21,no,this.feedback = new LinkedList<>();,;,no,step 11,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/Products.java:21,yes,this.feedback = new LinkedList<>();,;,no,step 12,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/Products.java:21,yes,this.feedback = new LinkedList<>();,;,no,group 11 12,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/services/ReportService.java:32,no,return new HashMap<>();,return null;,yes,step 11,yes,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/services/ReportService.java:32,no,return new HashMap<>();,return null;,yes,step 12,yes,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/services/ReportService.java:32,no,return new HashMap<>();,return null;,yes,group 11 12,yes,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/services/StoreService.java:9,no,private static List<Store> stores = new LinkedList<>();,private static List<Store> stores;,yes,step 11,yes,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/services/StoreService.java:9,no,private static List<Store> stores = new LinkedList<>();,private static List<Store> stores;,yes,step 12,no,yes
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/services/StoreService.java:9,no,private static List<Store> stores = new LinkedList<>();,private static List<Store> stores;,yes,group 11 12,no,yes
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/Products.java:15,no,this.id = id;,;,no,step 11,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/Products.java:15,yes,this.id = id;,;,no,step 12,,no
+Sweet_Management,Features/monitor_and_report.feature,10,src/main/java/models/Products.java:15,yes,this.id = id;,;,no,group 11 12,,no
+Sweet_Management,Features/normal_user_management.feature,3,src/main/java/models/GeneralUser.java:15,no,return username;,return null;,yes,step 4,yes,no
+Sweet_Management,Features/normal_user_management.feature,3,src/main/java/models/GeneralUser.java:9,no,this.username = username;,;,yes,step 4,yes,no
+Sweet_Management,Features/normal_user_management.feature,3,src/main/java/models/NormalUser.java:34,no,this.city = city;,;,no,step 4,,no
+Sweet_Management,Features/normal_user_management.feature,3,src/main/java/models/NormalUser.java:38,no,getAllUsers().add(this);,;,no,step 4,,no
+Sweet_Management,Features/normal_user_management.feature,3,src/main/java/models/GeneralUser.java:11,no,this.role = role;,;,no,step 4,,no
+Sweet_Management,Features/normal_user_management.feature,3,src/main/java/models/GeneralUser.java:10,no,this.password = password;,;,yes,step 4,yes,no
+Sweet_Management,Features/normal_user_management.feature,13,src/main/java/models/NormalUser.java:67,yes,this.phone = phone;,;,no,step 15,,no
+Sweet_Management,Features/normal_user_management.feature,13,src/main/java/models/NormalUser.java:75,yes,this.city = city;,;,no,step 15,,no
+Sweet_Management,Features/normal_user_management.feature,13,src/main/java/models/NormalUser.java:36,no,this.message = new LinkedList<>();,this.message = null;,no,step 15,,no
+Sweet_Management,Features/normal_user_management.feature,13,src/main/java/models/NormalUser.java:38,no,getAllUsers().add(this);,;,no,step 15,,no
+Sweet_Management,Features/normal_user_management.feature,13,src/main/java/models/NormalUser.java:11,no,private static int nextId = 1;,private static int nextId;,no,step 15,,no
+Sweet_Management,Features/normal_user_management.feature,13,src/main/java/models/GeneralUser.java:11,no,this.role = role;,;,no,step 15,,no
+Sweet_Management,Features/normal_user_post.feature,8,src/main/java/services/NormalUserService.java:13,yes,"users.put(username, new NormalUser(0, username, password, role, role, role));",;,yes,step 9,no (the line does not run),yes
+Sweet_Management,Features/normal_user_post.feature,8,src/main/java/services/NormalUserService.java:14,yes,return true;,;,no,step 9,,no
+Sweet_Management,Features/normal_user_post.feature,8,src/main/java/services/NormalUserService.java:12,yes,if (!users.containsKey(username)) {,if (false) {,yes,step 9,no (the line does not run),yes
+Sweet_Management,Features/normal_user_post.feature,8,src/main/java/services/NormalUserService.java:8,no,"private Map<String, NormalUser> users = new HashMap<>();","private Map<String, NormalUser> users;",yes,step 9,no,yes
+Sweet_Management,Features/normal_user_post.feature,8,src/main/java/services/PostService.java:21,no,List<Posts> results = new LinkedList<>();,List<Posts> results = null;,yes,step 9,yes,no
+Sweet_Management,Features/normal_user_post.feature,8,src/main/java/services/PostService.java:27,no,return results;,return null;,yes,step 9,yes,no
+Sweet_Management,Features/normal_user_post.feature,13,src/main/java/models/GeneralUser.java:10,yes,this.password = password;,;,yes,step 14,no (the line does not run),yes
+Sweet_Management,Features/normal_user_post.feature,13,src/main/java/services/NormalUserService.java:21,yes,if (user != null && user.getPassword().equals(password)) {,if (false) {,yes,step 14,no (the line does not run),yes
+Sweet_Management,Features/normal_user_post.feature,13,src/main/java/services/NormalUserService.java:14,yes,return true;,;,no,step 14,,no
+Sweet_Management,Features/normal_user_post.feature,13,src/main/java/services/PostService.java:31,no,List<Posts> results = new LinkedList<>();,List<Posts> results = null;,yes,step 14,yes,no
+Sweet_Management,Features/normal_user_post.feature,13,src/main/java/services/NormalUserService.java:8,no,"private Map<String, NormalUser> users = new HashMap<>();","private Map<String, NormalUser> users;",yes,step 14,no,yes
+Sweet_Management,Features/normal_user_post.feature,13,src/main/java/services/PostService.java:37,no,return results;,return null;,yes,step 14,yes,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Store.java:33,no,return id;,return 0;,no,step 4,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Store.java:33,yes,return id;,return 0;,no,step 5,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Store.java:33,yes,return id;,return 0;,no,group 4 5,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Products.java:18,no,this.price = price;,;,no,step 4,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Products.java:18,no,this.price = price;,;,no,step 5,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Products.java:18,no,this.price = price;,;,no,group 4 5,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/StoreBuilder.java:24,no,this.role = role;,;,no,step 4,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/StoreBuilder.java:24,no,this.role = role;,;,no,step 5,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/StoreBuilder.java:24,no,this.role = role;,;,no,group 4 5,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/NormalUser.java:21,no,this.city = city;,;,no,step 4,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/NormalUser.java:21,no,this.city = city;,;,no,step 5,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/NormalUser.java:21,no,this.city = city;,;,no,group 4 5,,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/services/ProductService.java:30,no,return product;,;,yes,step 4,yes,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/services/ProductService.java:30,no,return product;,;,yes,step 5,yes,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/services/ProductService.java:30,no,return product;,;,yes,group 4 5,yes,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Store.java:11,no,private static LinkedList<Store> stores = new LinkedList<>();,private static LinkedList<Store> stores;,yes,step 4,yes,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Store.java:11,no,private static LinkedList<Store> stores = new LinkedList<>();,private static LinkedList<Store> stores;,yes,step 5,yes,no
+Sweet_Management,Features/operations_on_product.feature,3,src/main/java/models/Store.java:11,no,private static LinkedList<Store> stores = new LinkedList<>();,private static LinkedList<Store> stores;,yes,group 4 5,yes,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/Store.java:33,no,return id;,return 0;,no,step 10,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/Store.java:33,no,return id;,return 0;,no,step 11,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/Store.java:33,no,return id;,return 0;,no,step 12,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/Store.java:33,yes,return id;,return 0;,no,group 10 11 12,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/services/ProductService.java:47,no,"LOGGER.warning(String.format(""Product with ID %d not found."", id));",;,no,step 10,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/services/ProductService.java:47,no,"LOGGER.warning(String.format(""Product with ID %d not found."", id));",;,no,step 11,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/services/ProductService.java:47,yes,"LOGGER.warning(String.format(""Product with ID %d not found."", id));",;,no,step 12,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/services/ProductService.java:47,yes,"LOGGER.warning(String.format(""Product with ID %d not found."", id));",;,no,group 10 11 12,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/services/ProductService.java:46,no,if (LOGGER.isLoggable(Level.WARNING)) {,if (false) {,no,step 10,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/services/ProductService.java:46,no,if (LOGGER.isLoggable(Level.WARNING)) {,if (false) {,no,step 11,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/services/ProductService.java:46,yes,if (LOGGER.isLoggable(Level.WARNING)) {,if (false) {,no,step 12,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/services/ProductService.java:46,yes,if (LOGGER.isLoggable(Level.WARNING)) {,if (false) {,no,group 10 11 12,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:35,no,return this;,return null;,yes,step 10,yes,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:35,no,return this;,return null;,yes,step 11,yes,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:35,no,return this;,return null;,yes,step 12,yes,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:35,no,return this;,return null;,yes,group 10 11 12,yes,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:19,no,this.password = password;,;,no,step 10,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:19,no,this.password = password;,;,no,step 11,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:19,no,this.password = password;,;,no,step 12,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:19,no,this.password = password;,;,no,group 10 11 12,,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:40,no,return this;,return null;,yes,step 10,yes,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:40,no,return this;,return null;,yes,step 11,yes,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:40,no,return this;,return null;,yes,step 12,yes,no
+Sweet_Management,Features/operations_on_product.feature,9,src/main/java/models/StoreBuilder.java:40,no,return this;,return null;,yes,group 10 11 12,yes,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/services/ProductService.java:73,no,"LOGGER.warning(String.format(""Product with ID %d not found."", id));",;,no,step 17,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/services/ProductService.java:73,no,"LOGGER.warning(String.format(""Product with ID %d not found."", id));",;,no,step 18,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/services/ProductService.java:73,yes,"LOGGER.warning(String.format(""Product with ID %d not found."", id));",;,no,step 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/services/ProductService.java:73,yes,"LOGGER.warning(String.format(""Product with ID %d not found."", id));",;,no,group 17 18 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/Store.java:33,no,return id;,return 0;,no,step 17,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/Store.java:33,yes,return id;,return 0;,no,step 18,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/Store.java:33,no,return id;,return 0;,no,step 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/Store.java:33,yes,return id;,return 0;,no,group 17 18 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/services/ProductService.java:72,no,if (LOGGER.isLoggable(Level.WARNING)) {,if (false) {,no,step 17,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/services/ProductService.java:72,no,if (LOGGER.isLoggable(Level.WARNING)) {,if (false) {,no,step 18,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/services/ProductService.java:72,yes,if (LOGGER.isLoggable(Level.WARNING)) {,if (false) {,no,step 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/services/ProductService.java:72,yes,if (LOGGER.isLoggable(Level.WARNING)) {,if (false) {,no,group 17 18 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/StoreBuilder.java:44,no,this.address = address;,;,no,step 17,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/StoreBuilder.java:44,no,this.address = address;,;,no,step 18,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/StoreBuilder.java:44,no,this.address = address;,;,no,step 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/StoreBuilder.java:44,no,this.address = address;,;,no,group 17 18 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/Products.java:20,no,this.dietaryInfo = dietaryInfo;,;,no,step 17,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/Products.java:20,no,this.dietaryInfo = dietaryInfo;,;,no,step 18,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/Products.java:20,no,this.dietaryInfo = dietaryInfo;,;,no,step 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/Products.java:20,no,this.dietaryInfo = dietaryInfo;,;,no,group 17 18 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/NormalUser.java:21,no,this.city = city;,;,no,step 17,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/NormalUser.java:21,no,this.city = city;,;,no,step 18,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/NormalUser.java:21,no,this.city = city;,;,no,step 19,,no
+Sweet_Management,Features/operations_on_product.feature,16,src/main/java/models/NormalUser.java:21,no,this.city = city;,;,no,group 17 18 19,,no
+Sweet_Management,Features/user_management.feature,3,src/main/java/models/GeneralUser.java:10,no,this.password = password;,;,no,step 4,,no
+Sweet_Management,Features/user_management.feature,3,src/main/java/models/NormalUser.java:23,no,this.message = new LinkedList<>();,this.message = null;,no,step 4,,no
+Sweet_Management,Features/user_management.feature,3,src/main/java/models/NormalUser.java:42,no,return allUsers;,return null;,yes,step 4,yes,no
+Sweet_Management,Features/user_management.feature,3,src/main/java/services/UserService.java:13,no,String city = normalUser.getCity();,String city = null;,no,step 4,,no
+Sweet_Management,Features/user_management.feature,3,src/main/java/models/NormalUser.java:11,no,private static int nextId = 1;,private static int nextId;,no,step 4,,no
+Sweet_Management,Features/user_management.feature,3,src/main/java/models/NormalUser.java:20,no,this.phone = phone;,;,no,step 4,,no
+Sweet_Management,Features/user_management.feature,9,src/main/java/models/NormalUser.java:71,no,return city;,return null;,no,step 10,,no
+Sweet_Management,Features/user_management.feature,9,src/main/java/models/NormalUser.java:42,no,return allUsers;,return null;,yes,step 10,yes,no
+Sweet_Management,Features/user_management.feature,9,src/main/java/models/GeneralUser.java:15,no,return username;,return null;,yes,step 10,yes,no
+Sweet_Management,Features/user_management.feature,9,src/main/java/models/NormalUser.java:13,no,private static final LinkedList<NormalUser> allUsers = new LinkedList<>();,private static final LinkedList<NormalUser> allUsers = null;,yes,step 10,yes,no
+Sweet_Management,Features/user_management.feature,9,src/main/java/services/UserService.java:32,no,if (cityUsers.containsKey(normalUsername)) {,if (false) {,yes,step 10,yes,no
+Sweet_Management,Features/user_management.feature,9,src/main/java/models/GeneralUser.java:9,no,this.username = username;,;,no,step 10,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:23,no,usersByCity.values().removeIf(map -> map.isEmpty());,;,no,step 16,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:23,yes,usersByCity.values().removeIf(map -> map.isEmpty());,;,no,step 17,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:23,yes,usersByCity.values().removeIf(map -> map.isEmpty());,;,no,group 16 17 18,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/models/GeneralUser.java:10,no,this.password = password;,;,no,step 16,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/models/GeneralUser.java:10,yes,this.password = password;,;,no,step 17,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/models/GeneralUser.java:10,yes,this.password = password;,;,no,group 16 17 18,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:20,no,if (cityUsers.containsKey(normalUsername)) {,if (false) {,yes,step 16,yes,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:20,yes,if (cityUsers.containsKey(normalUsername)) {,if (false) {,yes,step 17,no (the line does not run),yes
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:20,yes,if (cityUsers.containsKey(normalUsername)) {,if (false) {,yes,group 16 17 18,no (the line does not run),yes
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:10,no,"private Map<String, Map<String, NormalUser>> usersByCity = new HashMap<>();","private Map<String, Map<String, NormalUser>> usersByCity;",yes,step 16,yes,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:10,no,"private Map<String, Map<String, NormalUser>> usersByCity = new HashMap<>();","private Map<String, Map<String, NormalUser>> usersByCity;",yes,step 17,yes,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:10,no,"private Map<String, Map<String, NormalUser>> usersByCity = new HashMap<>();","private Map<String, Map<String, NormalUser>> usersByCity;",yes,group 16 17 18,yes,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/models/NormalUser.java:13,no,private static final LinkedList<NormalUser> allUsers = new LinkedList<>();,private static final LinkedList<NormalUser> allUsers = null;,yes,step 16,yes,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/models/NormalUser.java:13,yes,private static final LinkedList<NormalUser> allUsers = new LinkedList<>();,private static final LinkedList<NormalUser> allUsers = null;,yes,step 17,no (the line does not run),yes
+Sweet_Management,Features/user_management.feature,15,src/main/java/models/NormalUser.java:13,yes,private static final LinkedList<NormalUser> allUsers = new LinkedList<>();,private static final LinkedList<NormalUser> allUsers = null;,yes,group 16 17 18,no (the line does not run),yes
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:22,no,if (cityUsers.isEmpty()) {,if (false) {,no,step 16,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:22,yes,if (cityUsers.isEmpty()) {,if (false) {,no,step 17,,no
+Sweet_Management,Features/user_management.feature,15,src/main/java/services/UserService.java:22,yes,if (cityUsers.isEmpty()) {,if (false) {,no,group 16 17 18,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/GeneralUser.java:9,no,this.username = username;,;,no,step 22,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/GeneralUser.java:9,yes,this.username = username;,;,no,step 23,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/GeneralUser.java:9,yes,this.username = username;,;,no,group 22 23 24,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/NormalUser.java:23,no,this.message = new LinkedList<>();,this.message = null;,no,step 22,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/NormalUser.java:23,yes,this.message = new LinkedList<>();,this.message = null;,no,step 23,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/NormalUser.java:23,yes,this.message = new LinkedList<>();,this.message = null;,no,group 22 23 24,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/NormalUser.java:20,no,this.phone = phone;,;,no,step 22,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/NormalUser.java:20,yes,this.phone = phone;,;,no,step 23,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/NormalUser.java:20,yes,this.phone = phone;,;,no,group 22 23 24,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/services/UserService.java:10,no,"private Map<String, Map<String, NormalUser>> usersByCity = new HashMap<>();","private Map<String, Map<String, NormalUser>> usersByCity;",yes,step 22,yes,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/services/UserService.java:10,no,"private Map<String, Map<String, NormalUser>> usersByCity = new HashMap<>();","private Map<String, Map<String, NormalUser>> usersByCity;",yes,step 23,yes,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/services/UserService.java:10,no,"private Map<String, Map<String, NormalUser>> usersByCity = new HashMap<>();","private Map<String, Map<String, NormalUser>> usersByCity;",yes,group 22 23 24,yes,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/GeneralUser.java:10,no,this.password = password;,;,no,step 22,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/GeneralUser.java:10,yes,this.password = password;,;,no,step 23,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/models/GeneralUser.java:10,yes,this.password = password;,;,no,group 22 23 24,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/services/UserService.java:22,no,if (cityUsers.isEmpty()) {,if (false) {,no,step 22,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/services/UserService.java:22,yes,if (cityUsers.isEmpty()) {,if (false) {,no,step 23,,no
+Sweet_Management,Features/user_management.feature,21,src/main/java/services/UserService.java:22,yes,if (cityUsers.isEmpty()) {,if (false) {,no,group 22 23 24,,no

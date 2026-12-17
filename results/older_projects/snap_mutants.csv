@@ -1,0 +1,577 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+snap,features/il-ea.feature,7,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,7,snap_financial_factors/benefit_estimate/benefit_estimate.py:186,no,"tests = [net_income_test, asset_test, gross_income_test]",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,7,snap_financial_factors/calculations/benefit_amount_estimate.py:32,no,if self.use_emergency_allotment:,if False:,no,step 5,,no
+snap,features/il-ea.feature,7,snap_financial_factors/income/income_result.py:20,no,self.sort_order = sort_order,pass,no,step 5,,no
+snap,features/il-ea.feature,7,snap_financial_factors/income/net_income.py:97,no,for deduction_explanation in deduction_explanations:,for deduction_explanation in []:,no,step 5,,no
+snap,features/il-ea.feature,7,snap_financial_factors/deductions/excess_shelter_deduction.py:130,no,if self.household_includes_elderly_or_disabled:,if False:,no,step 5,,no
+snap,features/il-ea.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,17,snap_financial_factors/calculations/benefit_amount_result.py:19,no,self.explanation = explanation,pass,no,step 5,,no
+snap,features/il-ea.feature,17,snap_financial_factors/deductions/dependent_care_deduction.py:10,no,self.dependent_care_costs = dependent_care_costs,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,17,snap_financial_factors/input_data/input_data.py:23,no,self.utility_costs = input_data['utility_costs'],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,17,snap_financial_factors/income/net_income.py:121,no,excess_shelter_calculation = excess_shelter_deduction_calcualtor.calculate(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:105,no,if half_adjusted_income > shelter_costs:,if False:,no,step 5,,no
+snap,features/il-ea.feature,27,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,27,snap_financial_factors/benefit_estimate/benefit_estimate.py:51,no,net_income = eligibility_calculation['net_income'],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,27,snap_financial_factors/income/net_income.py:50,no,self.standard_medical_deduction = standard_medical_deduction,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,27,snap_financial_factors/benefit_estimate/benefit_estimate.py:32,no,self.state_options_data = FetchProgramData('state_options.yaml').parse_data(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,27,snap_financial_factors/input_data/input_data.py:19,no,self.medical_expenses_for_elderly_or_disabled = input_data['medical_expenses_for_elderly_or_disabled'],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,27,snap_financial_factors/program_data_api/fetch_max_allotments.py:9,no,self.state_or_territory = state_or_territory,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,37,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,37,snap_financial_factors/income/gross_income.py:12,no,self.monthly_non_job_income = input_data.monthly_non_job_income,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,37,snap_financial_factors/deductions/excess_shelter_deduction.py:102,no,explanation.append(utilities_explanation),pass,no,step 5,,no
+snap,features/il-ea.feature,37,snap_financial_factors/benefit_estimate/benefit_estimate.py:48,no,eligibility_calculation = self.__eligibility_calculation(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,37,snap_financial_factors/income/net_income.py:144,no,"for index, deduction_value in enumerate(applicable_deductions):","for index, deduction_value in []:",no,step 5,,no
+snap,features/il-ea.feature,37,snap_financial_factors/income/net_income.py:38,no,self.utility_costs = input_data.utility_costs,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:14,no,self.state_or_territory = state_or_territory,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:14,no,self.state_or_territory = state_or_territory,pass,yes,step 54,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:14,yes,self.state_or_territory = state_or_territory,pass,yes,step 55,no (the line does not run),yes
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:14,yes,self.state_or_territory = state_or_territory,pass,yes,group 5 54 55,no (the line does not run),yes
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:31,no,return max_shelter_deductions['maximum_shelter_deduction'][state_lookup_key][self.fiscal_year],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:31,no,return max_shelter_deductions['maximum_shelter_deduction'][state_lookup_key][self.fiscal_year],pass,yes,step 54,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:31,yes,return max_shelter_deductions['maximum_shelter_deduction'][state_lookup_key][self.fiscal_year],pass,yes,step 55,no (the line does not run),yes
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:31,yes,return max_shelter_deductions['maximum_shelter_deduction'][state_lookup_key][self.fiscal_year],pass,yes,group 5 54 55,no (the line does not run),yes
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:151,no,if raw_deduction_amount > maximum_shelter_deduction:,if False:,no,step 5,,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:151,no,if raw_deduction_amount > maximum_shelter_deduction:,if False:,no,step 54,,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:151,yes,if raw_deduction_amount > maximum_shelter_deduction:,if False:,no,step 55,,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:151,yes,if raw_deduction_amount > maximum_shelter_deduction:,if False:,no,group 5 54 55,,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/validate_state_options.py:32,no,"self.validate_state_data(state_abbreviation, state_data)",pass,no,step 5,,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/validate_state_options.py:32,no,"self.validate_state_data(state_abbreviation, state_data)",pass,no,step 54,,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/validate_state_options.py:32,no,"self.validate_state_data(state_abbreviation, state_data)",pass,no,step 55,,no
+snap,features/il-ea.feature,47,snap_financial_factors/program_data_api/validate_state_options.py:32,no,"self.validate_state_data(state_abbreviation, state_data)",pass,no,group 5 54 55,,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:44,no,half_adjusted_income = round(self.adjusted_income / 2),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:44,no,half_adjusted_income = round(self.adjusted_income / 2),pass,yes,step 54,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:44,no,half_adjusted_income = round(self.adjusted_income / 2),pass,yes,step 55,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:44,no,half_adjusted_income = round(self.adjusted_income / 2),pass,yes,group 5 54 55,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:24,no,self.adjusted_income = adjusted_income,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:24,no,self.adjusted_income = adjusted_income,pass,yes,step 54,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:24,no,self.adjusted_income = adjusted_income,pass,yes,step 55,yes,no
+snap,features/il-ea.feature,47,snap_financial_factors/deductions/excess_shelter_deduction.py:24,no,self.adjusted_income = adjusted_income,pass,yes,group 5 54 55,yes,no
+snap,features/il-ea.feature,60,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,60,snap_financial_factors/input_data/parse_input_data.py:42,no,"self.handle_required_integer_input(input_data=input_data, input_key=input_key)",pass,no,step 5,,no
+snap,features/il-ea.feature,60,snap_financial_factors/calculations/benefit_amount_estimate.py:32,no,if self.use_emergency_allotment:,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,60,snap_financial_factors/income/net_income.py:93,no,calculation = deduction.calculate(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,60,snap_financial_factors/input_data/parse_input_data.py:80,no,if input_value is None:,if False:,no,step 5,,no
+snap,features/il-ea.feature,60,snap_financial_factors/program_data_api/fetch_income_limits.py:15,no,scale = self.income_limit_data[income_type][self.state_lookup_key()][2020],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,70,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,70,snap_financial_factors/deductions/excess_shelter_deduction.py:105,no,if half_adjusted_income > shelter_costs:,if False:,no,step 5,,no
+snap,features/il-ea.feature,70,snap_financial_factors/benefit_estimate/benefit_estimate.py:21,no,self.input_data = parsed_input_data,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,70,snap_financial_factors/program_data_api/fetch_income_limits.py:17,no,if (0 < self.household_size < 9):,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,70,snap_financial_factors/income/net_income.py:146,no,"total_deductions_math_explanation += f""${deduction_value} = """,pass,no,step 5,,no
+snap,features/il-ea.feature,70,snap_financial_factors/input_data/parse_input_data.py:93,no,"input_value = input_data.get(input_key, None)",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,80,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,80,snap_financial_factors/income/net_income.py:123,no,excess_shelter_calculation_explanation = excess_shelter_calculation.explanation,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,80,snap_financial_factors/benefit_estimate/benefit_estimate.py:57,no,state_website = self.state_options_data[self.state_or_territory][2020]['website'],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,80,snap_financial_factors/input_data/parse_input_data.py:66,no,"self.set_optional_integer_input(input_data=input_data, input_key=input_key)",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,80,snap_financial_factors/program_data_api/fetch_max_allotments.py:26,no,if (0 < self.household_size < 9):,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,80,snap_financial_factors/program_data_api/fetch_program_data.py:11,no,self.filename = filename,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,90,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,90,snap_financial_factors/benefit_estimate/benefit_estimate.py:121,no,if standard_medical_deduction:,if False:,no,step 5,,no
+snap,features/il-ea.feature,90,snap_financial_factors/income/net_income.py:39,no,self.utility_allowance = input_data.utility_allowance,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,90,snap_financial_factors/benefit_estimate/benefit_estimate.py:159,no,gross_income = gross_income_calculation.result,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,90,snap_financial_factors/program_data_api/validate_state_options.py:14,no,"mandatory_standard_utility_allowances = state_data.get('mandatory_standard_utility_allowances', None)",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,90,snap_financial_factors/deductions/earned_income_deduction.py:10,no,self.monthly_job_income = monthly_job_income,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,100,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 106,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 106,no (the line does not run),yes
+snap,features/il-ea.feature,100,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/il-ea.feature,100,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 106,,no
+snap,features/il-ea.feature,100,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 106,,no
+snap,features/il-ea.feature,100,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 106,no (the line does not run),yes
+snap,features/il-ea.feature,100,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 106,no (the line does not run),yes
+snap,features/il-ea.feature,100,snap_financial_factors/income/net_income.py:38,no,self.utility_costs = input_data.utility_costs,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/income/net_income.py:38,no,self.utility_costs = input_data.utility_costs,pass,yes,step 106,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/income/net_income.py:38,no,self.utility_costs = input_data.utility_costs,pass,yes,group 5 106,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/benefit_estimate/benefit_estimate.py:85,no,mandatory_standard_utility_allowances = state_options['mandatory_standard_utility_allowances'],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/benefit_estimate/benefit_estimate.py:85,no,mandatory_standard_utility_allowances = state_options['mandatory_standard_utility_allowances'],pass,yes,step 106,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/benefit_estimate/benefit_estimate.py:85,no,mandatory_standard_utility_allowances = state_options['mandatory_standard_utility_allowances'],pass,yes,group 5 106,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/program_data_api/validate_state_options.py:31,no,state_data = self.state_options_data[state_abbreviation][2020],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/program_data_api/validate_state_options.py:31,no,state_data = self.state_options_data[state_abbreviation][2020],pass,yes,step 106,yes,no
+snap,features/il-ea.feature,100,snap_financial_factors/program_data_api/validate_state_options.py:31,no,state_data = self.state_options_data[state_abbreviation][2020],pass,yes,group 5 106,yes,no
+snap,features/il-ea.feature,111,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,111,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 117,yes,no
+snap,features/il-ea.feature,111,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 117,no (the line does not run),yes
+snap,features/il-ea.feature,111,snap_financial_factors/input_data/parse_input_data.py:153,no,return 0,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,111,snap_financial_factors/input_data/parse_input_data.py:153,yes,return 0,pass,yes,step 117,no (the line does not run),yes
+snap,features/il-ea.feature,111,snap_financial_factors/input_data/parse_input_data.py:153,yes,return 0,pass,yes,group 5 117,no (the line does not run),yes
+snap,features/il-ea.feature,111,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/il-ea.feature,111,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 117,,no
+snap,features/il-ea.feature,111,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 117,,no
+snap,features/il-ea.feature,111,snap_financial_factors/income/net_income.py:97,no,for deduction_explanation in deduction_explanations:,for deduction_explanation in []:,no,step 5,,no
+snap,features/il-ea.feature,111,snap_financial_factors/income/net_income.py:97,no,for deduction_explanation in deduction_explanations:,for deduction_explanation in []:,no,step 117,,no
+snap,features/il-ea.feature,111,snap_financial_factors/income/net_income.py:97,no,for deduction_explanation in deduction_explanations:,for deduction_explanation in []:,no,group 5 117,,no
+snap,features/il-ea.feature,111,snap_financial_factors/benefit_estimate/benefit_estimate.py:22,no,self.state_or_territory = self.input_data.state_or_territory,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,111,snap_financial_factors/benefit_estimate/benefit_estimate.py:22,no,self.state_or_territory = self.input_data.state_or_territory,pass,yes,step 117,yes,no
+snap,features/il-ea.feature,111,snap_financial_factors/benefit_estimate/benefit_estimate.py:22,no,self.state_or_territory = self.input_data.state_or_territory,pass,yes,group 5 117,yes,no
+snap,features/il-ea.feature,111,snap_financial_factors/program_data_api/validate_state_options.py:14,no,"mandatory_standard_utility_allowances = state_data.get('mandatory_standard_utility_allowances', None)",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,111,snap_financial_factors/program_data_api/validate_state_options.py:14,no,"mandatory_standard_utility_allowances = state_data.get('mandatory_standard_utility_allowances', None)",pass,yes,step 117,yes,no
+snap,features/il-ea.feature,111,snap_financial_factors/program_data_api/validate_state_options.py:14,no,"mandatory_standard_utility_allowances = state_data.get('mandatory_standard_utility_allowances', None)",pass,yes,group 5 117,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,122,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 128,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 128,no (the line does not run),yes
+snap,features/il-ea.feature,122,snap_financial_factors/deductions/medical_expenses_deduction.py:46,no,if 35 >= self.medical_expenses_for_elderly_or_disabled:,if False:,no,step 5,,no
+snap,features/il-ea.feature,122,snap_financial_factors/deductions/medical_expenses_deduction.py:46,yes,if 35 >= self.medical_expenses_for_elderly_or_disabled:,if False:,no,step 128,,no
+snap,features/il-ea.feature,122,snap_financial_factors/deductions/medical_expenses_deduction.py:46,yes,if 35 >= self.medical_expenses_for_elderly_or_disabled:,if False:,no,group 5 128,,no
+snap,features/il-ea.feature,122,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 128,no (the line does not run),yes
+snap,features/il-ea.feature,122,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 128,no (the line does not run),yes
+snap,features/il-ea.feature,122,snap_financial_factors/benefit_estimate/benefit_estimate.py:241,no,return amount_estimate.calculate(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/benefit_estimate/benefit_estimate.py:241,no,return amount_estimate.calculate(),pass,yes,step 128,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/benefit_estimate/benefit_estimate.py:241,no,return amount_estimate.calculate(),pass,yes,group 5 128,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/input_data/parse_input_data.py:146,no,input_data[input_key] = self.parse_optional_integer_input(input_key),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/input_data/parse_input_data.py:146,no,input_data[input_key] = self.parse_optional_integer_input(input_key),pass,yes,step 128,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/input_data/parse_input_data.py:146,no,input_data[input_key] = self.parse_optional_integer_input(input_key),pass,yes,group 5 128,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/deductions/excess_shelter_deduction.py:69,no,"start_utilities_explanation = (""Now let's factor in utility costs."")",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/deductions/excess_shelter_deduction.py:69,no,"start_utilities_explanation = (""Now let's factor in utility costs."")",pass,yes,step 128,yes,no
+snap,features/il-ea.feature,122,snap_financial_factors/deductions/excess_shelter_deduction.py:69,no,"start_utilities_explanation = (""Now let's factor in utility costs."")",pass,yes,group 5 128,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,133,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 139,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 139,no (the line does not run),yes
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/medical_expenses_deduction.py:62,no,if expenses_above_standard:,if False:,no,step 5,,no
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/medical_expenses_deduction.py:62,yes,if expenses_above_standard:,if False:,no,step 139,,no
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/medical_expenses_deduction.py:62,yes,if expenses_above_standard:,if False:,no,group 5 139,,no
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/medical_expenses_deduction.py:56,no,if self.standard_medical_deduction is True:,if False:,no,step 5,,no
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/medical_expenses_deduction.py:56,yes,if self.standard_medical_deduction is True:,if False:,no,step 139,,no
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/medical_expenses_deduction.py:56,yes,if self.standard_medical_deduction is True:,if False:,no,group 5 139,,no
+snap,features/il-ea.feature,133,snap_financial_factors/income/net_income.py:36,no,self.rent_or_mortgage = input_data.rent_or_mortgage,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/income/net_income.py:36,no,self.rent_or_mortgage = input_data.rent_or_mortgage,pass,yes,step 139,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/income/net_income.py:36,no,self.rent_or_mortgage = input_data.rent_or_mortgage,pass,yes,group 5 139,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/input_data/parse_input_data.py:107,no,"if input_value in [True, False, None]:",if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/input_data/parse_input_data.py:107,no,"if input_value in [True, False, None]:",if False:,yes,step 139,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/input_data/parse_input_data.py:107,no,"if input_value in [True, False, None]:",if False:,yes,group 5 139,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/excess_shelter_deduction.py:32,no,self.utility_allowance = utility_allowance,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/excess_shelter_deduction.py:32,no,self.utility_allowance = utility_allowance,pass,yes,step 139,yes,no
+snap,features/il-ea.feature,133,snap_financial_factors/deductions/excess_shelter_deduction.py:32,no,self.utility_allowance = utility_allowance,pass,yes,group 5 139,yes,no
+snap,features/il-ea.feature,144,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/il-ea.feature,144,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 150,,no
+snap,features/il-ea.feature,144,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 150,,no
+snap,features/il-ea.feature,144,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,144,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 150,yes,no
+snap,features/il-ea.feature,144,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 150,no (the line does not run),yes
+snap,features/il-ea.feature,144,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,no,step 5,,no
+snap,features/il-ea.feature,144,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,no,step 150,,no
+snap,features/il-ea.feature,144,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,no,group 5 150,,no
+snap,features/il-ea.feature,144,snap_financial_factors/deductions/excess_shelter_deduction.py:26,no,self.homeowners_insurance_and_taxes = homeowners_insurance_and_taxes,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,144,snap_financial_factors/deductions/excess_shelter_deduction.py:26,no,self.homeowners_insurance_and_taxes = homeowners_insurance_and_taxes,pass,yes,step 150,yes,no
+snap,features/il-ea.feature,144,snap_financial_factors/deductions/excess_shelter_deduction.py:26,no,self.homeowners_insurance_and_taxes = homeowners_insurance_and_taxes,pass,yes,group 5 150,yes,no
+snap,features/il-ea.feature,144,snap_financial_factors/income/income_result.py:19,no,self.explanation = explanation,pass,no,step 5,,no
+snap,features/il-ea.feature,144,snap_financial_factors/income/income_result.py:19,no,self.explanation = explanation,pass,no,step 150,,no
+snap,features/il-ea.feature,144,snap_financial_factors/income/income_result.py:19,no,self.explanation = explanation,pass,no,group 5 150,,no
+snap,features/il-ea.feature,144,snap_financial_factors/income/net_income.py:51,no,self.standard_medical_deduction_amount = standard_medical_deduction_amount,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,144,snap_financial_factors/income/net_income.py:51,no,self.standard_medical_deduction_amount = standard_medical_deduction_amount,pass,yes,step 150,yes,no
+snap,features/il-ea.feature,144,snap_financial_factors/income/net_income.py:51,no,self.standard_medical_deduction_amount = standard_medical_deduction_amount,pass,yes,group 5 150,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,155,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 161,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 161,no (the line does not run),yes
+snap,features/il-ea.feature,155,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 161,no (the line does not run),yes
+snap,features/il-ea.feature,155,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 161,no (the line does not run),yes
+snap,features/il-ea.feature,155,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/il-ea.feature,155,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 161,,no
+snap,features/il-ea.feature,155,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 161,,no
+snap,features/il-ea.feature,155,snap_financial_factors/program_data_api/fetch_standard_deductions.py:35,no,scale = standard_deductions['standard_deduction'][state_lookup_key][self.fiscal_year],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/program_data_api/fetch_standard_deductions.py:35,no,scale = standard_deductions['standard_deduction'][state_lookup_key][self.fiscal_year],pass,yes,step 161,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/program_data_api/fetch_standard_deductions.py:35,no,scale = standard_deductions['standard_deduction'][state_lookup_key][self.fiscal_year],pass,yes,group 5 161,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/deductions/standard_deduction.py:28,no,standard_deduction_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,step 5,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/deductions/standard_deduction.py:28,no,standard_deduction_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,step 161,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/deductions/standard_deduction.py:28,no,standard_deduction_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,group 5 161,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/income/gross_income.py:31,no,explanation = [],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/income/gross_income.py:31,no,explanation = [],pass,yes,step 161,yes,no
+snap,features/il-ea.feature,155,snap_financial_factors/income/gross_income.py:31,no,explanation = [],pass,yes,group 5 161,yes,no
+snap,features/il-ea.feature,166,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,166,snap_financial_factors/income/net_income.py:60,no,explanation.append(explanation_intro),pass,no,step 5,,no
+snap,features/il-ea.feature,166,snap_financial_factors/income/income_result.py:17,no,self.name = name,pass,no,step 5,,no
+snap,features/il-ea.feature,166,snap_financial_factors/deductions/child_support_payments_deduction.py:16,no,if self.child_support_payments_treatment != 'DEDUCT':,if False:,no,step 5,,no
+snap,features/il-ea.feature,166,snap_financial_factors/input_data/parse_input_data.py:72,no,if self.valid:,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,166,snap_financial_factors/input_data/input_data.py:20,no,self.court_ordered_child_support_payments = input_data['court_ordered_child_support_payments'],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,178,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,178,snap_financial_factors/program_data_api/fetch_income_limits.py:18,no,return scale[self.household_size],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,178,snap_financial_factors/benefit_estimate/benefit_estimate.py:23,no,self.monthly_job_income = self.input_data.monthly_job_income,pass,no,step 5,,no
+snap,features/il-ea.feature,178,snap_financial_factors/program_data_api/fetch_max_allotments.py:27,no,return scale[self.household_size],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,178,snap_financial_factors/deductions/excess_shelter_deduction.py:30,no,self.max_shelter_deductions = max_shelter_deductions,pass,no,step 5,,no
+snap,features/il-ea.feature,178,snap_financial_factors/benefit_estimate/benefit_estimate.py:48,no,eligibility_calculation = self.__eligibility_calculation(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,190,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,190,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 196,no (the line does not run),yes
+snap,features/il-ea.feature,190,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 196,no (the line does not run),yes
+snap,features/il-ea.feature,190,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,190,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 196,yes,no
+snap,features/il-ea.feature,190,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 196,no (the line does not run),yes
+snap,features/il-ea.feature,190,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/il-ea.feature,190,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 196,,no
+snap,features/il-ea.feature,190,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 196,,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/excess_shelter_deduction.py:69,no,"start_utilities_explanation = (""Now let's factor in utility costs."")",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/excess_shelter_deduction.py:69,no,"start_utilities_explanation = (""Now let's factor in utility costs."")",pass,yes,step 196,yes,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/excess_shelter_deduction.py:69,no,"start_utilities_explanation = (""Now let's factor in utility costs."")",pass,yes,group 5 196,yes,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/excess_shelter_deduction.py:31,no,self.utility_costs = utility_costs,pass,no,step 5,,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/excess_shelter_deduction.py:31,no,self.utility_costs = utility_costs,pass,no,step 196,,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/excess_shelter_deduction.py:31,no,self.utility_costs = utility_costs,pass,no,group 5 196,,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/child_support_payments_deduction.py:13,no,self.court_ordered_child_support_payments = court_ordered_child_support_payments,pass,no,step 5,,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/child_support_payments_deduction.py:13,no,self.court_ordered_child_support_payments = court_ordered_child_support_payments,pass,no,step 196,,no
+snap,features/il-ea.feature,190,snap_financial_factors/deductions/child_support_payments_deduction.py:13,no,self.court_ordered_child_support_payments = court_ordered_child_support_payments,pass,no,group 5 196,,no
+snap,features/il-ea.feature,201,snap_financial_factors/deductions/excess_shelter_deduction.py:126,no,explanation.append(excess_shelter_costs_math_explanation),pass,no,step 5,,no
+snap,features/il-ea.feature,201,snap_financial_factors/deductions/excess_shelter_deduction.py:126,yes,explanation.append(excess_shelter_costs_math_explanation),pass,no,step 207,,no
+snap,features/il-ea.feature,201,snap_financial_factors/deductions/excess_shelter_deduction.py:126,yes,explanation.append(excess_shelter_costs_math_explanation),pass,no,group 5 207,,no
+snap,features/il-ea.feature,201,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:28,no,state_lookup_key = self.state_lookup_key(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:28,yes,state_lookup_key = self.state_lookup_key(),pass,yes,step 207,no (the line does not run),yes
+snap,features/il-ea.feature,201,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:28,yes,state_lookup_key = self.state_lookup_key(),pass,yes,group 5 207,no (the line does not run),yes
+snap,features/il-ea.feature,201,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/il-ea.feature,201,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 207,,no
+snap,features/il-ea.feature,201,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 207,,no
+snap,features/il-ea.feature,201,snap_financial_factors/income/net_income.py:35,no,self.court_ordered_child_support_payments = input_data.court_ordered_child_support_payments,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/income/net_income.py:35,no,self.court_ordered_child_support_payments = input_data.court_ordered_child_support_payments,pass,yes,step 207,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/income/net_income.py:35,no,self.court_ordered_child_support_payments = input_data.court_ordered_child_support_payments,pass,yes,group 5 207,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/deductions/excess_shelter_deduction.py:73,no,if self.utility_allowance is None or self.utility_allowance == 'NONE':,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/deductions/excess_shelter_deduction.py:73,no,if self.utility_allowance is None or self.utility_allowance == 'NONE':,if False:,yes,step 207,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/deductions/excess_shelter_deduction.py:73,no,if self.utility_allowance is None or self.utility_allowance == 'NONE':,if False:,yes,group 5 207,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/input_data/parse_input_data.py:120,no,if input_value is None or input_value == '':,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/input_data/parse_input_data.py:120,no,if input_value is None or input_value == '':,if False:,yes,step 207,yes,no
+snap,features/il-ea.feature,201,snap_financial_factors/input_data/parse_input_data.py:120,no,if input_value is None or input_value == '':,if False:,yes,group 5 207,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 218,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 218,no (the line does not run),yes
+snap,features/il-ea.feature,212,snap_financial_factors/deductions/excess_shelter_deduction.py:131,no,deduction_amount = raw_deduction_amount,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/deductions/excess_shelter_deduction.py:131,yes,deduction_amount = raw_deduction_amount,pass,yes,step 218,no (the line does not run),yes
+snap,features/il-ea.feature,212,snap_financial_factors/deductions/excess_shelter_deduction.py:131,yes,deduction_amount = raw_deduction_amount,pass,yes,group 5 218,no (the line does not run),yes
+snap,features/il-ea.feature,212,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 218,no (the line does not run),yes
+snap,features/il-ea.feature,212,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 218,no (the line does not run),yes
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:159,no,gross_income = gross_income_calculation.result,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:159,no,gross_income = gross_income_calculation.result,pass,yes,step 218,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:159,no,gross_income = gross_income_calculation.result,pass,yes,group 5 218,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:32,no,self.state_options_data = FetchProgramData('state_options.yaml').parse_data(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:32,no,self.state_options_data = FetchProgramData('state_options.yaml').parse_data(),pass,yes,step 218,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:32,no,self.state_options_data = FetchProgramData('state_options.yaml').parse_data(),pass,yes,group 5 218,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:153,no,household_size = self.household_size,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:153,no,household_size = self.household_size,pass,yes,step 218,yes,no
+snap,features/il-ea.feature,212,snap_financial_factors/benefit_estimate/benefit_estimate.py:153,no,household_size = self.household_size,pass,yes,group 5 218,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 229,no (the line does not run),yes
+snap,features/il-ea.feature,223,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 229,no (the line does not run),yes
+snap,features/il-ea.feature,223,snap_financial_factors/deductions/excess_shelter_deduction.py:113,no,raw_deduction_amount = shelter_costs - half_adjusted_income,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/deductions/excess_shelter_deduction.py:113,yes,raw_deduction_amount = shelter_costs - half_adjusted_income,pass,yes,step 229,no (the line does not run),yes
+snap,features/il-ea.feature,223,snap_financial_factors/deductions/excess_shelter_deduction.py:113,yes,raw_deduction_amount = shelter_costs - half_adjusted_income,pass,yes,group 5 229,no (the line does not run),yes
+snap,features/il-ea.feature,223,snap_financial_factors/deductions/excess_shelter_deduction.py:165,no,deduction_amount = raw_deduction_amount,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/deductions/excess_shelter_deduction.py:165,yes,deduction_amount = raw_deduction_amount,pass,yes,step 229,no (the line does not run),yes
+snap,features/il-ea.feature,223,snap_financial_factors/deductions/excess_shelter_deduction.py:165,yes,deduction_amount = raw_deduction_amount,pass,yes,group 5 229,no (the line does not run),yes
+snap,features/il-ea.feature,223,snap_financial_factors/benefit_estimate/benefit_estimate.py:58,no,use_emergency_allotment = self.__use_emergency_allotment(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/benefit_estimate/benefit_estimate.py:58,no,use_emergency_allotment = self.__use_emergency_allotment(),pass,yes,step 229,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/benefit_estimate/benefit_estimate.py:58,no,use_emergency_allotment = self.__use_emergency_allotment(),pass,yes,group 5 229,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/income/gross_income.py:11,no,self.monthly_job_income = input_data.monthly_job_income,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/income/gross_income.py:11,no,self.monthly_job_income = input_data.monthly_job_income,pass,yes,step 229,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/income/gross_income.py:11,no,self.monthly_job_income = input_data.monthly_job_income,pass,yes,group 5 229,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/income/net_income.py:49,no,self.standard_utility_allowances = standard_utility_allowances,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/income/net_income.py:49,no,self.standard_utility_allowances = standard_utility_allowances,pass,yes,step 229,yes,no
+snap,features/il-ea.feature,223,snap_financial_factors/income/net_income.py:49,no,self.standard_utility_allowances = standard_utility_allowances,pass,yes,group 5 229,yes,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:130,no,if self.household_includes_elderly_or_disabled:,if False:,no,step 5,,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:130,yes,if self.household_includes_elderly_or_disabled:,if False:,no,step 240,,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:130,yes,if self.household_includes_elderly_or_disabled:,if False:,no,group 5 240,,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:138,no,"return DeductionResult(result=deduction_amount, explanation=explanation)",pass,no,step 5,,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:138,yes,"return DeductionResult(result=deduction_amount, explanation=explanation)",pass,no,step 240,,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:138,yes,"return DeductionResult(result=deduction_amount, explanation=explanation)",pass,no,group 5 240,,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:113,no,raw_deduction_amount = shelter_costs - half_adjusted_income,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:113,yes,raw_deduction_amount = shelter_costs - half_adjusted_income,pass,yes,step 240,no (the line does not run),yes
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:113,yes,raw_deduction_amount = shelter_costs - half_adjusted_income,pass,yes,group 5 240,no (the line does not run),yes
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:50,no,explanation.append(half_adjusted_income_explanation),pass,no,step 5,,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:50,no,explanation.append(half_adjusted_income_explanation),pass,no,step 240,,no
+snap,features/il-ea.feature,234,snap_financial_factors/deductions/excess_shelter_deduction.py:50,no,explanation.append(half_adjusted_income_explanation),pass,no,group 5 240,,no
+snap,features/il-ea.feature,234,snap_financial_factors/program_data_api/validate_state_options.py:15,no,"standard_utility_allowances = state_data.get('standard_utility_allowances', None)",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,234,snap_financial_factors/program_data_api/validate_state_options.py:15,no,"standard_utility_allowances = state_data.get('standard_utility_allowances', None)",pass,yes,step 240,yes,no
+snap,features/il-ea.feature,234,snap_financial_factors/program_data_api/validate_state_options.py:15,no,"standard_utility_allowances = state_data.get('standard_utility_allowances', None)",pass,yes,group 5 240,yes,no
+snap,features/il-ea.feature,234,snap_financial_factors/input_data/input_data.py:19,no,self.medical_expenses_for_elderly_or_disabled = input_data['medical_expenses_for_elderly_or_disabled'],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,234,snap_financial_factors/input_data/input_data.py:19,no,self.medical_expenses_for_elderly_or_disabled = input_data['medical_expenses_for_elderly_or_disabled'],pass,yes,step 240,yes,no
+snap,features/il-ea.feature,234,snap_financial_factors/input_data/input_data.py:19,no,self.medical_expenses_for_elderly_or_disabled = input_data['medical_expenses_for_elderly_or_disabled'],pass,yes,group 5 240,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 251,no (the line does not run),yes
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 251,no (the line does not run),yes
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 251,,no
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 251,,no
+snap,features/il-ea.feature,245,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,245,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 251,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 251,no (the line does not run),yes
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:107,no,"if input_value in [True, False, None]:",if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:107,no,"if input_value in [True, False, None]:",if False:,yes,step 251,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/input_data/parse_input_data.py:107,no,"if input_value in [True, False, None]:",if False:,yes,group 5 251,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/calculations/benefit_amount_estimate.py:32,no,if self.use_emergency_allotment:,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/calculations/benefit_amount_estimate.py:32,no,if self.use_emergency_allotment:,if False:,yes,step 251,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/calculations/benefit_amount_estimate.py:32,no,if self.use_emergency_allotment:,if False:,yes,group 5 251,yes,no
+snap,features/il-ea.feature,245,snap_financial_factors/deductions/excess_shelter_deduction.py:50,no,explanation.append(half_adjusted_income_explanation),pass,no,step 5,,no
+snap,features/il-ea.feature,245,snap_financial_factors/deductions/excess_shelter_deduction.py:50,no,explanation.append(half_adjusted_income_explanation),pass,no,step 251,,no
+snap,features/il-ea.feature,245,snap_financial_factors/deductions/excess_shelter_deduction.py:50,no,explanation.append(half_adjusted_income_explanation),pass,no,group 5 251,,no
+snap,features/il-ea.feature,256,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,256,snap_financial_factors/income/net_income.py:37,no,self.homeowners_insurance_and_taxes = input_data.homeowners_insurance_and_taxes,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,256,snap_financial_factors/income/gross_income.py:31,no,explanation = [],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,256,snap_financial_factors/deductions/child_support_payments_deduction.py:16,no,if self.child_support_payments_treatment != 'DEDUCT':,if False:,no,step 5,,no
+snap,features/il-ea.feature,256,snap_financial_factors/calculations/benefit_amount_estimate.py:15,no,self.state_or_territory = state_or_territory,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,256,snap_financial_factors/benefit_estimate/benefit_estimate.py:221,no,return use_emergency_allotment,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:138,no,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 274,no (the line does not run),yes
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,group 5 274,no (the line does not run),yes
+snap,features/il-ea.feature,267,snap_financial_factors/deductions/excess_shelter_deduction.py:90,no,shelter_costs = base_shelter_costs + utility_allowance_amount,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,267,snap_financial_factors/deductions/excess_shelter_deduction.py:90,yes,shelter_costs = base_shelter_costs + utility_allowance_amount,pass,yes,step 274,no (the line does not run),yes
+snap,features/il-ea.feature,267,snap_financial_factors/deductions/excess_shelter_deduction.py:90,yes,shelter_costs = base_shelter_costs + utility_allowance_amount,pass,yes,group 5 274,no (the line does not run),yes
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:139,no,input_data['utility_allowance'] = input_value,pass,no,step 5,,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:139,yes,input_data['utility_allowance'] = input_value,pass,no,step 274,,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:139,yes,input_data['utility_allowance'] = input_value,pass,no,group 5 274,,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:65,no,for input_key in optional_integer_inputs:,for input_key in []:,yes,step 5,yes,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:65,no,for input_key in optional_integer_inputs:,for input_key in []:,yes,step 274,yes,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:65,no,for input_key in optional_integer_inputs:,for input_key in []:,yes,group 5 274,yes,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:80,no,if input_value is None:,if False:,no,step 5,,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:80,no,if input_value is None:,if False:,no,step 274,,no
+snap,features/il-ea.feature,267,snap_financial_factors/input_data/parse_input_data.py:80,no,if input_value is None:,if False:,no,group 5 274,,no
+snap,features/il-ea.feature,267,snap_financial_factors/income/gross_income.py:20,no,if self.court_ordered_child_support_payments == 0:,if False:,no,step 5,,no
+snap,features/il-ea.feature,267,snap_financial_factors/income/gross_income.py:20,no,if self.court_ordered_child_support_payments == 0:,if False:,no,step 274,,no
+snap,features/il-ea.feature,267,snap_financial_factors/income/gross_income.py:20,no,if self.court_ordered_child_support_payments == 0:,if False:,no,group 5 274,,no
+snap,features/il-ea.feature,279,snap_financial_factors/input_data/parse_input_data.py:139,no,input_data['utility_allowance'] = input_value,pass,no,step 5,,no
+snap,features/il-ea.feature,279,snap_financial_factors/input_data/parse_input_data.py:139,yes,input_data['utility_allowance'] = input_value,pass,no,step 286,,no
+snap,features/il-ea.feature,279,snap_financial_factors/input_data/parse_input_data.py:139,yes,input_data['utility_allowance'] = input_value,pass,no,group 5 286,,no
+snap,features/il-ea.feature,279,snap_financial_factors/deductions/excess_shelter_deduction.py:89,no,utility_allowance_amount = self.standard_utility_allowances[self.utility_allowance],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,279,snap_financial_factors/deductions/excess_shelter_deduction.py:89,yes,utility_allowance_amount = self.standard_utility_allowances[self.utility_allowance],pass,yes,step 286,no (the line does not run),yes
+snap,features/il-ea.feature,279,snap_financial_factors/deductions/excess_shelter_deduction.py:89,yes,utility_allowance_amount = self.standard_utility_allowances[self.utility_allowance],pass,yes,group 5 286,no (the line does not run),yes
+snap,features/il-ea.feature,279,snap_financial_factors/input_data/parse_input_data.py:138,no,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,279,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 286,no (the line does not run),yes
+snap,features/il-ea.feature,279,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,group 5 286,no (the line does not run),yes
+snap,features/il-ea.feature,279,snap_financial_factors/deductions/excess_shelter_deduction.py:138,no,"return DeductionResult(result=deduction_amount, explanation=explanation)",pass,no,step 5,,no
+snap,features/il-ea.feature,279,snap_financial_factors/deductions/excess_shelter_deduction.py:138,no,"return DeductionResult(result=deduction_amount, explanation=explanation)",pass,no,step 286,,no
+snap,features/il-ea.feature,279,snap_financial_factors/deductions/excess_shelter_deduction.py:138,no,"return DeductionResult(result=deduction_amount, explanation=explanation)",pass,no,group 5 286,,no
+snap,features/il-ea.feature,279,snap_financial_factors/benefit_estimate/benefit_estimate.py:38,no,self.max_shelter_deductions = FetchProgramData('max_shelter_deductions.yaml').parse_data(),pass,yes,step 5,yes,no
+snap,features/il-ea.feature,279,snap_financial_factors/benefit_estimate/benefit_estimate.py:38,no,self.max_shelter_deductions = FetchProgramData('max_shelter_deductions.yaml').parse_data(),pass,yes,step 286,yes,no
+snap,features/il-ea.feature,279,snap_financial_factors/benefit_estimate/benefit_estimate.py:38,no,self.max_shelter_deductions = FetchProgramData('max_shelter_deductions.yaml').parse_data(),pass,yes,group 5 286,yes,no
+snap,features/il-ea.feature,279,snap_financial_factors/program_data_api/validate_state_options.py:31,no,state_data = self.state_options_data[state_abbreviation][2020],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,279,snap_financial_factors/program_data_api/validate_state_options.py:31,no,state_data = self.state_options_data[state_abbreviation][2020],pass,yes,step 286,yes,no
+snap,features/il-ea.feature,279,snap_financial_factors/program_data_api/validate_state_options.py:31,no,state_data = self.state_options_data[state_abbreviation][2020],pass,yes,group 5 286,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/deductions/excess_shelter_deduction.py:90,no,shelter_costs = base_shelter_costs + utility_allowance_amount,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/deductions/excess_shelter_deduction.py:90,yes,shelter_costs = base_shelter_costs + utility_allowance_amount,pass,yes,step 298,no (the line does not run),yes
+snap,features/il-ea.feature,291,snap_financial_factors/deductions/excess_shelter_deduction.py:90,yes,shelter_costs = base_shelter_costs + utility_allowance_amount,pass,yes,group 5 298,no (the line does not run),yes
+snap,features/il-ea.feature,291,snap_financial_factors/input_data/parse_input_data.py:138,no,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 298,no (the line does not run),yes
+snap,features/il-ea.feature,291,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,group 5 298,no (the line does not run),yes
+snap,features/il-ea.feature,291,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,291,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 298,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 298,no (the line does not run),yes
+snap,features/il-ea.feature,291,snap_financial_factors/program_data_api/fetch_max_allotments.py:24,no,scale = self.max_allotments[self.state_lookup_key()][2020],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/program_data_api/fetch_max_allotments.py:24,no,scale = self.max_allotments[self.state_lookup_key()][2020],pass,yes,step 298,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/program_data_api/fetch_max_allotments.py:24,no,scale = self.max_allotments[self.state_lookup_key()][2020],pass,yes,group 5 298,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/deductions/excess_shelter_deduction.py:28,no,self.state_or_territory = state_or_territory,pass,no,step 5,,no
+snap,features/il-ea.feature,291,snap_financial_factors/deductions/excess_shelter_deduction.py:28,no,self.state_or_territory = state_or_territory,pass,no,step 298,,no
+snap,features/il-ea.feature,291,snap_financial_factors/deductions/excess_shelter_deduction.py:28,no,self.state_or_territory = state_or_territory,pass,no,group 5 298,,no
+snap,features/il-ea.feature,291,snap_financial_factors/income/net_income.py:46,no,self.max_shelter_deductions = max_shelter_deductions,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/income/net_income.py:46,no,self.max_shelter_deductions = max_shelter_deductions,pass,yes,step 298,yes,no
+snap,features/il-ea.feature,291,snap_financial_factors/income/net_income.py:46,no,self.max_shelter_deductions = max_shelter_deductions,pass,yes,group 5 298,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/deductions/excess_shelter_deduction.py:89,no,utility_allowance_amount = self.standard_utility_allowances[self.utility_allowance],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/deductions/excess_shelter_deduction.py:89,yes,utility_allowance_amount = self.standard_utility_allowances[self.utility_allowance],pass,yes,step 310,no (the line does not run),yes
+snap,features/il-ea.feature,303,snap_financial_factors/deductions/excess_shelter_deduction.py:89,yes,utility_allowance_amount = self.standard_utility_allowances[self.utility_allowance],pass,yes,group 5 310,no (the line does not run),yes
+snap,features/il-ea.feature,303,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,303,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 310,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 310,no (the line does not run),yes
+snap,features/il-ea.feature,303,snap_financial_factors/input_data/parse_input_data.py:138,no,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 310,no (the line does not run),yes
+snap,features/il-ea.feature,303,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,group 5 310,no (the line does not run),yes
+snap,features/il-ea.feature,303,snap_financial_factors/income/net_income.py:38,no,self.utility_costs = input_data.utility_costs,pass,yes,step 5,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/income/net_income.py:38,no,self.utility_costs = input_data.utility_costs,pass,yes,step 310,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/income/net_income.py:38,no,self.utility_costs = input_data.utility_costs,pass,yes,group 5 310,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,yes,step 310,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,yes,group 5 310,yes,no
+snap,features/il-ea.feature,303,snap_financial_factors/program_data_api/validate_state_options.py:30,no,for state_abbreviation in self.state_options_data:,for state_abbreviation in []:,no,step 5,,no
+snap,features/il-ea.feature,303,snap_financial_factors/program_data_api/validate_state_options.py:30,no,for state_abbreviation in self.state_options_data:,for state_abbreviation in []:,no,step 310,,no
+snap,features/il-ea.feature,303,snap_financial_factors/program_data_api/validate_state_options.py:30,no,for state_abbreviation in self.state_options_data:,for state_abbreviation in []:,no,group 5 310,,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 322,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 322,no (the line does not run),yes
+snap,features/il-ea.feature,315,snap_financial_factors/input_data/parse_input_data.py:138,no,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 5,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 322,no (the line does not run),yes
+snap,features/il-ea.feature,315,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,group 5 322,no (the line does not run),yes
+snap,features/il-ea.feature,315,snap_financial_factors/input_data/parse_input_data.py:139,no,input_data['utility_allowance'] = input_value,pass,no,step 5,,no
+snap,features/il-ea.feature,315,snap_financial_factors/input_data/parse_input_data.py:139,yes,input_data['utility_allowance'] = input_value,pass,no,step 322,,no
+snap,features/il-ea.feature,315,snap_financial_factors/input_data/parse_input_data.py:139,yes,input_data['utility_allowance'] = input_value,pass,no,group 5 322,,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:80,no,child_support_payments_treatment = state_options['child_support_payments_treatment'],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:80,no,child_support_payments_treatment = state_options['child_support_payments_treatment'],pass,yes,step 322,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:80,no,child_support_payments_treatment = state_options['child_support_payments_treatment'],pass,yes,group 5 322,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:77,no,state_options = self.state_options_data[self.state_or_territory][2020],pass,yes,step 5,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:77,no,state_options = self.state_options_data[self.state_or_territory][2020],pass,yes,step 322,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:77,no,state_options = self.state_options_data[self.state_or_territory][2020],pass,yes,group 5 322,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:174,no,"income_limits = FetchIncomeLimits(state_or_territory, household_size, income_limit_data)",pass,yes,step 5,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:174,no,"income_limits = FetchIncomeLimits(state_or_territory, household_size, income_limit_data)",pass,yes,step 322,yes,no
+snap,features/il-ea.feature,315,snap_financial_factors/benefit_estimate/benefit_estimate.py:174,no,"income_limits = FetchIncomeLimits(state_or_territory, household_size, income_limit_data)",pass,yes,group 5 322,yes,no
+snap,features/il.feature,20,snap_financial_factors/calculations/benefit_amount_estimate.py:35,yes,return self.calculate_without_emergency_allotment(),pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,20,snap_financial_factors/calculations/benefit_amount_estimate.py:85,yes,if min_allotment:,if False:,no,step 18,,no
+snap,features/il.feature,20,snap_financial_factors/calculations/benefit_amount_estimate.py:75,yes,max_allotment_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,20,snap_financial_factors/deductions/medical_expenses_deduction.py:17,no,self.standard_medical_deduction = standard_medical_deduction,pass,no,step 18,,no
+snap,features/il.feature,20,snap_financial_factors/deductions/excess_shelter_deduction.py:151,no,if raw_deduction_amount > maximum_shelter_deduction:,if False:,no,step 18,,no
+snap,features/il.feature,20,snap_financial_factors/benefit_estimate/benefit_estimate.py:55,no,eligibility_factors.append(estimated_benefit.__dict__),pass,no,step 18,,no
+snap,features/il.feature,30,snap_financial_factors/calculations/benefit_amount_estimate.py:80,yes,explanation.append(max_allotment_explanation),pass,no,step 18,,no
+snap,features/il.feature,30,snap_financial_factors/calculations/benefit_amount_estimate.py:94,yes,estimated_benefit = max_allotment - thirty_percent_net_income,pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,30,snap_financial_factors/calculations/benefit_amount_estimate.py:75,yes,max_allotment_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,30,snap_financial_factors/calculations/benefit_amount_estimate.py:32,no,if self.use_emergency_allotment:,if False:,no,step 18,,no
+snap,features/il.feature,30,snap_financial_factors/benefit_estimate/benefit_estimate.py:172,no,net_income = net_income_calculation.result,pass,yes,step 18,yes,no
+snap,features/il.feature,30,snap_financial_factors/input_data/parse_input_data.py:41,no,for input_key in required_integer_inputs:,for input_key in []:,no,step 18,,no
+snap,features/il.feature,40,snap_financial_factors/program_data_api/fetch_min_allotments.py:13,yes,self.min_allotments = min_allotments,pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,40,snap_financial_factors/program_data_api/fetch_min_allotments.py:11,yes,self.state_or_territory = state_or_territory,pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,40,snap_financial_factors/calculations/benefit_amount_estimate.py:102,yes,explanation.append(''),pass,no,step 18,,no
+snap,features/il.feature,40,snap_financial_factors/income/net_income.py:157,no,net_income = self.gross_income - total_deductions_value,pass,yes,step 18,yes,no
+snap,features/il.feature,40,snap_financial_factors/deductions/excess_shelter_deduction.py:24,no,self.adjusted_income = adjusted_income,pass,yes,step 18,yes,no
+snap,features/il.feature,40,snap_financial_factors/benefit_estimate/benefit_estimate.py:29,no,self.use_emergency_allotment = self.input_data.use_emergency_allotment,pass,yes,step 18,yes,no
+snap,features/il.feature,50,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,50,snap_financial_factors/benefit_estimate/benefit_estimate.py:175,no,"net_income_test = NetIncomeTest(net_income, income_limits)",pass,yes,step 18,yes,no
+snap,features/il.feature,50,snap_financial_factors/deductions/excess_shelter_deduction.py:111,no,"return DeductionResult(result=0, explanation=explanation)",pass,no,step 18,,no
+snap,features/il.feature,50,snap_financial_factors/input_data/parse_input_data.py:21,no,self.result = None,pass,no,step 18,,no
+snap,features/il.feature,50,snap_financial_factors/income/net_income.py:49,no,self.standard_utility_allowances = standard_utility_allowances,pass,yes,step 18,yes,no
+snap,features/il.feature,50,snap_financial_factors/input_data/input_data.py:22,no,self.homeowners_insurance_and_taxes = input_data['homeowners_insurance_and_taxes'],pass,yes,step 18,yes,no
+snap,features/il.feature,60,snap_financial_factors/deductions/excess_shelter_deduction.py:149,no,maximum_shelter_deduction = deductions_api.maximum_shelter_deduction(),pass,yes,step 18,yes,no
+snap,features/il.feature,60,snap_financial_factors/deductions/excess_shelter_deduction.py:149,no,maximum_shelter_deduction = deductions_api.maximum_shelter_deduction(),pass,yes,step 67,yes,no
+snap,features/il.feature,60,snap_financial_factors/deductions/excess_shelter_deduction.py:149,yes,maximum_shelter_deduction = deductions_api.maximum_shelter_deduction(),pass,yes,step 68,no (the line does not run),yes
+snap,features/il.feature,60,snap_financial_factors/deductions/excess_shelter_deduction.py:149,yes,maximum_shelter_deduction = deductions_api.maximum_shelter_deduction(),pass,yes,group 18 67 68,no (the line does not run),yes
+snap,features/il.feature,60,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:16,no,self.max_shelter_deductions = max_shelter_deductions,pass,yes,step 18,yes,no
+snap,features/il.feature,60,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:16,no,self.max_shelter_deductions = max_shelter_deductions,pass,yes,step 67,yes,no
+snap,features/il.feature,60,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:16,yes,self.max_shelter_deductions = max_shelter_deductions,pass,yes,step 68,no (the line does not run),yes
+snap,features/il.feature,60,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:16,yes,self.max_shelter_deductions = max_shelter_deductions,pass,yes,group 18 67 68,no (the line does not run),yes
+snap,features/il.feature,60,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:28,no,state_lookup_key = self.state_lookup_key(),pass,yes,step 18,yes,no
+snap,features/il.feature,60,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:28,no,state_lookup_key = self.state_lookup_key(),pass,yes,step 67,yes,no
+snap,features/il.feature,60,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:28,yes,state_lookup_key = self.state_lookup_key(),pass,yes,step 68,no (the line does not run),yes
+snap,features/il.feature,60,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:28,yes,state_lookup_key = self.state_lookup_key(),pass,yes,group 18 67 68,no (the line does not run),yes
+snap,features/il.feature,60,snap_financial_factors/program_data_api/validate_state_options.py:32,no,"self.validate_state_data(state_abbreviation, state_data)",pass,no,step 18,,no
+snap,features/il.feature,60,snap_financial_factors/program_data_api/validate_state_options.py:32,no,"self.validate_state_data(state_abbreviation, state_data)",pass,no,step 67,,no
+snap,features/il.feature,60,snap_financial_factors/program_data_api/validate_state_options.py:32,no,"self.validate_state_data(state_abbreviation, state_data)",pass,no,step 68,,no
+snap,features/il.feature,60,snap_financial_factors/program_data_api/validate_state_options.py:32,no,"self.validate_state_data(state_abbreviation, state_data)",pass,no,group 18 67 68,,no
+snap,features/il.feature,60,snap_financial_factors/deductions/excess_shelter_deduction.py:44,no,half_adjusted_income = round(self.adjusted_income / 2),pass,yes,step 18,yes,no
+snap,features/il.feature,60,snap_financial_factors/deductions/excess_shelter_deduction.py:44,no,half_adjusted_income = round(self.adjusted_income / 2),pass,yes,step 67,yes,no
+snap,features/il.feature,60,snap_financial_factors/deductions/excess_shelter_deduction.py:44,no,half_adjusted_income = round(self.adjusted_income / 2),pass,yes,step 68,yes,no
+snap,features/il.feature,60,snap_financial_factors/deductions/excess_shelter_deduction.py:44,no,half_adjusted_income = round(self.adjusted_income / 2),pass,yes,group 18 67 68,yes,no
+snap,features/il.feature,60,snap_financial_factors/calculations/benefit_amount_estimate.py:21,no,self.use_emergency_allotment = use_emergency_allotment,pass,no,step 18,,no
+snap,features/il.feature,60,snap_financial_factors/calculations/benefit_amount_estimate.py:21,no,self.use_emergency_allotment = use_emergency_allotment,pass,no,step 67,,no
+snap,features/il.feature,60,snap_financial_factors/calculations/benefit_amount_estimate.py:21,no,self.use_emergency_allotment = use_emergency_allotment,pass,no,step 68,,no
+snap,features/il.feature,60,snap_financial_factors/calculations/benefit_amount_estimate.py:21,no,self.use_emergency_allotment = use_emergency_allotment,pass,no,group 18 67 68,,no
+snap,features/il.feature,83,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,83,snap_financial_factors/benefit_estimate/benefit_estimate.py:80,no,child_support_payments_treatment = state_options['child_support_payments_treatment'],pass,yes,step 18,yes,no
+snap,features/il.feature,83,snap_financial_factors/income/income_result.py:20,no,self.sort_order = sort_order,pass,no,step 18,,no
+snap,features/il.feature,83,snap_financial_factors/benefit_estimate/benefit_estimate.py:221,no,return use_emergency_allotment,pass,no,step 18,,no
+snap,features/il.feature,83,snap_financial_factors/deductions/excess_shelter_deduction.py:70,no,explanation.append(start_utilities_explanation),pass,no,step 18,,no
+snap,features/il.feature,83,snap_financial_factors/benefit_estimate/benefit_estimate.py:77,no,state_options = self.state_options_data[self.state_or_territory][2020],pass,yes,step 18,yes,no
+snap,features/il.feature,124,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 130,,no
+snap,features/il.feature,124,snap_financial_factors/input_data/parse_input_data.py:153,yes,return 0,pass,yes,step 130,no (the line does not run),yes
+snap,features/il.feature,124,snap_financial_factors/calculations/benefit_amount_estimate.py:108,no,if min_allotment and (min_allotment > estimated_benefit):,if False:,no,step 130,,no
+snap,features/il.feature,124,snap_financial_factors/calculations/benefit_amount_estimate.py:20,no,self.net_income = net_income,pass,yes,step 130,yes,no
+snap,features/il.feature,124,snap_financial_factors/deductions/excess_shelter_deduction.py:32,no,self.utility_allowance = utility_allowance,pass,yes,step 130,yes,no
+snap,features/il.feature,124,snap_financial_factors/input_data/parse_input_data.py:54,no,"self.handle_optional_bool_input(input_data=input_data, input_key='use_emergency_allotment')",pass,no,step 130,,no
+snap,features/il.feature,135,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 141,,no
+snap,features/il.feature,135,snap_financial_factors/deductions/medical_expenses_deduction.py:46,yes,if 35 >= self.medical_expenses_for_elderly_or_disabled:,if False:,yes,step 141,no (the line does not run),yes
+snap,features/il.feature,135,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 141,no (the line does not run),yes
+snap,features/il.feature,135,snap_financial_factors/benefit_estimate/benefit_estimate.py:57,no,state_website = self.state_options_data[self.state_or_territory][2020]['website'],pass,yes,step 141,yes,no
+snap,features/il.feature,135,snap_financial_factors/deductions/medical_expenses_deduction.py:36,no,if self.medical_expenses_for_elderly_or_disabled == 0:,if False:,no,step 141,,no
+snap,features/il.feature,135,snap_financial_factors/program_data_api/fetch_min_allotments.py:34,no,return None,pass,no,step 141,,no
+snap,features/il.feature,190,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 196,,no
+snap,features/il.feature,190,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,no,step 196,,no
+snap,features/il.feature,190,snap_financial_factors/income/net_income.py:28,no,self.input_data = input_data,pass,no,step 196,,no
+snap,features/il.feature,190,snap_financial_factors/input_data/parse_input_data.py:73,no,self.result = InputData(input_data),pass,yes,step 196,yes,no
+snap,features/il.feature,190,snap_financial_factors/input_data/input_data.py:15,no,self.monthly_job_income = input_data['monthly_job_income'],pass,yes,step 196,yes,no
+snap,features/il.feature,190,snap_financial_factors/income/net_income.py:121,no,excess_shelter_calculation = excess_shelter_deduction_calcualtor.calculate(),pass,yes,step 196,yes,no
+snap,features/il.feature,201,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 18,no (the line does not run),yes
+snap,features/il.feature,201,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 207,yes,no
+snap,features/il.feature,201,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 18 207,no (the line does not run),yes
+snap,features/il.feature,201,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 18,yes,no
+snap,features/il.feature,201,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 207,no (the line does not run),yes
+snap,features/il.feature,201,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 18 207,no (the line does not run),yes
+snap,features/il.feature,201,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 18,,no
+snap,features/il.feature,201,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 207,,no
+snap,features/il.feature,201,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 18 207,,no
+snap,features/il.feature,201,snap_financial_factors/income/gross_income.py:46,no,explanation.append(gross_income_math),pass,no,step 18,,no
+snap,features/il.feature,201,snap_financial_factors/income/gross_income.py:46,no,explanation.append(gross_income_math),pass,no,step 207,,no
+snap,features/il.feature,201,snap_financial_factors/income/gross_income.py:46,no,explanation.append(gross_income_math),pass,no,group 18 207,,no
+snap,features/il.feature,201,snap_financial_factors/income/net_income.py:145,no,if index == (applicable_deductions_len - 1):,if False:,no,step 18,,no
+snap,features/il.feature,201,snap_financial_factors/income/net_income.py:145,no,if index == (applicable_deductions_len - 1):,if False:,no,step 207,,no
+snap,features/il.feature,201,snap_financial_factors/income/net_income.py:145,no,if index == (applicable_deductions_len - 1):,if False:,no,group 18 207,,no
+snap,features/il.feature,201,snap_financial_factors/program_data_api/fetch_standard_deductions.py:20,no,self.fiscal_year = fiscal_year,pass,yes,step 18,yes,no
+snap,features/il.feature,201,snap_financial_factors/program_data_api/fetch_standard_deductions.py:20,no,self.fiscal_year = fiscal_year,pass,yes,step 207,yes,no
+snap,features/il.feature,201,snap_financial_factors/program_data_api/fetch_standard_deductions.py:20,no,self.fiscal_year = fiscal_year,pass,yes,group 18 207,yes,no
+snap,features/il.feature,236,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 242,no (the line does not run),yes
+snap,features/il.feature,236,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 242,,no
+snap,features/il.feature,236,snap_financial_factors/calculations/benefit_amount_estimate.py:35,no,return self.calculate_without_emergency_allotment(),pass,yes,step 242,yes,no
+snap,features/il.feature,236,snap_financial_factors/income/gross_income.py:37,no,explanation.append(gross_income_intro),pass,no,step 242,,no
+snap,features/il.feature,236,snap_financial_factors/benefit_estimate/benefit_estimate.py:80,no,child_support_payments_treatment = state_options['child_support_payments_treatment'],pass,yes,step 242,yes,no
+snap,features/il.feature,236,snap_financial_factors/deductions/standard_deduction.py:26,no,standard_deduction = deductions_api.standard_deduction(),pass,yes,step 242,yes,no
+snap,features/il.feature,361,snap_financial_factors/input_data/parse_input_data.py:138,yes,if input_value in UTILITY_ALLOWANCES:,if False:,yes,step 368,no (the line does not run),yes
+snap,features/il.feature,361,snap_financial_factors/input_data/parse_input_data.py:139,yes,input_data['utility_allowance'] = input_value,pass,no,step 368,,no
+snap,features/il.feature,361,snap_financial_factors/benefit_estimate/benefit_estimate.py:38,no,self.max_shelter_deductions = FetchProgramData('max_shelter_deductions.yaml').parse_data(),pass,yes,step 368,yes,no
+snap,features/il.feature,361,snap_financial_factors/income/gross_income.py:37,no,explanation.append(gross_income_intro),pass,no,step 368,,no
+snap,features/il.feature,361,snap_financial_factors/input_data/input_data.py:22,no,self.homeowners_insurance_and_taxes = input_data['homeowners_insurance_and_taxes'],pass,yes,step 368,yes,no
+snap,features/il.feature,361,snap_financial_factors/deductions/deduction_result.py:10,no,self.result = result,pass,yes,step 368,yes,no
+snap,features/ut.feature,7,snap_financial_factors/program_data_api/fetch_min_allotments.py:32,yes,return scale[self.household_size],pass,no,step 5,,no
+snap,features/ut.feature,7,snap_financial_factors/calculations/benefit_amount_estimate.py:75,yes,max_allotment_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,step 5,no (the line does not run),yes
+snap,features/ut.feature,7,snap_financial_factors/calculations/benefit_amount_estimate.py:69,yes,explanation = [explanation_intro],pass,yes,step 5,no (the line does not run),yes
+snap,features/ut.feature,7,snap_financial_factors/input_data/input_data.py:22,no,self.homeowners_insurance_and_taxes = input_data['homeowners_insurance_and_taxes'],pass,yes,step 5,yes,no
+snap,features/ut.feature,7,snap_financial_factors/input_data/input_data.py:13,no,self.state_or_territory = input_data['state_or_territory'],pass,yes,step 5,yes,no
+snap,features/ut.feature,7,snap_financial_factors/input_data/parse_input_data.py:47,no,"self.handle_required_bool_input(input_data=input_data, input_key='household_includes_elderly_or_disabled')",pass,no,step 5,,no
+snap,features/ut.feature,17,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/ut.feature,17,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,step 23,no (the line does not run),yes
+snap,features/ut.feature,17,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 23,no (the line does not run),yes
+snap,features/ut.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/ut.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 23,yes,no
+snap,features/ut.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 23,no (the line does not run),yes
+snap,features/ut.feature,17,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/ut.feature,17,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 23,,no
+snap,features/ut.feature,17,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 23,,no
+snap,features/ut.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:121,no,if standard_medical_deduction:,if False:,no,step 5,,no
+snap,features/ut.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:121,no,if standard_medical_deduction:,if False:,no,step 23,,no
+snap,features/ut.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:121,no,if standard_medical_deduction:,if False:,no,group 5 23,,no
+snap,features/ut.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:70,no,explanation.append(start_utilities_explanation),pass,no,step 5,,no
+snap,features/ut.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:70,no,explanation.append(start_utilities_explanation),pass,no,step 23,,no
+snap,features/ut.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:70,no,explanation.append(start_utilities_explanation),pass,no,group 5 23,,no
+snap,features/ut.feature,17,snap_financial_factors/deductions/standard_deduction.py:28,no,standard_deduction_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,step 5,yes,no
+snap,features/ut.feature,17,snap_financial_factors/deductions/standard_deduction.py:28,no,standard_deduction_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,step 23,yes,no
+snap,features/ut.feature,17,snap_financial_factors/deductions/standard_deduction.py:28,no,standard_deduction_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Maximum-Allotments-Deductions.pdf',pass,yes,group 5 23,yes,no
+snap,features/ut.feature,28,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 5,,no
+snap,features/ut.feature,28,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 34,,no
+snap,features/ut.feature,28,snap_financial_factors/input_data/parse_input_data.py:150,no,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,step 35,,no
+snap,features/ut.feature,28,snap_financial_factors/input_data/parse_input_data.py:150,yes,if self.input_data[input_key]:       # Parse as int if value is int or present string,if False:,no,group 5 34 35,,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:148,no,"total_deductions_math_explanation += f""${deduction_value} + """,pass,no,step 5,,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:148,no,"total_deductions_math_explanation += f""${deduction_value} + """,pass,no,step 34,,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:148,no,"total_deductions_math_explanation += f""${deduction_value} + """,pass,no,step 35,,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:148,yes,"total_deductions_math_explanation += f""${deduction_value} + """,pass,no,group 5 34 35,,no
+snap,features/ut.feature,28,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 5,yes,no
+snap,features/ut.feature,28,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 34,yes,no
+snap,features/ut.feature,28,snap_financial_factors/input_data/parse_input_data.py:151,no,return int(self.input_data[input_key]),pass,yes,step 35,yes,no
+snap,features/ut.feature,28,snap_financial_factors/input_data/parse_input_data.py:151,yes,return int(self.input_data[input_key]),pass,yes,group 5 34 35,no (the line does not run),yes
+snap,features/ut.feature,28,snap_financial_factors/calculations/benefit_amount_estimate.py:15,no,self.state_or_territory = state_or_territory,pass,no,step 5,,no
+snap,features/ut.feature,28,snap_financial_factors/calculations/benefit_amount_estimate.py:15,no,self.state_or_territory = state_or_territory,pass,no,step 34,,no
+snap,features/ut.feature,28,snap_financial_factors/calculations/benefit_amount_estimate.py:15,no,self.state_or_territory = state_or_territory,pass,no,step 35,,no
+snap,features/ut.feature,28,snap_financial_factors/calculations/benefit_amount_estimate.py:15,no,self.state_or_territory = state_or_territory,pass,no,group 5 34 35,,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:51,no,self.standard_medical_deduction_amount = standard_medical_deduction_amount,pass,yes,step 5,yes,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:51,no,self.standard_medical_deduction_amount = standard_medical_deduction_amount,pass,yes,step 34,yes,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:51,no,self.standard_medical_deduction_amount = standard_medical_deduction_amount,pass,yes,step 35,yes,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:51,no,self.standard_medical_deduction_amount = standard_medical_deduction_amount,pass,yes,group 5 34 35,yes,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:92,no,for deduction in deductions_before_excess_shelter:,for deduction in []:,no,step 5,,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:92,no,for deduction in deductions_before_excess_shelter:,for deduction in []:,no,step 34,,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:92,no,for deduction in deductions_before_excess_shelter:,for deduction in []:,no,step 35,,no
+snap,features/ut.feature,28,snap_financial_factors/income/net_income.py:92,no,for deduction in deductions_before_excess_shelter:,for deduction in []:,no,group 5 34 35,,no
+snap,features/vt-ea.feature,7,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/vt-ea.feature,7,snap_financial_factors/income/net_income.py:100,no,deduction_results_before_excess_shelter.append(calculation.result),pass,no,step 5,,no
+snap,features/vt-ea.feature,7,snap_financial_factors/program_data_api/fetch_max_allotments.py:11,no,self.max_allotments = max_allotments,pass,yes,step 5,yes,no
+snap,features/vt-ea.feature,7,snap_financial_factors/input_data/parse_input_data.py:47,no,"self.handle_required_bool_input(input_data=input_data, input_key='household_includes_elderly_or_disabled')",pass,no,step 5,,no
+snap,features/vt-ea.feature,7,snap_financial_factors/income/net_income.py:30,no,self.state_or_territory = input_data.state_or_territory,pass,yes,step 5,yes,no
+snap,features/vt-ea.feature,7,snap_financial_factors/benefit_estimate/benefit_estimate.py:159,no,gross_income = gross_income_calculation.result,pass,yes,step 5,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 5,no (the line does not run),yes
+snap,features/vt-ea.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,no,use_emergency_allotment = client_use_emergency_allotment,pass,yes,step 26,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/benefit_estimate/benefit_estimate.py:219,yes,use_emergency_allotment = client_use_emergency_allotment,pass,yes,group 5 26,no (the line does not run),yes
+snap,features/vt-ea.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:105,no,if half_adjusted_income > shelter_costs:,if False:,no,step 5,,no
+snap,features/vt-ea.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:105,no,if half_adjusted_income > shelter_costs:,if False:,no,step 26,,no
+snap,features/vt-ea.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:105,no,if half_adjusted_income > shelter_costs:,if False:,no,group 5 26,,no
+snap,features/vt-ea.feature,17,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:31,no,return max_shelter_deductions['maximum_shelter_deduction'][state_lookup_key][self.fiscal_year],pass,yes,step 5,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:31,no,return max_shelter_deductions['maximum_shelter_deduction'][state_lookup_key][self.fiscal_year],pass,yes,step 26,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/program_data_api/fetch_max_shelter_deductions.py:31,no,return max_shelter_deductions['maximum_shelter_deduction'][state_lookup_key][self.fiscal_year],pass,yes,group 5 26,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:34,no,self.standard_utility_allowances = standard_utility_allowances,pass,no,step 5,,no
+snap,features/vt-ea.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:34,no,self.standard_utility_allowances = standard_utility_allowances,pass,no,step 26,,no
+snap,features/vt-ea.feature,17,snap_financial_factors/deductions/excess_shelter_deduction.py:34,no,self.standard_utility_allowances = standard_utility_allowances,pass,no,group 5 26,,no
+snap,features/vt-ea.feature,17,snap_financial_factors/input_data/parse_input_data.py:121,no,input_data['utility_allowance'] = None,pass,yes,step 5,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/input_data/parse_input_data.py:121,no,input_data['utility_allowance'] = None,pass,yes,step 26,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/input_data/parse_input_data.py:121,no,input_data['utility_allowance'] = None,pass,yes,group 5 26,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/income/net_income.py:46,no,self.max_shelter_deductions = max_shelter_deductions,pass,yes,step 5,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/income/net_income.py:46,no,self.max_shelter_deductions = max_shelter_deductions,pass,yes,step 26,yes,no
+snap,features/vt-ea.feature,17,snap_financial_factors/income/net_income.py:46,no,self.max_shelter_deductions = max_shelter_deductions,pass,yes,group 5 26,yes,no
+snap,features/vt.feature,7,snap_financial_factors/program_data_api/fetch_min_allotments.py:32,yes,return scale[self.household_size],pass,no,step 5,,no
+snap,features/vt.feature,7,snap_financial_factors/calculations/benefit_amount_estimate.py:86,yes,min_allotment_pdf_url = 'https://fns-prod.azureedge.net/sites/default/files/media/file/FY20-Minimum-Allotments.pdf',pass,yes,step 5,no (the line does not run),yes
+snap,features/vt.feature,7,snap_financial_factors/calculations/benefit_amount_estimate.py:69,yes,explanation = [explanation_intro],pass,yes,step 5,no (the line does not run),yes
+snap,features/vt.feature,7,snap_financial_factors/benefit_estimate/benefit_estimate.py:53,no,"estimated_benefit = self.__estimated_monthly_benefit(is_eligible, net_income)",pass,yes,step 5,yes,no
+snap,features/vt.feature,7,snap_financial_factors/benefit_estimate/benefit_estimate.py:190,no,overall_eligibility = all(test_results),pass,yes,step 5,yes,no
+snap,features/vt.feature,7,snap_financial_factors/deductions/excess_shelter_deduction.py:50,no,explanation.append(half_adjusted_income_explanation),pass,no,step 5,,no

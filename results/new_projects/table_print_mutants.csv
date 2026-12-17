@@ -1,0 +1,79 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+table_print,features/adding_columns.feature,2,lib/table_print/fingerprinter.rb:23,no,"groups = create_child_group(prefix, hash, target)",nil,yes,step 8,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/fingerprinter.rb:23,no,"groups = create_child_group(prefix, hash, target)",nil,yes,step 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/fingerprinter.rb:23,no,"groups = create_child_group(prefix, hash, target)",nil,yes,group 8 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/config_resolver.rb:4,no,@column_hash = {},nil,yes,step 8,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/config_resolver.rb:4,no,@column_hash = {},nil,yes,step 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/config_resolver.rb:4,no,@column_hash = {},nil,yes,group 8 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/fingerprinter.rb:13,no,rows = [],nil,yes,step 8,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/fingerprinter.rb:13,no,rows = [],nil,yes,step 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/fingerprinter.rb:13,no,rows = [],nil,yes,group 8 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/row_group.rb:105,no,@raw_column_names = @children.collect { |r| r.raw_column_names }.flatten.uniq,nil,yes,step 8,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/row_group.rb:105,no,@raw_column_names = @children.collect { |r| r.raw_column_names }.flatten.uniq,nil,yes,step 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/row_group.rb:105,no,@raw_column_names = @children.collect { |r| r.raw_column_names }.flatten.uniq,nil,yes,group 8 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/config.rb:16,no,@@multibyte = DEFAULT_MULTIBYTE,nil,no,step 8,,no
+table_print,features/adding_columns.feature,2,lib/table_print/config.rb:16,no,@@multibyte = DEFAULT_MULTIBYTE,nil,no,step 9,,no
+table_print,features/adding_columns.feature,2,lib/table_print/config.rb:16,no,@@multibyte = DEFAULT_MULTIBYTE,nil,no,group 8 9,,no
+table_print,features/adding_columns.feature,2,lib/table_print/row_group.rb:56,no,column,nil,yes,step 8,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/row_group.rb:56,no,column,nil,yes,step 9,yes,no
+table_print,features/adding_columns.feature,2,lib/table_print/row_group.rb:56,no,column,nil,yes,group 8 9,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:15,no,@@time_format = DEFAULT_TIME_FORMAT,nil,yes,step 12,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:15,no,@@time_format = DEFAULT_TIME_FORMAT,nil,yes,step 13,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:15,no,@@time_format = DEFAULT_TIME_FORMAT,nil,yes,step 17,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:15,no,@@time_format = DEFAULT_TIME_FORMAT,nil,yes,step 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:15,no,@@time_format = DEFAULT_TIME_FORMAT,nil,yes,group 11 12 13 17 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,step 12,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,step 13,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,step 17,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,step 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,group 11 12 13 17 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:4,no,DEFAULT_MAX_WIDTH = 30,nil,yes,step 12,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:4,no,DEFAULT_MAX_WIDTH = 30,nil,yes,step 13,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:4,no,DEFAULT_MAX_WIDTH = 30,nil,yes,step 17,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:4,no,DEFAULT_MAX_WIDTH = 30,nil,yes,step 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:4,no,DEFAULT_MAX_WIDTH = 30,nil,yes,group 11 12 13 17 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print.rb:59,no,lines = [group.format],nil,yes,step 12,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print.rb:59,no,lines = [group.format],nil,yes,step 13,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print.rb:59,no,lines = [group.format],nil,yes,step 17,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print.rb:59,no,lines = [group.format],nil,yes,step 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print.rb:59,no,lines = [group.format],nil,yes,group 11 12 13 17 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/fingerprinter.rb:19,no,"row = populate_row(prefix, hash, target)",nil,yes,step 12,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/fingerprinter.rb:19,no,"row = populate_row(prefix, hash, target)",nil,yes,step 13,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/fingerprinter.rb:19,no,"row = populate_row(prefix, hash, target)",nil,yes,step 17,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/fingerprinter.rb:19,no,"row = populate_row(prefix, hash, target)",nil,yes,step 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/fingerprinter.rb:19,no,"row = populate_row(prefix, hash, target)",nil,yes,group 11 12 13 17 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:40,no,config = @@klasses.fetch(klass) {},nil,yes,step 12,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:40,no,config = @@klasses.fetch(klass) {},nil,yes,step 13,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:40,no,config = @@klasses.fetch(klass) {},nil,yes,step 17,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:40,no,config = @@klasses.fetch(klass) {},nil,yes,step 18,yes,no
+table_print,features/sensible_defaults.feature,10,lib/table_print/config.rb:40,no,config = @@klasses.fetch(klass) {},nil,yes,group 11 12 13 17 18,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:153,no,to_absorb = [],nil,yes,step 32,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:153,no,to_absorb = [],nil,yes,step 33,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:153,no,to_absorb = [],nil,yes,step 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:153,no,to_absorb = [],nil,yes,group 32 33 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config.rb:5,no,"DEFAULT_TIME_FORMAT = ""%Y-%m-%d %H:%M:%S""",nil,yes,step 32,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config.rb:5,no,"DEFAULT_TIME_FORMAT = ""%Y-%m-%d %H:%M:%S""",nil,yes,step 33,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config.rb:5,no,"DEFAULT_TIME_FORMAT = ""%Y-%m-%d %H:%M:%S""",nil,yes,step 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config.rb:5,no,"DEFAULT_TIME_FORMAT = ""%Y-%m-%d %H:%M:%S""",nil,yes,group 32 33 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,step 32,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,step 33,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,step 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:203,no,output = [@cells[column_name.to_s]],nil,yes,group 32 33 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config_resolver.rb:65,no,if option.is_a? Hash,if false,no,step 32,,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config_resolver.rb:65,no,if option.is_a? Hash,if false,no,step 33,,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config_resolver.rb:65,no,if option.is_a? Hash,if false,no,step 41,,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config_resolver.rb:65,no,if option.is_a? Hash,if false,no,group 32 33 41,,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config_resolver.rb:4,no,@column_hash = {},nil,yes,step 32,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config_resolver.rb:4,no,@column_hash = {},nil,yes,step 33,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config_resolver.rb:4,no,@column_hash = {},nil,yes,step 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/config_resolver.rb:4,no,@column_hash = {},nil,yes,group 32 33 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:123,no,"rows = rows.collect { |row| row.format }.join(""\n"")",nil,yes,step 32,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:123,no,"rows = rows.collect { |row| row.format }.join(""\n"")",nil,yes,step 33,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:123,no,"rows = rows.collect { |row| row.format }.join(""\n"")",nil,yes,step 41,yes,no
+table_print,features/sensible_defaults.feature,29,lib/table_print/row_group.rb:123,no,"rows = rows.collect { |row| row.format }.join(""\n"")",nil,yes,group 32 33 41,yes,no
+table_print,features/sensible_defaults.feature,52,lib/table_print/row_group.rb:236,yes,@already_absorbed_a_multigroup = true # only call this method once,nil,yes,step 61,no (the line does not run),yes
+table_print,features/sensible_defaults.feature,52,lib/table_print/row_group.rb:235,yes,return false if @already_absorbed_a_multigroup,nil,no,step 61,,no
+table_print,features/sensible_defaults.feature,52,lib/table_print/row_group.rb:123,no,"rows = rows.collect { |row| row.format }.join(""\n"")",nil,yes,step 61,yes,no
+table_print,features/sensible_defaults.feature,52,lib/table_print/row_group.rb:151,no,children.each(&:collapse!)  # depth-first. start collapsing from the bottom and work our way up.,nil,no,step 61,,no
+table_print,features/sensible_defaults.feature,52,lib/table_print/config.rb:96,no,@@capitalize_headers = caps,nil,no,step 61,,no
+table_print,features/sensible_defaults.feature,52,lib/table_print/column.rb:57,no,return fixed_width if fixed_width,nil,no,step 61,,no

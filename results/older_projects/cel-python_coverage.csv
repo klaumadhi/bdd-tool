@@ -1,0 +1,24 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+cel-python,features/c7n_interface.feature,693,step 705,weak,1074,2,src/celpy/celtypes.py:934 src/celpy/celtypes.py:1044
+cel-python,features/c7n_interface.feature,725,step 736,strong,998,0,
+cel-python,features/c7n_interface.feature,1066,step 1082,weak,1089,2,src/celpy/celtypes.py:934 src/celpy/celtypes.py:1044
+cel-python,features/c7n_interface.feature,1102,step 1109,strong,999,0,
+cel-python,features/c7n_interface.feature,1102,step 1118,weak,999,2,src/celpy/celtypes.py:934 src/celpy/celtypes.py:1044
+cel-python,features/c7n_interface.feature,1102,group 1109 1118,weak,999,2,src/celpy/celtypes.py:934 src/celpy/celtypes.py:1044
+cel-python,features/c7n_interface.feature,1136,step 1147,weak,1004,2,src/celpy/celtypes.py:934 src/celpy/celtypes.py:1044
+cel-python,features/conversions.feature,291,step 293,strong,870,0,
+cel-python,features/fp_math.feature,68,step 70,strong,859,0,
+cel-python,features/integer_math.feature,98,step 100,strong,885,0,
+cel-python,features/integer_math.feature,104,step 106,strong,866,0,
+cel-python,features/integer_math.feature,280,step 282,strong,885,0,
+cel-python,features/logic.feature,23,step 25,strong,853,0,
+cel-python,features/logic.feature,29,step 31,strong,892,0,
+cel-python,features/logic.feature,58,step 60,strong,851,0,
+cel-python,features/logic.feature,64,step 66,strong,852,0,
+cel-python,features/logic.feature,90,step 92,strong,876,0,
+cel-python,features/logic.feature,119,step 121,strong,850,0,
+cel-python,features/logic.feature,125,step 127,strong,851,0,
+cel-python,features/logic.feature,151,step 153,strong,878,0,
+cel-python,features/logic.feature,170,step 172,strong,868,0,
+cel-python,features/plumbing.feature,33,step 36,strong,879,0,
+cel-python,features/plumbing.feature,43,step 46,weak,874,43,src/celpy/celtypes.py:526 src/celpy/celtypes.py:527 src/celpy/celtypes.py:528 src/celpy/celtypes.py:565 src/celpy/celtypes.py:567 src/celpy/celtypes.py:569 src/celpy/celtypes.py:572 src/celpy/celtypes.py:574 src/celpy/celtypes.py:576 src/celpy/celtypes.py:578 src/celpy/celtypes.py:583 src/celpy/celtypes.py:584 src/celpy/celtypes.py:587 src/celpy/evaluation.py:693 src/celpy/evaluation.py:694 src/celpy/evaluation.py:697 src/celpy/evaluation.py:698 src/celpy/evaluation.py:699 src/celpy/evaluation.py:700 src/celpy/evaluation.py:701 src/celpy/evaluation.py:893 src/celpy/evaluation.py:895 src/celpy/evaluation.py:898 src/celpy/evaluation.py:902 src/celpy/evaluation.py:903 src/celpy/evaluation.py:908 src/celpy/evaluation.py:909 src/celpy/evaluation.py:1096 src/celpy/evaluation.py:1097 src/celpy/evaluation.py:1098 src/celpy/evaluation.py:1099 src/celpy/evaluation.py:1253 src/celpy/evaluation.py:1254 src/celpy/evaluation.py:1255 src/celpy/evaluation.py:1256 src/celpy/evaluation.py:1257 src/celpy/evaluation.py:1258 src/celpy/evaluation.py:1259 src/celpy/evaluation.py:1489 src/celpy/evaluation.py:1490 src/celpy/evaluation.py:1491 src/celpy/evaluation.py:1492 src/celpy/evaluation.py:1520

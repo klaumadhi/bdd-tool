@@ -1,0 +1,79 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/rule_processing.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/rule_processing.feature:4  Scenarios under Rule sections should be executed by behavex
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   6  not redundant  When I run the behavex command with a rule test
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 8.8 s baseline, 2 runs 4.3 s alone, 1 runs 1.2 s groups, 2 runs 12.2 s coverage, 8 runs 17.8 s mutation
+
+tests/features/rule_processing.feature:14  Scenarios under Rule sections should appear in the HTML report
+  line  15  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  16  not redundant  When I run the behavex command with a rule test
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: line 15
+  cost: 3 runs 8.9 s baseline, 2 runs 4.3 s alone, 1 runs 1.2 s groups, 2 runs 11.6 s coverage, 8 runs 17.3 s mutation
+
+tests/features/rule_processing.feature:21  Scenario names under Rule sections should be visible in the HTML report
+  line  22  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  23  not redundant  When I run the behavex command with a rule test
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: line 22
+  cost: 3 runs 8.8 s baseline, 2 runs 4.5 s alone, 1 runs 1.3 s groups, 2 runs 11.7 s coverage, 7 runs 19.0 s mutation
+
+tests/features/rule_processing.feature:28  Scenarios under Rule sections should execute correctly in parallel
+  line  29  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  30  not redundant  When I run the behavex command with a rule test using "2" parallel processes and "scenario" parallel scheme
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 29
+  cost: 3 runs 11.9 s baseline, 2 runs 5.1 s alone, 1 runs 1.3 s groups, 2 runs 13.3 s coverage, 7 runs 28.9 s mutation
+
+tests/features/rule_processing.feature:38  Rule section headers should be visible in the HTML report
+  line  39  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  40  not redundant  When I run the behavex command with a rule test
+            without it, line 41 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: line 39
+  cost: 3 runs 9.1 s baseline, 2 runs 4.5 s alone, 1 runs 1.4 s groups, 2 runs 11.6 s coverage, 9 runs 16.1 s mutation
+
+tests/features/rule_processing.feature:46  Each distinct Rule should generate a separate header row in the HTML report
+  line  47  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  48  not redundant  When I run the behavex command with a rule test
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: line 47
+  cost: 3 runs 8.9 s baseline, 2 runs 4.2 s alone, 1 runs 1.4 s groups, 2 runs 12.2 s coverage, 8 runs 18.5 s mutation
+
+tests/features/rule_processing.feature:52  Scenarios in the JSON report should include their rule name
+  line  53  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  54  not redundant  When I run the behavex command with a rule test
+            without it, line 55 crashes: AttributeError: 'Context' object has no attribute 'output_path'  [check crashes]
+  removable together: line 53
+  cost: 3 runs 8.6 s baseline, 2 runs 4.4 s alone, 1 runs 1.3 s groups, 2 runs 11.6 s coverage, 7 runs 21.2 s mutation
+
+=== 7 scenarios, 7 analysed, 0 left out
+14 steps checked, 7 redundant alone, 7 not redundant, 7 removable together
+why the needed steps are needed: 7 check crashes
+group search: 7 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 7 redundant steps: 7 strong; 0 groups: -
+mutation: 42 mutants, 12 found by the unchanged scenario; finds lost without a redundant step: 0 of 12, without the group: 0 of 0
+
+cost: 21 runs 65.0 s baseline, 14 runs 31.4 s alone, 7 runs 9.0 s groups, 14 runs 84.3 s coverage, 54 runs 138.8 s mutation
+total: 110 runs of Behave in 328.5 s

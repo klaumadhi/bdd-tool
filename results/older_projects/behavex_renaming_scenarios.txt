@@ -1,0 +1,39 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/renaming_scenarios.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/renaming_scenarios.feature:4  Renaming scenarios and features
+  line   5  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line   6  not redundant  When I run the behavex command that renames scenarios and features
+            without it, line 7 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 5
+  cost: 3 runs 12.1 s baseline, 2 runs 5.8 s alone, 1 runs 1.3 s groups, 2 runs 11.4 s coverage, 6 runs 20.8 s mutation
+
+tests/features/renaming_scenarios.feature:15  Renaming scenarios and features in parallel by <parallel_scheme> scheme
+  line  16  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  17  redundant      When I setup the behavex command with "<parallel_processes>" parallel processes and parallel scheme set as "<parallel_scheme>"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  18  not redundant  And I run the behavex command that renames scenarios and features
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: lines 16 and 17
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  cost: 3 runs 20.8 s baseline, 3 runs 14.8 s alone, 2 runs 6.3 s groups, 4 runs 36.6 s coverage, 9 runs 60.3 s mutation
+
+=== 2 scenarios, 2 analysed, 0 left out
+5 steps checked, 3 redundant alone, 2 not redundant, 3 removable together
+why the needed steps are needed: 2 check crashes
+group search: 2 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 3 redundant steps: 3 strong; 1 groups: 1 strong
+mutation: 12 mutants, 1 found by the unchanged scenario; finds lost without a redundant step: 1 of 2, without the group: 1 of 1
+
+cost: 6 runs 33.0 s baseline, 5 runs 20.5 s alone, 3 runs 7.6 s groups, 6 runs 48.0 s coverage, 15 runs 81.1 s mutation
+total: 35 runs of Behave in 190.3 s

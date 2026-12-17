@@ -1,0 +1,783 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\mqtt-io
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_app_mqtt-io\Scripts\python.exe
+Features:  mqtt_io/tests/features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+mqtt_io/tests/features/config_main_invalid.feature:5  Missing MQTT section should fail
+  line   7  redundant      Given the config has an entry in gpio_modules with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  12  redundant      And the config has an entry in digital_inputs with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  18  not redundant  When we validate the main config
+            without it, line 19 fails: Config validation should have failed  [check fails]
+  removable together: lines 7 and 12
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  cost: 3 runs 6.6 s baseline, 3 runs 4.7 s alone, 2 runs 4.3 s groups, 4 runs 15.2 s coverage, 12 runs 17.1 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:21  Missing MQTT host should fail
+  line  23  redundant      Given the config has an mqtt section
+            coverage: weak, 2 product lines run only because of it: mqtt_io/config/__init__.py:48, 58
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  24  not redundant  When we validate the main config
+            without it, line 25 fails: Config validation should have failed  [check fails]
+  removable together: line 23
+  cost: 3 runs 3.8 s baseline, 2 runs 2.3 s alone, 1 runs 1.1 s groups, 2 runs 7.1 s coverage, 8 runs 12.2 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:29  Digital input with no existing module should fail
+  line  30  redundant      Given a valid config
+            coverage: weak, 34 product lines run only because of it: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 24 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  31  redundant      And the config has an entry in gpio_modules with
+            coverage: weak, 1 product line runs only because of it: mqtt_io/config/validation/gpio.py:50
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  36  redundant      And the config has an entry in digital_inputs with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  42  not redundant  And the config has an entry in digital_inputs with
+            without it, line 49 fails: Config validation should have failed  [check fails]
+  line  48  not redundant  When we validate the main config
+            without it, line 49 fails: Config validation should have failed  [check fails]
+  removable together: lines 30, 31, 36 and 42
+  together: coverage weak, 34 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 24 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 4.1 s baseline, 5 runs 6.8 s alone, 7 runs 9.2 s groups, 5 runs 18.5 s coverage, 12 runs 18.3 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:51  Digital output with no existing module should fail
+  line  52  redundant      Given a valid config
+            coverage: weak, 34 product lines run only because of it: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 24 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  53  redundant      And the config has an entry in gpio_modules with
+            coverage: weak, 1 product line runs only because of it: mqtt_io/config/validation/gpio.py:50
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  58  redundant      And the config has an entry in digital_outputs with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  64  not redundant  And the config has an entry in digital_outputs with
+            without it, line 71 fails: Config validation should have failed  [check fails]
+  line  70  not redundant  When we validate the main config
+            without it, line 71 fails: Config validation should have failed  [check fails]
+  removable together: lines 52, 53, 58 and 64
+  together: coverage weak, 34 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 24 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 4.2 s baseline, 5 runs 6.6 s alone, 7 runs 9.2 s groups, 5 runs 19.2 s coverage, 12 runs 17.3 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:73  Two GPIO modules with the same name should fail
+  line  74  redundant      Given a valid config
+            coverage: weak, 15 product lines run only because of it: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 5 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  75  redundant      And the config has an entry in gpio_modules with
+            coverage: weak, 2 product lines run only because of it: mqtt_io/config/__init__.py:132, 135
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  80  redundant      And the config has an entry in gpio_modules with
+            coverage: weak, 2 product lines run only because of it: mqtt_io/config/__init__.py:132, 135
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  85  not redundant  When we validate the main config
+            without it, line 86 fails: Config validation should have failed  [check fails]
+  removable together: lines 74, 75 and 80
+  together: coverage weak, 15 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 5 more
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 4.0 s baseline, 4 runs 5.3 s alone, 2 runs 2.7 s groups, 5 runs 18.1 s coverage, 16 runs 23.2 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:88  GPIO modules without digital_inputs or digital_outputs should fail
+  line  89  redundant      Given a valid config
+            coverage: weak, 33 product lines run only because of it: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 23 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  90  not redundant  And the config has an entry in gpio_modules with
+            without it, line 96 fails: Config validation should have failed  [check fails]
+  line  95  not redundant  When we validate the main config
+            without it, line 96 fails: Config validation should have failed  [check fails]
+  removable together: lines 89 and 90
+  together: coverage weak, 33 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 23 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 4.4 s baseline, 3 runs 4.1 s alone, 2 runs 2.6 s groups, 3 runs 10.9 s coverage, 8 runs 12.7 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:99  Configuring a GPIO module's pin as a digital input twice should fail
+  left out: does not pass when run alone ('failed',)
+
+mqtt_io/tests/features/config_main_invalid.feature:122  Configuring a GPIO module's pin as a digital output twice should fail
+  left out: does not pass when run alone ('failed',)
+
+mqtt_io/tests/features/config_main_invalid.feature:145  Configuring a GPIO module's pin as a digital output and a digital input should fail
+  left out: does not pass when run alone ('failed',)
+
+mqtt_io/tests/features/config_main_invalid.feature:167  Using the same name for two <section> should not validate
+  line 168  redundant      Given a valid config
+            coverage: weak, 15 product lines run only because of it: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 5 more
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line 169  redundant      Given the config has an entry in gpio_modules with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 174  not redundant  And the config has an entry in <section> with
+            without it, line 187 fails: Config validation should have failed  [check fails]
+  line 180  not redundant  And the config has an entry in <section> with
+            without it, line 187 fails: Config validation should have failed  [check fails]
+  line 186  not redundant  When we validate the main config
+            without it, line 187 fails: Config validation should have failed  [check fails]
+  removable together: lines 168, 169, 174 and 180
+  together: coverage weak, 15 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 5 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  cost: 3 runs 4.7 s baseline, 5 runs 7.4 s alone, 7 runs 10.1 s groups, 4 runs 16.6 s coverage, 9 runs 15.5 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:194  Using a pin that's not configured as an interrupt in an interrupt_for list should not validate
+  line 195  redundant      Given a valid config
+            coverage: weak, 41 product lines run only because of it: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 31 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line 196  redundant      Given the config has an entry in gpio_modules with
+            coverage: weak, 1 product line runs only because of it: mqtt_io/config/validation/gpio.py:50
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 201  redundant      And the config has an entry in digital_inputs with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 207  not redundant  And the config has an entry in digital_inputs with
+            without it, line 217 fails: Config validation should have failed  [check fails]
+  line 216  not redundant  When we validate the main config
+            without it, line 217 fails: Config validation should have failed  [check fails]
+  removable together: lines 195, 196, 201 and 207
+  together: coverage weak, 41 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 31 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 4.5 s baseline, 5 runs 6.8 s alone, 7 runs 8.7 s groups, 5 runs 20.3 s coverage, 10 runs 15.1 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:219  Configuring a pin as an interrupt_for another pin without making it an interrupt itself should not validate
+  line 220  redundant      Given a valid config
+            coverage: weak, 41 product lines run only because of it: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 31 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 221  redundant      Given the config has an entry in gpio_modules with
+            coverage: weak, 1 product line runs only because of it: mqtt_io/config/validation/gpio.py:50
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 226  redundant      And the config has an entry in digital_inputs with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 233  not redundant  And the config has an entry in digital_inputs with
+            without it, line 242 fails: Config validation should have failed  [check fails]
+  line 241  not redundant  When we validate the main config
+            without it, line 242 fails: Config validation should have failed  [check fails]
+  removable together: lines 220, 221, 226 and 233
+  together: coverage weak, 41 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 31 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 5.7 s baseline, 5 runs 6.7 s alone, 7 runs 8.5 s groups, 5 runs 20.2 s coverage, 12 runs 18.4 s mutation
+
+mqtt_io/tests/features/config_main_invalid.feature:244  Configuring a pin as an interrupt_for itself should not validate
+  line 245  redundant      Given a valid config
+            coverage: weak, 43 product lines run only because of it: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 33 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 246  redundant      Given the config has an entry in gpio_modules with
+            coverage: weak, 1 product line runs only because of it: mqtt_io/config/validation/gpio.py:50
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 251  redundant      And the config has an entry in digital_inputs with
+            coverage: weak, 11 product lines run only because of it: mqtt_io/config/validation/gpio.py:25, 99, 100, 101, 105, 106, 107, 111, 112, 114 and 1 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 259  not redundant  When we validate the main config
+            without it, line 260 fails: Config validation should have failed  [check fails]
+  removable together: lines 245, 246 and 251
+  together: coverage weak, 43 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 108, 109, 116, 128, 129, 130 and 33 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 4.1 s baseline, 4 runs 5.0 s alone, 2 runs 2.4 s groups, 5 runs 20.4 s coverage, 13 runs 18.8 s mutation
+
+mqtt_io/tests/features/config_main_valid.feature:5  MQTT section with host should pass
+  line   6  not redundant  Given a valid config
+            without it, line 8 fails: Config should validate  [check fails]
+  line   7  not redundant  When we validate the main config
+            without it, line 8 fails: Validated config should be in context.data["config"] (test error)  [check fails]
+  removable together: none
+  cost: 3 runs 5.8 s baseline, 2 runs 2.5 s alone, 1 runs 1.2 s groups
+
+mqtt_io/tests/features/config_main_valid.feature:12  GPIO module with digital_input and digital_output should validate
+  line  13  not redundant  Given a valid config
+            without it, line 32 fails: Config should validate  [check fails]
+  line  14  not redundant  Given the config has an entry in gpio_modules with
+            without it, line 32 fails: Config should validate  [check fails]
+  line  19  redundant      And the config has an entry in digital_inputs with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  25  redundant      And the config has an entry in digital_inputs with
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  31  not redundant  When we validate the main config
+            without it, line 32 fails: Validated config should be in context.data["config"] (test error)  [check fails]
+  removable together: lines 14, 19 and 25
+  together: coverage weak, 2 product lines run only because of the group: mqtt_io/config/validation/gpio.py:25, 50
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 4.0 s baseline, 5 runs 6.4 s alone, 16 runs 20.2 s groups, 4 runs 16.6 s coverage, 6 runs 9.2 s mutation
+
+mqtt_io/tests/features/config_main_valid.feature:34  The same pin number used across different modules should validate
+  line  35  not redundant  Given a valid config
+            without it, line 59 fails: Config should validate  [check fails]
+  line  36  not redundant  Given the config has an entry in gpio_modules with
+            without it, line 59 fails: Config should validate  [check fails]
+  line  41  not redundant  Given the config has an entry in gpio_modules with
+            without it, line 59 fails: Config should validate  [check fails]
+  line  46  not redundant  And the config has an entry in digital_inputs with
+            without it, line 59 fails: Config should validate  [check fails]
+  line  52  not redundant  And the config has an entry in digital_inputs with
+            without it, line 59 fails: Config should validate  [check fails]
+  line  58  not redundant  When we validate the main config
+            without it, line 59 fails: Validated config should be in context.data["config"] (test error)  [check fails]
+  removable together: lines 36, 41, 46 and 52
+  together: coverage weak, 2 product lines run only because of the group: mqtt_io/config/validation/gpio.py:25, 50
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 4.3 s baseline, 6 runs 9.0 s alone, 27 runs 36.9 s groups, 2 runs 7.3 s coverage, 6 runs 9.1 s mutation
+
+mqtt_io/tests/features/config_main_valid.feature:61  A GPIO module with a single config in <section> should validate
+  line  62  not redundant  Given a valid config
+            without it, line 75 fails: Config should validate  [check fails]
+  line  63  not redundant  Given the config has an entry in gpio_modules with
+            without it, line 75 fails: Config should validate  [check fails]
+  line  68  not redundant  And the config has an entry in <section> with
+            without it, line 75 fails: Config should validate  [check fails]
+  line  74  not redundant  When we validate the main config
+            without it, line 75 fails: Validated config should be in context.data["config"] (test error)  [check fails]
+  removable together: lines 63 and 68
+  together: coverage weak, 2 product lines run only because of the group: mqtt_io/config/validation/gpio.py:25, 50
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 4.5 s baseline, 4 runs 7.0 s alone, 9 runs 11.3 s groups, 2 runs 7.9 s coverage, 6 runs 10.4 s mutation
+
+mqtt_io/tests/features/config_module_gpio_invalid.feature:2  Mock GPIO adapter should not accept any extra values not listed in PIN_CONFIG etc.
+  line   3  not redundant  Given a valid config
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line   4  not redundant  And the config has an entry in gpio_modules with
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line   9  not redundant  And the config has an entry in digital_inputs with
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  16  not redundant  When we validate the main config
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  17  not redundant  And we instantiate MqttIo
+            without it, line 18 crashes: KeyError: 'mqttio'  [step breaks]
+  line  18  not redundant  And we initialise GPIO modules
+            without it, line 19 crashes: KeyError: 'mock'  [step breaks]
+  line  19  not redundant  And we initialise digital_inputs
+            without it, line 20 fails: Config validation should have failed  [check fails]
+  removable together: lines 3, 4, 9, 17, 18 and 19
+  together: coverage weak, 154 product lines run only because of the group: mqtt_io/config/__init__.py:48, 58, 66, 67, 88, 108, 109, 116, 128, 129 and 144 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 4.7 s baseline, 7 runs 12.6 s alone, 13 runs 16.1 s groups, 2 runs 8.4 s coverage, 7 runs 14.4 s mutation
+
+mqtt_io/tests/features/config_module_gpio_valid.feature:2  Mock GPIO adapter's PIN_CONFIG "test" value should be accepted
+  line   3  not redundant  Given a valid config
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line   4  not redundant  And the config has an entry in gpio_modules with
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line   9  not redundant  And the config has an entry in digital_inputs with
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  16  not redundant  When we validate the main config
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  17  not redundant  And we instantiate MqttIo
+            without it, line 18 crashes: KeyError: 'mqttio'  [step breaks]
+  line  18  not redundant  And we initialise GPIO modules
+            without it, line 19 crashes: KeyError: 'mock'  [step breaks]
+  line  19  redundant      And we initialise digital_inputs
+            coverage: weak, 42 product lines run only because of it: mqtt_io/config/__init__.py:207, 208, 209, 210, 211, mqtt_io/events.py:140, 144, 146, 148, 150 and 32 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 4, 9, 17, 18 and 19
+  together: coverage weak, 149 product lines run only because of the group: mqtt_io/config/__init__.py:88, 207, 208, 209, 210, 211, mqtt_io/config/validation/gpio.py:25, 50, mqtt_io/events.py:100, 101 and 139 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 4.7 s baseline, 7 runs 9.9 s alone, 14 runs 19.9 s groups, 3 runs 13.3 s coverage, 8 runs 71.2 s mutation
+
+mqtt_io/tests/features/module_gpio_runtime.feature:2  Polled digital input fires DigitalInputChangedEvent on changes
+  line   3  not redundant  Given a valid config
+            without it, line 16 crashes: KeyError: 'config'  [step breaks]
+  line   4  not redundant  And the config has an entry in gpio_modules with
+            without it, line 16 crashes: KeyError: 'config'  [step breaks]
+  line   9  not redundant  And the config has an entry in digital_inputs with
+            without it, line 16 crashes: KeyError: 'config'  [step breaks]
+  line  15  not redundant  When we validate the main config
+            without it, line 16 crashes: KeyError: 'config'  [step breaks]
+  line  16  not redundant  And we instantiate MqttIo
+            without it, line 17 crashes: KeyError: 'mqttio'  [step breaks]
+  line  17  not redundant  And we subscribe to DigitalInputChangedEvent
+            without it, line 21 crashes: KeyError: 'DigitalInputChangedEvent'  [check crashes]
+  line  18  not redundant  And we initialise GPIO modules
+            without it, line 19 crashes: KeyError: 'mock'  [step breaks]
+  line  19  not redundant  And we initialise digital inputs
+            without it, line 20 crashes: KeyError: 'mock0'  [step breaks]
+  line  20  not redundant  And mock0 reads a value of false with a last value of true
+            without it, line 21 crashes: AttributeError: 'NoneType' object has no attribute 'args'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.5 s baseline, 9 runs 12.8 s alone, 54 runs 77.4 s groups
+
+mqtt_io/tests/features/module_gpio_runtime.feature:28  Polled digital input fires remote interrupt if lock is not already acquired
+  line  29  not redundant  Given a valid config
+            without it, line 52 crashes: KeyError: 'config'  [step breaks]
+  line  30  not redundant  And the config has an entry in gpio_modules with
+            without it, line 52 crashes: KeyError: 'config'  [step breaks]
+  line  35  not redundant  And the config has an entry in digital_inputs with
+            without it, line 52 crashes: KeyError: 'config'  [step breaks]
+  line  42  not redundant  And the config has an entry in digital_inputs with
+            without it, line 56 crashes: KeyError: 'mock1'  [step breaks]
+  line  51  not redundant  When we validate the main config
+            without it, line 52 crashes: KeyError: 'config'  [step breaks]
+  line  52  not redundant  And we instantiate MqttIo
+            without it, line 53 crashes: KeyError: 'mqttio'  [step breaks]
+  line  53  not redundant  And we initialise GPIO modules
+            without it, line 54 crashes: KeyError: 'mock'  [step breaks]
+  line  54  not redundant  And we initialise digital inputs
+            without it, line 56 crashes: KeyError: 'mock1'  [step breaks]
+  line  55  not redundant  And we mock handle_remote_interrupt on MqttIo
+            without it, line 57 crashes: KeyError: 'mqttio.handle_remote_interrupt'  [check crashes]
+  line  56  not redundant  And mock1 reads a value of false with a last value of true
+            without it, line 57 crashes: TypeError: cannot unpack non-iterable NoneType object  [check crashes]
+  removable together: none
+  cost: 3 runs 5.4 s baseline, 10 runs 15.1 s alone, 66 runs 96.8 s groups
+
+mqtt_io/tests/features/module_gpio_runtime.feature:64  Polled digital input does not fire remote interrupt if lock is already acquired
+  line  65  not redundant  Given a valid config
+            without it, line 88 crashes: KeyError: 'config'  [step breaks]
+  line  66  not redundant  And the config has an entry in gpio_modules with
+            without it, line 88 crashes: KeyError: 'config'  [step breaks]
+  line  71  not redundant  And the config has an entry in digital_inputs with
+            without it, line 88 crashes: KeyError: 'config'  [step breaks]
+  line  78  not redundant  And the config has an entry in digital_inputs with
+            without it, line 92 crashes: KeyError: 'mock1'  [step breaks]
+  line  87  not redundant  When we validate the main config
+            without it, line 88 crashes: KeyError: 'config'  [step breaks]
+  line  88  not redundant  And we instantiate MqttIo
+            without it, line 89 crashes: KeyError: 'mqttio'  [step breaks]
+  line  89  not redundant  And we initialise GPIO modules
+            without it, line 90 crashes: KeyError: 'mock'  [step breaks]
+  line  90  not redundant  And we initialise digital inputs
+            without it, line 92 crashes: KeyError: 'mock1'  [step breaks]
+  line  91  not redundant  And we mock handle_remote_interrupt on MqttIo
+            without it, line 94 crashes: KeyError: 'mqttio.handle_remote_interrupt'  [check crashes]
+  line  92  not redundant  And we lock interrupt lock for mock1
+            without it, line 94 fails: Expected 'mock' to not have been called. Called 1 times.  [check fails]
+  line  93  redundant      And mock1 reads a value of false with a last value of true
+            coverage: weak, 40 product lines run only because of it: mqtt_io/events.py:108, 109, 110, 111, 120, 121, 124, 125, 127, 130 and 30 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  removable together: lines 66, 71, 78, 89, 90, 92 and 93
+  together: coverage weak, 153 product lines run only because of the group: mqtt_io/config/__init__.py:88, 207, 208, 209, 210, 211, mqtt_io/config/validation/gpio.py:25, 50, 99, 100 and 143 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 5.0 s baseline, 11 runs 17.9 s alone, 70 runs 101.0 s groups, 3 runs 13.2 s coverage, 10 runs 19.4 s mutation
+
+mqtt_io/tests/features/module_gpio_runtime.feature:97  Non-inverted value is published on DigitalInputChangedEvent to_value True
+  line  98  not redundant  Given a valid config
+            without it, line 111 crashes: KeyError: 'config'  [step breaks]
+  line  99  not redundant  And the config has an entry in gpio_modules with
+            without it, line 111 crashes: KeyError: 'config'  [step breaks]
+  line 104  not redundant  And the config has an entry in digital_inputs with
+            without it, line 111 crashes: KeyError: 'config'  [step breaks]
+  line 110  not redundant  When we validate the main config
+            without it, line 111 crashes: KeyError: 'config'  [step breaks]
+  line 111  not redundant  And we instantiate MqttIo
+            without it, line 112 crashes: KeyError: 'mqttio'  [step breaks]
+  line 112  not redundant  And we initialise GPIO modules
+            without it, line 113 crashes: KeyError: 'mock'  [step breaks]
+  line 113  not redundant  And we initialise digital inputs
+            without it, line 123 fails: _mqtt_publish should have been called  [check fails]
+  line 115  redundant      And we mock _handle_digital_input_value on MqttIo
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 116  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 123 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 117  not redundant  And we fire a new DigitalInputChangedEvent event with
+            without it, line 123 fails: _mqtt_publish should have been called  [check fails]
+  removable together: line 115
+  cost: 3 runs 4.9 s baseline, 10 runs 16.7 s alone, 68 runs 99.8 s groups, 2 runs 10.0 s coverage, 9 runs 16.5 s mutation
+
+mqtt_io/tests/features/module_gpio_runtime.feature:129  Non-inverted value is published on DigitalInputChangedEvent to_value True when interrupt comes from other thread
+  line 130  not redundant  Given a valid config
+            without it, line 143 crashes: KeyError: 'config'  [step breaks]
+  line 131  not redundant  And the config has an entry in gpio_modules with
+            without it, line 143 crashes: KeyError: 'config'  [step breaks]
+  line 136  not redundant  And the config has an entry in digital_inputs with
+            without it, line 143 crashes: KeyError: 'config'  [step breaks]
+  line 142  not redundant  When we validate the main config
+            without it, line 143 crashes: KeyError: 'config'  [step breaks]
+  line 143  not redundant  And we instantiate MqttIo
+            without it, line 144 crashes: KeyError: 'mqttio'  [step breaks]
+  line 144  not redundant  And we initialise GPIO modules
+            without it, line 145 crashes: KeyError: 'mock'  [step breaks]
+  line 145  not redundant  And we initialise digital inputs
+            without it, line 155 fails: _mqtt_publish should have been called  [check fails]
+  line 147  redundant      And we mock _handle_digital_input_value on MqttIo
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line 148  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 155 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 149  not redundant  And we fire a new DigitalInputChangedEvent event from another thread with
+            without it, line 155 fails: _mqtt_publish should have been called  [check fails]
+  removable together: line 147
+  cost: 3 runs 5.4 s baseline, 10 runs 16.8 s alone, 68 runs 96.7 s groups, 2 runs 8.9 s coverage, 11 runs 20.0 s mutation
+
+mqtt_io/tests/features/module_gpio_runtime.feature:161  Inverted value is published on DigitalInputChangedEvent to_value True
+  line 162  not redundant  Given a valid config
+            without it, line 176 crashes: KeyError: 'config'  [step breaks]
+  line 163  not redundant  And the config has an entry in gpio_modules with
+            without it, line 176 crashes: KeyError: 'config'  [step breaks]
+  line 168  not redundant  And the config has an entry in digital_inputs with
+            without it, line 176 crashes: KeyError: 'config'  [step breaks]
+  line 175  not redundant  When we validate the main config
+            without it, line 176 crashes: KeyError: 'config'  [step breaks]
+  line 176  not redundant  And we instantiate MqttIo
+            without it, line 177 crashes: KeyError: 'mqttio'  [step breaks]
+  line 177  not redundant  And we initialise GPIO modules
+            without it, line 178 crashes: KeyError: 'mock'  [step breaks]
+  line 178  not redundant  And we initialise digital inputs
+            without it, line 188 fails: _mqtt_publish should have been called  [check fails]
+  line 180  redundant      And we mock _handle_digital_input_value on MqttIo
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line 181  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 188 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 182  not redundant  And we fire a new DigitalInputChangedEvent event with
+            without it, line 188 fails: _mqtt_publish should have been called  [check fails]
+  removable together: line 180
+  cost: 3 runs 4.8 s baseline, 10 runs 16.5 s alone, 68 runs 96.6 s groups, 2 runs 8.6 s coverage, 9 runs 16.1 s mutation
+
+mqtt_io/tests/features/module_gpio_runtime.feature:194  Non-inverted value is published on DigitalInputChangedEvent to_value False
+  line 195  not redundant  Given a valid config
+            without it, line 208 crashes: KeyError: 'config'  [step breaks]
+  line 196  not redundant  And the config has an entry in gpio_modules with
+            without it, line 208 crashes: KeyError: 'config'  [step breaks]
+  line 201  not redundant  And the config has an entry in digital_inputs with
+            without it, line 208 crashes: KeyError: 'config'  [step breaks]
+  line 207  not redundant  When we validate the main config
+            without it, line 208 crashes: KeyError: 'config'  [step breaks]
+  line 208  not redundant  And we instantiate MqttIo
+            without it, line 209 crashes: KeyError: 'mqttio'  [step breaks]
+  line 209  not redundant  And we initialise GPIO modules
+            without it, line 210 crashes: KeyError: 'mock'  [step breaks]
+  line 210  not redundant  And we initialise digital inputs
+            without it, line 220 fails: _mqtt_publish should have been called  [check fails]
+  line 212  not redundant  And we mock _handle_digital_input_value on MqttIo
+            without it, line 220 fails: Payload was 'ON' but we were expecting 'OFF'  [check fails]
+  line 213  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 220 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 214  not redundant  And we fire a new DigitalInputChangedEvent event with
+            without it, line 220 fails: _mqtt_publish should have been called  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 10 runs 16.5 s alone, 66 runs 92.3 s groups
+
+mqtt_io/tests/features/module_gpio_runtime.feature:226  Inverted value is published on DigitalInputChangedEvent to_value False
+  line 227  not redundant  Given a valid config
+            without it, line 241 crashes: KeyError: 'config'  [step breaks]
+  line 228  not redundant  And the config has an entry in gpio_modules with
+            without it, line 241 crashes: KeyError: 'config'  [step breaks]
+  line 233  not redundant  And the config has an entry in digital_inputs with
+            without it, line 241 crashes: KeyError: 'config'  [step breaks]
+  line 240  not redundant  When we validate the main config
+            without it, line 241 crashes: KeyError: 'config'  [step breaks]
+  line 241  not redundant  And we instantiate MqttIo
+            without it, line 242 crashes: KeyError: 'mqttio'  [step breaks]
+  line 242  not redundant  And we initialise GPIO modules
+            without it, line 243 crashes: KeyError: 'mock'  [step breaks]
+  line 243  not redundant  And we initialise digital inputs
+            without it, line 253 fails: _mqtt_publish should have been called  [check fails]
+  line 245  not redundant  And we mock _handle_digital_input_value on MqttIo
+            without it, line 253 fails: Payload was 'OFF' but we were expecting 'ON'  [check fails]
+  line 246  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 253 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 247  not redundant  And we fire a new DigitalInputChangedEvent event with
+            without it, line 253 fails: _mqtt_publish should have been called  [check fails]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 10 runs 15.0 s alone, 66 runs 96.0 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:2  Successful initialisation of mock GPIO module
+  line   3  not redundant  Given a valid config
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line   4  not redundant  And the config has an entry in gpio_modules with
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  10  not redundant  And the config has an entry in digital_inputs with
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  16  not redundant  When we validate the main config
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  17  not redundant  And we instantiate MqttIo
+            without it, line 18 crashes: KeyError: 'mqttio'  [step breaks]
+  line  18  not redundant  And we initialise GPIO modules
+            without it, line 19 fails: AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 6 runs 9.4 s alone, 26 runs 38.0 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:26  Initialising a polled digital input
+  line  27  not redundant  Given a valid config
+            without it, line 41 crashes: KeyError: 'config'  [step breaks]
+  line  28  not redundant  And the config has an entry in gpio_modules with
+            without it, line 41 crashes: KeyError: 'config'  [step breaks]
+  line  34  not redundant  And the config has an entry in digital_inputs with
+            without it, line 41 crashes: KeyError: 'config'  [step breaks]
+  line  40  not redundant  When we validate the main config
+            without it, line 41 crashes: KeyError: 'config'  [step breaks]
+  line  41  not redundant  And we instantiate MqttIo
+            without it, line 42 crashes: KeyError: 'mqttio'  [step breaks]
+  line  42  not redundant  And we initialise GPIO modules
+            without it, line 43 crashes: KeyError: 'mock'  [step breaks]
+  line  43  not redundant  And we initialise digital inputs
+            without it, line 44 crashes: KeyError: <class 'mqtt_io.events.DigitalInputChangedEvent'>  [check crashes]
+  removable together: none
+  cost: 3 runs 5.7 s baseline, 7 runs 11.4 s alone, 34 runs 47.8 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:55  Initialising an interrupt digital input
+  line  56  not redundant  Given a valid config
+            without it, line 71 crashes: KeyError: 'config'  [step breaks]
+  line  57  not redundant  And the config has an entry in gpio_modules with
+            without it, line 71 crashes: KeyError: 'config'  [step breaks]
+  line  63  not redundant  And the config has an entry in digital_inputs with
+            without it, line 71 crashes: KeyError: 'config'  [step breaks]
+  line  70  not redundant  When we validate the main config
+            without it, line 71 crashes: KeyError: 'config'  [step breaks]
+  line  71  not redundant  And we instantiate MqttIo
+            without it, line 72 crashes: KeyError: 'mqttio'  [step breaks]
+  line  72  not redundant  And we initialise GPIO modules
+            without it, line 73 crashes: KeyError: 'mock'  [step breaks]
+  line  73  not redundant  And we initialise digital inputs
+            without it, line 74 crashes: KeyError: <class 'mqtt_io.events.DigitalInputChangedEvent'>  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 7 runs 11.6 s alone, 34 runs 47.1 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:86  Initialising an interrupt digital input for another pin
+  line  87  not redundant  Given a valid config
+            without it, line 111 crashes: KeyError: 'config'  [step breaks]
+  line  88  not redundant  And the config has an entry in gpio_modules with
+            without it, line 111 crashes: KeyError: 'config'  [step breaks]
+  line  94  not redundant  And the config has an entry in digital_inputs with
+            without it, line 111 crashes: KeyError: 'config'  [step breaks]
+  line 101  not redundant  And the config has an entry in digital_inputs with
+            without it, line 116 crashes: KeyError: 'mock1'  [check crashes]
+  line 110  not redundant  When we validate the main config
+            without it, line 111 crashes: KeyError: 'config'  [step breaks]
+  line 111  not redundant  And we instantiate MqttIo
+            without it, line 112 crashes: KeyError: 'mqttio'  [step breaks]
+  line 112  not redundant  And we initialise GPIO modules
+            without it, line 113 crashes: KeyError: 'mock'  [step breaks]
+  line 113  not redundant  And we initialise digital inputs
+            without it, line 114 crashes: KeyError: <class 'mqtt_io.events.DigitalInputChangedEvent'>  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 8 runs 11.9 s alone, 43 runs 61.8 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:134  Initialising a digital output
+  line 135  not redundant  Given a valid config
+            without it, line 149 crashes: KeyError: 'config'  [step breaks]
+  line 136  not redundant  And the config has an entry in gpio_modules with
+            without it, line 149 crashes: KeyError: 'config'  [step breaks]
+  line 142  not redundant  And the config has an entry in digital_outputs with
+            without it, line 149 crashes: KeyError: 'config'  [step breaks]
+  line 148  not redundant  When we validate the main config
+            without it, line 149 crashes: KeyError: 'config'  [step breaks]
+  line 149  not redundant  And we instantiate MqttIo
+            without it, line 150 crashes: KeyError: 'mqttio'  [step breaks]
+  line 150  not redundant  And we initialise GPIO modules
+            without it, line 151 crashes: KeyError: 'mock'  [step breaks]
+  line 151  not redundant  And we initialise digital outputs
+            without it, line 152 crashes: KeyError: <class 'mqtt_io.events.DigitalOutputChangedEvent'>  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 7 runs 10.1 s alone, 34 runs 47.3 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:162  Digital output publishes initial high/on value when publish_initial=True
+  line 163  not redundant  Given a valid config
+            without it, line 179 crashes: KeyError: 'config'  [step breaks]
+  line 164  not redundant  And the config has an entry in gpio_modules with
+            without it, line 179 crashes: KeyError: 'config'  [step breaks]
+  line 170  not redundant  And the config has an entry in digital_outputs with
+            without it, line 179 crashes: KeyError: 'config'  [step breaks]
+  line 178  not redundant  When we validate the main config
+            without it, line 179 crashes: KeyError: 'config'  [step breaks]
+  line 179  not redundant  And we instantiate MqttIo
+            without it, line 180 crashes: KeyError: 'mqttio'  [step breaks]
+  line 180  not redundant  And we initialise GPIO modules
+            without it, line 182 crashes: KeyError: 'mock'  [step breaks]
+  line 181  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 184 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 182  not redundant  And we initialise digital outputs
+            without it, line 184 fails: _mqtt_publish should have been called  [check fails]
+  line 183  not redundant  And we run async tasks
+            without it, line 184 fails: _mqtt_publish should have been called  [check fails]
+  removable together: none
+  cost: 3 runs 6.1 s baseline, 9 runs 13.2 s alone, 54 runs 79.9 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:190  Digital output publishes initial low/off value when publish_initial=True
+  line 191  not redundant  Given a valid config
+            without it, line 207 crashes: KeyError: 'config'  [step breaks]
+  line 192  not redundant  And the config has an entry in gpio_modules with
+            without it, line 207 crashes: KeyError: 'config'  [step breaks]
+  line 198  not redundant  And the config has an entry in digital_outputs with
+            without it, line 207 crashes: KeyError: 'config'  [step breaks]
+  line 206  not redundant  When we validate the main config
+            without it, line 207 crashes: KeyError: 'config'  [step breaks]
+  line 207  not redundant  And we instantiate MqttIo
+            without it, line 208 crashes: KeyError: 'mqttio'  [step breaks]
+  line 208  not redundant  And we initialise GPIO modules
+            without it, line 210 crashes: KeyError: 'mock'  [step breaks]
+  line 209  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 212 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 210  not redundant  And we initialise digital outputs
+            without it, line 212 fails: _mqtt_publish should have been called  [check fails]
+  line 211  not redundant  And we run async tasks
+            without it, line 212 fails: _mqtt_publish should have been called  [check fails]
+  removable together: none
+  cost: 3 runs 5.9 s baseline, 9 runs 14.6 s alone, 54 runs 78.6 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:219  Inverted digital output publishes initial high/off value when publish_initial=True
+  line 220  not redundant  Given a valid config
+            without it, line 237 crashes: KeyError: 'config'  [step breaks]
+  line 221  not redundant  And the config has an entry in gpio_modules with
+            without it, line 237 crashes: KeyError: 'config'  [step breaks]
+  line 227  not redundant  And the config has an entry in digital_outputs with
+            without it, line 237 crashes: KeyError: 'config'  [step breaks]
+  line 236  not redundant  When we validate the main config
+            without it, line 237 crashes: KeyError: 'config'  [step breaks]
+  line 237  not redundant  And we instantiate MqttIo
+            without it, line 238 crashes: KeyError: 'mqttio'  [step breaks]
+  line 238  not redundant  And we initialise GPIO modules
+            without it, line 240 crashes: KeyError: 'mock'  [step breaks]
+  line 239  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 242 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 240  not redundant  And we initialise digital outputs
+            without it, line 242 fails: _mqtt_publish should have been called  [check fails]
+  line 241  not redundant  And we run async tasks
+            without it, line 242 fails: _mqtt_publish should have been called  [check fails]
+  removable together: none
+  cost: 3 runs 5.5 s baseline, 9 runs 14.8 s alone, 54 runs 79.3 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:248  Inverted digital output publishes initial low/on value when publish_initial=True
+  line 249  not redundant  Given a valid config
+            without it, line 266 crashes: KeyError: 'config'  [step breaks]
+  line 250  not redundant  And the config has an entry in gpio_modules with
+            without it, line 266 crashes: KeyError: 'config'  [step breaks]
+  line 256  not redundant  And the config has an entry in digital_outputs with
+            without it, line 266 crashes: KeyError: 'config'  [step breaks]
+  line 265  not redundant  When we validate the main config
+            without it, line 266 crashes: KeyError: 'config'  [step breaks]
+  line 266  not redundant  And we instantiate MqttIo
+            without it, line 267 crashes: KeyError: 'mqttio'  [step breaks]
+  line 267  not redundant  And we initialise GPIO modules
+            without it, line 269 crashes: KeyError: 'mock'  [step breaks]
+  line 268  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 271 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 269  not redundant  And we initialise digital outputs
+            without it, line 271 fails: _mqtt_publish should have been called  [check fails]
+  line 270  not redundant  And we run async tasks
+            without it, line 271 fails: _mqtt_publish should have been called  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 9 runs 13.3 s alone, 54 runs 75.6 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:277  Digital output publishes ON when turned on
+  line 278  not redundant  Given a valid config
+            without it, line 292 crashes: KeyError: 'config'  [step breaks]
+  line 279  not redundant  And the config has an entry in gpio_modules with
+            without it, line 292 crashes: KeyError: 'config'  [step breaks]
+  line 285  not redundant  And the config has an entry in digital_outputs with
+            without it, line 292 crashes: KeyError: 'config'  [step breaks]
+  line 291  not redundant  When we validate the main config
+            without it, line 292 crashes: KeyError: 'config'  [step breaks]
+  line 292  not redundant  And we instantiate MqttIo
+            without it, line 293 crashes: KeyError: 'mqttio'  [step breaks]
+  line 293  not redundant  And we initialise GPIO modules
+            without it, line 295 crashes: KeyError: 'mock'  [step breaks]
+  line 294  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 298 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 295  not redundant  And we initialise digital outputs
+            without it, line 296 crashes: KeyError: 'mock0'  [step breaks]
+  line 296  redundant      And we set digital output mock0 to on
+            coverage: weak, 7 product lines run only because of it: mqtt_io/modules/gpio/__init__.py:260, 261, mqtt_io/server.py:1173, 1174, 1175, 1181, mqtt_io/utils.py:18
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 297  redundant      And we run async tasks
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  removable together: line 296
+  note: line 297 is redundant alone, but not together with the others
+  cost: 3 runs 4.9 s baseline, 10 runs 15.4 s alone, 68 runs 99.1 s groups, 3 runs 14.0 s coverage, 11 runs 19.7 s mutation
+
+mqtt_io/tests/features/server_init_gpio.feature:304  Digital output publishes OFF when turned off
+  line 305  not redundant  Given a valid config
+            without it, line 319 crashes: KeyError: 'config'  [step breaks]
+  line 306  not redundant  And the config has an entry in gpio_modules with
+            without it, line 319 crashes: KeyError: 'config'  [step breaks]
+  line 312  not redundant  And the config has an entry in digital_outputs with
+            without it, line 319 crashes: KeyError: 'config'  [step breaks]
+  line 318  not redundant  When we validate the main config
+            without it, line 319 crashes: KeyError: 'config'  [step breaks]
+  line 319  not redundant  And we instantiate MqttIo
+            without it, line 320 crashes: KeyError: 'mqttio'  [step breaks]
+  line 320  not redundant  And we initialise GPIO modules
+            without it, line 322 crashes: KeyError: 'mock'  [step breaks]
+  line 321  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 325 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 322  not redundant  And we initialise digital outputs
+            without it, line 323 crashes: KeyError: 'mock0'  [step breaks]
+  line 323  not redundant  And we set digital output mock0 to off
+            without it, line 325 fails: Payload was 'ON' but we were expecting 'OFF'  [check fails]
+  line 324  not redundant  And we run async tasks
+            without it, line 325 fails: Payload was 'ON' but we were expecting 'OFF'  [check fails]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 10 runs 18.3 s alone, 66 runs 95.4 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:331  Inverted digital output publishes ON when turned on
+  line 332  not redundant  Given a valid config
+            without it, line 347 crashes: KeyError: 'config'  [step breaks]
+  line 333  not redundant  And the config has an entry in gpio_modules with
+            without it, line 347 crashes: KeyError: 'config'  [step breaks]
+  line 339  not redundant  And the config has an entry in digital_outputs with
+            without it, line 347 crashes: KeyError: 'config'  [step breaks]
+  line 346  not redundant  When we validate the main config
+            without it, line 347 crashes: KeyError: 'config'  [step breaks]
+  line 347  not redundant  And we instantiate MqttIo
+            without it, line 348 crashes: KeyError: 'mqttio'  [step breaks]
+  line 348  not redundant  And we initialise GPIO modules
+            without it, line 350 crashes: KeyError: 'mock'  [step breaks]
+  line 349  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 353 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 350  not redundant  And we initialise digital outputs
+            without it, line 351 crashes: KeyError: 'mock0'  [step breaks]
+  line 351  not redundant  And we set digital output mock0 to on
+            without it, line 353 fails: Payload was 'OFF' but we were expecting 'ON'  [check fails]
+  line 352  not redundant  And we run async tasks
+            without it, line 353 fails: Payload was 'OFF' but we were expecting 'ON'  [check fails]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 10 runs 15.4 s alone, 66 runs 92.2 s groups
+
+mqtt_io/tests/features/server_init_gpio.feature:359  Inverted digital output publishes OFF when turned off
+  line 360  not redundant  Given a valid config
+            without it, line 375 crashes: KeyError: 'config'  [step breaks]
+  line 361  not redundant  And the config has an entry in gpio_modules with
+            without it, line 375 crashes: KeyError: 'config'  [step breaks]
+  line 367  not redundant  And the config has an entry in digital_outputs with
+            without it, line 375 crashes: KeyError: 'config'  [step breaks]
+  line 374  not redundant  When we validate the main config
+            without it, line 375 crashes: KeyError: 'config'  [step breaks]
+  line 375  not redundant  And we instantiate MqttIo
+            without it, line 376 crashes: KeyError: 'mqttio'  [step breaks]
+  line 376  not redundant  And we initialise GPIO modules
+            without it, line 378 crashes: KeyError: 'mock'  [step breaks]
+  line 377  not redundant  And we mock _mqtt_publish on MqttIo
+            without it, line 381 crashes: KeyError: 'mqttio._mqtt_publish'  [check crashes]
+  line 378  not redundant  And we initialise digital outputs
+            without it, line 379 crashes: KeyError: 'mock0'  [step breaks]
+  line 379  redundant      And we set digital output mock0 to off
+            coverage: weak, 7 product lines run only because of it: mqtt_io/modules/gpio/__init__.py:260, 261, mqtt_io/server.py:1173, 1174, 1175, 1181, mqtt_io/utils.py:18
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line 380  redundant      And we run async tasks
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  removable together: line 379
+  note: line 380 is redundant alone, but not together with the others
+  cost: 3 runs 4.7 s baseline, 10 runs 14.4 s alone, 68 runs 82.6 s groups, 3 runs 11.7 s coverage, 14 runs 19.2 s mutation
+
+mqtt_io/tests/features/server_init_sensor.feature:2  Successful initialisation of mock Sensor module
+  line   3  not redundant  Given a valid config
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line   4  not redundant  And the config has an entry in sensor_modules with
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  10  redundant      And the config has an entry in sensor_inputs with
+            coverage: weak, 1 product line runs only because of it: mqtt_io/config/validation/gpio.py:25
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  16  not redundant  When we validate the main config
+            without it, line 17 crashes: KeyError: 'config'  [step breaks]
+  line  17  not redundant  And we instantiate MqttIo
+            without it, line 18 crashes: KeyError: 'mqttio'  [step breaks]
+  line  18  not redundant  And we initialise sensor modules
+            without it, line 19 fails: AssertionError  [check fails]
+  removable together: line 10
+  cost: 3 runs 4.1 s baseline, 6 runs 7.6 s alone, 26 runs 30.4 s groups, 2 runs 7.1 s coverage, 9 runs 11.8 s mutation
+
+=== 41 scenarios, 38 analysed, 3 left out
+269 steps checked, 36 redundant alone, 233 not redundant, 64 removable together
+why the needed steps are needed: 150 step breaks, 60 check fails, 23 check crashes
+group search: 7 scenarios with the exact search (every set tried: the largest group), 31 with ddmin + pair check (more Given/When steps)
+coverage: 36 redundant steps: 14 strong, 22 weak; 15 groups: 1 strong, 14 weak
+mutation: 132 mutants, 52 found by the unchanged scenario; finds lost without a redundant step: 25 of 93, without the group: 19 of 28
+
+cost: 123 runs 201.6 s baseline, 269 runs 412.0 s alone, 1331 runs 1876.1 s groups, 73 runs 293.6 s coverage, 218 runs 405.6 s mutation
+total: 2014 runs of Behave in 3188.9 s

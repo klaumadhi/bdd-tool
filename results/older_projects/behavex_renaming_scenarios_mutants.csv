@@ -1,0 +1,25 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/renaming_scenarios.feature,4,behavex/global_vars.py:134,no,return self._tag_expression_version,pass,no,step 5,,no
+behavex,tests/features/renaming_scenarios.feature,4,behavex/conf_mgr.py:134,no,arg = key_chain.split('.')[-1],pass,no,step 5,,no
+behavex,tests/features/renaming_scenarios.feature,4,behavex/__init__.py:11,no,os.environ['BEHAVEX_PATH'] = os.path.dirname(os.path.realpath(__file__)),pass,no,step 5,,no
+behavex,tests/features/renaming_scenarios.feature,4,behavex/conf_mgr.py:122,no,for key in keys:,for key in []:,no,step 5,,no
+behavex,tests/features/renaming_scenarios.feature,4,behavex/utils.py:711,no,if result:,if False:,no,step 5,,no
+behavex,tests/features/renaming_scenarios.feature,4,behavex/conf_mgr.py:125,no,return result,pass,no,step 5,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/utils.py:559,no,"for rule in getattr(feature, 'rules', []):",for rule in []:,no,step 16,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/utils.py:559,no,"for rule in getattr(feature, 'rules', []):",for rule in []:,no,step 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/utils.py:559,no,"for rule in getattr(feature, 'rules', []):",for rule in []:,no,group 16 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/global_vars.py:11,no,if 'BEHAVEX_PATH' not in os.environ:,if False:,no,step 16,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/global_vars.py:11,no,if 'BEHAVEX_PATH' not in os.environ:,if False:,no,step 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/global_vars.py:11,no,if 'BEHAVEX_PATH' not in os.environ:,if False:,no,group 16 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/conf_mgr.py:133,no,if not arg:,if False:,yes,step 16,yes,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/conf_mgr.py:133,no,if not arg:,if False:,yes,step 17,no,yes
+behavex,tests/features/renaming_scenarios.feature,15,behavex/conf_mgr.py:133,no,if not arg:,if False:,yes,group 16 17,no,yes
+behavex,tests/features/renaming_scenarios.feature,15,behavex/runner.py:77,no,EXIT_ERROR = 1,pass,no,step 16,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/runner.py:77,no,EXIT_ERROR = 1,pass,no,step 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/runner.py:77,no,EXIT_ERROR = 1,pass,no,group 16 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,step 16,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,step 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,group 16 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/utils.py:711,no,if result:,if False:,no,step 16,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/utils.py:711,no,if result:,if False:,no,step 17,,no
+behavex,tests/features/renaming_scenarios.feature,15,behavex/utils.py:711,no,if result:,if False:,no,group 16 17,,no

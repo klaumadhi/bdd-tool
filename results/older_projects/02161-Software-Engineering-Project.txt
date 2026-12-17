@@ -1,0 +1,1147 @@
+Project:   C:\gh\jvm\02161-Software-Engineering-Project
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  features
+Maven compiled the copy once in 25.5 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/activity-features/add_project-activity.feature:5  An employee adds an activity to a project
+  line   6  not redundant  Given there is a project
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.getActivityRepo()" because "project" is null  [step breaks]
+  line   7  redundant      And the project does not have an activity named "activity1"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  not redundant  When an activity named "activity1" is added to the project
+            without it, line 9 fails: java.lang.AssertionError  [check fails]
+  removable together: line 7
+  cost: 3 runs 11.7 s baseline, 3 runs 12.5 s alone, 4 runs 17.6 s groups, 2 runs 14.8 s coverage, 0 runs 124.3 s mutation
+
+features/activity-features/add_project-activity.feature:11  An employee adds and activity to a project with the same name as an existing activity in the project
+  line  12  not redundant  Given there is a project
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.getActivityRepo()" because "project" is null  [step breaks]
+  line  13  redundant      And the project does not have an activity named "activity1"
+            coverage: weak, 2 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:227, src/main/java/dtu/projectmanagement/domain/Project.java:128
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  14  not redundant  And an activity named "activity1" is added to the project
+            without it, line 16 crashes: org.junit.ComparisonFailure: expected:<[An activity with that name already exists.]> but was:<[]>  [check crashes]
+  line  15  not redundant  When an activity named "activity1" is added to the project
+            without it, line 16 crashes: org.junit.ComparisonFailure: expected:<[An activity with that name already exists.]> but was:<[]>  [check crashes]
+  removable together: line 13
+  cost: 3 runs 14.2 s baseline, 4 runs 18.5 s alone, 11 runs 68.3 s groups, 2 runs 41.4 s coverage, 0 runs 131.8 s mutation
+
+features/activity-features/add_user-activity.feature:5  The employee adds a new user activity
+  line   6  not redundant  Given there is an employee with username "foo"
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line   7  not redundant  And the employee with username "foo" is logged in
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line   8  not redundant  When the user creates a new user activity named "userActivity1"
+            without it, line 9 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 10.0 s baseline, 3 runs 12.7 s alone, 4 runs 14.9 s groups
+
+features/activity-features/add_user-activity.feature:12  The employee adds a new user/personal activity with the same name as an existing user/personal activity
+  line  13  not redundant  Given there is an employee with username "foo"
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  14  not redundant  And the employee with username "foo" is logged in
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  15  not redundant  And the user creates a new user activity named "userActivity1"
+            without it, line 17 crashes: org.junit.ComparisonFailure: expected:<[An activity with that name already exists.]> but was:<[]>  [check crashes]
+  line  16  not redundant  When the user creates a new user activity named "userActivity1"
+            without it, line 17 crashes: org.junit.ComparisonFailure: expected:<[An activity with that name already exists.]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 9.9 s baseline, 4 runs 17.5 s alone, 11 runs 41.8 s groups
+
+features/activity-features/assign_employee_to_project-activity.feature:5  The employee assigns another employee to an activity
+  line   6  not redundant  Given there is a project
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line   7  not redundant  And there is an activity named "activity1" in the project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line   8  not redundant  And there is an employee with username "foo"
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line   9  not redundant  When the employee with username "foo" is assigned to the activity named "activity1" in the project
+            without it, line 10 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 4 runs 15.7 s alone, 11 runs 44.7 s groups
+
+features/activity-features/assign_employee_to_project-activity.feature:12  The employee assigns another employee to an activity, but the other employee is already assigned to the activity
+  line  13  not redundant  Given there is a project
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  14  not redundant  And there is an activity named "activity1" in the project
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  15  not redundant  And there is an employee with username "foo"
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line  16  not redundant  And the employee with username "foo" is assigned to the activity named "activity1" in the project
+            without it, line 18 crashes: org.junit.ComparisonFailure: expected:<[Employee is already assigned to the activity]> but was:<[]>  [check crashes]
+  line  17  not redundant  When the employee with username "foo" is assigned to the activity named "activity1" in the project
+            without it, line 18 crashes: org.junit.ComparisonFailure: expected:<[Employee is already assigned to the activity]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 10.4 s baseline, 5 runs 18.4 s alone, 18 runs 70.2 s groups
+
+features/activity-features/available_employees_for_activity.feature:5  The project leader queries for available employees for an activity
+  line   6  not redundant  Given there is a project
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  not redundant  And there is an employee with username "foo"
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line   8  not redundant  And there is an employee with username "bar"
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line   9  not redundant  And the employee with username "foo" is logged in
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  10  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 11 crashes: dtu.projectmanagement.app.OperationNotAllowedException: Only the project leader is allow to perform that action  [step breaks]
+  line  11  not redundant  And there is an activity named "activity1" in the project with start week 202210 and end week 202215
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  12  redundant      And the employee with username "foo" is assigned to the activity named "activity1" in the project
+            coverage: weak, 1 product line runs only because of it: src/main/java/dtu/projectmanagement/domain/Employee.java:30
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  13  not redundant  And there is an activity named "activity2" in the project with start week 202216 and end week 202222
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  14  redundant      And the employee with username "bar" is assigned to the activity named "activity2" in the project
+            coverage: weak, 1 product line runs only because of it: src/main/java/dtu/projectmanagement/domain/Employee.java:32
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  15  not redundant  When the user queries for the available employees for the activity named "activity1" in the project
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.stream()" because "this.availableEmployeesForActivity" is null  [check crashes]
+  removable together: lines 12, 13 and 14
+  together: coverage weak, 12 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:254, 256, 257, src/main/java/dtu/projectmanagement/domain/Activity.java:192, 193, 194, src/main/java/dtu/projectmanagement/domain/Employee.java:29, 30, 32, 60 and 2 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 11.6 s baseline, 10 runs 40.4 s alone, 67 runs 265.8 s groups, 4 runs 31.4 s coverage, 0 runs 339.7 s mutation
+
+features/activity-features/available_employees_for_activity.feature:18  The project leader queries for available employees for an activity, but finds none available
+  line  19  not redundant  Given there is a project
+            without it, line 23 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line  20  not redundant  And there is an employee with username "foo"
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line  21  not redundant  And there is an employee with username "bar"
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line  22  not redundant  And the employee with username "foo" is logged in
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  23  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 24 crashes: dtu.projectmanagement.app.OperationNotAllowedException: Only the project leader is allow to perform that action  [step breaks]
+  line  24  not redundant  And there is an activity named "activity1" in the project with start week 202210 and end week 202215
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  25  not redundant  And the employee with username "foo" is assigned to the activity named "activity1" in the project
+            without it, line 29 fails: java.lang.AssertionError: expected:<0> but was:<1>  [check fails]
+  line  26  not redundant  And there is an activity named "activity2" in the project with start week 202212 and end week 202222
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  27  not redundant  And the employee with username "bar" is assigned to the activity named "activity2" in the project
+            without it, line 29 fails: java.lang.AssertionError: expected:<0> but was:<1>  [check fails]
+  line  28  not redundant  When the user queries for the available employees for the activity named "activity1" in the project
+            without it, line 29 crashes: java.lang.NullPointerException: Cannot invoke "java.util.List.size()" because "this.availableEmployeesForActivity" is null  [check crashes]
+  removable together: lines 21, 26 and 27
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 11.8 s baseline, 10 runs 38.9 s alone, 88 runs 407.8 s groups, 2 runs 14.3 s coverage, 0 runs 364.6 s mutation
+
+features/activity-features/available_employees_for_activity.feature:31  Someone else than the project leader queries for available employees for an activity
+  line  32  not redundant  Given there is a project
+            without it, line 36 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line  33  not redundant  And there is an employee with username "foo"
+            without it, line 38 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line  34  not redundant  And there is an employee with username "bar"
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line  35  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 2 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:108, 246
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  36  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 37 crashes: dtu.projectmanagement.app.OperationNotAllowedException: Only the project leader is allow to perform that action  [step breaks]
+  line  37  not redundant  And there is an activity named "activity1" in the project with start week 202210 and end week 202215
+            without it, line 38 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  38  redundant      And the employee with username "foo" is assigned to the activity named "activity1" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  39  not redundant  And there is an activity named "activity2" in the project with start week 202216 and end week 202222
+            without it, line 40 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  40  redundant      And the employee with username "bar" is assigned to the activity named "activity2" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  41  not redundant  And the employee with username "bar" is logged in
+            without it, line 43 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  42  not redundant  When the user queries for the available employees for the activity named "activity1" in the project
+            without it, line 43 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  removable together: lines 33, 35, 36, 38, 39 and 40
+  together: coverage weak, 16 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 108, 246, 254, 256, 257, src/main/java/dtu/projectmanagement/domain/Activity.java:192, 193 and 6 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 13.9 s baseline, 11 runs 64.6 s alone, 67 runs 320.6 s groups, 5 runs 39.3 s coverage, 0 runs 257.2 s mutation
+
+features/activity-features/delete_project-activity.feature:5  Delete project activity with no employees attached to the activity
+  line   6  not redundant  Given there is a project
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line   7  not redundant  And there is an activity named "activity1" in the project
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.unassignAllEmployees()" because "activity" is null  [step breaks]
+  line   8  not redundant  When the activity named "activity1" is deleted from the project
+            without it, line 9 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 7 and 8
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:201, 203, 204, 205, 210, 212, 213, 214, src/main/java/dtu/projectmanagement/domain/Activity.java:9, 23 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 15.2 s baseline, 3 runs 12.3 s alone, 4 runs 15.3 s groups, 2 runs 14.1 s coverage, 0 runs 163.4 s mutation
+
+features/activity-features/delete_project-activity.feature:11  Delete project activity with an employee attached to the activity
+  line  12  not redundant  Given there is a project
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  13  not redundant  And there is an employee with username "foo"
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line  14  not redundant  And there is an activity named "activity1" in the project
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  15  redundant      And the employee with username "foo" is assigned to the activity named "activity1" in the project
+            coverage: weak, 11 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:254, 256, 257, src/main/java/dtu/projectmanagement/domain/Activity.java:192, 193, 194, src/main/java/dtu/projectmanagement/domain/Employee.java:54, 55, 60, 63 and 1 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  16  not redundant  When the activity named "activity1" is deleted from the project
+            without it, line 17 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 14, 15 and 16
+  together: coverage weak, 41 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:201, 203, 204, 205, 210, 212, 213, 214, 254, 256 and 31 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 14.4 s baseline, 5 runs 21.6 s alone, 4 runs 19.9 s groups, 3 runs 24.3 s coverage, 0 runs 223.0 s mutation
+
+features/activity-features/delete_user-activity.feature:5  Delete a user activity
+  line   6  not redundant  Given there is an employee with username "foo"
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line   7  not redundant  And the employee with username "foo" is logged in
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line   8  not redundant  And the employee has an activity named "userActivity"
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.unassignEmployee(dtu.projectmanagement.domain.Employee)" because   [step breaks]
+  line   9  redundant      When the employee activity named "userActivity" is deleted
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:233, 262, 263, 265, 266, 424, src/main/java/dtu/projectmanagement/domain/Activity.java:205, 206, src/main/java/dtu/projectmanagement/domain/Employee.java:54, 55 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: lines 8 and 9
+  together: coverage weak, 33 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:219, 221, 222, 233, 262, 263, 265, 266, 424, src/main/java/dtu/projectmanagement/domain/Activity.java:9 and 23 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 12.7 s baseline, 4 runs 17.2 s alone, 11 runs 48.1 s groups, 3 runs 22.9 s coverage, 0 runs 178.3 s mutation
+
+features/activity-features/get_activity_name.feature:5  The employee queries for the name of a project activity
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And there is an activity named "activity1" in the project
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getActivityName()" because "activity" is null  [step breaks]
+  line  10  not redundant  When the user queries for the name of the project activity named "activity1"
+            without it, line 11 fails: java.lang.AssertionError: expected:<null> but was:<activity1>  [check fails]
+  removable together: lines 7 and 8
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, 430, 432, 435, 438, 441, 446, 448, 450 and 10 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 14.6 s baseline, 5 runs 29.8 s alone, 12 runs 71.8 s groups, 4 runs 33.5 s coverage, 0 runs 213.7 s mutation
+
+features/activity-features/get_activity_name.feature:14  The employee queries for the name of a user activity
+  line  15  not redundant  Given there is an employee with username "foo"
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  16  not redundant  And the employee with username "foo" is logged in
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  17  not redundant  And the user creates a new user activity named "userActivity1"
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getActivityName()" because "activity" is null  [step breaks]
+  line  18  not redundant  When the user queries for the name of the user activity named "userActivity1"
+            without it, line 19 fails: java.lang.AssertionError: expected:<null> but was:<userActivity1>  [check fails]
+  removable together: none
+  cost: 3 runs 13.8 s baseline, 4 runs 19.3 s alone, 11 runs 48.6 s groups
+
+features/activity-features/get_activity_type.feature:5  The employee gets the type of a project activity
+  line   6  not redundant  Given there is a project
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line   7  not redundant  And there is an activity named "activity1" in the project
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getActivityType()" because "activity" is null  [step breaks]
+  line   8  redundant      When the user queries for the type of the project activity named "activity1"
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:340, src/main/java/dtu/projectmanagement/domain/Activity.java:43, 124, src/main/java/dtu/projectmanagement/domain/Project.java:119, 120, 121, 122
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: lines 6, 7 and 8
+  together: coverage weak, 39 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:48, 49, 51, 53, 54, 56, 58, 59, 73, 74 and 29 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 12.0 s baseline, 3 runs 13.4 s alone, 1 runs 4.7 s groups, 3 runs 21.5 s coverage, 0 runs 152.4 s mutation
+
+features/activity-features/get_activity_type.feature:11  The employee gets the type of a user activity
+  line  12  not redundant  Given there is an employee with username "foo"
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  13  not redundant  And the employee with username "foo" is logged in
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  14  not redundant  And the user creates a new user activity named "userActivity1"
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getActivityType()" because "activity" is null  [step breaks]
+  line  15  not redundant  When the user queries for the type of the user activity named "userActivity1"
+            without it, line 16 fails: java.lang.AssertionError: expected:<1> but was:<0>  [check fails]
+  removable together: none
+  cost: 3 runs 15.0 s baseline, 4 runs 18.9 s alone, 11 runs 51.7 s groups
+
+features/activity-features/get_registered_hours.feature:5  The employee queries their registered work hours on an activity
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And there is an activity named "activity1" in the project
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  10  not redundant  And the user registers 2.5 hours spent on the activity named "activity1" in the project
+            without it, line 12 fails: java.lang.AssertionError: expected:<2.5> but was:<0.0>  [check fails]
+  line  11  not redundant  When the user queries their registered work hours on the activity named "activity1" in the project
+            without it, line 12 fails: java.lang.AssertionError: expected:<2.5> but was:<0.0>  [check fails]
+  removable together: lines 7 and 8
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, 430, 432, 435, 438, 441, 446, 448, 450 and 10 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 12.0 s baseline, 6 runs 23.3 s alone, 18 runs 80.5 s groups, 4 runs 32.3 s coverage, 0 runs 248.7 s mutation
+
+features/activity-features/get_registered_hours.feature:14  The employee queries their registered work hours on an activity without having worked on the activity
+  line  15  not redundant  Given there is a project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  16  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  17  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  18  not redundant  And there is an activity named "activity1" in the project
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getWorkedHours(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  19  redundant      When the user queries their registered work hours on the activity named "activity1" in the project
+            coverage: weak, 8 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:512, src/main/java/dtu/projectmanagement/domain/Activity.java:43, 153, 157, src/main/java/dtu/projectmanagement/domain/Project.java:119, 120, 121, 122
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: lines 15, 16, 17, 18 and 19
+  together: coverage weak, 60 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:48, 49, 51, 53, 54, 56, 58, 59, 73, 74 and 50 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 19.0 s baseline, 5 runs 25.4 s alone, 1 runs 6.7 s groups, 5 runs 43.1 s coverage, 0 runs 254.1 s mutation
+
+features/activity-features/get_remaining_hours_activity.feature:5  The project leader queries for the remaining work hours on an activity
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 19 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 430, 432, 435, 438, 441, 446, 448 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:55, src/main/java/dtu/projectmanagement/domain/Project.java:56
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 14 fails: java.lang.AssertionError: expected:<12.0> but was:<0.0>  [check fails]
+  line  10  not redundant  And there is an activity named "activity1" in the project
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  11  not redundant  And the user registers 10 hours spent on the activity named "activity1" in the project
+            without it, line 14 fails: java.lang.AssertionError: expected:<12.0> but was:<22.0>  [check fails]
+  line  12  not redundant  And the user sets the expected hours on the activity named "activity1" to 22 hours
+            without it, line 14 fails: java.lang.AssertionError: expected:<12.0> but was:<-10.0>  [check fails]
+  line  13  not redundant  When the user queries for the remaining hours on the activity named "activity1" in the project
+            without it, line 14 fails: java.lang.AssertionError: expected:<12.0> but was:<0.0>  [check fails]
+  removable together: lines 7, 8 and 9
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 106, 108, 246, 418, 419, 430, 432 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 16.6 s baseline, 8 runs 48.5 s alone, 33 runs 191.8 s groups, 4 runs 35.8 s coverage, 0 runs 417.5 s mutation
+
+features/activity-features/get_remaining_hours_activity.feature:16  Someone else than the project leader queries for the remaining work hours on an activity
+  line  17  not redundant  Given there is a project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  18  not redundant  And there is an activity named "activity1" in the project
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  19  redundant      And there is an employee with username "foo"
+            coverage: weak, 2 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:108, 246
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  20  not redundant  And there is an employee with username "bar"
+            without it, line 28 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  21  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 2 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:108, 246
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  22  redundant      And the employee with the username "foo" is the project leader of the given project
+            coverage: weak, 17 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 108, 246, 247, 369, 371, 372, 376 and 7 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  23  not redundant  And there is an activity named "activity2" in the project
+            without it, line 24 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  24  redundant      And the user registers 10 hours spent on the activity named "activity2" in the project
+            coverage: weak, 11 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:504, 506, 507, src/main/java/dtu/projectmanagement/domain/Activity.java:133, 135, 138, 141, 142, 145, 147 and 1 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  25  redundant      And the user sets the expected hours on the activity named "activity2" to 22 hours
+            coverage: weak, 13 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:108, 246, 247, 367, 369, 371, 372, 376, 379, 381 and 3 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  26  not redundant  And the employee with username "bar" is logged in
+            without it, line 28 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  27  not redundant  When the user queries for the remaining hours on the activity named "activity1" in the project
+            without it, line 28 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  removable together: lines 19, 21, 22, 23, 24 and 25
+  together: coverage weak, 29 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 108, 246, 247, 367, 369, 371, 372 and 19 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 17.2 s baseline, 11 runs 57.7 s alone, 57 runs 316.8 s groups, 7 runs 76.5 s coverage, 0 runs 406.9 s mutation
+
+features/activity-features/get_spend_hours_activity.feature:5  The project leader queries for the total spend hours on an activity
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 19 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 430, 432, 435, 438, 441, 446, 448 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:55, src/main/java/dtu/projectmanagement/domain/Project.java:56
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 13 fails: java.lang.AssertionError: expected:<10.0> but was:<0.0>  [check fails]
+  line  10  not redundant  And there is an activity named "activity1" in the project
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  11  not redundant  And the user registers 10 hours spent on the activity named "activity1" in the project
+            without it, line 13 fails: java.lang.AssertionError: expected:<10.0> but was:<0.0>  [check fails]
+  line  12  not redundant  When the user queries for the spend hours on the activity named "activity1" in the project
+            without it, line 13 fails: java.lang.AssertionError: expected:<10.0> but was:<0.0>  [check fails]
+  removable together: lines 7, 8 and 9
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 106, 108, 246, 418, 419, 430, 432 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 16.1 s baseline, 7 runs 37.7 s alone, 23 runs 127.5 s groups, 4 runs 39.2 s coverage, 0 runs 400.3 s mutation
+
+features/activity-features/get_spend_hours_activity.feature:16  Someone else than the project leader queries for the total spend hours on an activity
+  line  17  not redundant  Given there is a project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  18  not redundant  And there is an activity named "activity1" in the project
+            without it, line 21 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  19  not redundant  And there is an employee with username "foo"
+            without it, line 22 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  20  not redundant  And the employee with username "foo" is logged in
+            without it, line 22 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  21  not redundant  When the user queries for the spend hours on the activity named "activity1" in the project
+            without it, line 22 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 19.3 s baseline, 5 runs 27.3 s alone, 18 runs 94.6 s groups
+
+features/activity-features/register_time_spent.feature:5  The employee registers work hours on an activity
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And there is an activity named "activity1" in the project
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  10  not redundant  When the user registers 2.5 hours spent on the activity named "activity1" in the project
+            without it, line 11 fails: java.lang.AssertionError: expected:<2.5> but was:<0.0>  [check fails]
+  removable together: lines 7 and 8
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, 430, 432, 435, 438, 441, 446, 448, 450 and 10 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 12.8 s baseline, 5 runs 28.5 s alone, 12 runs 65.6 s groups, 4 runs 38.8 s coverage, 0 runs 315.5 s mutation
+
+features/activity-features/register_time_spent.feature:13  The employee modifies the registered work hours to a lower amount of hours
+  line  14  not redundant  Given there is a project
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  15  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  16  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  17  not redundant  And there is an activity named "activity1" in the project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  18  redundant      And the user registers 25 hours spent on the activity named "activity1" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  19  not redundant  When the user registers 2.5 hours spent on the activity named "activity1" in the project
+            without it, line 20 fails: java.lang.AssertionError: expected:<2.5> but was:<25.0>  [check fails]
+  removable together: lines 15, 16 and 18
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, 430, 432, 435, 438, 441, 446, 448, 450 and 10 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 14.7 s baseline, 6 runs 32.4 s alone, 15 runs 76.4 s groups, 5 runs 41.7 s coverage, 0 runs 290.9 s mutation
+
+features/activity-features/register_time_spent.feature:22  The employee registers work hours on an activity, but hours is negative
+  line  23  not redundant  Given there is a project
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  24  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  25  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  26  not redundant  And there is an activity named "activity1" in the project
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  27  not redundant  And the user registers 0.5 hours spent on the activity named "activity1" in the project
+            without it, line 30 fails: java.lang.AssertionError: expected:<0.5> but was:<0.0>  [check fails]
+  line  28  not redundant  When the user registers -2.5 hours spent on the activity named "activity1" in the project
+            without it, line 29 crashes: org.junit.ComparisonFailure: expected:<[Time must be positive or 0]> but was:<[]>  [check crashes]
+  removable together: lines 24 and 25
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, 430, 432, 435, 438, 441, 446, 448, 450 and 10 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 12.9 s baseline, 6 runs 31.0 s alone, 18 runs 87.6 s groups, 4 runs 37.1 s coverage, 0 runs 306.6 s mutation
+
+features/activity-features/register_time_spent.feature:32  The employee registers work hours on an activity, but time is not divisible by 0.5 hours
+  line  33  not redundant  Given there is a project
+            without it, line 36 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  34  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  35  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  36  not redundant  And there is an activity named "activity1" in the project
+            without it, line 37 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  37  not redundant  And the user registers 0.5 hours spent on the activity named "activity1" in the project
+            without it, line 40 fails: java.lang.AssertionError: expected:<0.5> but was:<0.0>  [check fails]
+  line  38  not redundant  When the user registers 2.25 hours spent on the activity named "activity1" in the project
+            without it, line 39 crashes: org.junit.ComparisonFailure: expected:<[Time must be given in half hours]> but was:<[]>  [check crashes]
+  removable together: lines 34 and 35
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, 430, 432, 435, 438, 441, 446, 448, 450 and 10 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 10.6 s baseline, 6 runs 28.2 s alone, 18 runs 91.5 s groups, 4 runs 36.1 s coverage, 0 runs 313.5 s mutation
+
+features/activity-features/set_activity_name.feature:5  The employee changes the name of a project activity
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And there is an activity named "activity1" in the project
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getActivityType()" because "activity" is null  [step breaks]
+  line  10  not redundant  When the user changes the name of the project activity named "activity1" to "thisIsAProjectActivity"
+            without it, line 11 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 7 and 8
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, 430, 432, 435, 438, 441, 446, 448, 450 and 10 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 15.2 s baseline, 5 runs 23.5 s alone, 12 runs 62.3 s groups, 4 runs 31.6 s coverage, 0 runs 297.7 s mutation
+
+features/activity-features/set_activity_name.feature:14  The employee changes the name of a project activity, but the project already has an activity with that name
+  line  15  not redundant  Given there is a project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  16  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  17  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 3 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, src/main/java/dtu/projectmanagement/domain/Employee.java:22
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  18  not redundant  And there is an activity named "activity1" in the project
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getActivityType()" because "activity" is null  [step breaks]
+  line  19  not redundant  And there is an activity named "activity2" in the project
+            without it, line 21 crashes: org.junit.ComparisonFailure: expected:<[The project already contains an activity with that name]> but was:<[]>  [check crashes]
+  line  20  not redundant  When the user changes the name of the project activity named "activity1" to "activity2"
+            without it, line 21 crashes: org.junit.ComparisonFailure: expected:<[The project already contains an activity with that name]> but was:<[]>  [check crashes]
+  removable together: lines 16 and 17
+  together: coverage weak, 20 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419, 430, 432, 435, 438, 441, 446, 448, 450 and 10 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 17.3 s baseline, 6 runs 25.3 s alone, 18 runs 87.5 s groups, 4 runs 36.7 s coverage, 0 runs 286.8 s mutation
+
+features/activity-features/set_activity_name.feature:23  The employee changes the name of a user activity
+  line  24  not redundant  Given there is an employee with username "foo"
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  25  not redundant  And the employee with username "foo" is logged in
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  26  not redundant  And the user creates a new user activity named "userActivity1"
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getActivityType()" because "activity" is null  [step breaks]
+  line  27  not redundant  When the user changes the name of the user activity named "userActivity1" to "thisIsMyActivity"
+            without it, line 28 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 12.1 s baseline, 4 runs 18.1 s alone, 11 runs 57.5 s groups
+
+features/activity-features/set_activity_name.feature:31  The employee changes the name of a user activity, but the user already has an activity with that name
+  line  32  not redundant  Given there is an employee with username "foo"
+            without it, line 34 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  33  not redundant  And the employee with username "foo" is logged in
+            without it, line 34 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.addNewActivity(String)" because "this.user" is null  [step breaks]
+  line  34  not redundant  And the user creates a new user activity named "userActivity1"
+            without it, line 36 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getActivityType()" because "activity" is null  [step breaks]
+  line  35  not redundant  And the user creates a new user activity named "userActivity2"
+            without it, line 37 crashes: org.junit.ComparisonFailure: expected:<[The current user already has an activity with that name]> but was:<[]>  [check crashes]
+  line  36  not redundant  When the user changes the name of the user activity named "userActivity1" to "userActivity2"
+            without it, line 37 crashes: org.junit.ComparisonFailure: expected:<[The current user already has an activity with that name]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 14.9 s baseline, 5 runs 25.2 s alone, 18 runs 91.2 s groups
+
+features/activity-features/set_expected_work_hours.feature:5  The project leader sets the expected work hours of an activity with no expected work hours on it
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 19 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 430, 432, 435, 438, 441, 446, 448 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:55, src/main/java/dtu/projectmanagement/domain/Project.java:56
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 12 crashes: dtu.projectmanagement.app.OperationNotAllowedException: Only the project leader is allow to perform that action  [check crashes]
+  line  10  not redundant  And there is an activity named "activity1" in the project
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  11  not redundant  When the user sets the expected hours on the activity named "activity1" to 22 hours
+            without it, line 12 fails: java.lang.AssertionError: expected:<22.0> but was:<0.0>  [check fails]
+  removable together: lines 7, 8 and 9
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 106, 108, 246, 418, 419, 430, 432 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 15.9 s baseline, 6 runs 34.7 s alone, 13 runs 62.3 s groups, 4 runs 32.9 s coverage, 0 runs 362.0 s mutation
+
+features/activity-features/set_expected_work_hours.feature:14  The project leader sets the expected work hours of an activity with expected work hours on it
+  line  15  not redundant  Given there is a project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line  16  redundant      And there is an employee with username "foo"
+            coverage: weak, 19 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 430, 432, 435, 438, 441, 446, 448 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  17  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:55, src/main/java/dtu/projectmanagement/domain/Project.java:56
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  18  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 22 crashes: dtu.projectmanagement.app.OperationNotAllowedException: Only the project leader is allow to perform that action  [check crashes]
+  line  19  not redundant  And there is an activity named "activity1" in the project
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  20  redundant      And the user sets the expected hours on the activity named "activity1" to 220 hours
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  21  not redundant  When the user sets the expected hours on the activity named "activity1" to 22 hours
+            without it, line 22 fails: java.lang.AssertionError: expected:<22.0> but was:<220.0>  [check fails]
+  removable together: lines 16, 17, 18 and 20
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 106, 108, 246, 418, 419, 430, 432 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 14.8 s baseline, 7 runs 38.6 s alone, 20 runs 111.9 s groups, 5 runs 43.6 s coverage, 0 runs 371.0 s mutation
+
+features/activity-features/set_expected_work_hours.feature:24  The project leader sets the expected work hours to something invalid
+  line  25  not redundant  Given there is a project
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line  26  redundant      And there is an employee with username "foo"
+            coverage: weak, 19 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 430, 432, 435, 438, 441, 446, 448 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  27  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:55, src/main/java/dtu/projectmanagement/domain/Project.java:56
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  28  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<[Expected Work hours must be positive]> but was:<[Only the project leader is allow to perform that action]>  [check crashes]
+  line  29  not redundant  And there is an activity named "activity1" in the project
+            without it, line 30 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  30  not redundant  When the user sets the expected hours on the activity named "activity1" to -2 hours
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<[Expected Work hours must be positive]> but was:<[]>  [check crashes]
+  removable together: lines 26, 27 and 28
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 106, 108, 246, 418, 419, 430, 432 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 11.9 s baseline, 6 runs 32.1 s alone, 13 runs 62.4 s groups, 4 runs 36.5 s coverage, 0 runs 340.0 s mutation
+
+features/activity-features/set_expected_work_hours.feature:34  Someone else than the project leader sets the expected work hours of activity
+  line  35  not redundant  Given there is a project
+            without it, line 36 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  36  not redundant  And there is an activity named "activity1" in the project
+            without it, line 39 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  37  not redundant  And there is an employee with username "foo"
+            without it, line 40 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  38  not redundant  And the employee with username "foo" is logged in
+            without it, line 40 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  39  not redundant  When the user sets the expected hours on the activity named "activity1" to 22 hours
+            without it, line 40 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 11.6 s baseline, 5 runs 23.9 s alone, 18 runs 88.8 s groups
+
+features/activity-features/set_start_and_end_time_activity.feature:5  The project leader sets start and end time of an activity
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 19 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 430, 432, 435, 438, 441, 446, 448 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:55, src/main/java/dtu/projectmanagement/domain/Project.java:56
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 12 fails: java.lang.AssertionError: expected:<0> but was:<202207>  [check fails]
+  line  10  not redundant  And there is an activity named "activity1" in the project
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  11  not redundant  When the user sets the start and end time of the activity named "activity1" in the project to 202207 and 202305, respectively
+            without it, line 12 fails: java.lang.AssertionError: expected:<0> but was:<202207>  [check fails]
+  removable together: lines 7, 8 and 9
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 106, 108, 246, 418, 419, 430, 432 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 14.9 s baseline, 6 runs 37.0 s alone, 13 runs 67.7 s groups, 4 runs 33.6 s coverage, 0 runs 438.3 s mutation
+
+features/activity-features/set_start_and_end_time_activity.feature:14  The project leader sets start and end time of an activity where end time is before start time
+  line  15  not redundant  Given there is a project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line  16  redundant      And there is an employee with username "foo"
+            coverage: weak, 19 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 430, 432, 435, 438, 441, 446, 448 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  17  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:55, src/main/java/dtu/projectmanagement/domain/Project.java:56
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  18  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 21 crashes: org.junit.ComparisonFailure: expected:<[The start week cannot be the same as or after the end week]> but was:<[Only the project leader is allow to per  [check crashes]
+  line  19  not redundant  And there is an activity named "activity1" in the project
+            without it, line 20 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  20  not redundant  When the user sets the start and end time of the activity named "activity1" in the project to 202307 and 202207, respectively
+            without it, line 21 crashes: org.junit.ComparisonFailure: expected:<[The start week cannot be the same as or after the end week]> but was:<[]>  [check crashes]
+  removable together: lines 16, 17 and 18
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 106, 108, 246, 418, 419, 430, 432 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 14.7 s baseline, 6 runs 26.2 s alone, 13 runs 59.7 s groups, 4 runs 41.7 s coverage, 0 runs 341.4 s mutation
+
+features/activity-features/set_start_and_end_time_activity.feature:23  The project leader sets start and end time of an activity where start time is after end time
+  line  24  not redundant  Given there is a project
+            without it, line 27 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line  25  redundant      And there is an employee with username "foo"
+            coverage: weak, 19 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 430, 432, 435, 438, 441, 446, 448 and 9 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  26  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 7 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:106, 108, 246, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:55, src/main/java/dtu/projectmanagement/domain/Project.java:56
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  27  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<[The start week cannot be the same as or after the end week]> but was:<[Only the project leader is allow to per  [check crashes]
+  line  28  not redundant  And there is an activity named "activity1" in the project
+            without it, line 29 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  29  not redundant  And the user sets the start and end time of the activity named "activity1" in the project to 202207 and 202208, respectively
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<[The start week cannot be the same as or after the end week]> but was:<[]>  [check crashes]
+  line  30  not redundant  When the user sets the start time of the activity named "activity1" in the project to 202209
+            without it, line 31 crashes: org.junit.ComparisonFailure: expected:<[The start week cannot be the same as or after the end week]> but was:<[]>  [check crashes]
+  removable together: lines 25, 26 and 27
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 106, 108, 246, 418, 419, 430, 432 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 16.3 s baseline, 7 runs 30.7 s alone, 23 runs 122.2 s groups, 4 runs 34.6 s coverage, 0 runs 363.3 s mutation
+
+features/activity-features/set_start_and_end_time_activity.feature:33  Someone else than the project leader sets start and end time of an activity
+  line  34  not redundant  Given there is a project
+            without it, line 35 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  35  not redundant  And there is an activity named "activity1" in the project
+            without it, line 38 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  36  not redundant  And there is an employee with username "foo"
+            without it, line 39 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  37  not redundant  And the employee with username "foo" is logged in
+            without it, line 39 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  line  38  not redundant  When the user sets the start and end time of the activity named "activity1" in the project to 202207 and 202305, respectively
+            without it, line 39 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 19.0 s baseline, 5 runs 21.5 s alone, 18 runs 74.9 s groups
+
+features/activity-features/unassign_employee_from_project-activity.feature:5  The employee unassigns another employee from an activity
+  line   6  not redundant  Given there is a project
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line   7  not redundant  And there is an activity named "activity1" in the project
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line   8  not redundant  And there is an employee with username "foo"
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line   9  redundant      And the employee with username "foo" is logged in
+            coverage: weak, 2 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:418, 419
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  10  redundant      And the employee with username "foo" is assigned to the activity named "activity1" in the project
+            coverage: weak, 9 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:254, 256, 257, src/main/java/dtu/projectmanagement/domain/Activity.java:192, 193, 194, src/main/java/dtu/projectmanagement/domain/Employee.java:60, 63, 64
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  11  not redundant  When the employee with username "foo" is unassigned from the activity named "activity1" in the project
+            without it, line 12 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 9, 10 and 11
+  together: coverage weak, 19 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:254, 256, 257, 262, 263, 265, 266, 418, 419, src/main/java/dtu/projectmanagement/domain/Activity.java:192 and 9 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 13.5 s baseline, 6 runs 30.0 s alone, 8 runs 40.3 s groups, 4 runs 42.7 s coverage, 0 runs 325.5 s mutation
+
+features/employee-features/add_employee.feature:5  Employee adds a new employee with the username a correct username
+  line   6  redundant      Given the employeeRepo does not contain an employee with the username "foo"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   7  not redundant  When the employee adds a new employee with the username "foo"
+            without it, line 8 fails: java.lang.AssertionError  [check fails]
+  removable together: line 6
+  cost: 3 runs 13.9 s baseline, 2 runs 12.6 s alone, 1 runs 5.7 s groups, 2 runs 28.5 s coverage, 0 runs 131.2 s mutation
+
+features/employee-features/add_employee.feature:10  Employee adds a new employee with no username provided
+  line  11  not redundant  When the employee adds a new employee with the username ""
+            without it, line 12 crashes: org.junit.ComparisonFailure: expected:<[The username needs to be between one and four letters long.]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 1 runs 7.1 s alone, 0 runs 0.0 s groups
+
+features/employee-features/add_employee.feature:14  Employee adds a new employee with too long a username
+  line  15  not redundant  When the employee adds a new employee with the username "fooooooo"
+            without it, line 16 crashes: org.junit.ComparisonFailure: expected:<[The username needs to be between one and four letters long.]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 15.7 s baseline, 1 runs 7.7 s alone, 0 runs 0.0 s groups
+
+features/employee-features/add_employee.feature:18  Employee adds a new employee with other characters than alphabetical characters
+  line  19  not redundant  When the employee adds a new employee with the username "b4r"
+            without it, line 20 crashes: org.junit.ComparisonFailure: expected:<[The username cannot contain non-alphabetical characters (a-zA-Z).]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 1 runs 4.0 s alone, 0 runs 0.0 s groups
+
+features/employee-features/add_employee.feature:22  Employee adds a new employee with a username that is already in use
+  line  23  not redundant  Given there is an employee with username "foo"
+            without it, line 25 crashes: org.junit.ComparisonFailure: expected:<[An employee with that username already exists.]> but was:<[]>  [check crashes]
+  line  24  not redundant  When the employee adds a new employee with the username "foo"
+            without it, line 25 crashes: org.junit.ComparisonFailure: expected:<[An employee with that username already exists.]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 14.9 s baseline, 2 runs 13.1 s alone, 1 runs 4.9 s groups
+
+features/employee-features/get_employee-repo.feature:5  There is no projects and the size of the employee repo is 0
+  line   6  redundant      Given there is zero employee in the management application
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: line 6
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.9 s baseline, 1 runs 6.3 s alone, 0 runs 0.0 s groups, 2 runs 13.7 s coverage, 0 runs 44.3 s mutation
+
+features/employee-features/get_employee-repo.feature:10  There is an amount of employees and the size of the employee repo corresponds to that amount
+  line  11  not redundant  Given there is five employee in the management application
+            without it, line 12 fails: java.lang.AssertionError: expected:<5> but was:<0>  [check fails]
+  removable together: none
+  cost: 3 runs 16.1 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/employee-features/get_users_username.feature:5  The employee is logged in and gets the users username
+  line   6  not redundant  Given there is an employee with username "foo"
+            without it, line 9 fails: java.lang.AssertionError: expected:<null> but was:<foo>  [check fails]
+  line   7  not redundant  And the employee with username "foo" is logged in
+            without it, line 9 fails: java.lang.AssertionError: expected:<null> but was:<foo>  [check fails]
+  line   8  not redundant  When the user queries for the users username
+            without it, line 9 fails: java.lang.AssertionError: expected:<null> but was:<foo>  [check fails]
+  removable together: none
+  cost: 3 runs 12.7 s baseline, 3 runs 11.5 s alone, 4 runs 19.2 s groups
+
+features/employee-features/get_users_username.feature:11  No employee is logged in and the users username is queried for
+  line  12  not redundant  When the user queries for the users username
+            without it, line 13 crashes: org.junit.ComparisonFailure: expected:<[No employee is logged in]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 16.0 s baseline, 1 runs 3.6 s alone, 0 runs 0.0 s groups
+
+features/employee-features/remove_employee.feature:5  Employee removes an employee from the system
+  line   6  not redundant  Given there is a project
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.getProjectLeader()" because "project" is null  [step breaks]
+  line   7  not redundant  And there is an employee with username "foo"
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line   8  redundant      And the employee with the username "foo" is assigned as the project leader of the given project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   9  not redundant  And there is an activity named "activity1" in the project
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  10  redundant      And the employee with username "foo" is assigned to the activity named "activity1" in the project
+            coverage: weak, 12 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:254, 256, 257, 464, src/main/java/dtu/projectmanagement/domain/Activity.java:192, 193, 194, 205, 206, src/main/java/dtu/projectmanagement/domain/Employee.java:60 and 2 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  11  not redundant  When the employee removes the employee with the username "foo"
+            without it, line 12 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 7, 8, 10 and 11
+  together: coverage weak, 41 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:254, 256, 257, 430, 432, 435, 438, 441, 446, 448 and 31 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 19.7 s baseline, 6 runs 29.6 s alone, 21 runs 110.0 s groups, 4 runs 37.2 s coverage, 0 runs 382.4 s mutation
+
+features/employee-features/remove_employee.feature:16  Employee removes an employee that is not in the system
+  line  17  not redundant  When the employee removes and employee that is not in the system
+            without it, line 18 crashes: org.junit.ComparisonFailure: expected:<[Should not remove employee that is not in the system]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 16.9 s baseline, 1 runs 5.7 s alone, 0 runs 0.0 s groups
+
+features/project-features/assign_project_leader.feature:5  Assign a project leader to a project
+  line   6  not redundant  Given there is a project
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  redundant      And there is an employee with username "foo"
+            coverage: weak, 14 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:430, 432, 435, 438, 441, 446, 448, 450, 451, src/main/java/dtu/projectmanagement/domain/Employee.java:11 and 4 more
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  redundant      When the employee assigns the employee with the username "foo" to be project leader of the given project
+            coverage: weak, 6 product lines run only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, src/main/java/dtu/projectmanagement/domain/Employee.java:22, src/main/java/dtu/projectmanagement/domain/Project.java:50, 51
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: lines 7 and 8
+  together: coverage weak, 23 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:92, 94, 95, 430, 432, 435, 438, 441, 446, 448 and 13 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 12.7 s baseline, 3 runs 16.1 s alone, 4 runs 17.7 s groups, 4 runs 31.1 s coverage, 0 runs 219.1 s mutation
+
+features/project-features/create_project.feature:5  Create new project
+  line   6  not redundant  Given a project is created
+            without it, line 7 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 1 runs 2.2 s alone, 0 runs 0.0 s groups
+
+features/project-features/create_project.feature:9  Create two new project
+  line  10  not redundant  Given two projects are created
+            without it, line 11 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 16.6 s baseline, 1 runs 5.3 s alone, 0 runs 0.0 s groups
+
+features/project-features/delete_project.feature:5  Delete a project with no activities and no assigned employees to those activities
+  line   6  not redundant  Given a project is created
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.getActivityRepo()" because "project" is null  [step breaks]
+  line   7  not redundant  When the project is deleted
+            without it, line 8 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 6 and 7
+  together: coverage weak, 22 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:48, 49, 51, 53, 54, 56, 58, 59, 64, 65 and 12 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 15.4 s baseline, 2 runs 5.2 s alone, 1 runs 3.4 s groups, 2 runs 18.0 s coverage, 0 runs 152.6 s mutation
+
+features/project-features/delete_project.feature:11  Delete a project with activities and assigned employees to those activities
+  line  12  not redundant  Given a project is created
+            without it, line 15 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  13  not redundant  And there is an employee with username "foo"
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line  14  not redundant  And there is an employee with username "bar"
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Employee.assignActivity(dtu.projectmanagement.domain.Activity)" because "e  [step breaks]
+  line  15  not redundant  And there is an activity named "activity1" in the project
+            without it, line 17 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  16  not redundant  And there is an activity named "activity2" in the project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.assignEmployee(dtu.projectmanagement.domain.Employee)" because "a  [step breaks]
+  line  17  redundant      And the employee with username "foo" is assigned to the activity named "activity1" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  18  redundant      And the employee with username "bar" is assigned to the activity named "activity2" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  19  not redundant  When the project is deleted
+            without it, line 20 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 12, 15, 16, 17, 18 and 19
+  together: coverage weak, 56 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:48, 49, 51, 53, 54, 56, 58, 59, 64, 65 and 46 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 13.2 s baseline, 8 runs 38.0 s alone, 39 runs 172.3 s groups, 4 runs 33.4 s coverage, 0 runs 328.3 s mutation
+
+features/project-features/get_expected_hours_project.feature:5  The project leader queries for the expected hours on a project
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  not redundant  And there is an employee with username "foo"
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line   8  not redundant  And the employee with username "foo" is logged in
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line   9  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 15 fails: java.lang.AssertionError: expected:<28.0> but was:<0.0>  [check fails]
+  line  10  not redundant  And there is an activity named "activity1" in the project
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  11  not redundant  And the user sets the expected hours on the activity named "activity1" to 22 hours
+            without it, line 15 fails: java.lang.AssertionError: expected:<28.0> but was:<6.0>  [check fails]
+  line  12  not redundant  And there is an activity named "activity2" in the project
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  13  not redundant  And the user sets the expected hours on the activity named "activity2" to 6 hours
+            without it, line 15 fails: java.lang.AssertionError: expected:<28.0> but was:<22.0>  [check fails]
+  line  14  not redundant  When the user queries for the expected hours on the project
+            without it, line 15 fails: java.lang.AssertionError: expected:<28.0> but was:<0.0>  [check fails]
+  removable together: none
+  cost: 3 runs 19.6 s baseline, 9 runs 41.6 s alone, 54 runs 226.1 s groups
+
+features/project-features/get_expected_hours_project.feature:18  Someone else than the project leader queries for the expected hours on an project
+  line  19  not redundant  Given there is a project
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  20  not redundant  And there is an employee with username "foo"
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  21  not redundant  And the employee with username "foo" is logged in
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  22  not redundant  And there is an activity named "activity1" in the project
+            without it, line 23 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  23  redundant      And the user sets the expected hours on the activity named "activity1" to 22 hours
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  24  not redundant  And there is an activity named "activity2" in the project
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.getParentEmployee()" because "activity" is null  [step breaks]
+  line  25  redundant      And the user sets the expected hours on the activity named "activity2" to 6 hours
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  26  redundant      When the user queries for the expected hours on the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: lines 24, 25 and 26
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: line 23 is redundant alone, but not together with the others
+  cost: 3 runs 10.2 s baseline, 8 runs 48.1 s alone, 39 runs 194.6 s groups, 5 runs 51.5 s coverage, 0 runs 322.8 s mutation
+
+features/project-features/get_project-repo.feature:5  There is no projects and the size of the project repo is 0
+  line   6  redundant      Given there is 0 projects in the management application
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: line 6
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 14.0 s baseline, 1 runs 4.9 s alone, 0 runs 0.0 s groups, 2 runs 15.0 s coverage, 0 runs 41.5 s mutation
+
+features/project-features/get_project-repo.feature:10  There is an amount of projects and the size of the project repo corresponds to that amount
+  line  11  not redundant  Given there is 22 projects in the management application
+            without it, line 12 fails: java.lang.AssertionError: expected:<22> but was:<0>  [check fails]
+  removable together: none
+  cost: 3 runs 17.1 s baseline, 1 runs 6.6 s alone, 0 runs 0.0 s groups
+
+features/project-features/get_project_leader_username.feature:5  Employee queries for the username of a project leader
+  line   6  not redundant  Given there is a project
+            without it, line 8 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  not redundant  And there is an employee with username "foo"
+            without it, line 10 fails: java.lang.AssertionError: expected:<null> but was:<foo>  [check fails]
+  line   8  not redundant  And the employee assigns the employee with the username "foo" to be project leader of the given project
+            without it, line 10 fails: java.lang.AssertionError: expected:<null> but was:<foo>  [check fails]
+  line   9  not redundant  When the user queries for the username of the project leader
+            without it, line 10 fails: java.lang.AssertionError: expected:<null> but was:<foo>  [check fails]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 4 runs 14.3 s alone, 11 runs 51.4 s groups
+
+features/project-features/get_project_leader_username.feature:12  Employee queries for the username of a project leader with no project leader
+  line  13  not redundant  Given there is a project
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.getProjectLeaderUsername()" because "project" is null  [step breaks]
+  line  14  not redundant  When the user queries for the username of the project leader
+            without it, line 15 crashes: org.junit.ComparisonFailure: expected:<[No project leader selected.]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 11.8 s baseline, 2 runs 8.7 s alone, 1 runs 2.1 s groups
+
+features/project-features/get_project_num.feature:5  Employee queries for the project num of a project
+  line   6  not redundant  Given there is a project
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.getProjectNum()" because "project" is null  [step breaks]
+  line   7  not redundant  When the user queries for the project num of the project
+            without it, line 8 fails: java.lang.AssertionError: expected:<null> but was:<260001>  [check fails]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 2 runs 4.8 s alone, 1 runs 6.0 s groups
+
+features/project-features/get_project_num.feature:10  Employee queries for the project num of a project when theres more than one project
+  line  11  not redundant  Given there is a project
+            without it, line 14 crashes: org.junit.ComparisonFailure: expected:<26000[1]> but was:<26000[2]>  [check crashes]
+  line  12  not redundant  And there is a project
+            without it, line 14 crashes: org.junit.ComparisonFailure: expected:<26000[1]> but was:<26000[2]>  [check crashes]
+  line  13  not redundant  When the user queries for the project num of the project
+            without it, line 14 fails: java.lang.AssertionError: expected:<null> but was:<260002>  [check fails]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 3 runs 12.5 s alone, 4 runs 14.7 s groups
+
+features/project-features/get_remaining_hours_project.feature:5  The project leader queries for the remaining work hours on a project
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  not redundant  And there is an employee with username "foo"
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line   8  not redundant  And the employee with username "foo" is logged in
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line   9  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 17 fails: java.lang.AssertionError: expected:<14.0> but was:<0.0>  [check fails]
+  line  10  not redundant  And there is an activity named "activity1" in the project
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  11  not redundant  And the user registers 10 hours spent on the activity named "activity1" in the project
+            without it, line 17 fails: java.lang.AssertionError: expected:<14.0> but was:<24.0>  [check fails]
+  line  12  not redundant  And the user sets the expected hours on the activity named "activity1" to 22 hours
+            without it, line 17 fails: java.lang.AssertionError: expected:<14.0> but was:<-8.0>  [check fails]
+  line  13  not redundant  And there is an activity named "activity2" in the project
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  14  not redundant  And the user registers 4 hours spent on the activity named "activity2" in the project
+            without it, line 17 fails: java.lang.AssertionError: expected:<14.0> but was:<18.0>  [check fails]
+  line  15  not redundant  And the user sets the expected hours on the activity named "activity2" to 6 hours
+            without it, line 17 fails: java.lang.AssertionError: expected:<14.0> but was:<8.0>  [check fails]
+  line  16  not redundant  When the user queries for the remaining hours on the project
+            without it, line 17 fails: java.lang.AssertionError: expected:<14.0> but was:<0.0>  [check fails]
+  removable together: none
+  cost: 3 runs 10.0 s baseline, 11 runs 43.4 s alone, 79 runs 390.5 s groups
+
+features/project-features/get_remaining_hours_project.feature:20  Someone else than the project leader queries for the remaining work hours on an project
+  line  21  not redundant  Given there is a project
+            without it, line 24 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  22  not redundant  And there is an employee with username "foo"
+            without it, line 30 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  23  not redundant  And the employee with username "foo" is logged in
+            without it, line 30 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  24  not redundant  And there is an activity named "activity1" in the project
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  25  redundant      And the user registers 10 hours spent on the activity named "activity1" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  26  redundant      And the user sets the expected hours on the activity named "activity1" to 22 hours
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  27  not redundant  And there is an activity named "activity2" in the project
+            without it, line 28 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  28  redundant      And the user registers 4 hours spent on the activity named "activity2" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  29  redundant      And the user sets the expected hours on the activity named "activity2" to 6 hours
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  30  redundant      When the user queries for the remaining hours on the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  removable together: lines 25, 27, 28, 29 and 30
+  together: coverage weak, 11 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:504, 506, 507, src/main/java/dtu/projectmanagement/domain/Activity.java:133, 135, 138, 141, 142, 145, 147 and 1 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: line 26 is redundant alone, but not together with the others
+  cost: 3 runs 12.6 s baseline, 10 runs 45.3 s alone, 48 runs 203.1 s groups, 7 runs 70.3 s coverage, 0 runs 370.8 s mutation
+
+features/project-features/get_spend_hours_project.feature:5  The project leader queries for the total spend hours on a project
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  not redundant  And there is an employee with username "foo"
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line   8  not redundant  And the employee with username "foo" is logged in
+            without it, line 14 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line   9  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 15 fails: java.lang.AssertionError: expected:<14.0> but was:<0.0>  [check fails]
+  line  10  not redundant  And there is an activity named "activity1" in the project
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  11  not redundant  And the user registers 10 hours spent on the activity named "activity1" in the project
+            without it, line 15 fails: java.lang.AssertionError: expected:<14.0> but was:<4.0>  [check fails]
+  line  12  not redundant  And there is an activity named "activity2" in the project
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  13  not redundant  And the user registers 4 hours spent on the activity named "activity2" in the project
+            without it, line 15 fails: java.lang.AssertionError: expected:<14.0> but was:<10.0>  [check fails]
+  line  14  not redundant  When the user queries for the spend hours on the project
+            without it, line 15 fails: java.lang.AssertionError: expected:<14.0> but was:<0.0>  [check fails]
+  removable together: none
+  cost: 3 runs 16.3 s baseline, 9 runs 44.4 s alone, 54 runs 260.6 s groups
+
+features/project-features/get_spend_hours_project.feature:18  Someone else than the project leader queries for the total spend hours a project
+  line  19  not redundant  Given there is a project
+            without it, line 22 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.addNewActivity(String)" because "project" is null  [step breaks]
+  line  20  not redundant  And there is an employee with username "foo"
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  21  not redundant  And the employee with username "foo" is logged in
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  22  not redundant  And there is an activity named "activity1" in the project
+            without it, line 23 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  23  redundant      And the user registers 10 hours spent on the activity named "activity1" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  24  not redundant  And there is an activity named "activity2" in the project
+            without it, line 25 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Activity.registerWorkHours(dtu.projectmanagement.domain.Employee, float)"   [step breaks]
+  line  25  redundant      And the user registers 4 hours spent on the activity named "activity2" in the project
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  26  not redundant  When the user queries for the spend hours on the project
+            without it, line 27 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  removable together: lines 22, 23, 24 and 25
+  together: coverage weak, 31 product lines run only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:201, 203, 204, 205, 504, 506, 507, src/main/java/dtu/projectmanagement/domain/Activity.java:9, 23, 24 and 21 more
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 12.0 s baseline, 8 runs 42.6 s alone, 41 runs 177.8 s groups, 4 runs 33.6 s coverage, 0 runs 287.6 s mutation
+
+features/project-features/set_project_name.feature:5  The employee changes the name of a project
+  line   6  not redundant  Given there is a project
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.getProjectName()" because "project" is null  [step breaks]
+  line   7  redundant      And the name of the project is "Unnamed project"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line   8  not redundant  When the user sets the name of the project to be "project1"
+            without it, line 9 crashes: org.junit.ComparisonFailure: expected:<[project1]> but was:<[Unnamed project]>  [check crashes]
+  removable together: line 7
+  cost: 3 runs 17.2 s baseline, 3 runs 10.2 s alone, 4 runs 16.0 s groups, 2 runs 20.1 s coverage, 0 runs 151.9 s mutation
+
+features/project-features/set_project_name.feature:11  The employees changes the name of a project such that two projects have the same name (projectNum is the defining factor of projects, so the same name is allowed)
+  line  12  not redundant  Given there is a project
+            without it, line 13 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectName(String)" because "project" is null  [step breaks]
+  line  13  redundant      And the user sets the name of the project to be "project1"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  14  redundant      And there is a project
+            coverage: weak, 1 product line runs only because of it: src/main/java/dtu/projectmanagement/app/ManagementApp.java:76
+            mutants: without it the scenario misses 0 of the 0 it finds (0 made)
+  line  15  not redundant  When the user sets the name of the project to be "project1"
+            without it, line 16 crashes: org.junit.ComparisonFailure: expected:<[project1]> but was:<[Unnamed project]>  [check crashes]
+  removable together: lines 12 and 13
+  together: coverage weak, 1 product line runs only because of the group: src/main/java/dtu/projectmanagement/app/ManagementApp.java:76
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: line 14 is redundant alone, but not together with the others
+  cost: 3 runs 14.0 s baseline, 4 runs 22.9 s alone, 6 runs 30.8 s groups, 4 runs 32.1 s coverage, 0 runs 139.0 s mutation
+
+features/project-features/set_start_and_end_time_project.feature:5  The project leader sets start and end time of a project
+  line   6  not redundant  Given there is a project
+            without it, line 9 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line   7  not redundant  And there is an employee with username "foo"
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line   8  not redundant  And the employee with username "foo" is logged in
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line   9  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 11 fails: java.lang.AssertionError: expected:<0> but was:<202207>  [check fails]
+  line  10  not redundant  When the user sets the start and end time of the project to 202207 and 202305, respectively
+            without it, line 11 fails: java.lang.AssertionError: expected:<0> but was:<202207>  [check fails]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 5 runs 23.1 s alone, 18 runs 79.9 s groups
+
+features/project-features/set_start_and_end_time_project.feature:14  The project leader sets start and end time of a project where end time is before start time
+  line  15  not redundant  Given there is a project
+            without it, line 18 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.setProjectLeader(dtu.projectmanagement.domain.Employee)" because "  [step breaks]
+  line  16  not redundant  And there is an employee with username "foo"
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  17  not redundant  And the employee with username "foo" is logged in
+            without it, line 19 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  18  not redundant  And the employee with the username "foo" is the project leader of the given project
+            without it, line 20 crashes: org.junit.ComparisonFailure: expected:<[The start week cannot be the same as or after the end week]> but was:<[Only the project leader is allow to per  [check crashes]
+  line  19  not redundant  When the user sets the start and end time of the project to 202307 and 202207, respectively
+            without it, line 20 crashes: org.junit.ComparisonFailure: expected:<[The start week cannot be the same as or after the end week]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 14.5 s baseline, 5 runs 22.5 s alone, 18 runs 74.2 s groups
+
+features/project-features/set_start_and_end_time_project.feature:22  Someone else than the project leader sets start and end time of a project
+  line  23  not redundant  Given there is a project
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "dtu.projectmanagement.domain.Project.getProjectLeader()" because "project" is null  [step breaks]
+  line  24  not redundant  And there is an employee with username "foo"
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  25  not redundant  And the employee with username "foo" is logged in
+            without it, line 26 crashes: java.lang.NullPointerException: Cannot invoke "Object.equals(Object)" because "this.user" is null  [step breaks]
+  line  26  not redundant  When the user sets the start and end time of the project to 202207 and 202305, respectively
+            without it, line 27 crashes: org.junit.ComparisonFailure: expected:<[Only the project leader is allow to perform that action]> but was:<[]>  [check crashes]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 4 runs 14.5 s alone, 11 runs 58.6 s groups
+
+=== 72 scenarios, 72 analysed, 0 left out
+345 steps checked, 76 redundant alone, 269 not redundant, 112 removable together
+why the needed steps are needed: 154 step breaks, 62 check fails, 53 check crashes
+group search: 34 scenarios with the exact search (every set tried: the largest group), 38 with ddmin + pair check (more Given/When steps)
+5 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 76 redundant steps: 23 strong, 53 weak; 34 groups: 2 strong, 32 weak
+
+cost: 216 runs 1017.2 s baseline, 345 runs 1659.2 s alone, 1206 runs 5759.0 s groups, 150 runs 1356.4 s coverage, 0 runs 10799.8 s mutation
+total: 1917 runs of Cucumber-JVM in 20591.6 s

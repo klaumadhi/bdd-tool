@@ -1,0 +1,67 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+quizzer,features/Authenticate/AuthenticateUser.feature,18,apps/study/studycontroller.py:73,no,selection: str,pass,no,step 19,,no
+quizzer,features/Authenticate/AuthenticateUser.feature,18,apps/study/studycontroller.py:72,no,confirmation: str,pass,no,step 19,,no
+quizzer,features/Authenticate/AuthenticateUser.feature,18,quizzes/quiz_store.py:8,no,title: str,pass,no,step 19,,no
+quizzer,features/Authenticate/AuthenticateUser.feature,18,security/authn.py:27,no,"token = jwt.encode(payload, SECRET_KEY, algorithm=""HS256"")",pass,yes,step 19,yes,no
+quizzer,features/Authenticate/AuthenticateUser.feature,18,shared/user_store_file.py:35,no,return [],pass,yes,step 19,yes,no
+quizzer,features/Authenticate/AuthenticateUser.feature,18,quizzes/quiz_store.py:15,no,success: bool,pass,no,step 19,,no
+quizzer,features/Authenticate/AuthenticateUser.feature,65,shared/user.py:23,yes,return digest.hex(),pass,yes,group 67 68,no (the line does not run),yes
+quizzer,features/Authenticate/AuthenticateUser.feature,65,security/authn.py:26,yes,"payload = {**user_data, **claims}",pass,yes,group 67 68,no (the line does not run),yes
+quizzer,features/Authenticate/AuthenticateUser.feature,65,security/authn.py:32,yes,db = db or get_user_store(),pass,no,group 67 68,,no
+quizzer,features/Authenticate/AuthenticateUser.feature,65,security/authz.py:22,no,"return ""?"".join(parts)",pass,yes,group 67 68,yes,no
+quizzer,features/Authenticate/AuthenticateUser.feature,65,quizzes/question.py:15,no,"resources: list[Dict[str, str]] = field(default_factory=list)",pass,no,group 67 68,,no
+quizzer,features/Authenticate/AuthenticateUser.feature,65,shared/user_store_file.py:13,no,path = DEFAULT_USER_FILE_PATH,pass,no,group 67 68,,no
+quizzer,features/Author/AddNewQuiz.feature,19,shared/quizzology.py:32,yes,selected_store = quiz_store,pass,yes,step 10,no (the line does not run),yes
+quizzer,features/Author/AddNewQuiz.feature,19,shared/quizzology.py:38,yes,self.quiz_store: QuizStore = selected_store,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,19,apps/author/author_controller.py:11,yes,self.quizzology = quizzology,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,19,apps/study/session_store.py:12,no,session_id: str,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,19,apps/study/studycontroller.py:42,no,quiz: Quiz,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,19,apps/study/studycontroller.py:72,no,confirmation: str,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,20,apps/author/author_controller.py:11,yes,self.quizzology = quizzology,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,20,shared/quizzology.py:30,yes,self.session_store = session_store if session_store else prepare_session_store(),pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,20,shared/quizzology.py:38,yes,self.quiz_store: QuizStore = selected_store,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,20,apps/study/studycontroller.py:42,no,quiz: Quiz,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,20,apps/study/studycontroller.py:72,no,confirmation: str,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,20,shared/user.py:8,no,password_hash: str,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,21,apps/author/author_controller.py:11,yes,self.quizzology = quizzology,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,21,apps/study/session_store_tinydb.py:17,yes,self.storage: tinydb.TinyDB = storage,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,21,shared/quizzology.py:32,yes,selected_store = quiz_store,pass,yes,step 10,no (the line does not run),yes
+quizzer,features/Author/AddNewQuiz.feature,21,quizzes/quiz.py:11,no,name: str,pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,21,shared/quizzology.py:41,no,"PATH_TO_LOG_DB = ""logs/session_log.json""  # Misplaced?",pass,no,step 10,,no
+quizzer,features/Author/AddNewQuiz.feature,21,shared/user.py:7,no,user_name: str,pass,no,step 10,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,shared/quizzology.py:30,no,self.session_store = session_store if session_store else prepare_session_store(),pass,no,step 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,shared/quizzology.py:30,yes,self.session_store = session_store if session_store else prepare_session_store(),pass,no,group 11 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,apps/study/session_store_tinydb.py:17,no,self.storage: tinydb.TinyDB = storage,pass,no,step 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,apps/study/session_store_tinydb.py:17,yes,self.storage: tinydb.TinyDB = storage,pass,no,group 11 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,quizzes/quiz_store_file.py:26,no,self.quiz_dir = dir_name,pass,yes,step 18,no,yes
+quizzer,features/Research/StudentResearchesQuestion.feature,15,quizzes/quiz_store_file.py:26,yes,self.quiz_dir = dir_name,pass,yes,group 11 18,no (the line does not run),yes
+quizzer,features/Research/StudentResearchesQuestion.feature,15,shared/user.py:9,no,role: str,pass,no,step 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,shared/user.py:9,no,role: str,pass,no,group 11 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,apps/study/session_store.py:17,no,"question_id: str = """"",pass,no,step 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,apps/study/session_store.py:17,no,"question_id: str = """"",pass,no,group 11 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,shared/user_store_file.py:13,no,path = DEFAULT_USER_FILE_PATH,pass,no,step 18,,no
+quizzer,features/Research/StudentResearchesQuestion.feature,15,shared/user_store_file.py:13,no,path = DEFAULT_USER_FILE_PATH,pass,no,group 11 18,,no
+quizzer,features/Study/StudentAnswerQuestion.feature,18,quizzes/quiz_store.py:16,no,message: str,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,18,quizzes/quiz.py:46,no,return 0 if self.has_questions() else None,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,18,shared/quizzology.py:38,no,self.quiz_store: QuizStore = selected_store,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,18,quizzes/quiz_store_file.py:50,no,filename = self.filename_for(quiz.name),pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,18,quizzes/quiz_store_file.py:40,no,return self._get_quiz_summaries_from_file_list(file_list),pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,18,quizzes/quiz.py:49,no,if not self.has_questions():,if False:,no,step 15,,no
+quizzer,features/Study/StudentAnswerQuestion.feature,26,apps/author/author_controller.py:14,no,return self.quizzology.quiz_store.save_quiz(quiz),pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,26,quizzes/quiz_store_file.py:52,no,"self._dump_quiz_to(filename, quiz)",pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,26,quizzes/quiz_store_file.py:100,no,return json.load(input_file),pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,26,apps/study/studycontroller.py:74,no,incorrect_answers: int,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,26,apps/study/session_store_tinydb.py:101,no,return AnswerEntry.from_dict(records[0]),pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,26,quizzes/quiz_store_file.py:44,no,if not filename:,if False:,no,step 15,,no
+quizzer,features/Study/StudentAnswerQuestion.feature,32,apps/study/session_store_tinydb.py:17,no,self.storage: tinydb.TinyDB = storage,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,32,quizzes/quiz.py:33,no,return len(self.questions),pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,32,quizzes/quiz.py:11,no,name: str,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,32,quizzes/quiz_store_file.py:47,no,return Quiz.from_json(document) if document else None,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,32,quizzes/quiz.py:55,no,if not self.has_questions():,if False:,no,step 15,,no
+quizzer,features/Study/StudentAnswerQuestion.feature,32,quizzes/question.py:15,no,"resources: list[Dict[str, str]] = field(default_factory=list)",pass,no,step 15,,no
+quizzer,features/Study/StudentAnswerQuestion.feature,42,quizzes/quiz_store_file.py:103,no,lookup = {summary.name: summary.id for summary in self.get_quiz_summaries()},pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,42,quizzes/question.py:7,no,return str(uuid.uuid4()),pass,no,step 15,,no
+quizzer,features/Study/StudentAnswerQuestion.feature,42,apps/study/session_store.py:15,no,selection: str,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,42,apps/study/session_store.py:14,no,question_number: int,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,42,quizzes/quiz.py:30,no,return len(self.questions) > 0,pass,yes,step 15,yes,no
+quizzer,features/Study/StudentAnswerQuestion.feature,42,apps/author/author_controller.py:14,no,return self.quizzology.quiz_store.save_quiz(quiz),pass,yes,step 15,yes,no

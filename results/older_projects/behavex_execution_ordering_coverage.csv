@@ -1,0 +1,6 @@
+﻿project,feature,scenario_line,hidden,coverage,covered_lines,lost_lines,lost
+behavex,tests/features/execution_ordering.feature,4,step 5,strong,558,0,
+behavex,tests/features/execution_ordering.feature,20,step 21,strong,558,0,
+behavex,tests/features/execution_ordering.feature,36,step 37,strong,558,0,
+behavex,tests/features/execution_ordering.feature,52,step 53,strong,558,0,
+behavex,tests/features/execution_ordering.feature,64,step 65,strong,558,0,

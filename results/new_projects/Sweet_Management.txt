@@ -1,0 +1,323 @@
+Project:   C:\gh\cand_11_Dec\Sweet_Management
+Framework: cucumber-jvm (pom.xml has io.cucumber)
+Runner:    C:\Program Files\Common Files\Oracle\Java\javapath\java.EXE
+Features:  Features
+Maven compiled the copy once in 54.0 s (not counted in the cost below)
+Coverage:  JaCoCo 0.8.16 agent
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+Features/ Posts_and_Feedback_Management.feature:3  View posts
+  line   4  not redundant  Given I am logged in as an admin
+            without it, line 7 fails: java.lang.AssertionError  [check fails]
+  line   5  not redundant  And I have added a post with title "Chocolate Cake"
+            without it, line 7 fails: java.lang.AssertionError  [check fails]
+  line   6  redundant      When I view the post list
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 6
+  cost: 3 runs 6.6 s baseline, 3 runs 7.3 s alone, 4 runs 9.9 s groups, 2 runs 6.1 s coverage, 8 runs 37.6 s mutation
+
+Features/ Posts_and_Feedback_Management.feature:9  Delete a post
+  line  10  redundant      Given I am logged in as an admin
+            coverage: weak, 8 product lines run only because of it: src/main/java/models/Posts.java:10, 11, 12, 13, 14, 15, 16, 31
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  11  redundant      And I have added a post with title "Pasta"
+            coverage: weak, 8 product lines run only because of it: src/main/java/models/Posts.java:10, 11, 12, 13, 14, 15, 16, 31
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  12  not redundant  When I delete the post with title "Pasta"
+            without it, line 14 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 10, 11 and 12
+  together: coverage weak, 8 product lines run only because of the group: src/main/java/models/Posts.java:10, 11, 12, 13, 14, 15, 16, 31
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 6.7 s baseline, 3 runs 6.4 s alone, 1 runs 2.5 s groups, 4 runs 13.0 s coverage, 6 runs 34.0 s mutation
+
+Features/ Posts_and_Feedback_Management.feature:16  View feedback
+  line  17  not redundant  Given I am logged in as an admin
+            without it, line 20 fails: java.lang.AssertionError  [check fails]
+  line  18  not redundant  And I have added feedback "Delicious!" for "Chocolate Cake"
+            without it, line 20 fails: java.lang.AssertionError  [check fails]
+  line  19  redundant      When I view the feedback list for "Chocolate Cake"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (4 made)
+  removable together: line 19
+  cost: 3 runs 7.2 s baseline, 3 runs 6.9 s alone, 4 runs 9.8 s groups, 2 runs 6.8 s coverage, 6 runs 32.2 s mutation
+
+Features/ Posts_and_Feedback_Management.feature:22  Delete feedback
+  line  23  redundant      Given I am logged in as an admin
+            coverage: weak, 6 product lines run only because of it: src/main/java/models/Feedback.java:21, 22, 23, 24, 25, 46
+            mutants: without it the scenario misses 2 of the 2 it finds (4 made)
+  line  24  redundant      And I have added feedback "Too sweet!" for "Chocolate Cake"
+            coverage: weak, 6 product lines run only because of it: src/main/java/models/Feedback.java:21, 22, 23, 24, 25, 46
+            mutants: without it the scenario misses 2 of the 2 it finds (4 made)
+  line  25  not redundant  When I delete feedback "Too sweet!"
+            without it, line 27 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 23, 24 and 25
+  together: coverage weak, 6 product lines run only because of the group: src/main/java/models/Feedback.java:21, 22, 23, 24, 25, 46
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.3 s baseline, 3 runs 7.4 s alone, 1 runs 2.3 s groups, 4 runs 15.0 s coverage, 4 runs 28.4 s mutation
+
+Features/gather_statistics_by_city.feature:3  Display number of registered users by city
+  line   4  redundant      Given an admin
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   5  not redundant  And users registered in cities
+            without it, line 7 fails: java.lang.AssertionError: expected:<1> but was:<null>  [check fails]
+  line   6  not redundant  When the admin requests user statistics by city
+            without it, line 7 crashes: java.lang.NullPointerException: Cannot invoke "java.util.Map.get(Object)" because "this.userStatisticsReport" is null  [check crashes]
+  removable together: line 4
+  cost: 3 runs 8.0 s baseline, 3 runs 7.6 s alone, 4 runs 10.5 s groups, 2 runs 8.2 s coverage, 9 runs 46.8 s mutation
+
+Features/manage_account_details.feature:3  Update Store owner account details
+  line   4  not redundant  Given The store owner is logged in
+            without it, line 6 crashes: java.lang.NullPointerException: Cannot invoke "models.Store.getId()" because "this.loggedInStoreOwner" is null  [check crashes]
+  line   5  not redundant  When the store owner updates their account details with ID "001", name "New Store Name", number "987654321", and address "New Address"
+            without it, line 6 crashes: org.junit.ComparisonFailure: Name should be updated. expected:<[New Store Name]> but was:<[Sweet Treats]>  [check crashes]
+  removable together: none
+  cost: 3 runs 6.8 s baseline, 2 runs 6.3 s alone, 1 runs 2.9 s groups
+
+Features/manage_account_details.feature:8  Update Supplier account details
+  line   9  not redundant  Given the Supplier is logged in
+            without it, line 11 crashes: java.lang.NullPointerException: Cannot invoke "models.Supplier.getId()" because "this.loggedInSupplier" is null  [check crashes]
+  line  10  not redundant  When the Supplier updates their account details with ID "001", name "Updated Supplier Name", number "987654321", and address "New Supplier Address"
+            without it, line 11 crashes: org.junit.ComparisonFailure: Name should be updated. expected:<[Updated Supplier Name]> but was:<[Sweet Supplier]>  [check crashes]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 2 runs 5.1 s alone, 1 runs 4.0 s groups
+
+Features/messaging_feature.feature:3  Messaging between users and suppliers
+  line   4  redundant      Given a user is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line   5  not redundant  When the user sends a message to the supplier with content "Hello"
+            without it, line 6 fails: java.lang.AssertionError: Message should be delivered to the supplier.  [check fails]
+  removable together: line 4
+  cost: 3 runs 7.9 s baseline, 2 runs 6.2 s alone, 1 runs 2.6 s groups, 2 runs 7.4 s coverage, 7 runs 45.8 s mutation
+
+Features/messaging_feature.feature:8  Messaging between users and store
+  line   9  redundant      Given a user is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  10  not redundant  When the user sends a message to the store owner with content "Hello"
+            without it, line 11 fails: java.lang.AssertionError: Message should be delivered to the store owner.  [check fails]
+  removable together: line 9
+  cost: 3 runs 8.0 s baseline, 2 runs 5.8 s alone, 1 runs 2.6 s groups, 2 runs 7.5 s coverage, 7 runs 45.6 s mutation
+
+Features/messaging_feature.feature:13  Messaging between store and suppliers
+  line  14  redundant      Given a user is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (4 made)
+  line  15  not redundant  When the user sends a message to the supplier with content "Hello"
+            without it, line 16 fails: java.lang.AssertionError: Message should be delivered to the supplier.  [check fails]
+  removable together: line 14
+  cost: 3 runs 8.1 s baseline, 2 runs 5.9 s alone, 1 runs 2.7 s groups, 2 runs 8.1 s coverage, 7 runs 44.2 s mutation
+
+Features/monitor_and_best_selling_product.feature:3  Display all sales
+  line   4  redundant      Given the sales department is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   5  redundant      When they request to view all sales
+            coverage: weak, 8 product lines run only because of it: src/main/java/models/Products.java:53, 56, 64, src/main/java/services/SalesService.java:15, 16, 17, 18, 19
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: lines 4 and 5
+  together: coverage weak, 8 product lines run only because of the group: src/main/java/models/Products.java:53, 56, 64, src/main/java/services/SalesService.java:15, 16, 17, 18, 19
+  together: mutants: without the group the scenario misses 1 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 8.3 s baseline, 2 runs 5.0 s alone, 1 runs 2.9 s groups, 4 runs 16.5 s coverage, 9 runs 51.2 s mutation
+
+Features/monitor_and_best_selling_product.feature:8  Display best-selling product
+  line   9  redundant      Given the sales department is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  10  not redundant  When they request to view the best-selling product
+            without it, line 11 fails: java.lang.AssertionError: Best-selling product should be calculated.  [check fails]
+  removable together: line 9
+  cost: 3 runs 7.3 s baseline, 2 runs 5.9 s alone, 1 runs 4.5 s groups, 2 runs 7.5 s coverage, 7 runs 35.7 s mutation
+
+Features/monitor_and_report.feature:3  Monitor profits and generate financial reports
+  line   4  redundant      Given an admin
+            coverage: weak, 2 product lines run only because of it: src/main/java/services/UserService.java:9, 10
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   5  not redundant  And stores with sales data
+            without it, line 8 fails: java.lang.AssertionError: expected:<30.0> but was:<0.0>  [check fails]
+  line   6  not redundant  When the admin requests the financial report
+            without it, line 7 fails: java.lang.AssertionError  [check fails]
+  removable together: line 4
+  cost: 3 runs 8.7 s baseline, 3 runs 7.0 s alone, 4 runs 10.5 s groups, 2 runs 6.7 s coverage, 7 runs 56.4 s mutation
+
+Features/monitor_and_report.feature:10  Identify best-selling products in each store
+  line  11  redundant      Given an admin
+            coverage: weak, 2 product lines run only because of it: src/main/java/services/UserService.java:9, 10
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  12  redundant      And stores with sales data
+            coverage: weak, 54 product lines run only because of it: src/main/java/models/GeneralUser.java:8, 9, 10, 11, 12, src/main/java/models/Products.java:14, 15, 16, 17, 18 and 44 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  13  not redundant  When the admin requests a report on best-selling products
+            without it, line 14 fails: java.lang.AssertionError  [check fails]
+  removable together: lines 11 and 12
+  together: coverage weak, 56 product lines run only because of the group: src/main/java/models/GeneralUser.java:8, 9, 10, 11, 12, src/main/java/models/Products.java:14, 15, 16, 17, 18 and 46 more
+  together: mutants: without the group the scenario misses 1 of the 2 it finds
+  cost: 3 runs 7.3 s baseline, 3 runs 9.4 s alone, 2 runs 5.1 s groups, 4 runs 17.2 s coverage, 12 runs 63.1 s mutation
+
+Features/normal_user_management.feature:3  Sign up for a new account
+  line   4  redundant      Given I am a new user
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   5  not redundant  When I sign up with username "qais" and password "pass123"
+            without it, line 6 fails: java.lang.AssertionError  [check fails]
+  removable together: line 4
+  cost: 3 runs 9.7 s baseline, 2 runs 5.2 s alone, 1 runs 2.8 s groups, 2 runs 9.3 s coverage, 9 runs 51.5 s mutation
+
+Features/normal_user_management.feature:8  Sign in to the platform
+  line   9  not redundant  Given I have an account with username "qais" and password "pass123" and role "user"
+            without it, line 10 crashes: java.lang.NullPointerException: Cannot invoke "models.NormalUser.getUsername()" because "this.newUser" is null  [step breaks]
+  line  10  not redundant  When I sign in with username "qais" and password "pass123"
+            without it, line 11 fails: java.lang.AssertionError  [check fails]
+  removable together: none
+  cost: 3 runs 8.6 s baseline, 2 runs 5.5 s alone, 1 runs 3.2 s groups
+
+Features/normal_user_management.feature:13  Manage personal account
+  line  14  not redundant  Given I am signed in with username "qais"
+            without it, line 16 crashes: java.lang.NullPointerException: Cannot invoke "models.NormalUser.getPhone()" because "this.newUser" is null  [check crashes]
+  line  15  redundant      When I update my phone number to "0598465214" and city to "Gaza"
+            coverage: weak, 4 product lines run only because of it: src/main/java/models/NormalUser.java:67, 68, 75, 76
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: line 15
+  cost: 3 runs 8.2 s baseline, 2 runs 5.7 s alone, 1 runs 2.8 s groups, 2 runs 8.4 s coverage, 6 runs 42.9 s mutation
+
+Features/normal_user_post.feature:3  Post personal dessert creations
+  line   4  not redundant  Given I am logged in as user "qais"
+            without it, line 5 fails: java.lang.AssertionError: Signed-In User should not be null before adding a post  [step breaks]
+  line   5  not redundant  When I add a post with title "Chocolate Cake", tag "gluten-free", and description "A delicious chocolate cake recipe"
+            without it, line 6 fails: java.lang.AssertionError: Post should not be null  [check fails]
+  removable together: none
+  cost: 3 runs 9.0 s baseline, 2 runs 5.4 s alone, 1 runs 3.4 s groups
+
+Features/normal_user_post.feature:8  Search for dessert posts by title
+  line   9  redundant      Given I am logged in as user "qais"
+            coverage: weak, 25 product lines run only because of it: src/main/java/models/GeneralUser.java:8, 9, 10, 11, 12, 23, src/main/java/models/NormalUser.java:11, 13, 17, 18 and 15 more
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line  10  not redundant  When I search for posts with title "Chocolate Cake"
+            without it, line 11 fails: java.lang.AssertionError: Search Results should not be null  [check fails]
+  removable together: line 9
+  cost: 3 runs 9.3 s baseline, 2 runs 5.7 s alone, 1 runs 2.9 s groups, 2 runs 11.8 s coverage, 9 runs 66.4 s mutation
+
+Features/normal_user_post.feature:13  Search for dessert posts by tag
+  line  14  redundant      Given I am logged in as user "qais"
+            coverage: weak, 25 product lines run only because of it: src/main/java/models/GeneralUser.java:8, 9, 10, 11, 12, 23, src/main/java/models/NormalUser.java:11, 13, 17, 18 and 15 more
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line  15  not redundant  When I search for posts with tag "gluten-free"
+            without it, line 16 fails: java.lang.AssertionError: Search Results should not be null  [check fails]
+  removable together: line 14
+  cost: 3 runs 8.5 s baseline, 2 runs 5.6 s alone, 1 runs 3.1 s groups, 2 runs 8.2 s coverage, 9 runs 69.8 s mutation
+
+Features/operations_on_product.feature:3  Add a new product
+  line   4  redundant      Given the store owner is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   5  redundant      When the store owner adds a new product
+            coverage: weak, 2 product lines run only because of it: src/main/java/models/Store.java:33, src/main/java/services/ProductService.java:32
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 4 and 5
+  together: coverage weak, 2 product lines run only because of the group: src/main/java/models/Store.java:33, src/main/java/services/ProductService.java:32
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 13.2 s baseline, 2 runs 12.3 s alone, 1 runs 7.8 s groups, 4 runs 27.8 s coverage, 12 runs 66.7 s mutation
+
+Features/operations_on_product.feature:9  update an existing product
+  line  10  redundant      Given the store owner is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  11  redundant      And the product with id "123" exists
+            coverage: weak, 2 product lines run only because of it: src/main/java/services/ProductService.java:32, 33
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  12  redundant      When the store owner  updates the product with ID "123"
+            coverage: weak, 5 product lines run only because of it: src/main/java/services/ProductService.java:37, 38, 46, 47, 49
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 10, 11 and 12
+  together: coverage weak, 8 product lines run only because of the group: src/main/java/models/Store.java:33, src/main/java/services/ProductService.java:32, 33, 37, 38, 46, 47, 49
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 7.1 s baseline, 3 runs 7.4 s alone, 1 runs 2.2 s groups, 5 runs 18.6 s coverage, 14 runs 92.6 s mutation
+
+Features/operations_on_product.feature:16  Remove a product
+  line  17  redundant      Given the store owner is logged in
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  18  redundant      And the product with id "123" exists
+            coverage: weak, 1 product line runs only because of it: src/main/java/models/Store.java:33
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  19  redundant      When the store owner removes the product with ID "123"
+            coverage: weak, 5 product lines run only because of it: src/main/java/services/ProductService.java:66, 67, 72, 73, 76
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  removable together: lines 17, 18 and 19
+  together: coverage weak, 6 product lines run only because of the group: src/main/java/models/Store.java:33, src/main/java/services/ProductService.java:66, 67, 72, 73, 76
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 9.9 s baseline, 3 runs 9.0 s alone, 1 runs 2.9 s groups, 5 runs 20.8 s coverage, 6 runs 38.7 s mutation
+
+Features/purchase_desserts.feature:3  Purchase desserts directly from store owners
+  left out: does not pass when run alone ('failed',)
+
+Features/user_management.feature:3  Add a new store owner
+  line   4  redundant      Given an admin
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   5  not redundant  And a new user with username "store_owner" and password "storepass" and role "storeOwner"
+            without it, line 6 crashes: java.lang.NullPointerException: Cannot invoke "models.NormalUser.getCity()" because "normalUser" is null  [step breaks]
+  line   6  not redundant  When the admin adds the user
+            without it, line 7 fails: java.lang.AssertionError  [check fails]
+  removable together: line 4
+  cost: 3 runs 6.4 s baseline, 3 runs 7.0 s alone, 4 runs 8.8 s groups, 2 runs 6.5 s coverage, 7 runs 54.3 s mutation
+
+Features/user_management.feature:9  Add a new raw material supplier
+  line  10  redundant      Given an admin
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  11  not redundant  And a new user with username "supplier" and password "supplierpass" and role "supplier"
+            without it, line 12 crashes: java.lang.NullPointerException: Cannot invoke "models.NormalUser.getCity()" because "normalUser" is null  [step breaks]
+  line  12  not redundant  When the admin adds the user
+            without it, line 13 fails: java.lang.AssertionError  [check fails]
+  removable together: line 10
+  cost: 3 runs 6.8 s baseline, 3 runs 7.0 s alone, 4 runs 9.2 s groups, 2 runs 6.6 s coverage, 10 runs 67.9 s mutation
+
+Features/user_management.feature:15  Remove an existing store owner
+  line  16  redundant      Given an admin
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  17  redundant      And an existing user with username "store_owner"
+            coverage: weak, 29 product lines run only because of it: src/main/java/models/GeneralUser.java:8, 9, 10, 11, 12, 15, 19, 20, src/main/java/models/NormalUser.java:11, 13 and 19 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  18  not redundant  When the admin removes the user "store_owner"
+            without it, line 19 fails: java.lang.AssertionError: expected null, but was:<NormalUser{id=1, name='store_owner', phone='store_owner', city='store_owner', message=[], GeneralUse  [check fails]
+  removable together: lines 16, 17 and 18
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/models/GeneralUser.java:8, 9, 10, 11, 12, 15, 19, 20, src/main/java/models/NormalUser.java:11, 13 and 20 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 5.7 s baseline, 3 runs 5.6 s alone, 1 runs 2.0 s groups, 4 runs 12.0 s coverage, 11 runs 59.4 s mutation
+
+Features/user_management.feature:21  Remove an existing raw material supplier
+  line  22  redundant      Given an admin
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  23  redundant      And an existing user with username "supplier"
+            coverage: weak, 29 product lines run only because of it: src/main/java/models/GeneralUser.java:8, 9, 10, 11, 12, 15, 19, 20, src/main/java/models/NormalUser.java:11, 13 and 19 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  24  not redundant  When the admin removes the user "supplier"
+            without it, line 25 fails: java.lang.AssertionError: expected null, but was:<NormalUser{id=1, name='supplier', phone='supplier', city='supplier', message=[], GeneralUser{usernam  [check fails]
+  removable together: lines 22, 23 and 24
+  together: coverage weak, 30 product lines run only because of the group: src/main/java/models/GeneralUser.java:8, 9, 10, 11, 12, 15, 19, 20, src/main/java/models/NormalUser.java:11, 13 and 20 more
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 4.7 s baseline, 3 runs 5.7 s alone, 1 runs 1.6 s groups, 4 runs 12.1 s coverage, 9 runs 53.3 s mutation
+
+=== 28 scenarios, 27 analysed, 1 left out
+67 steps checked, 34 redundant alone, 33 not redundant, 38 removable together
+why the needed steps are needed: 23 check fails, 6 check crashes, 4 step breaks
+group search: 27 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+8 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 34 redundant steps: 16 strong, 18 weak; 9 groups: 9 weak
+mutation: 128 mutants, 51 found by the unchanged scenario; finds lost without a redundant step: 18 of 68, without the group: 8 of 15
+
+cost: 84 runs 220.9 s baseline, 67 runs 179.7 s alone, 46 runs 125.6 s groups, 66 runs 262.0 s coverage, 191 runs 1184.4 s mutation
+total: 454 runs of Cucumber-JVM in 1972.6 s

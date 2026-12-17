@@ -1,0 +1,213 @@
+Project:   C:\gh\cand_11_Dec\config-me
+Framework: cucumber-ruby (Gemfile.lock has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/autocalling_procs.feature:3  define configuration
+  line   6  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line   7  not redundant  When I define configuration below:
+            without it, line 13 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 6
+  cost: 3 runs 50.3 s baseline, 2 runs 30.7 s alone, 1 runs 15.0 s groups, 1 runs 12.8 s coverage
+
+features/autocalling_procs.feature:15  define configuration
+  line  18  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  19  not redundant  When I define configuration below:
+            without it, line 25 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 18
+  cost: 3 runs 39.8 s baseline, 2 runs 26.9 s alone, 1 runs 19.8 s groups, 1 runs 14.2 s coverage
+
+features/autocalling_procs.feature:27  define configuration
+  line  31  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  32  not redundant  And disabled proc auto calling
+            without it, line 39 fails: expected: "Proc"  [check fails]
+  line  33  not redundant  When I define configuration below:
+            without it, line 39 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 31
+  cost: 3 runs 49.0 s baseline, 3 runs 48.1 s alone, 4 runs 53.6 s groups, 1 runs 12.0 s coverage
+
+features/define_with_blocks.feature:3  set 1st level setting
+  line   4  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line   5  not redundant  When I define configuration below:
+            without it, line 11 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 4
+  cost: 3 runs 40.5 s baseline, 2 runs 28.7 s alone, 1 runs 14.0 s groups, 1 runs 15.0 s coverage
+
+features/define_with_blocks.feature:13  set 2nd level setting
+  line  14  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  15  not redundant  When I define configuration below:
+            without it, line 23 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 14
+  cost: 3 runs 39.3 s baseline, 2 runs 29.5 s alone, 1 runs 12.6 s groups, 1 runs 13.8 s coverage
+
+features/define_with_blocks.feature:25  set 3rd level setting
+  line  26  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  27  not redundant  When I define configuration below:
+            without it, line 37 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 26
+  cost: 3 runs 43.3 s baseline, 2 runs 28.4 s alone, 1 runs 13.6 s groups, 1 runs 13.4 s coverage
+
+features/define_with_blocks.feature:39  set different types of values and make sure that they are not change
+  left out: does not pass when run alone ('passed', 'failed', 'passed', 'passed', 'failed', 'passed', 'passed')
+
+features/define_with_blocks.feature:59  try to get setting before defining any configuration
+  line  60  not redundant  Given an empty configuration
+            without it, line 62 fails: expected: "ConfigMe::ConfigurationNotDefined"  [check fails]
+  line  61  not redundant  And I ask for an "ConfigMe.foo" setting
+            without it, line 62 fails: expected: "ConfigMe::ConfigurationNotDefined"  [check fails]
+  removable together: none
+  cost: 3 runs 44.1 s baseline, 2 runs 30.0 s alone, 1 runs 15.8 s groups
+
+features/defining_in_namespaces.feature:3  define configuration in namespace and check that it accessible through namespace name
+  line   4  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line   5  not redundant  When I define configuration below:
+            without it, line 11 crashes: Configuration :development not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 4
+  cost: 3 runs 44.4 s baseline, 2 runs 27.2 s alone, 1 runs 15.0 s groups, 1 runs 15.4 s coverage
+
+features/defining_in_namespaces.feature:13  define configuration without namespace and check that it accessible through default namespace
+  line  14  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  15  not redundant  When I define configuration below:
+            without it, line 21 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 14
+  cost: 3 runs 47.4 s baseline, 2 runs 30.3 s alone, 1 runs 12.1 s groups, 1 runs 14.0 s coverage
+
+features/defining_in_namespaces.feature:23  try to get setting from not existing configuration and make sure that proper error raise
+  line  24  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  25  redundant      When I define configuration below:
+            coverage: not measured, the scenario gives another result with coverage on
+  line  31  not redundant  And I ask for an "ConfigMe(:test).foo.bar.good" setting
+            without it, line 32 fails: expected: "ConfigMe::ConfigurationNotDefined"  [check fails]
+  removable together: line 24
+  note: line 25 is redundant alone, but not together with the others
+  cost: 3 runs 41.4 s baseline, 3 runs 45.9 s alone, 4 runs 58.4 s groups, 1 runs 14.4 s coverage
+
+features/defining_in_namespaces.feature:37  define configuration in several scopes
+  line  38  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  39  not redundant  When I define configuration below:
+            without it, line 57 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  line  45  not redundant  When I define configuration below:
+            without it, line 59 crashes: Configuration :bar not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  line  51  not redundant  When I define configuration below:
+            without it, line 58 crashes: Configuration :foo not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 38
+  cost: 3 runs 43.5 s baseline, 4 runs 58.5 s alone, 11 runs 161.8 s groups, 1 runs 14.1 s coverage
+
+features/dump_to_hash.feature:3  define config and then dump node to hash
+  line   4  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line   5  not redundant  When I define configuration below:
+            without it, line 15 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [step breaks]
+  line  15  not redundant  And I dump config node "ConfigMe.foo" to hash
+            without it, line 16 fails: expected: {bar: {sample: "test"}}  [check fails]
+  removable together: line 4
+  cost: 3 runs 46.9 s baseline, 3 runs 43.9 s alone, 4 runs 56.5 s groups, 1 runs 13.1 s coverage
+
+features/dump_to_hash.feature:25  define config and then dump all config to hash
+  line  26  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  27  not redundant  When I define configuration below:
+            without it, line 37 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [step breaks]
+  line  37  not redundant  And I dump whole config to hash
+            without it, line 38 fails: expected: {foo: {bar: {sample: "test"}}}  [check fails]
+  removable together: line 26
+  cost: 3 runs 57.1 s baseline, 3 runs 45.3 s alone, 4 runs 58.6 s groups, 1 runs 13.8 s coverage
+
+features/handling_missed_keys.feature:3  try to get not defined setting and make sure that exception raise
+  line   4  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line   5  not redundant  When I define configuration below:
+            without it, line 12 fails: expected: "ConfigMe::UndefinedSetting"  [check fails]
+  line  11  not redundant  And I ask for an "ConfigMe.<key>" setting
+            without it, line 12 fails: expected: "ConfigMe::UndefinedSetting"  [check fails]
+  removable together: line 4
+  cost: 3 runs 43.6 s baseline, 3 runs 45.4 s alone, 4 runs 66.2 s groups, 1 runs 13.8 s coverage
+
+features/handling_missed_keys.feature:23  try to get not defined setting and make sure that breadcrumbs is correct
+  line  24  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  25  not redundant  When I define configuration below:
+            without it, line 36 fails: expected: "ConfigMe::UndefinedSetting"  [check fails]
+  line  35  not redundant  And I ask for an "ConfigMe.foo.bar.good" setting
+            without it, line 36 fails: expected: "ConfigMe::UndefinedSetting"  [check fails]
+  removable together: line 24
+  cost: 3 runs 49.6 s baseline, 3 runs 40.9 s alone, 4 runs 61.4 s groups, 1 runs 15.8 s coverage
+
+features/handling_missed_keys.feature:42  there are several configuration exists,
+  line  44  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  45  not redundant  When I define configuration below:
+            without it, line 61 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 44
+  cost: 3 runs 49.3 s baseline, 2 runs 27.1 s alone, 1 runs 14.7 s groups, 1 runs 14.2 s coverage
+
+features/import_from_hash.feature:9  import configuration from hash
+  line   4  not redundant  Given an configuration hash:
+            without it, line 10 crashes: Expected hash format, but received NilClass (ConfigMe::WrongFormat)  [step breaks]
+  line  10  not redundant  When I read configuration from this hash:
+            without it, line 14 crashes: undefined method 'has_key?' for nil (NoMethodError)  [check crashes]
+  line  17  not redundant  When I ask for an "ConfigMe.foo.good" setting
+            without it, line 18 fails: expected: "ConfigMe::UndefinedSetting"  [check fails]
+  removable together: none
+  cost: 3 runs 40.0 s baseline, 3 runs 45.9 s alone, 4 runs 59.6 s groups
+
+features/import_from_yaml.feature:12  import configuration from yaml file
+  line   3  not redundant  Given an yaml file with configuration below:
+            without it, line 13 crashes: no implicit conversion of nil into String (TypeError)  [step breaks]
+  line  10  redundant      And an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  13  not redundant  When I read configuration from this yaml file:
+            without it, line 17 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [check crashes]
+  removable together: line 10
+  cost: 3 runs 42.2 s baseline, 3 runs 42.8 s alone, 4 runs 56.8 s groups, 1 runs 12.5 s coverage
+
+features/rewrite_setting.feature:3  define config and then rewrite existing setting
+  line   4  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line   5  not redundant  When I define configuration below:
+            without it, line 11 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [step breaks]
+  line  11  not redundant  And I rewrite setting with using code below:
+            without it, line 15 fails: expected: "foo"  [check fails]
+  removable together: line 4
+  cost: 3 runs 74.0 s baseline, 3 runs 67.6 s alone, 4 runs 83.6 s groups, 1 runs 23.6 s coverage
+
+features/rewrite_setting.feature:17  define config and try add new setting to existing node
+  line  18  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  19  not redundant  When I define configuration below:
+            without it, line 25 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [step breaks]
+  line  25  not redundant  And I rewrite setting with using code below:
+            without it, line 29 crashes: Undefined setting "ConfigMe.bar" for "production" configuration (ConfigMe::UndefinedSetting)  [check crashes]
+  removable together: line 18
+  cost: 3 runs 71.2 s baseline, 3 runs 61.1 s alone, 4 runs 86.7 s groups, 1 runs 20.6 s coverage
+
+features/rewrite_setting.feature:31  define config and try rewrite whole node
+  line  32  redundant      Given an empty configuration
+            coverage: not measured, the scenario gives another result with coverage on
+  line  33  not redundant  When I define configuration below:
+            without it, line 39 crashes: Configuration :production not defined (ConfigMe::ConfigurationNotDefined)  [step breaks]
+  line  39  not redundant  And I rewrite setting with using code below:
+            without it, line 45 crashes: undefined method 'bar' for an instance of String (NoMethodError)  [check crashes]
+  removable together: line 32
+  cost: 3 runs 63.5 s baseline, 3 runs 63.0 s alone, 4 runs 85.7 s groups, 1 runs 18.9 s coverage
+
+=== 22 scenarios, 21 analysed, 1 left out
+55 steps checked, 20 redundant alone, 35 not redundant, 19 removable together
+why the needed steps are needed: 16 check crashes, 12 check fails, 7 step breaks
+group search: 21 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 20 redundant steps: 20 not measured; 0 groups: -
+
+cost: 66 runs 1061.1 s baseline, 55 runs 867.3 s alone, 64 runs 1021.5 s groups, 19 runs 285.3 s coverage
+total: 204 runs of Cucumber-Ruby in 3235.2 s

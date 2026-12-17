@@ -1,0 +1,643 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Elements/Robot.java:19,no,score = 0;,;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Elements/Robot.java:19,no,score = 0;,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Elements/Robot.java:19,no,score = 0;,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Elements/Robot.java:19,yes,score = 0;,;,no,group 6 7 8 9 10 11 12 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:45,no,numObstacles = obs;,;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:45,yes,numObstacles = obs;,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:45,no,numObstacles = obs;,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:45,yes,numObstacles = obs;,;,no,group 6 7 8 9 10 11 12 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:26,no,elements = new ArrayList<>();,;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:26,no,elements = new ArrayList<>();,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:26,no,elements = new ArrayList<>();,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:26,yes,elements = new ArrayList<>();,;,no,group 6 7 8 9 10 11 12 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Player/Deck.java:62,no,add(card);,;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Player/Deck.java:62,no,add(card);,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Player/Deck.java:62,no,add(card);,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Player/Deck.java:62,no,add(card);,;,no,group 6 7 8 9 10 11 12 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Player/Card.java:45,no,this.actions = actions;,;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Player/Card.java:45,no,this.actions = actions;,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Player/Card.java:45,no,this.actions = actions;,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Player/Card.java:45,no,this.actions = actions;,;,no,group 6 7 8 9 10 11 12 13,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:24,no,board = new Board();,;,yes,step 6,yes,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:24,no,board = new Board();,;,yes,step 8,yes,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:24,no,board = new Board();,;,yes,step 13,yes,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,5,src/main/java/Board/Board.java:24,no,board = new Board();,;,yes,group 6 7 8 9 10 11 12 13,no,yes
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Board/Board.java:51,no,"robot.setStart(center, center);",;,no,step 18,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Board/Board.java:51,yes,"robot.setStart(center, center);",;,no,step 20,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Board/Board.java:47,no,numRobots = 1;,;,no,step 18,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Board/Board.java:47,yes,numRobots = 1;,;,no,step 20,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Elements/Element.java:28,no,return coordinates;,return null;,yes,step 18,yes,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Elements/Element.java:28,yes,return coordinates;,return null;,yes,step 20,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,step 18,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,step 20,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Gameplay/GameStart.java:24,no,factory = new ObstacleFactory();,;,yes,step 18,yes,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Gameplay/GameStart.java:24,no,factory = new ObstacleFactory();,;,yes,step 20,yes,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Board/Board.java:133,no,return elements.stream().anyMatch(o -> o.equals(e));,return false;,yes,step 18,yes,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,17,src/main/java/Board/Board.java:133,no,return elements.stream().anyMatch(o -> o.equals(e));,return false;,yes,step 20,yes,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,27,src/main/java/Player/Deck.java:22,no,numCards ++;,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,27,src/main/java/Player/Deck.java:75,no,add(card);,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,27,src/main/java/Elements/Coordinates.java:8,no,coordinates = new int[2];,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,27,src/main/java/Elements/Robot.java:18,no,orientation = 0;,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,27,src/main/java/Gameplay/Game.java:26,no,round = 0;,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,27,src/main/java/Gameplay/Game.java:14,no,public ArrayList<Player> players = new ArrayList<Player>();,public ArrayList<Player> players;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,36,src/main/java/Board/Board.java:106,yes,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 38,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,36,src/main/java/Elements/Checkpoint.java:7,yes,ID = id;,;,no,step 38,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,36,src/main/java/Board/Board.java:121,yes,"Coordinates c = new Coordinates(x,y);",Coordinates c = null;,yes,step 38,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,36,src/main/java/Player/Deck.java:55,no,card.setAction(actions);,;,no,step 38,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,36,src/main/java/Player/Deck.java:71,no,"card = new Card(""turn180"");",;,no,step 38,,no
+PokeRally,src/test/resources/featureFiles/BoardGameplay.feature,36,src/main/java/Player/Deck.java:61,no,card.setAction(actions);,;,no,step 38,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Gameplay/GameStart.java:25,no,factory.defaultFill();,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Gameplay/GameStart.java:25,no,factory.defaultFill();,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Gameplay/GameStart.java:25,no,factory.defaultFill();,;,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Board/Board.java:23,no,if(board == null) {,if (false) {,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Board/Board.java:23,no,if(board == null) {,if (false) {,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Board/Board.java:23,no,if(board == null) {,if (false) {,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Board/Board.java:24,no,board = new Board();,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Board/Board.java:24,no,board = new Board();,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Board/Board.java:24,no,board = new Board();,;,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Player/Deck.java:22,no,numCards ++;,;,yes,step 7,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Player/Deck.java:22,no,numCards ++;,;,yes,step 8,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Player/Deck.java:22,no,numCards ++;,;,yes,group 7 8,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,step 7,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,step 8,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,5,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,group 7 8,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:56,no,add(card);,;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:56,no,add(card);,;,no,step 27,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:56,no,add(card);,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:56,no,add(card);,;,no,group 24 27 28,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:20,no,if(!this.contains(card)) {,if (false) {,yes,step 24,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:20,no,if(!this.contains(card)) {,if (false) {,yes,step 27,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:20,no,if(!this.contains(card)) {,if (false) {,yes,step 28,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:20,no,if(!this.contains(card)) {,if (false) {,yes,group 24 27 28,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:46,no,"Card card = new Card(""move1Forward"");",Card card = null;,yes,step 24,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:46,no,"Card card = new Card(""move1Forward"");",Card card = null;,yes,step 27,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:46,no,"Card card = new Card(""move1Forward"");",Card card = null;,yes,step 28,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:46,no,"Card card = new Card(""move1Forward"");",Card card = null;,yes,group 24 27 28,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,step 24,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,step 27,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,step 28,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,group 24 27 28,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,step 27,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,group 24 27 28,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:71,no,"card = new Card(""turn180"");",;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:71,no,"card = new Card(""turn180"");",;,no,step 27,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:71,no,"card = new Card(""turn180"");",;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,22,src/main/java/Player/Deck.java:71,no,"card = new Card(""turn180"");",;,no,group 24 27 28,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,33,src/main/java/Player/Card.java:19,yes,"return ""move"";",;,no,step 35,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,33,src/main/java/Player/Card.java:23,yes,"return ""turnR""; // not used",return null;,no,step 35,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,33,src/main/java/Player/Card.java:21,yes,"return ""turnL""; // not used",;,no,step 35,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,33,src/main/java/Board/ObstacleFactory.java:39,no,obstacles.add(new Conveyer());,;,no,step 35,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,33,src/main/java/Player/Deck.java:22,no,numCards ++;,;,no,step 35,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,33,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,step 35,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,40,src/main/java/Board/Board.java:51,yes,"robot.setStart(center, center);",;,no,step 42,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,40,src/main/java/Board/Board.java:46,yes,numCheckpoints = check;,;,no,step 42,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,40,src/main/java/Board/Board.java:47,yes,numRobots = 1;,;,no,step 42,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,40,src/main/java/Elements/Robot.java:157,no,if(!board.isEmpty(coordinates)) {,if (false) {,no,step 42,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,40,src/main/java/Gameplay/Game.java:14,no,public ArrayList<Player> players = new ArrayList<Player>();,public ArrayList<Player> players;,no,step 42,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,40,src/main/java/Elements/Conveyer.java:7,no,super();,;,no,step 42,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Elements/Robot.java:33,yes,"coordinates = new Coordinates(x,y);",;,no,step 55,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Elements/Robot.java:33,no,"coordinates = new Coordinates(x,y);",;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Elements/Robot.java:33,no,"coordinates = new Coordinates(x,y);",;,no,step 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Elements/Robot.java:33,yes,"coordinates = new Coordinates(x,y);",;,no,group 55 56 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Board/Board.java:111,yes,if (!elements.contains(e)) {,if (false) {,no,step 55,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Board/Board.java:111,no,if (!elements.contains(e)) {,if (false) {,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Board/Board.java:111,no,if (!elements.contains(e)) {,if (false) {,no,step 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Board/Board.java:111,yes,if (!elements.contains(e)) {,if (false) {,no,group 55 56 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Board/Board.java:45,yes,numObstacles = obs;,;,no,step 55,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Board/Board.java:45,no,numObstacles = obs;,;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Board/Board.java:45,no,numObstacles = obs;,;,no,step 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Board/Board.java:45,yes,numObstacles = obs;,;,no,group 55 56 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Deck.java:55,no,card.setAction(actions);,;,no,step 55,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Deck.java:55,no,card.setAction(actions);,;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Deck.java:55,no,card.setAction(actions);,;,no,step 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Deck.java:55,no,card.setAction(actions);,;,no,group 55 56 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,step 55,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,step 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,group 55 56 61,,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Card.java:56,no,robot.turnL();,;,yes,step 55,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Card.java:56,no,robot.turnL();,;,yes,step 56,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Card.java:56,no,robot.turnL();,;,yes,step 61,yes,no
+PokeRally,src/test/resources/featureFiles/CardGameplay.feature,53,src/main/java/Player/Card.java:56,no,robot.turnL();,;,yes,group 55 56 61,yes,no
+PokeRally,src/test/resources/featureFiles/factory.feature,5,src/main/java/Board/ObstacleFactory.java:32,no,return obstacles.contains(e);,return false;,yes,step 6,yes,no
+PokeRally,src/test/resources/featureFiles/factory.feature,5,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,5,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,5,src/main/java/Player/Deck.java:49,no,add(card);,;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,5,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,5,src/main/java/Gameplay/Game.java:21,no,"private String[] difficulties = {""EASY"",""MEDIUM"",""HARD""};",private String[] difficulties;,no,step 6,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:89,yes,o = factory.pick();,o = null;,yes,step 22,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:89,no,o = factory.pick();,o = null;,yes,step 23,yes,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:89,yes,o = factory.pick();,o = null;,yes,group 20 22 23,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:90,yes,addRandom(o);,;,yes,step 22,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:90,no,addRandom(o);,;,yes,step 23,yes,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:90,yes,addRandom(o);,;,yes,group 20 22 23,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:83,no,c = new Checkpoint(i);,c = null;,yes,step 22,yes,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:83,yes,c = new Checkpoint(i);,c = null;,yes,step 23,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Board/Board.java:83,yes,c = new Checkpoint(i);,c = null;,yes,group 20 22 23,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:66,no,actions.add(Card.action.turnR);,;,no,step 22,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:66,no,actions.add(Card.action.turnR);,;,no,step 23,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:66,no,actions.add(Card.action.turnR);,;,no,group 20 22 23,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:56,no,add(card);,;,no,step 22,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:56,no,add(card);,;,no,step 23,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:56,no,add(card);,;,no,group 20 22 23,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:53,no,actions.add(Card.action.move);,;,no,step 22,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:53,no,actions.add(Card.action.move);,;,no,step 23,,no
+PokeRally,src/test/resources/featureFiles/factory.feature,19,src/main/java/Player/Deck.java:53,no,actions.add(Card.action.move);,;,no,group 20 22 23,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:79,no,return e.message();,return null;,no,step 10,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:79,yes,return e.message();,return null;,no,step 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:79,yes,return e.message();,return null;,no,group 10 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:89,no,score = i;,;,no,step 10,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:89,yes,score = i;,;,no,step 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:89,yes,score = i;,;,no,group 10 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:84,no,return score;,return 0;,no,step 10,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:84,yes,return score;,return 0;,no,step 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Elements/Robot.java:84,yes,return score;,return 0;,no,group 10 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 10,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,group 10 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Gameplay/Game.java:48,no,multiplayer = b;,;,no,step 10,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Gameplay/Game.java:48,no,multiplayer = b;,;,no,step 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Gameplay/Game.java:48,no,multiplayer = b;,;,no,group 10 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Gameplay/Game.java:95,no,players.add(player);,;,no,step 10,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Gameplay/Game.java:95,no,players.add(player);,;,no,step 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,5,src/main/java/Gameplay/Game.java:95,no,players.add(player);,;,no,group 10 12,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Element.java:22,no,coordinates = c;,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Element.java:22,no,coordinates = c;,;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Element.java:22,no,coordinates = c;,;,no,step 27,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Element.java:22,no,coordinates = c;,;,no,step 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Element.java:22,yes,coordinates = c;,;,no,group 23 25 26 27 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Robot.java:107,no,"return ""turned left!"";",return null;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Robot.java:107,no,"return ""turned left!"";",return null;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Robot.java:107,no,"return ""turned left!"";",return null;,no,step 27,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Robot.java:107,yes,"return ""turned left!"";",return null;,no,step 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Elements/Robot.java:107,yes,"return ""turned left!"";",return null;,no,group 23 25 26 27 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Hand.java:88,no,if(order[i] != null) {,if (false) {,yes,step 25,yes,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Hand.java:88,no,if(order[i] != null) {,if (false) {,yes,step 26,yes,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Hand.java:88,no,if(order[i] != null) {,if (false) {,yes,step 27,yes,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Hand.java:88,yes,if(order[i] != null) {,if (false) {,yes,step 29,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Hand.java:88,yes,if(order[i] != null) {,if (false) {,yes,group 23 25 26 27 29,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Player.java:62,no,return robot;,return null;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Player.java:62,no,return robot;,return null;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Player.java:62,no,return robot;,return null;,no,step 27,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Player.java:62,no,return robot;,return null;,no,step 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Player.java:62,no,return robot;,return null;,no,group 23 25 26 27 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:68,no,add(card);,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:68,no,add(card);,;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:68,no,add(card);,;,no,step 27,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:68,no,add(card);,;,no,step 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:68,no,add(card);,;,no,group 23 25 26 27 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:49,no,add(card);,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:49,no,add(card);,;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:49,no,add(card);,;,no,step 27,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:49,no,add(card);,;,no,step 29,,no
+PokeRally,src/test/resources/featureFiles/Game.feature,22,src/main/java/Player/Deck.java:49,no,add(card);,;,no,group 23 25 26 27 29,,no
+PokeRally,src/test/resources/featureFiles/GameStart.feature,5,src/main/java/Board/Board.java:72,yes,int center = (int) (dimensions / 2);,;,no,step 9,,no
+PokeRally,src/test/resources/featureFiles/GameStart.feature,5,src/main/java/Board/Board.java:69,yes,numObstacles = obs;,;,no,step 9,,no
+PokeRally,src/test/resources/featureFiles/GameStart.feature,5,src/main/java/Gameplay/GameStart.java:64,yes,Player player = new Player(robot);,Player player = null;,yes,step 9,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/GameStart.feature,5,src/main/java/Board/Board.java:34,no,elements = new ArrayList<Element>();,;,yes,step 9,no,yes
+PokeRally,src/test/resources/featureFiles/GameStart.feature,5,src/main/java/Board/Board.java:14,no,private static Board board = null;,private static Board board;,no,step 9,,no
+PokeRally,src/test/resources/featureFiles/GameStart.feature,5,src/main/java/Player/Deck.java:44,no,ArrayList<Card.action> actions = new ArrayList<Card.action>();,ArrayList<Card.action> actions = null;,yes,step 9,yes,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,5,src/main/java/Player/Deck.java:28,no,return cards.contains(c);,return false;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,5,src/main/java/LoadSave/LoadGame.java:78,no,robotData.add(robot[2]);,;,yes,step 7,yes,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,5,src/main/java/Player/Player.java:62,no,return robot;,return null;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,5,src/main/java/Board/Board.java:29,no,return board;,return null;,yes,step 7,yes,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,5,src/main/java/Player/Deck.java:48,no,card.setAction(actions);,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,5,src/main/java/Elements/Robot.java:33,no,"coordinates = new Coordinates(x,y);",;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,11,src/main/java/Player/Deck.java:66,no,actions.add(Card.action.turnR);,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,11,src/main/java/Gameplay/Game.java:21,no,"private String[] difficulties = {""EASY"",""MEDIUM"",""HARD""};",private String[] difficulties;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,11,src/main/java/Gameplay/GameStart.java:22,no,board = Board.getBoard();,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,11,src/main/java/Board/Board.java:29,no,return board;,return null;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,11,src/main/java/Player/Deck.java:49,no,add(card);,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,11,src/main/java/Board/ObstacleFactory.java:37,no,obstacles.add(new Pit());,;,no,step 13,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,17,src/main/java/Player/Deck.java:44,no,ArrayList<Card.action> actions = new ArrayList<Card.action>();,ArrayList<Card.action> actions = null;,yes,step 19,yes,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,17,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 19,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,17,src/main/java/LoadSave/LoadGame.java:121,no,"System.out.println(""Checkpoint Data: ""+checkPointData);",;,no,step 19,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,17,src/main/java/LoadSave/LoadGame.java:50,no,this.robotPath = s;,;,yes,step 19,yes,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,17,src/main/java/Player/Deck.java:28,no,return cards.contains(c);,return false;,no,step 19,,no
+PokeRally,src/test/resources/featureFiles/Loading.feature,17,src/main/java/Player/Deck.java:60,no,actions.add(Card.action.turnL);,;,no,step 19,,no
+PokeRally,src/test/resources/featureFiles/player.feature,5,src/main/java/Player/Hand.java:24,yes,cards.clear();,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/player.feature,5,src/main/java/Gameplay/Game.java:13,no,public ArrayList<Robot> robots = new ArrayList<Robot>();,public ArrayList<Robot> robots;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/player.feature,5,src/main/java/Player/Deck.java:20,no,if(!this.contains(card)) {,if (false) {,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/player.feature,5,src/main/java/Board/ObstacleFactory.java:40,no,obstacles.add(new Trampoline());,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/player.feature,5,src/main/java/Gameplay/Game.java:14,no,public ArrayList<Player> players = new ArrayList<Player>();,public ArrayList<Player> players;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/player.feature,5,src/main/java/Player/Deck.java:49,no,add(card);,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:44,no,ArrayList<Card.action> actions = new ArrayList<Card.action>();,ArrayList<Card.action> actions = null;,yes,step 14,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:44,no,ArrayList<Card.action> actions = new ArrayList<Card.action>();,ArrayList<Card.action> actions = null;,yes,step 16,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:44,no,ArrayList<Card.action> actions = new ArrayList<Card.action>();,ArrayList<Card.action> actions = null;,yes,group 14 16,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:20,no,if(!this.contains(card)) {,if (false) {,yes,step 14,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:20,no,if(!this.contains(card)) {,if (false) {,yes,step 16,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:20,no,if(!this.contains(card)) {,if (false) {,yes,group 14 16,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Board/Board.java:14,no,private static Board board = null;,private static Board board;,no,step 14,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Board/Board.java:14,no,private static Board board = null;,private static Board board;,no,step 16,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Board/Board.java:14,no,private static Board board = null;,private static Board board;,no,group 14 16,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Gameplay/Game.java:25,no,"System.out.println(""Game initiated"");",;,no,step 14,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Gameplay/Game.java:25,no,"System.out.println(""Game initiated"");",;,no,step 16,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Gameplay/Game.java:25,no,"System.out.println(""Game initiated"");",;,no,group 14 16,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,step 14,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,step 16,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,group 14 16,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Board/ObstacleFactory.java:38,no,obstacles.add(new Gear());,;,no,step 14,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Board/ObstacleFactory.java:38,no,obstacles.add(new Gear());,;,no,step 16,,no
+PokeRally,src/test/resources/featureFiles/player.feature,11,src/main/java/Board/ObstacleFactory.java:38,no,obstacles.add(new Gear());,;,no,group 14 16,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:68,no,add(card);,;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:68,no,add(card);,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:68,no,add(card);,;,no,step 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:68,no,add(card);,;,no,step 31,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:68,no,add(card);,;,no,group 26 28 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:64,no,actions = new ArrayList<Card.action>();,;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:64,no,actions = new ArrayList<Card.action>();,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:64,no,actions = new ArrayList<Card.action>();,;,no,step 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:64,no,actions = new ArrayList<Card.action>();,;,no,step 31,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:64,no,actions = new ArrayList<Card.action>();,;,no,group 26 28 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 31,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,group 26 28 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,step 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,step 31,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,group 26 28 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:21,no,cards.add(card);,;,yes,step 26,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:21,no,cards.add(card);,;,yes,step 28,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:21,no,cards.add(card);,;,yes,step 30,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:21,no,cards.add(card);,;,yes,step 31,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:21,no,cards.add(card);,;,yes,group 26 28 30,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 26,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 28,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 31,,no
+PokeRally,src/test/resources/featureFiles/player.feature,23,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,group 26 28 30,,no
+PokeRally,src/test/resources/featureFiles/player.feature,36,src/main/java/Player/Hand.java:24,yes,cards.clear();,;,no,step 38,,no
+PokeRally,src/test/resources/featureFiles/player.feature,36,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,step 38,,no
+PokeRally,src/test/resources/featureFiles/player.feature,36,src/main/java/Board/Board.java:34,no,elements = new ArrayList<Element>();,;,no,step 38,,no
+PokeRally,src/test/resources/featureFiles/player.feature,36,src/main/java/Player/Deck.java:13,no,numCards = 0;,;,no,step 38,,no
+PokeRally,src/test/resources/featureFiles/player.feature,36,src/main/java/Gameplay/GameStart.java:24,no,factory = new ObstacleFactory();,;,yes,step 38,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,36,src/main/java/Player/Hand.java:39,no,cards.add(deck.draw());,;,yes,step 38,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,44,src/main/java/Board/ObstacleFactory.java:37,no,obstacles.add(new Pit());,;,no,step 46,,no
+PokeRally,src/test/resources/featureFiles/player.feature,44,src/main/java/Player/Deck.java:51,no,actions = new ArrayList<Card.action>();,;,no,step 46,,no
+PokeRally,src/test/resources/featureFiles/player.feature,44,src/main/java/Board/ObstacleFactory.java:40,no,obstacles.add(new Trampoline());,;,no,step 46,,no
+PokeRally,src/test/resources/featureFiles/player.feature,44,src/main/java/Player/Hand.java:39,no,cards.add(deck.draw());,;,yes,step 46,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,44,src/main/java/Elements/Coordinates.java:8,no,coordinates = new int[2];,;,no,step 46,,no
+PokeRally,src/test/resources/featureFiles/player.feature,44,src/main/java/Player/Deck.java:75,no,add(card);,;,no,step 46,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Card.java:40,no,return title;,return null;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Card.java:40,no,return title;,return null;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Card.java:40,no,return title;,return null;,no,step 59,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Card.java:40,yes,return title;,return null;,no,group 54 56 57 58 59 60 61,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Deck.java:39,no,return cards.get(rand);,return null;,yes,step 54,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Deck.java:39,no,return cards.get(rand);,return null;,yes,step 58,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Deck.java:39,no,return cards.get(rand);,return null;,yes,step 59,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Deck.java:39,yes,return cards.get(rand);,return null;,yes,group 54 56 57 58 59 60 61,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Elements/Robot.java:44,no,return (x < bound && x >= 0 && y < bound && y >= 0);,return false;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Elements/Robot.java:44,yes,return (x < bound && x >= 0 && y < bound && y >= 0);,return false;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Elements/Robot.java:44,no,return (x < bound && x >= 0 && y < bound && y >= 0);,return false;,no,step 59,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Elements/Robot.java:44,yes,return (x < bound && x >= 0 && y < bound && y >= 0);,return false;,no,group 54 56 57 58 59 60 61,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Board/ObstacleFactory.java:37,no,obstacles.add(new Pit());,;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Board/ObstacleFactory.java:37,no,obstacles.add(new Pit());,;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Board/ObstacleFactory.java:37,no,obstacles.add(new Pit());,;,no,step 59,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Board/ObstacleFactory.java:37,no,obstacles.add(new Pit());,;,no,group 54 56 57 58 59 60 61,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Board/Board.java:34,no,elements = new ArrayList<Element>();,;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Board/Board.java:34,no,elements = new ArrayList<Element>();,;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Board/Board.java:34,no,elements = new ArrayList<Element>();,;,no,step 59,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Board/Board.java:34,no,elements = new ArrayList<Element>();,;,no,group 54 56 57 58 59 60 61,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 59,,no
+PokeRally,src/test/resources/featureFiles/player.feature,52,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,group 54 56 57 58 59 60 61,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Elements/Coordinates.java:51,yes,return (this.getx()==c.getx()&&this.gety()==c.gety());,return false;,no,step 68,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Elements/Coordinates.java:51,no,return (this.getx()==c.getx()&&this.gety()==c.gety());,return false;,no,step 72,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Elements/Coordinates.java:51,no,return (this.getx()==c.getx()&&this.gety()==c.gety());,return false;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Elements/Coordinates.java:51,yes,return (this.getx()==c.getx()&&this.gety()==c.gety());,return false;,no,group 68 70 71 72 73 74 75,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Hand.java:58,no,if(order[i] == card) return i;,;,no,step 68,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Hand.java:58,no,if(order[i] == card) return i;,;,no,step 72,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Hand.java:58,no,if(order[i] == card) return i;,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Hand.java:58,yes,if(order[i] == card) return i;,;,no,group 68 70 71 72 73 74 75,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Card.java:54,no,robot.turnR();,;,no,step 68,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Card.java:54,no,robot.turnR();,;,no,step 72,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Card.java:54,no,robot.turnR();,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Card.java:54,yes,robot.turnR();,;,no,group 68 70 71 72 73 74 75,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Gameplay/GameStart.java:22,no,board = Board.getBoard();,;,no,step 68,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Gameplay/GameStart.java:22,no,board = Board.getBoard();,;,no,step 72,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Gameplay/GameStart.java:22,no,board = Board.getBoard();,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Gameplay/GameStart.java:22,no,board = Board.getBoard();,;,no,group 68 70 71 72 73 74 75,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 68,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 72,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,group 68 70 71 72 73 74 75,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Elements/Robot.java:19,no,score = 0;,;,no,step 68,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Elements/Robot.java:19,no,score = 0;,;,no,step 72,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Elements/Robot.java:19,no,score = 0;,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/player.feature,66,src/main/java/Elements/Robot.java:19,no,score = 0;,;,no,group 68 70 71 72 73 74 75,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Board/Board.java:113,yes,elements.add(e);,;,no,step 82,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Board/Board.java:113,no,elements.add(e);,;,no,step 86,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Board/Board.java:113,no,elements.add(e);,;,no,step 87,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Board/Board.java:113,yes,elements.add(e);,;,no,group 82 84 85 86 87 88 89,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Hand.java:99,no,card = order[0].getTitle();,card = null;,no,step 82,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Hand.java:99,no,card = order[0].getTitle();,card = null;,no,step 86,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Hand.java:99,no,card = order[0].getTitle();,card = null;,no,step 87,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Hand.java:99,yes,card = order[0].getTitle();,card = null;,no,group 82 84 85 86 87 88 89,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Elements/Robot.java:50,no,return x-((orientation-2)%2);,return 0;,no,step 82,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Elements/Robot.java:50,yes,return x-((orientation-2)%2);,return 0;,no,step 86,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Elements/Robot.java:50,no,return x-((orientation-2)%2);,return 0;,no,step 87,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Elements/Robot.java:50,yes,return x-((orientation-2)%2);,return 0;,no,group 82 84 85 86 87 88 89,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Deck.java:14,no,cards = new ArrayList<Card>();,;,yes,step 82,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Deck.java:14,no,cards = new ArrayList<Card>();,;,yes,step 86,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Deck.java:14,no,cards = new ArrayList<Card>();,;,yes,step 87,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Deck.java:14,no,cards = new ArrayList<Card>();,;,yes,group 82 84 85 86 87 88 89,yes,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,step 82,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,step 86,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,step 87,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,group 82 84 85 86 87 88 89,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Deck.java:54,no,actions.add(Card.action.move);,;,no,step 82,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Deck.java:54,no,actions.add(Card.action.move);,;,no,step 86,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Deck.java:54,no,actions.add(Card.action.move);,;,no,step 87,,no
+PokeRally,src/test/resources/featureFiles/player.feature,80,src/main/java/Player/Deck.java:54,no,actions.add(Card.action.move);,;,no,group 82 84 85 86 87 88 89,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Gameplay/Game.java:21,no,"private String[] difficulties = {""EASY"",""MEDIUM"",""HARD""};",private String[] difficulties;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Gameplay/Game.java:21,no,"private String[] difficulties = {""EASY"",""MEDIUM"",""HARD""};",private String[] difficulties;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Gameplay/Game.java:21,no,"private String[] difficulties = {""EASY"",""MEDIUM"",""HARD""};",private String[] difficulties;,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Board/Board.java:14,no,private static Board board = null;,private static Board board;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Board/Board.java:14,no,private static Board board = null;,private static Board board;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Board/Board.java:14,no,private static Board board = null;,private static Board board;,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:58,no,actions = new ArrayList<Card.action>();,;,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Board/ObstacleFactory.java:11,no,obstacles = new ArrayList<>();,;,yes,step 7,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Board/ObstacleFactory.java:11,no,obstacles = new ArrayList<>();,;,yes,step 8,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Board/ObstacleFactory.java:11,no,obstacles = new ArrayList<>();,;,yes,group 7 8,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:75,no,add(card);,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:75,no,add(card);,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:75,no,add(card);,;,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:70,no,actions = new ArrayList<Card.action>();,;,no,step 7,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:70,no,actions = new ArrayList<Card.action>();,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,6,src/main/java/Player/Deck.java:70,no,actions = new ArrayList<Card.action>();,;,no,group 7 8,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/Board.java:45,yes,numObstacles = obs;,;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/Board.java:45,no,numObstacles = obs;,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/Board.java:45,yes,numObstacles = obs;,;,no,group 24 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/Board.java:52,yes,add(robot);,;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/Board.java:52,no,add(robot);,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/Board.java:52,yes,add(robot);,;,no,group 24 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Elements/Robot.java:33,yes,"coordinates = new Coordinates(x,y);",;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Elements/Robot.java:33,no,"coordinates = new Coordinates(x,y);",;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Elements/Robot.java:33,yes,"coordinates = new Coordinates(x,y);",;,no,group 24 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,group 24 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/ObstacleFactory.java:40,no,obstacles.add(new Trampoline());,;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/ObstacleFactory.java:40,no,obstacles.add(new Trampoline());,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Board/ObstacleFactory.java:40,no,obstacles.add(new Trampoline());,;,no,group 24 25,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Elements/Robot.java:112,no,orientation = (orientation+1)%4;,;,yes,step 24,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Elements/Robot.java:112,no,orientation = (orientation+1)%4;,;,yes,step 25,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,22,src/main/java/Elements/Robot.java:112,no,orientation = (orientation+1)%4;,;,yes,group 24 25,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,35,src/main/java/Elements/Robot.java:135,yes,orientation = d;,;,yes,step 39,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,35,src/main/java/Player/Deck.java:73,no,actions.add(Card.action.turnR);,;,no,step 39,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,35,src/main/java/Player/Deck.java:21,no,cards.add(card);,;,no,step 39,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,35,src/main/java/Board/Board.java:52,no,add(robot);,;,no,step 39,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,35,src/main/java/Gameplay/GameStart.java:24,no,factory = new ObstacleFactory();,;,yes,step 39,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,35,src/main/java/Elements/Robot.java:157,no,if(!board.isEmpty(coordinates)) {,if (false) {,no,step 39,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Board/Board.java:52,yes,add(robot);,;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Board/Board.java:52,no,add(robot);,;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Board/Board.java:52,yes,add(robot);,;,no,group 54 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Robot.java:148,yes,coordinates.movey((-(robot.getOrientation()-1)%2));,;,yes,step 54,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Robot.java:148,no,coordinates.movey((-(robot.getOrientation()-1)%2));,;,yes,step 56,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Robot.java:148,yes,coordinates.movey((-(robot.getOrientation()-1)%2));,;,yes,group 54 56,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Robot.java:149,yes,coordinates.movex(((robot.getOrientation()-2)%2));,;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Robot.java:149,no,coordinates.movex(((robot.getOrientation()-2)%2));,;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Robot.java:149,yes,coordinates.movex(((robot.getOrientation()-2)%2));,;,no,group 54 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Player/Deck.java:55,no,card.setAction(actions);,;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Player/Deck.java:55,no,card.setAction(actions);,;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Player/Deck.java:55,no,card.setAction(actions);,;,no,group 54 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Player/Deck.java:60,no,actions.add(Card.action.turnL);,;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Player/Deck.java:60,no,actions.add(Card.action.turnL);,;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Player/Deck.java:60,no,actions.add(Card.action.turnL);,;,no,group 54 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Conveyer.java:7,no,super();,;,no,step 54,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Conveyer.java:7,no,super();,;,no,step 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,52,src/main/java/Elements/Conveyer.java:7,no,super();,;,no,group 54 56,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Board/Board.java:106,no,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 78,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Board/Board.java:106,yes,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,group 78 79 80 81,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Elements/Coordinates.java:51,no,return (this.getx()==c.getx()&&this.gety()==c.gety());,return false;,no,step 78,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Elements/Coordinates.java:51,yes,return (this.getx()==c.getx()&&this.gety()==c.gety());,return false;,no,group 78 79 80 81,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Elements/Robot.java:78,no,e.move(this);,;,yes,step 78,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Elements/Robot.java:78,yes,e.move(this);,;,yes,group 78 79 80 81,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Elements/Robot.java:20,no,checkCount = 0;,;,no,step 78,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Elements/Robot.java:20,no,checkCount = 0;,;,no,group 78 79 80 81,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,step 78,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Gameplay/Game.java:27,no,deck = new Deck();,;,yes,group 78 79 80 81,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Elements/Coordinates.java:24,no,return coordinates[0];,return 0;,no,step 78,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,75,src/main/java/Elements/Coordinates.java:24,no,return coordinates[0];,return 0;,no,group 78 79 80 81,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Elements/Robot.java:135,no,orientation = d;,;,yes,step 88,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Elements/Robot.java:135,yes,orientation = d;,;,yes,step 89,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Elements/Robot.java:135,no,orientation = d;,;,yes,step 90,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Elements/Robot.java:135,yes,orientation = d;,;,yes,group 88 89 90,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Board/Board.java:47,yes,numRobots = 1;,;,no,step 88,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Board/Board.java:47,no,numRobots = 1;,;,no,step 89,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Board/Board.java:47,no,numRobots = 1;,;,no,step 90,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Board/Board.java:47,yes,numRobots = 1;,;,no,group 88 89 90,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Board/Board.java:51,yes,"robot.setStart(center, center);",;,no,step 88,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Board/Board.java:51,no,"robot.setStart(center, center);",;,no,step 89,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Board/Board.java:51,no,"robot.setStart(center, center);",;,no,step 90,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Board/Board.java:51,yes,"robot.setStart(center, center);",;,no,group 88 89 90,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Gameplay/Game.java:28,no,deck.defaultDeck();,;,no,step 88,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Gameplay/Game.java:28,no,deck.defaultDeck();,;,no,step 89,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Gameplay/Game.java:28,no,deck.defaultDeck();,;,no,step 90,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Gameplay/Game.java:28,no,deck.defaultDeck();,;,no,group 88 89 90,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Player/Deck.java:56,no,add(card);,;,no,step 88,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Player/Deck.java:56,no,add(card);,;,no,step 89,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Player/Deck.java:56,no,add(card);,;,no,step 90,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Player/Deck.java:56,no,add(card);,;,no,group 88 89 90,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Elements/Robot.java:112,no,orientation = (orientation+1)%4;,;,yes,step 88,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Elements/Robot.java:112,no,orientation = (orientation+1)%4;,;,yes,step 89,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Elements/Robot.java:112,no,orientation = (orientation+1)%4;,;,yes,step 90,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,86,src/main/java/Elements/Robot.java:112,no,orientation = (orientation+1)%4;,;,yes,group 88 89 90,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,107,src/main/java/Player/Deck.java:44,no,ArrayList<Card.action> actions = new ArrayList<Card.action>();,ArrayList<Card.action> actions = null;,yes,step 111,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,107,src/main/java/Elements/Robot.java:79,no,return e.message();,return null;,no,step 111,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,107,src/main/java/Player/Card.java:45,no,this.actions = actions;,;,no,step 111,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,107,src/main/java/Player/Deck.java:59,no,"card = new Card(""turnL"");",;,no,step 111,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,107,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 111,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,107,src/main/java/Board/Board.java:39,no,return dimensions;,return 0;,yes,step 111,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,128,src/main/java/Board/Board.java:52,yes,add(robot);,;,no,step 130,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,128,src/main/java/Board/Board.java:113,yes,elements.add(e);,;,no,step 130,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,128,src/main/java/Board/Board.java:112,yes,counter++;,;,no,step 130,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,128,src/main/java/Elements/Conveyer.java:7,no,super();,;,no,step 130,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,128,src/main/java/Player/Deck.java:54,no,actions.add(Card.action.move);,;,no,step 130,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,128,src/main/java/Player/Deck.java:22,no,numCards ++;,;,no,step 130,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:45,yes,numObstacles = obs;,;,no,step 161,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:45,no,numObstacles = obs;,;,no,step 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:45,yes,numObstacles = obs;,;,no,group 161 162 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:46,yes,numCheckpoints = check;,;,no,step 161,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:46,no,numCheckpoints = check;,;,no,step 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:46,yes,numCheckpoints = check;,;,no,group 161 162 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:112,yes,counter++;,;,no,step 161,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:112,no,counter++;,;,no,step 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:112,yes,counter++;,;,no,group 161 162 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Elements/Element.java:13,no,public Element() {}; // used,;,no,step 161,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Elements/Element.java:13,no,public Element() {}; // used,;,no,step 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Elements/Element.java:13,no,public Element() {}; // used,;,no,group 161 162 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:33,no,dimensions = 8;,;,no,step 161,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:33,no,dimensions = 8;,;,no,step 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Board/Board.java:33,no,dimensions = 8;,;,no,group 161 162 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Elements/Coordinates.java:8,no,coordinates = new int[2];,;,no,step 161,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Elements/Coordinates.java:8,no,coordinates = new int[2];,;,no,step 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,159,src/main/java/Elements/Coordinates.java:8,no,coordinates = new int[2];,;,no,group 161 162 164,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:162,yes,setCoordinates(coordinates);,;,no,step 178,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:162,no,setCoordinates(coordinates);,;,no,step 179,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:162,no,setCoordinates(coordinates);,;,no,step 182,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:162,yes,setCoordinates(coordinates);,;,no,step 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:162,yes,setCoordinates(coordinates);,;,no,group 178 179 180 182 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Element.java:28,no,return coordinates;,return null;,yes,step 178,no,yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Element.java:28,no,return coordinates;,return null;,yes,step 179,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Element.java:28,no,return coordinates;,return null;,yes,step 182,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Element.java:28,yes,return coordinates;,return null;,yes,step 183,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Element.java:28,yes,return coordinates;,return null;,yes,group 178 179 180 182 183,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:56,no,return y+((orientation-1)%2);,return 0;,no,step 178,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:56,no,return y+((orientation-1)%2);,return 0;,no,step 179,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:56,no,return y+((orientation-1)%2);,return 0;,no,step 182,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:56,yes,return y+((orientation-1)%2);,return 0;,no,step 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:56,yes,return y+((orientation-1)%2);,return 0;,no,group 178 179 180 182 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,step 178,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,step 179,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,step 182,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,step 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Gameplay/GameStart.java:26,no,names = new ArrayList<>();,;,no,group 178 179 180 182 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:16,no,this.name = name;,;,no,step 178,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:16,no,this.name = name;,;,no,step 179,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:16,no,this.name = name;,;,no,step 182,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:16,no,this.name = name;,;,no,step 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Elements/Robot.java:16,no,this.name = name;,;,no,group 178 179 180 182 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Player/Deck.java:22,no,numCards ++;,;,no,step 178,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Player/Deck.java:22,no,numCards ++;,;,no,step 179,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Player/Deck.java:22,no,numCards ++;,;,no,step 182,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Player/Deck.java:22,no,numCards ++;,;,no,step 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,176,src/main/java/Player/Deck.java:22,no,numCards ++;,;,no,group 178 179 180 182 183,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:106,yes,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 196,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:106,no,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 197,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:106,no,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 198,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:106,no,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 200,yes,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:106,yes,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 201,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:106,yes,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,group 196 197 200 201,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:113,yes,elements.add(e);,;,no,step 196,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:113,no,elements.add(e);,;,no,step 197,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:113,no,elements.add(e);,;,no,step 198,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:113,no,elements.add(e);,;,no,step 200,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:113,no,elements.add(e);,;,no,step 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:113,yes,elements.add(e);,;,no,group 196 197 200 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:47,yes,numRobots = 1;,;,no,step 196,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:47,no,numRobots = 1;,;,no,step 197,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:47,no,numRobots = 1;,;,no,step 198,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:47,no,numRobots = 1;,;,no,step 200,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:47,no,numRobots = 1;,;,no,step 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Board/Board.java:47,yes,numRobots = 1;,;,no,group 196 197 200 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 196,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 197,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 198,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 200,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,step 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Card.java:35,no,this.title = title;,;,no,group 196 197 200 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 196,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 197,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 198,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 200,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,step 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:52,no,"card = new Card(""move2Forward"");",;,no,group 196 197 200 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:72,no,actions.add(Card.action.turnR);,;,no,step 196,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:72,no,actions.add(Card.action.turnR);,;,no,step 197,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:72,no,actions.add(Card.action.turnR);,;,no,step 198,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:72,no,actions.add(Card.action.turnR);,;,no,step 200,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:72,no,actions.add(Card.action.turnR);,;,no,step 201,,no
+PokeRally,src/test/resources/featureFiles/Robot.feature,194,src/main/java/Player/Deck.java:72,no,actions.add(Card.action.turnR);,;,no,group 196 197 200 201,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Board/Board.java:123,yes,x = (int) (dimensions*Math.random());,;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Board/Board.java:123,yes,x = (int) (dimensions*Math.random());,;,no,step 9,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Board/Board.java:123,yes,x = (int) (dimensions*Math.random());,;,no,group 6 8 9,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Board/Board.java:84,no,addRandom(c);,;,yes,step 8,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Board/Board.java:84,yes,addRandom(c);,;,yes,step 9,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Board/Board.java:84,yes,addRandom(c);,;,yes,group 6 8 9,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Elements/Element.java:39,no,return ID;,return 0;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Elements/Element.java:39,yes,return ID;,return 0;,no,step 9,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Elements/Element.java:39,yes,return ID;,return 0;,no,group 6 8 9,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/LoadSave/SaveGame.java:70,no,"robotOut.printf(""%s,%d,%d,%d,%d,%d\n"",robots.getName(),robots.getOrientation(),robots.getScore(),robots.getCheckCount(),robots.getCoordinates().getx(),robots.getCoordinates().gety());",;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/LoadSave/SaveGame.java:70,no,"robotOut.printf(""%s,%d,%d,%d,%d,%d\n"",robots.getName(),robots.getOrientation(),robots.getScore(),robots.getCheckCount(),robots.getCoordinates().getx(),robots.getCoordinates().gety());",;,no,step 9,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/LoadSave/SaveGame.java:70,no,"robotOut.printf(""%s,%d,%d,%d,%d,%d\n"",robots.getName(),robots.getOrientation(),robots.getScore(),robots.getCheckCount(),robots.getCoordinates().getx(),robots.getCoordinates().gety());",;,no,group 6 8 9,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Gameplay/Game.java:14,no,public ArrayList<Player> players = new ArrayList<Player>();,public ArrayList<Player> players;,no,step 8,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Gameplay/Game.java:14,no,public ArrayList<Player> players = new ArrayList<Player>();,public ArrayList<Player> players;,no,step 9,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/Gameplay/Game.java:14,no,public ArrayList<Player> players = new ArrayList<Player>();,public ArrayList<Player> players;,no,group 6 8 9,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/LoadSave/SaveGame.java:50,no,ArrayList<Obstacle> Obstacles = new ArrayList<>();,ArrayList<Obstacle> Obstacles = null;,yes,step 8,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/LoadSave/SaveGame.java:50,no,ArrayList<Obstacle> Obstacles = new ArrayList<>();,ArrayList<Obstacle> Obstacles = null;,yes,step 9,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,5,src/main/java/LoadSave/SaveGame.java:50,no,ArrayList<Obstacle> Obstacles = new ArrayList<>();,ArrayList<Obstacle> Obstacles = null;,yes,group 6 8 9,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/LoadSave/SaveGame.java:75,yes,"ObstacleOut.printf(""%s,%d,%d\n"",obstacles.message(),obstacles.getCoordinates().getx(),obstacles.getCoordinates().gety());",;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/LoadSave/SaveGame.java:75,no,"ObstacleOut.printf(""%s,%d,%d\n"",obstacles.message(),obstacles.getCoordinates().getx(),obstacles.getCoordinates().gety());",;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/LoadSave/SaveGame.java:75,yes,"ObstacleOut.printf(""%s,%d,%d\n"",obstacles.message(),obstacles.getCoordinates().getx(),obstacles.getCoordinates().gety());",;,no,group 22 24 25,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/ObstacleFactory.java:19,yes,return obstacles.get(rand).construct();,return null;,yes,step 24,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/ObstacleFactory.java:19,no,return obstacles.get(rand).construct();,return null;,yes,step 25,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/ObstacleFactory.java:19,yes,return obstacles.get(rand).construct();,return null;,yes,group 22 24 25,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/Board.java:121,no,"Coordinates c = new Coordinates(x,y);",Coordinates c = null;,yes,step 24,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/Board.java:121,no,"Coordinates c = new Coordinates(x,y);",Coordinates c = null;,yes,step 25,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/Board.java:121,yes,"Coordinates c = new Coordinates(x,y);",Coordinates c = null;,yes,group 22 24 25,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/Board.java:76,no,"robot2.setStart(dimensions-1, dimensions-1);",;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/Board.java:76,no,"robot2.setStart(dimensions-1, dimensions-1);",;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Board/Board.java:76,no,"robot2.setStart(dimensions-1, dimensions-1);",;,no,group 22 24 25,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Elements/Robot.java:17,no,this.board = board;,;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Elements/Robot.java:17,no,this.board = board;,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Elements/Robot.java:17,no,this.board = board;,;,no,group 22 24 25,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 24,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,step 25,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,21,src/main/java/Player/Deck.java:47,no,actions.add(Card.action.move);,;,no,group 22 24 25,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:106,no,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 41,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:106,no,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,step 42,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:106,yes,return !(elements.stream().anyMatch(o -> o.getCoordinates().equals(coordinates)));,return false;,yes,group 39 41 42,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Elements/Gear.java:31,yes,return new Gear();,return null;,yes,step 41,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Elements/Gear.java:31,no,return new Gear();,return null;,yes,step 42,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Elements/Gear.java:31,yes,return new Gear();,return null;,yes,group 39 41 42,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:122,no,while(!isEmpty(c)) {,if (false) {,no,step 41,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:122,no,while(!isEmpty(c)) {,if (false) {,no,step 42,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:122,yes,while(!isEmpty(c)) {,if (false) {,no,group 39 41 42,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/LoadSave/SaveGame.java:40,no,"File robotcsvfile = new File(""DataOfRobot.csv"");",File robotcsvfile = null;,yes,step 41,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/LoadSave/SaveGame.java:40,no,"File robotcsvfile = new File(""DataOfRobot.csv"");",File robotcsvfile = null;,yes,step 42,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/LoadSave/SaveGame.java:40,no,"File robotcsvfile = new File(""DataOfRobot.csv"");",File robotcsvfile = null;,yes,group 39 41 42,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:113,no,elements.add(e);,;,yes,step 41,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:113,no,elements.add(e);,;,yes,step 42,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:113,no,elements.add(e);,;,yes,group 39 41 42,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:29,no,return board;,return null;,yes,step 41,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:29,no,return board;,return null;,yes,step 42,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,38,src/main/java/Board/Board.java:29,no,return board;,return null;,yes,group 39 41 42,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/Board.java:89,yes,o = factory.pick();,o = null;,yes,step 57,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/Board.java:89,no,o = factory.pick();,o = null;,yes,step 58,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/Board.java:89,yes,o = factory.pick();,o = null;,yes,group 55 57 58,no (the line does not run),yes
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Elements/Coordinates.java:19,yes,coordinates[1] = y;,;,no,step 57,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Elements/Coordinates.java:19,no,coordinates[1] = y;,;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Elements/Coordinates.java:19,yes,coordinates[1] = y;,;,no,group 55 57 58,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Elements/Element.java:22,no,coordinates = c;,;,no,step 57,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Elements/Element.java:22,no,coordinates = c;,;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Elements/Element.java:22,yes,coordinates = c;,;,no,group 55 57 58,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Player/Deck.java:48,no,card.setAction(actions);,;,no,step 57,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Player/Deck.java:48,no,card.setAction(actions);,;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Player/Deck.java:48,no,card.setAction(actions);,;,no,group 55 57 58,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/ObstacleFactory.java:38,no,obstacles.add(new Gear());,;,no,step 57,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/ObstacleFactory.java:38,no,obstacles.add(new Gear());,;,no,step 58,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/ObstacleFactory.java:38,no,obstacles.add(new Gear());,;,no,group 55 57 58,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/ObstacleFactory.java:11,no,obstacles = new ArrayList<>();,;,yes,step 57,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/ObstacleFactory.java:11,no,obstacles = new ArrayList<>();,;,yes,step 58,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,54,src/main/java/Board/ObstacleFactory.java:11,no,obstacles = new ArrayList<>();,;,yes,group 55 57 58,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/LoadSave/SaveGame.java:65,no,Checkpoints.add((Checkpoint) element);,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/LoadSave/SaveGame.java:65,yes,Checkpoints.add((Checkpoint) element);,;,no,step 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/LoadSave/SaveGame.java:65,yes,Checkpoints.add((Checkpoint) element);,;,no,group 71 73 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/Board.java:124,yes,y = (int) (dimensions*Math.random());,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/Board.java:124,no,y = (int) (dimensions*Math.random());,;,no,step 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/Board.java:124,yes,y = (int) (dimensions*Math.random());,;,no,group 71 73 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/ObstacleFactory.java:18,yes,System.out.println(rand);,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/ObstacleFactory.java:18,no,System.out.println(rand);,;,no,step 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/ObstacleFactory.java:18,yes,System.out.println(rand);,;,no,group 71 73 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/ObstacleFactory.java:39,no,obstacles.add(new Conveyer());,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/ObstacleFactory.java:39,no,obstacles.add(new Conveyer());,;,no,step 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/ObstacleFactory.java:39,no,obstacles.add(new Conveyer());,;,no,group 71 73 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/LoadSave/SaveGame.java:83,no,checkpointout.close();,;,no,step 73,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/LoadSave/SaveGame.java:83,no,checkpointout.close();,;,no,step 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/LoadSave/SaveGame.java:83,no,checkpointout.close();,;,no,group 71 73 74,,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/Board.java:77,no,add(robot1);,;,yes,step 73,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/Board.java:77,no,add(robot1);,;,yes,step 74,yes,no
+PokeRally,src/test/resources/featureFiles/Saving.feature,70,src/main/java/Board/Board.java:77,no,add(robot1);,;,yes,group 71 73 74,yes,no

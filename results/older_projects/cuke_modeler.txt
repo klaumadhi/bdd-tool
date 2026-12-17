@@ -1,0 +1,1536 @@
+Project:   C:\gh\rb\cuke_modeler
+Framework: cucumber-ruby (Gemfile has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  testing/cucumber/features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+testing/cucumber/features/analysis/step_comparison.feature:6  Comparison of steps
+  line   7  redundant      Given a model for the following step:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  11  redundant      And a model for the following step:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  15  redundant      And a model for the following step:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  19  not redundant  When the models are compared
+            without it, line 20 fails: expected nil not to include false, but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 7 and 11
+  together: coverage strong, no product line runs only because of the group
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  note: line 15 is redundant alone, but not together with the others
+  cost: 3 runs 14.6 s baseline, 4 runs 16.5 s alone, 6 runs 22.2 s groups, 5 runs 19.3 s coverage, 10 runs 38.4 s mutation
+
+testing/cucumber/features/analysis/test_comparison.feature:6  Comparing tests
+  line   7  redundant      Given a model for the following background:
+            coverage: weak, 26 product lines run only because of it: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:54, 57, 58, 60, 61, 62, 63, 64, 65, 67 and 16 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  13  redundant      And a model for the following scenario:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  19  redundant      And a model for the following outline:
+            coverage: weak, 86 product lines run only because of it: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:118, 121, 122, 126, 127, 128, 129, 130, 131, 133 and 76 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  28  not redundant  When the models are compared
+            without it, line 29 fails: expected nil not to include false, but it does not respond to `include?` (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 7 and 13
+  together: coverage weak, 26 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:54, 57, 58, 60, 61, 62, 63, 64, 65, 67 and 16 more
+  together: mutants: without the group the scenario misses 0 of the 2 it finds
+  note: line 19 is redundant alone, but not together with the others
+  cost: 3 runs 10.6 s baseline, 4 runs 16.2 s alone, 6 runs 24.3 s groups, 5 runs 18.2 s coverage, 14 runs 50.6 s mutation
+
+testing/cucumber/features/modeling/background_modeling.feature:26  Modeling a background's keyword
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And a background model based on that gherkin
+            without it, line 27 crashes: undefined method 'keyword' for nil (NoMethodError)  [step breaks]
+  line  27  not redundant  When the backgrounds's keyword is requested
+            without it, line 31 fails: expected: "Background"  [check fails]
+  removable together: none
+  cost: 3 runs 11.6 s baseline, 3 runs 12.4 s alone, 4 runs 15.2 s groups
+
+testing/cucumber/features/modeling/background_modeling.feature:33  Modeling a background's name
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And a background model based on that gherkin
+            without it, line 34 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  34  not redundant  When the background's name is requested
+            without it, line 38 fails: expected: "Some general test setup stuff."  [check fails]
+  removable together: none
+  cost: 3 runs 12.3 s baseline, 3 runs 24.6 s alone, 4 runs 26.8 s groups
+
+testing/cucumber/features/modeling/background_modeling.feature:40  Modeling a background's description
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And a background model based on that gherkin
+            without it, line 41 crashes: undefined method 'description' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  When the background's description is requested
+            without it, line 45 fails: expected: "  Some background description.\n\nSome more.\n    Even more."  [check fails]
+  removable together: none
+  cost: 3 runs 15.8 s baseline, 3 runs 12.7 s alone, 4 runs 16.9 s groups
+
+testing/cucumber/features/modeling/background_modeling.feature:53  Modeling a background's steps
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And a background model based on that gherkin
+            without it, line 54 crashes: undefined method 'steps' for nil (NoMethodError)  [step breaks]
+  line  54  not redundant  When the background's steps are requested
+            without it, line 58 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 3 runs 13.0 s alone, 4 runs 17.6 s groups
+
+testing/cucumber/features/modeling/background_modeling.feature:63  Modeling a background's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  redundant      And a background model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/background.rb:104, 105, 107, 109, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  64  not redundant  Given the following gherkin:
+            without it, line 71 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  71  not redundant  And a feature model based on that gherkin
+            without it, line 75 crashes: undefined method 'background' for an instance of CukeModeler::Background (NoMethodError)  [step breaks]
+  line  75  not redundant  And the background model of that feature model
+            without it, line 83 fails: expected: 3  [check fails]
+  line  79  not redundant  When the background's source line is requested
+            without it, line 83 fails: expected: 3  [check fails]
+  removable together: lines 7 and 20
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/background.rb:104, 105, 107, 109, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 13.7 s baseline, 6 runs 28.0 s alone, 22 runs 90.7 s groups, 3 runs 12.0 s coverage, 6 runs 22.4 s mutation
+
+testing/cucumber/features/modeling/background_modeling.feature:85  Modeling a background's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  redundant      And a background model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/background.rb:104, 105, 107, 109, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  86  not redundant  Given the following gherkin:
+            without it, line 94 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  94  not redundant  And a feature model based on that gherkin
+            without it, line 98 crashes: undefined method 'background' for an instance of CukeModeler::Background (NoMethodError)  [step breaks]
+  line  98  not redundant  And the background model of that feature model
+            without it, line 106 fails: expected: 3  [check fails]
+  line 102  not redundant  When the background's source column is requested
+            without it, line 106 fails: expected: 3  [check fails]
+  removable together: lines 7 and 20
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/background.rb:104, 105, 107, 109, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 11.0 s baseline, 6 runs 25.1 s alone, 22 runs 93.4 s groups, 3 runs 13.1 s coverage, 8 runs 37.4 s mutation
+
+testing/cucumber/features/modeling/background_output.feature:28  Stringify a background model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 22 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  22  not redundant  And a background model based on that gherkin
+            without it, line 33 fails: expected: #<Encoding:UTF-8> "Background: A background with everything that it could have\n\nIncluding a description\nand then some.\n\n  * a step\n     [check fails]
+  line  29  not redundant  When the model is output as a string
+            without it, line 33 fails: expected: "Background: A background with everything that it could have\n\nIncluding a description\nand then some.\n\n  * a step\n    | value |\n  * an  [check fails]
+  removable together: none
+  cost: 3 runs 11.1 s baseline, 3 runs 13.2 s alone, 4 runs 16.0 s groups
+
+testing/cucumber/features/modeling/background_output.feature:52  Inspect a background model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 22 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  22  not redundant  And a background model based on that gherkin
+            without it, line 57 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Background:4 @name: \"A background with everything that it could have\">"  [check fails]
+  line  53  not redundant  When the model is inspected
+            without it, line 57 fails: expected: "#<CukeModeler::Background:2024 @name: \"A background with everything that it could have\">"  [check fails]
+  removable together: none
+  cost: 3 runs 12.0 s baseline, 3 runs 12.6 s alone, 4 runs 20.7 s groups
+
+testing/cucumber/features/modeling/cell_modeling.feature:17  Modeling a cell's value
+  line   7  not redundant  Given the following gherkin:
+            without it, line 22 fails: expected: "foo"  [check fails]
+  line  11  not redundant  And a cell model based on that gherkin
+            without it, line 18 crashes: undefined method 'value' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  When the cell's value is requested
+            without it, line 22 fails: expected: "foo"  [check fails]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 3 runs 12.5 s alone, 4 runs 14.7 s groups
+
+testing/cucumber/features/modeling/cell_modeling.feature:24  Modeling a cell's source line
+  line   7  redundant      Given the following gherkin:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  11  redundant      And a cell model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/cell.rb:65, 69, 71, 73, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  25  not redundant  Given the following gherkin:
+            without it, line 33 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  33  not redundant  And a feature model based on that gherkin
+            without it, line 37 crashes: undefined method 'tests' for an instance of CukeModeler::Cell (NoMethodError)  [step breaks]
+  line  37  not redundant  And the cell model inside of that feature model
+            without it, line 45 fails: expected: 5  [check fails]
+  line  41  not redundant  When the cell's source line is requested
+            without it, line 45 fails: expected: 5  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/cell.rb:65, 69, 71, 73, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 9.9 s baseline, 6 runs 20.0 s alone, 20 runs 85.0 s groups, 4 runs 16.4 s coverage, 11 runs 48.6 s mutation
+
+testing/cucumber/features/modeling/cell_modeling.feature:47  Modeling a cell's source column
+  line   7  redundant      Given the following gherkin:
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  11  redundant      And a cell model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/cell.rb:65, 69, 71, 73, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  48  not redundant  Given the following gherkin:
+            without it, line 56 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  56  not redundant  And a feature model based on that gherkin
+            without it, line 60 crashes: undefined method 'tests' for an instance of CukeModeler::Cell (NoMethodError)  [step breaks]
+  line  60  not redundant  And the cell model inside of that feature model
+            without it, line 68 fails: expected: 9  [check fails]
+  line  64  not redundant  When the cell's source column is requested
+            without it, line 68 fails: expected: 9  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/cell.rb:65, 69, 71, 73, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 13.4 s baseline, 6 runs 24.8 s alone, 20 runs 86.1 s groups, 4 runs 23.8 s coverage, 12 runs 61.7 s mutation
+
+testing/cucumber/features/modeling/cell_output.feature:18  Stringify a cell model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 23 fails: expected: "foo"  [check fails]
+  line  12  not redundant  And a cell model based on that gherkin
+            without it, line 23 fails: expected: #<Encoding:UTF-8> "foo"  [check fails]
+  line  19  not redundant  When the model is output as a string
+            without it, line 23 fails: expected: "foo"  [check fails]
+  removable together: none
+  cost: 3 runs 15.8 s baseline, 3 runs 16.7 s alone, 4 runs 20.6 s groups
+
+testing/cucumber/features/modeling/cell_output.feature:28  Inspect a cell model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 33 fails: expected: "#<CukeModeler::Cell:1992 @value: \"foo\">"  [check fails]
+  line  12  not redundant  And a cell model based on that gherkin
+            without it, line 33 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Cell:4 @value: \"foo\">"  [check fails]
+  line  29  not redundant  When the model is inspected
+            without it, line 33 fails: expected: "#<CukeModeler::Cell:2016 @value: \"foo\">"  [check fails]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 3 runs 15.5 s alone, 4 runs 20.9 s groups
+
+testing/cucumber/features/modeling/comment_modeling.feature:17  Modeling a comments text
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  And a comment model based on that gherkin
+            without it, line 18 crashes: undefined method 'text' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  When the comment's text is requested
+            without it, line 22 fails: expected: "# a comment"  [check fails]
+  removable together: none
+  cost: 3 runs 15.9 s baseline, 3 runs 13.3 s alone, 4 runs 20.5 s groups
+
+testing/cucumber/features/modeling/comment_modeling.feature:24  Modeling a comment's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a comment model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/comment.rb:63, 64, 66, 68, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  25  not redundant  Given a feature file with the following gherkin:
+            without it, line 30 crashes: Unknown file: "" (ArgumentError)  [step breaks]
+  line  30  not redundant  And a feature file model based on that file
+            without it, line 34 crashes: undefined method 'comments' for an instance of CukeModeler::Comment (NoMethodError)  [step breaks]
+  line  34  not redundant  And the comment model of that feature file model
+            without it, line 38 crashes: undefined method 'source_line' for an instance of CukeModeler::FeatureFile (NoMethodError)  [step breaks]
+  line  38  not redundant  When the comment's source line is requested
+            without it, line 42 fails: expected: 1  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/comment.rb:63, 64, 66, 68, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 14.7 s baseline, 6 runs 32.6 s alone, 22 runs 116.9 s groups, 3 runs 17.4 s coverage, 8 runs 47.7 s mutation
+
+testing/cucumber/features/modeling/comment_modeling.feature:44  Modeling a comment's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a comment model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/comment.rb:63, 64, 66, 68, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  45  not redundant  Given a feature file with the following gherkin:
+            without it, line 50 crashes: Unknown file: "" (ArgumentError)  [step breaks]
+  line  50  not redundant  And a feature file model based on that file
+            without it, line 54 crashes: undefined method 'comments' for an instance of CukeModeler::Comment (NoMethodError)  [step breaks]
+  line  54  not redundant  And the comment model of that feature file model
+            without it, line 58 crashes: undefined method 'source_column' for an instance of CukeModeler::FeatureFile (NoMethodError)  [step breaks]
+  line  58  not redundant  When the comment's source column is requested
+            without it, line 62 fails: expected: 1  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/comment.rb:63, 64, 66, 68, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 16.2 s baseline, 6 runs 35.4 s alone, 22 runs 116.7 s groups, 3 runs 17.1 s coverage, 6 runs 28.8 s mutation
+
+testing/cucumber/features/modeling/comment_output.feature:18  Stringify a comment model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  And a comment model based on that gherkin
+            without it, line 23 fails: expected: #<Encoding:UTF-8> "# a comment"  [check fails]
+  line  19  not redundant  When the model is output as a string
+            without it, line 23 fails: expected: "# a comment"  [check fails]
+  removable together: none
+  cost: 3 runs 17.0 s baseline, 3 runs 17.8 s alone, 4 runs 24.6 s groups
+
+testing/cucumber/features/modeling/comment_output.feature:32  Inspect a comment model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  And a comment model based on that gherkin
+            without it, line 37 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Comment:4 @text: \"# a comment\">"  [check fails]
+  line  33  not redundant  When the model is inspected
+            without it, line 37 fails: expected: "#<CukeModeler::Comment:2024 @text: \"# a comment\">"  [check fails]
+  removable together: none
+  cost: 3 runs 21.4 s baseline, 3 runs 20.0 s alone, 4 runs 24.1 s groups
+
+testing/cucumber/features/modeling/directory_modeling.feature:14  Modeling a directory's path
+  line   7  not redundant  Given the directory "test_directory"
+            without it, line 8 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-13776-appnu8/test_directory/test_directory/test_file_1.feature   [step breaks]
+  line   8  redundant      And the file "test_directory/test_file_1.feature"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line   9  redundant      And the file "test_directory/test_file_2.feature"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  10  redundant      And the file "test_directory/random.file"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  11  redundant      And the directory "test_directory/nested_directory"
+            coverage: weak, 2 product lines run only because of it: lib/cuke_modeler/models/directory.rb:113, 134
+            mutants: without it the scenario misses 0 of the 4 it finds (6 made)
+  line  15  not redundant  Given a directory is modeled
+            without it, line 19 crashes: undefined method 'path' for nil (NoMethodError)  [step breaks]
+  line  19  not redundant  When the directory's path is requested
+            without it, line 23 fails: expected: "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-17908-n3ople/test_directory/test_directory"  [check fails]
+  removable together: lines 8, 9, 10 and 11
+  together: coverage weak, 93 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:16, 19, 20, 22, 23, 25, 30, 32, 35, 36 and 83 more
+  together: mutants: without the group the scenario misses 2 of the 4 it finds
+  cost: 3 runs 20.3 s baseline, 7 runs 43.0 s alone, 13 runs 74.4 s groups, 6 runs 37.2 s coverage, 25 runs 138.2 s mutation
+
+testing/cucumber/features/modeling/directory_modeling.feature:25  Modeling a directory's name
+  line   7  not redundant  Given the directory "test_directory"
+            without it, line 8 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-25440-se32fc/test_directory/test_directory/test_file_1.feature   [step breaks]
+  line   8  redundant      And the file "test_directory/test_file_1.feature"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   9  redundant      And the file "test_directory/test_file_2.feature"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  10  redundant      And the file "test_directory/random.file"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  11  redundant      And the directory "test_directory/nested_directory"
+            coverage: weak, 2 product lines run only because of it: lib/cuke_modeler/models/directory.rb:113, 134
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  26  not redundant  Given a directory is modeled
+            without it, line 30 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  30  not redundant  When the directory's name is requested
+            without it, line 34 fails: expected: "test_directory"  [check fails]
+  removable together: lines 8, 9, 10 and 11
+  together: coverage weak, 93 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:16, 19, 20, 22, 23, 25, 30, 32, 35, 36 and 83 more
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 18.7 s baseline, 7 runs 42.5 s alone, 13 runs 75.4 s groups, 6 runs 30.2 s coverage, 19 runs 110.7 s mutation
+
+testing/cucumber/features/modeling/directory_modeling.feature:36  Modeling a directory's feature files
+  line   7  not redundant  Given the directory "test_directory"
+            without it, line 8 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-3784-5zioq7/test_directory/test_directory/test_file_1.feature (  [step breaks]
+  line   8  not redundant  And the file "test_directory/test_file_1.feature"
+            without it, line 48 fails: expected collection contained:  ["test_file_1.feature", "test_file_2.feature"]  [check fails]
+  line   9  not redundant  And the file "test_directory/test_file_2.feature"
+            without it, line 48 fails: expected collection contained:  ["test_file_1.feature", "test_file_2.feature"]  [check fails]
+  line  10  redundant      And the file "test_directory/random.file"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  11  redundant      And the directory "test_directory/nested_directory"
+            coverage: weak, 2 product lines run only because of it: lib/cuke_modeler/models/directory.rb:113, 134
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  40  not redundant  Given a directory is modeled
+            without it, line 44 crashes: undefined method 'feature_files' for nil (NoMethodError)  [step breaks]
+  line  44  not redundant  When the directory's feature files are requested
+            without it, line 48 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: lines 10 and 11
+  together: coverage weak, 2 product lines run only because of the group: lib/cuke_modeler/models/directory.rb:113, 134
+  together: mutants: without the group the scenario misses 0 of the 1 it finds
+  cost: 3 runs 24.7 s baseline, 7 runs 40.3 s alone, 27 runs 128.6 s groups, 4 runs 17.6 s coverage, 9 runs 42.8 s mutation
+
+testing/cucumber/features/modeling/directory_modeling.feature:52  Modeling a directory's directories
+  line   7  not redundant  Given the directory "test_directory"
+            without it, line 8 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-16132-taloft/test_directory/test_directory/test_file_1.feature   [step breaks]
+  line   8  redundant      And the file "test_directory/test_file_1.feature"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line   9  redundant      And the file "test_directory/test_file_2.feature"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  10  redundant      And the file "test_directory/random.file"
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  11  not redundant  And the directory "test_directory/nested_directory"
+            without it, line 61 fails: expected collection contained:  ["nested_directory"]  [check fails]
+  line  53  not redundant  Given a directory is modeled
+            without it, line 57 crashes: undefined method 'directories' for nil (NoMethodError)  [step breaks]
+  line  57  not redundant  When the directory's directories are requested
+            without it, line 61 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: lines 7, 8, 9 and 10
+  together: coverage weak, 85 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:16, 19, 20, 22, 23, 25, 30, 32, 35, 36 and 75 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 13.3 s baseline, 7 runs 32.8 s alone, 18 runs 83.2 s groups, 5 runs 24.7 s coverage, 12 runs 61.1 s mutation
+
+testing/cucumber/features/modeling/directory_output.feature:11  Stringify a directory model
+  line   8  not redundant  Given a directory model based on "some_directory"
+            without it, line 16 fails: expected: #<Encoding:UTF-8> "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-25552-5a0f0l/test_directory/some_directory"  [check fails]
+  line  12  not redundant  When the model is output as a string
+            without it, line 16 fails: expected: "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-21092-mksxtn/test_directory/some_directory"  [check fails]
+  removable together: none
+  cost: 3 runs 15.2 s baseline, 2 runs 11.6 s alone, 1 runs 5.1 s groups
+
+testing/cucumber/features/modeling/directory_output.feature:25  Inspect a directory model
+  line   8  not redundant  Given a directory model based on "some_directory"
+            without it, line 30 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Directory:4 @path: \"C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-32360-a3vzpf/test_directory/some_direct  [check fails]
+  line  26  not redundant  When the model is inspected
+            without it, line 30 fails: expected: "#<CukeModeler::Directory:1992 @path: \"C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-15168-2wvb02/test_directory/some_directory\">"  [check fails]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 2 runs 9.8 s alone, 1 runs 6.0 s groups
+
+testing/cucumber/features/modeling/doc_string_modeling.feature:19  Modeling a doc string's content type
+  line   7  not redundant  Given the following gherkin:
+            without it, line 13 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  13  not redundant  And a doc string model based on that gherkin
+            without it, line 20 crashes: undefined method 'content_type' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  When the doc string's name is requested
+            without it, line 24 fails: expected: "type foo"  [check fails]
+  removable together: none
+  cost: 3 runs 12.2 s baseline, 3 runs 15.0 s alone, 4 runs 18.4 s groups
+
+testing/cucumber/features/modeling/doc_string_modeling.feature:26  Modeling a doc string's content
+  line   7  not redundant  Given the following gherkin:
+            without it, line 13 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  13  not redundant  And a doc string model based on that gherkin
+            without it, line 27 crashes: undefined method 'content' for nil (NoMethodError)  [step breaks]
+  line  27  not redundant  When the doc string's content is requested
+            without it, line 31 fails: expected: "content bar"  [check fails]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 3 runs 15.1 s alone, 4 runs 18.4 s groups
+
+testing/cucumber/features/modeling/doc_string_modeling.feature:36  Modeling a doc string's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 13 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  13  redundant      And a doc string model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/doc_string.rb:69, 73, 75, 77, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line  37  not redundant  Given the following gherkin:
+            without it, line 47 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  47  not redundant  And a feature model based on that gherkin
+            without it, line 51 crashes: undefined method 'tests' for an instance of CukeModeler::DocString (NoMethodError)  [step breaks]
+  line  51  not redundant  And the doc string model inside of that feature model
+            without it, line 59 fails: expected: 5  [check fails]
+  line  55  not redundant  When the doc string's source line is requested
+            without it, line 59 fails: expected: 5  [check fails]
+  removable together: lines 7 and 13
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/doc_string.rb:69, 73, 75, 77, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  cost: 3 runs 13.5 s baseline, 6 runs 29.1 s alone, 22 runs 103.0 s groups, 3 runs 14.9 s coverage, 10 runs 49.3 s mutation
+
+testing/cucumber/features/modeling/doc_string_modeling.feature:62  Modeling a doc string's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 13 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  13  redundant      And a doc string model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/doc_string.rb:69, 73, 75, 77, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line  63  not redundant  Given the following gherkin:
+            without it, line 73 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  73  not redundant  And a feature model based on that gherkin
+            without it, line 77 crashes: undefined method 'tests' for an instance of CukeModeler::DocString (NoMethodError)  [step breaks]
+  line  77  not redundant  And the doc string model inside of that feature model
+            without it, line 85 fails: expected: 7  [check fails]
+  line  81  not redundant  When the doc string's source column is requested
+            without it, line 85 fails: expected: 7  [check fails]
+  removable together: lines 7 and 13
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/doc_string.rb:69, 73, 75, 77, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  cost: 3 runs 15.8 s baseline, 6 runs 29.6 s alone, 22 runs 107.1 s groups, 3 runs 16.9 s coverage, 10 runs 48.9 s mutation
+
+testing/cucumber/features/modeling/doc_string_output.feature:23  Stringify a doc string model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 17 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  And a doc string model based on that gherkin
+            without it, line 28 fails: expected: #<Encoding:UTF-8> "\"\"\" type foo\nSome text\n\n  some more text\n\n\"\"\""  [check fails]
+  line  24  not redundant  When the model is output as a string
+            without it, line 28 fails: expected: "\"\"\" type foo\nSome text\n\n  some more text\n\n\"\"\""  [check fails]
+  removable together: none
+  cost: 3 runs 14.3 s baseline, 3 runs 14.1 s alone, 4 runs 19.0 s groups
+
+testing/cucumber/features/modeling/doc_string_output.feature:42  Inspect a doc string model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 17 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  And a doc string model based on that gherkin
+            without it, line 47 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::DocString:4 @content: \"Some text\\n\\n  some more text\\n\">"  [check fails]
+  line  43  not redundant  When the model is inspected
+            without it, line 47 fails: expected: "#<CukeModeler::DocString:2024 @content: \"Some text\\n\\n  some more text\\n\">"  [check fails]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 3 runs 12.1 s alone, 4 runs 16.0 s groups
+
+testing/cucumber/features/modeling/example_modeling.feature:26  Modeling an example's keyword
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And an example model based on that gherkin
+            without it, line 27 crashes: undefined method 'keyword' for nil (NoMethodError)  [step breaks]
+  line  27  not redundant  When the example's keyword is requested
+            without it, line 31 fails: expected: "Examples"  [check fails]
+  removable together: none
+  cost: 3 runs 12.7 s baseline, 3 runs 13.6 s alone, 4 runs 17.3 s groups
+
+testing/cucumber/features/modeling/example_modeling.feature:33  Modeling an example's name
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And an example model based on that gherkin
+            without it, line 34 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  34  not redundant  When the example's name is requested
+            without it, line 38 fails: expected: "test example"  [check fails]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 3 runs 13.6 s alone, 4 runs 15.9 s groups
+
+testing/cucumber/features/modeling/example_modeling.feature:40  Modeling an example's description
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And an example model based on that gherkin
+            without it, line 41 crashes: undefined method 'description' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  When the example's description is requested
+            without it, line 45 fails: expected: "  Some example description.\n\nSome more.\n    Even more."  [check fails]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 3 runs 12.4 s alone, 4 runs 16.4 s groups
+
+testing/cucumber/features/modeling/example_modeling.feature:53  Modeling an example's rows
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And an example model based on that gherkin
+            without it, line 54 crashes: undefined method 'rows' for nil (NoMethodError)  [step breaks]
+  line  54  not redundant  When the example's rows are requested
+            without it, line 58 crashes: undefined method 'collect' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 3 runs 12.1 s alone, 4 runs 16.8 s groups
+
+testing/cucumber/features/modeling/example_modeling.feature:62  Modeling an example's tags
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  redundant      And an example model based on that gherkin
+            coverage: weak, 11 product lines run only because of it: lib/cuke_modeler/models/example.rb:196, 200, 202, 204, lib/cuke_modeler/parsing.rb:37, 47, 183, 191, 196, 200 and 1 more
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  63  not redundant  Given the following gherkin:
+            without it, line 77 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  77  not redundant  And a feature model based on that gherkin
+            without it, line 81 crashes: undefined method 'tests' for an instance of CukeModeler::Example (NoMethodError)  [step breaks]
+  line  81  not redundant  And the example model inside of that feature model
+            without it, line 89 fails: expected: ["@example_tag"]  [check fails]
+  line  85  not redundant  When the example's tags are requested
+            without it, line 89 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  line  91  not redundant  When the example's inherited tags are requested
+            without it, line 95 fails: expected: ["@feature_tag", "@outline_tag"]  [check fails]
+  line  98  not redundant  When all of the example's tags are requested
+            without it, line 102 fails: expected: ["@feature_tag", "@outline_tag", "@example_tag"]  [check fails]
+  removable together: lines 7 and 20
+  together: coverage weak, 11 product lines run only because of the group: lib/cuke_modeler/models/example.rb:196, 200, 202, 204, lib/cuke_modeler/parsing.rb:37, 47, 183, 191, 196, 200 and 1 more
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 13.2 s baseline, 8 runs 33.9 s alone, 34 runs 161.6 s groups, 3 runs 15.1 s coverage, 8 runs 40.1 s mutation
+
+testing/cucumber/features/modeling/example_modeling.feature:107  Modeling an example's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  redundant      And an example model based on that gherkin
+            coverage: weak, 22 product lines run only because of it: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:170, 173, 175, 176, 177, 179, lib/cuke_modeler/models/example.rb:196, 200, 202, 204 and 12 more
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line 108  not redundant  Given the following gherkin:
+            without it, line 118 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 118  not redundant  And a feature model based on that gherkin
+            without it, line 122 crashes: undefined method 'tests' for an instance of CukeModeler::Example (NoMethodError)  [step breaks]
+  line 122  not redundant  And the example model inside of that feature model
+            without it, line 130 fails: expected: 5  [check fails]
+  line 126  not redundant  When the example's source line is requested
+            without it, line 130 fails: expected: 5  [check fails]
+  removable together: lines 7 and 20
+  together: coverage weak, 22 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:170, 173, 175, 176, 177, 179, lib/cuke_modeler/models/example.rb:196, 200, 202, 204 and 12 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 13.0 s baseline, 6 runs 25.6 s alone, 22 runs 96.7 s groups, 3 runs 13.2 s coverage, 6 runs 28.0 s mutation
+
+testing/cucumber/features/modeling/example_modeling.feature:132  Modeling an example's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  redundant      And an example model based on that gherkin
+            coverage: weak, 22 product lines run only because of it: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:170, 173, 175, 176, 177, 179, lib/cuke_modeler/models/example.rb:196, 200, 202, 204 and 12 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 133  not redundant  Given the following gherkin:
+            without it, line 143 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 143  not redundant  And a feature model based on that gherkin
+            without it, line 147 crashes: undefined method 'tests' for an instance of CukeModeler::Example (NoMethodError)  [step breaks]
+  line 147  not redundant  And the example model inside of that feature model
+            without it, line 155 fails: expected: 3  [check fails]
+  line 151  not redundant  When the example's source column is requested
+            without it, line 155 fails: expected: 3  [check fails]
+  removable together: lines 7 and 20
+  together: coverage weak, 22 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:170, 173, 175, 176, 177, 179, lib/cuke_modeler/models/example.rb:196, 200, 202, 204 and 12 more
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 12.8 s baseline, 6 runs 26.2 s alone, 22 runs 93.9 s groups, 3 runs 13.5 s coverage, 10 runs 38.7 s mutation
+
+testing/cucumber/features/modeling/example_output.feature:27  Stringify an example model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 21 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  And an example model based on that gherkin
+            without it, line 32 fails: expected: #<Encoding:UTF-8> "@tag1 @tag2 @tag3\nExamples: An example with everything that it could have\n\nSome description.\nSome more description.\n  [check fails]
+  line  28  not redundant  When the model is output as a string
+            without it, line 32 fails: expected: "@tag1 @tag2 @tag3\nExamples: An example with everything that it could have\n\nSome description.\nSome more description.\n\n  | param1 | par  [check fails]
+  removable together: none
+  cost: 3 runs 12.9 s baseline, 3 runs 12.4 s alone, 4 runs 16.2 s groups
+
+testing/cucumber/features/modeling/example_output.feature:49  Inspect an example model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 21 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  And an example model based on that gherkin
+            without it, line 54 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Example:4 @name: \"An example with everything that it could have\">"  [check fails]
+  line  50  not redundant  When the model is inspected
+            without it, line 54 fails: expected: "#<CukeModeler::Example:2024 @name: \"An example with everything that it could have\">"  [check fails]
+  removable together: none
+  cost: 3 runs 13.1 s baseline, 3 runs 12.2 s alone, 4 runs 17.0 s groups
+
+testing/cucumber/features/modeling/feature_file_modeling.feature:20  Modeling a feature files's path
+  line   7  not redundant  Given the directory "test_directory"
+            without it, line 8 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-19864-97drhb/test_directory/test_directory/foo.feature (Errno::  [step breaks]
+  line   8  not redundant  And the file "test_directory/foo.feature":
+            without it, line 14 crashes: Unknown file: "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-10632-wz8pa5/test_directory/test_directory/foo.feature" (ArgumentError)  [step breaks]
+  line  14  not redundant  And the feature file is modeled
+            without it, line 21 crashes: undefined method 'path' for nil (NoMethodError)  [step breaks]
+  line  21  not redundant  When the feature file's path is requested
+            without it, line 25 fails: expected: "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-31716-22w0sp/test_directory/test_directory/foo.feature"  [check fails]
+  removable together: none
+  cost: 3 runs 13.9 s baseline, 4 runs 18.3 s alone, 11 runs 51.7 s groups
+
+testing/cucumber/features/modeling/feature_file_modeling.feature:27  Modeling a feature files's name
+  line   7  not redundant  Given the directory "test_directory"
+            without it, line 8 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-18372-hrahb8/test_directory/test_directory/foo.feature (Errno::  [step breaks]
+  line   8  not redundant  And the file "test_directory/foo.feature":
+            without it, line 14 crashes: Unknown file: "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-25632-alc95k/test_directory/test_directory/foo.feature" (ArgumentError)  [step breaks]
+  line  14  not redundant  And the feature file is modeled
+            without it, line 28 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  28  not redundant  When the feature file's name is requested
+            without it, line 32 fails: expected: "foo.feature"  [check fails]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 4 runs 16.8 s alone, 11 runs 50.0 s groups
+
+testing/cucumber/features/modeling/feature_file_modeling.feature:34  Modeling a feature file's comments
+  line   7  not redundant  Given the directory "test_directory"
+            without it, line 8 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-13316-umvssr/test_directory/test_directory/foo.feature (Errno::  [step breaks]
+  line   8  not redundant  And the file "test_directory/foo.feature":
+            without it, line 14 crashes: Unknown file: "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-31760-agulol/test_directory/test_directory/foo.feature" (ArgumentError)  [step breaks]
+  line  14  not redundant  And the feature file is modeled
+            without it, line 35 crashes: undefined method 'comments' for nil (NoMethodError)  [step breaks]
+  line  35  not redundant  When the feature file's comments are requested
+            without it, line 39 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.9 s baseline, 4 runs 19.0 s alone, 11 runs 49.4 s groups
+
+testing/cucumber/features/modeling/feature_file_modeling.feature:43  Modeling a feature file's feature
+  line   7  not redundant  Given the directory "test_directory"
+            without it, line 8 crashes: No such file or directory @ rb_sysopen - C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-33292-w5m3tw/test_directory/test_directory/foo.feature (Errno::  [step breaks]
+  line   8  not redundant  And the file "test_directory/foo.feature":
+            without it, line 14 crashes: Unknown file: "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-33360-5pz59x/test_directory/test_directory/foo.feature" (ArgumentError)  [step breaks]
+  line  14  not redundant  And the feature file is modeled
+            without it, line 44 crashes: undefined method 'feature' for nil (NoMethodError)  [step breaks]
+  line  44  not redundant  When the feature file's feature is requested
+            without it, line 48 crashes: undefined method 'name' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.0 s baseline, 4 runs 17.5 s alone, 11 runs 47.0 s groups
+
+testing/cucumber/features/modeling/feature_file_output.feature:11  Stringify a feature file model
+  line   8  not redundant  Given a feature file model based on "some_feature_file.feature"
+            without it, line 16 fails: expected: #<Encoding:UTF-8> "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-25076-so0zxd/test_directory/some_feature_file.feature"  [check fails]
+  line  12  not redundant  When the model is output as a string
+            without it, line 16 fails: expected: "C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-24692-hnz0i8/test_directory/some_feature_file.feature"  [check fails]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 2 runs 9.6 s alone, 1 runs 4.5 s groups
+
+testing/cucumber/features/modeling/feature_file_output.feature:25  Inspect a feature file model
+  line   8  not redundant  Given a feature file model based on "some_feature_file.feature"
+            without it, line 30 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::FeatureFile:4 @path: \"C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-25700-2c00zh/test_directory/some_feat  [check fails]
+  line  26  not redundant  When the model is inspected
+            without it, line 30 fails: expected: "#<CukeModeler::FeatureFile:1992 @path: \"C:/gh/night_15_Dec/tmp/cuke_modeler/d20261216-19664-t4nls3/test_directory/some_feature_file.featur  [check fails]
+  removable together: none
+  cost: 3 runs 13.4 s baseline, 2 runs 8.2 s alone, 1 runs 4.5 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:54  Modeling a feature's keyword
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 55 crashes: undefined method 'keyword' for nil (NoMethodError)  [step breaks]
+  line  55  not redundant  When the feature's keyword is requested
+            without it, line 59 fails: expected: "Feature"  [check fails]
+  removable together: none
+  cost: 3 runs 12.8 s baseline, 3 runs 13.4 s alone, 4 runs 17.1 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:61  Modeling a feature's name
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 62 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  62  not redundant  When the feature's name is requested
+            without it, line 66 fails: expected: "Feature Foo"  [check fails]
+  removable together: none
+  cost: 3 runs 12.6 s baseline, 3 runs 13.4 s alone, 4 runs 17.0 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:68  Modeling a feature's description
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 69 crashes: undefined method 'description' for nil (NoMethodError)  [step breaks]
+  line  69  not redundant  When the feature's description is requested
+            without it, line 73 fails: expected: "  Some feature description.\n\nSome more.\n    And some more."  [check fails]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 3 runs 14.3 s alone, 4 runs 18.2 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:81  Modeling a feature's background
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 82 crashes: undefined method 'background' for nil (NoMethodError)  [step breaks]
+  line  82  not redundant  When the feature's background is requested
+            without it, line 86 crashes: undefined method 'name' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.6 s baseline, 3 runs 14.4 s alone, 4 runs 17.8 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:88  Modeling a feature's rules
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 89 crashes: undefined method 'rules' for nil (NoMethodError)  [step breaks]
+  line  89  not redundant  When the feature's rules are requested
+            without it, line 93 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.3 s baseline, 3 runs 12.4 s alone, 4 runs 16.9 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:97  Modeling a feature's scenarios
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 100 crashes: undefined method 'scenarios' for nil (NoMethodError)  [step breaks]
+  line 100  not redundant  When the feature's scenarios are requested
+            without it, line 104 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 13.5 s baseline, 3 runs 12.2 s alone, 4 runs 17.2 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:108  Modeling a feature's outlines
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 111 crashes: undefined method 'outlines' for nil (NoMethodError)  [step breaks]
+  line 111  not redundant  When the feature's outlines are requested
+            without it, line 115 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 12.4 s baseline, 3 runs 13.1 s alone, 4 runs 17.2 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:118  Modeling a feature's tags
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 122 crashes: undefined method 'tags' for nil (NoMethodError)  [step breaks]
+  line 122  not redundant  When the feature's tags are requested
+            without it, line 126 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 14.2 s baseline, 3 runs 13.1 s alone, 4 runs 17.5 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:130  Modeling a feature's source line
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 131 crashes: undefined method 'source_line' for nil (NoMethodError)  [step breaks]
+  line 131  not redundant  When the feature's source line is requested
+            without it, line 135 fails: expected: 3  [check fails]
+  removable together: none
+  cost: 3 runs 14.6 s baseline, 3 runs 11.3 s alone, 4 runs 14.6 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:137  Modeling a feature's source column
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 138 crashes: undefined method 'source_column' for nil (NoMethodError)  [step breaks]
+  line 138  not redundant  When the feature's source column is requested
+            without it, line 142 fails: expected: 1  [check fails]
+  removable together: none
+  cost: 3 runs 10.9 s baseline, 3 runs 10.9 s alone, 4 runs 15.3 s groups
+
+testing/cucumber/features/modeling/feature_modeling.feature:144  Modeling a feature's language
+  line   9  not redundant  Given the following gherkin:
+            without it, line 48 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  And a feature model based on that gherkin
+            without it, line 145 crashes: undefined method 'language' for nil (NoMethodError)  [step breaks]
+  line 145  not redundant  When the feature's language is requested
+            without it, line 149 fails: expected: "en"  [check fails]
+  removable together: none
+  cost: 3 runs 11.5 s baseline, 3 runs 11.4 s alone, 4 runs 14.6 s groups
+
+testing/cucumber/features/modeling/feature_output.feature:61  Stringify a feature model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 55 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  55  not redundant  And a feature model based on that gherkin
+            without it, line 66 fails: expected: #<Encoding:UTF-8> "@tag1 @tag2 @tag3\nFeature: A feature with everything it could have\n\nIncluding a description\nand ... |\n      | value   [check fails]
+  line  62  not redundant  When the model is output as a string
+            without it, line 66 fails: expected: "@tag1 @tag2 @tag3\nFeature: A feature with everything it could have\n\nIncluding a description\nand ... |\n      | value |\n\n    Examples:  [check fails]
+  removable together: none
+  cost: 3 runs 11.2 s baseline, 3 runs 11.3 s alone, 4 runs 15.3 s groups
+
+testing/cucumber/features/modeling/feature_output.feature:136  Inspect a feature model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 55 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  55  not redundant  And a feature model based on that gherkin
+            without it, line 141 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Feature:4 @name: \"A feature with everything it could have\">"  [check fails]
+  line 137  not redundant  When the model is inspected
+            without it, line 141 fails: expected: "#<CukeModeler::Feature:2024 @name: \"A feature with everything it could have\">"  [check fails]
+  removable together: none
+  cost: 3 runs 11.5 s baseline, 3 runs 11.0 s alone, 4 runs 14.3 s groups
+
+testing/cucumber/features/modeling/model_output.feature:14  Stringify a model
+  line  15  not redundant  Given the models provided by CukeModeler
+            without it, line 16 crashes: undefined method 'each' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.7 s baseline, 1 runs 3.6 s alone, 0 runs 0.0 s groups
+
+testing/cucumber/features/modeling/model_output.feature:23  Inspect a model
+  line  27  not redundant  Given the models provided by CukeModeler
+            without it, line 28 crashes: undefined method 'each' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 1 runs 3.7 s alone, 0 runs 0.0 s groups
+
+testing/cucumber/features/modeling/model_output.feature:43  Controlling inspection output
+  line  47  not redundant  Given the models provided by CukeModeler
+            without it, line 48 crashes: undefined method 'each' for nil (NoMethodError)  [step breaks]
+  line  48  not redundant  When using non-verbose inspection
+            without it, line 54 crashes: undefined method '[]' for nil (NoMethodError)  [check crashes]
+  line  55  not redundant  When using verbose inspection
+            without it, line 61 fails: CukeModeler::DocString did not provide the default inspection output (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 12.5 s baseline, 3 runs 11.5 s alone, 4 runs 15.2 s groups
+
+testing/cucumber/features/modeling/model_structure.feature:8  Creating abstract models
+  line   9  not redundant  Given the models provided by CukeModeler
+            without it, line 10 crashes: undefined method 'each' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 11.6 s baseline, 1 runs 4.0 s alone, 0 runs 0.0 s groups
+
+testing/cucumber/features/modeling/model_structure.feature:15  Nesting models
+  line  16  not redundant  Given the models provided by CukeModeler
+            without it, line 17 crashes: undefined method 'each' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 11.0 s baseline, 1 runs 3.7 s alone, 0 runs 0.0 s groups
+
+testing/cucumber/features/modeling/model_structure.feature:32  Accessing the parsing data
+  line  36  not redundant  Given the models provided by CukeModeler
+            without it, line 37 crashes: undefined method 'each' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 11.1 s baseline, 1 runs 4.0 s alone, 0 runs 0.0 s groups
+
+testing/cucumber/features/modeling/outline_modeling.feature:34  Modeling an outline's keyword
+  line   7  not redundant  Given the following gherkin:
+            without it, line 28 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  28  not redundant  And an outline model based on that gherkin
+            without it, line 35 crashes: undefined method 'keyword' for nil (NoMethodError)  [step breaks]
+  line  35  not redundant  When the outline's keyword is requested
+            without it, line 39 fails: expected: "Scenario Outline"  [check fails]
+  removable together: none
+  cost: 3 runs 11.5 s baseline, 3 runs 10.9 s alone, 4 runs 14.4 s groups
+
+testing/cucumber/features/modeling/outline_modeling.feature:41  Modeling an outline's name
+  line   7  not redundant  Given the following gherkin:
+            without it, line 28 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  28  not redundant  And an outline model based on that gherkin
+            without it, line 42 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  42  not redundant  When the outline's name is requested
+            without it, line 46 fails: expected: "example outline"  [check fails]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 3 runs 11.3 s alone, 4 runs 14.7 s groups
+
+testing/cucumber/features/modeling/outline_modeling.feature:48  Modeling an outline's description
+  line   7  not redundant  Given the following gherkin:
+            without it, line 28 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  28  not redundant  And an outline model based on that gherkin
+            without it, line 49 crashes: undefined method 'description' for nil (NoMethodError)  [step breaks]
+  line  49  not redundant  When the outline's description is requested
+            without it, line 53 fails: expected: "  Some background description.\n\nSome more.\n    Even more."  [check fails]
+  removable together: none
+  cost: 3 runs 10.7 s baseline, 3 runs 11.4 s alone, 4 runs 15.5 s groups
+
+testing/cucumber/features/modeling/outline_modeling.feature:61  Modeling an outline's steps
+  line   7  not redundant  Given the following gherkin:
+            without it, line 28 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  28  not redundant  And an outline model based on that gherkin
+            without it, line 62 crashes: undefined method 'steps' for nil (NoMethodError)  [step breaks]
+  line  62  not redundant  When the outline's steps are requested
+            without it, line 66 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 3 runs 11.0 s alone, 4 runs 16.6 s groups
+
+testing/cucumber/features/modeling/outline_modeling.feature:71  Modeling an outline's examples
+  line   7  not redundant  Given the following gherkin:
+            without it, line 28 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  28  not redundant  And an outline model based on that gherkin
+            without it, line 72 crashes: undefined method 'examples' for nil (NoMethodError)  [step breaks]
+  line  72  not redundant  When the outline's examples are requested
+            without it, line 76 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 11.4 s baseline, 3 runs 11.5 s alone, 4 runs 15.2 s groups
+
+testing/cucumber/features/modeling/outline_modeling.feature:80  Modeling an outline's tags
+  line   7  not redundant  Given the following gherkin:
+            without it, line 28 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  28  redundant      And an outline model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/outline.rb:115, 116, 118, 120, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line  81  not redundant  Given the following gherkin:
+            without it, line 97 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  97  not redundant  And a feature model based on that gherkin
+            without it, line 101 crashes: undefined method 'outlines' for an instance of CukeModeler::Outline (NoMethodError)  [step breaks]
+  line 101  not redundant  And the outline model of that feature model
+            without it, line 109 fails: expected: ["@outline_tag_1", "@outline_tag_2"]  [check fails]
+  line 105  not redundant  When the outline's tags are requested
+            without it, line 109 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  line 112  not redundant  When the outline's inherited tags are requested
+            without it, line 116 fails: expected: ["@feature_tag"]  [check fails]
+  line 118  not redundant  When all of the outline's tags are requested
+            without it, line 122 fails: expected: ["@feature_tag", "@outline_tag_1", "@outline_tag_2"]  [check fails]
+  removable together: lines 7 and 28
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/outline.rb:115, 116, 118, 120, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  cost: 3 runs 11.3 s baseline, 8 runs 32.3 s alone, 34 runs 126.0 s groups, 3 runs 12.0 s coverage, 6 runs 24.0 s mutation
+
+testing/cucumber/features/modeling/outline_modeling.feature:127  Modeling an outline's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 28 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  28  redundant      And an outline model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/outline.rb:115, 116, 118, 120, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line 128  not redundant  Given the following gherkin:
+            without it, line 138 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 138  not redundant  And a feature model based on that gherkin
+            without it, line 142 crashes: undefined method 'outlines' for an instance of CukeModeler::Outline (NoMethodError)  [step breaks]
+  line 142  not redundant  And the outline model of that feature model
+            without it, line 150 fails: expected: 3  [check fails]
+  line 146  not redundant  When the outline's source line is requested
+            without it, line 150 fails: expected: 3  [check fails]
+  removable together: lines 7 and 28
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/outline.rb:115, 116, 118, 120, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 11.0 s baseline, 6 runs 21.7 s alone, 22 runs 80.9 s groups, 3 runs 11.8 s coverage, 8 runs 31.1 s mutation
+
+testing/cucumber/features/modeling/outline_modeling.feature:152  Modeling an outline's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 28 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  28  redundant      And an outline model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/outline.rb:115, 116, 118, 120, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line 153  not redundant  Given the following gherkin:
+            without it, line 163 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 163  not redundant  And a feature model based on that gherkin
+            without it, line 167 crashes: undefined method 'outlines' for an instance of CukeModeler::Outline (NoMethodError)  [step breaks]
+  line 167  not redundant  And the outline model of that feature model
+            without it, line 175 fails: expected: 3  [check fails]
+  line 171  not redundant  When the outline's source column is requested
+            without it, line 175 fails: expected: 3  [check fails]
+  removable together: lines 7 and 28
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/outline.rb:115, 116, 118, 120, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 11.1 s baseline, 6 runs 21.7 s alone, 22 runs 81.9 s groups, 3 runs 12.0 s coverage, 6 runs 24.9 s mutation
+
+testing/cucumber/features/modeling/outline_output.feature:41  Stringify an outline model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 35 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  35  not redundant  And an outline model based on that gherkin
+            without it, line 46 fails: expected: #<Encoding:UTF-8> "@tag1 @tag2 @tag3\nScenario Outline: An outline with everything that it could have\n\nSome descripti... more description.  [check fails]
+  line  42  not redundant  When the model is output as a string
+            without it, line 46 fails: expected: "@tag1 @tag2 @tag3\nScenario Outline: An outline with everything that it could have\n\nSome descripti... more description.\n\n  | value |\n   [check fails]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 3 runs 9.9 s alone, 4 runs 13.2 s groups
+
+testing/cucumber/features/modeling/outline_output.feature:79  Inspect an outline model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 35 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  35  not redundant  And an outline model based on that gherkin
+            without it, line 84 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Outline:4 @name: \"An outline with everything that it could have\">"  [check fails]
+  line  80  not redundant  When the model is inspected
+            without it, line 84 fails: expected: "#<CukeModeler::Outline:2024 @name: \"An outline with everything that it could have\">"  [check fails]
+  removable together: none
+  cost: 3 runs 9.5 s baseline, 3 runs 9.4 s alone, 4 runs 12.9 s groups
+
+testing/cucumber/features/modeling/row_modeling.feature:17  Modeling a rows's cells
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  And a row model based on that gherkin
+            without it, line 18 crashes: undefined method 'cells' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  When the rows's cells are requested
+            without it, line 22 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.1 s baseline, 3 runs 9.9 s alone, 4 runs 12.8 s groups
+
+testing/cucumber/features/modeling/row_modeling.feature:26  Modeling a row's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a row model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/row.rb:80, 84, 86, 88, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+            mutants: without it the scenario misses 4 of the 6 it finds (6 made)
+  line  27  not redundant  Given the following gherkin:
+            without it, line 35 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  35  not redundant  And a feature model based on that gherkin
+            without it, line 39 crashes: undefined method 'tests' for an instance of CukeModeler::Row (NoMethodError)  [step breaks]
+  line  39  not redundant  And the row model inside of that feature model
+            without it, line 47 fails: expected: 5  [check fails]
+  line  43  not redundant  When the rows's source line is requested
+            without it, line 47 fails: expected: 5  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/row.rb:80, 84, 86, 88, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+  together: mutants: without the group the scenario misses 4 of the 6 it finds
+  cost: 3 runs 9.4 s baseline, 6 runs 19.1 s alone, 22 runs 70.5 s groups, 3 runs 9.8 s coverage, 12 runs 38.6 s mutation
+
+testing/cucumber/features/modeling/row_modeling.feature:49  Modeling a row's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a row model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/row.rb:80, 84, 86, 88, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line  50  not redundant  Given the following gherkin:
+            without it, line 58 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  58  not redundant  And a feature model based on that gherkin
+            without it, line 62 crashes: undefined method 'tests' for an instance of CukeModeler::Row (NoMethodError)  [step breaks]
+  line  62  not redundant  And the row model inside of that feature model
+            without it, line 70 fails: expected: 7  [check fails]
+  line  66  not redundant  When the rows's source column is requested
+            without it, line 70 fails: expected: 7  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/row.rb:80, 84, 86, 88, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  cost: 3 runs 9.4 s baseline, 6 runs 19.5 s alone, 22 runs 70.0 s groups, 3 runs 9.8 s coverage, 6 runs 19.2 s mutation
+
+testing/cucumber/features/modeling/row_output.feature:18  Stringify a row model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  And a row model based on that gherkin
+            without it, line 23 fails: expected: #<Encoding:UTF-8> "| foo | bar |"  [check fails]
+  line  19  not redundant  When the model is output as a string
+            without it, line 23 fails: expected: "| foo | bar |"  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 9.4 s alone, 4 runs 12.9 s groups
+
+testing/cucumber/features/modeling/row_output.feature:32  Inspect a row model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  And a row model based on that gherkin
+            without it, line 37 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Row:4 @cells: [\"foo\", \"bar\"]>"  [check fails]
+  line  33  not redundant  When the model is inspected
+            without it, line 37 fails: expected: "#<CukeModeler::Row:2024 @cells: [\"foo\", \"bar\"]>"  [check fails]
+  removable together: none
+  cost: 3 runs 9.8 s baseline, 3 runs 9.6 s alone, 4 runs 12.9 s groups
+
+testing/cucumber/features/modeling/rule_modeling.feature:39  Modeling a rule's keyword
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  not redundant  And a feature model based on that gherkin
+            without it, line 40 crashes: undefined method 'keyword' for nil (NoMethodError)  [step breaks]
+  line  40  not redundant  When the rule's keyword is requested
+            without it, line 44 fails: expected: "Rule"  [check fails]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 3 runs 9.0 s alone, 4 runs 12.3 s groups
+
+testing/cucumber/features/modeling/rule_modeling.feature:46  Modeling a rule's name
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  not redundant  And a feature model based on that gherkin
+            without it, line 47 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  47  not redundant  When the rule's name is requested
+            without it, line 51 fails: expected: "Rule Foo"  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 9.1 s alone, 4 runs 12.3 s groups
+
+testing/cucumber/features/modeling/rule_modeling.feature:53  Modeling a rule's description
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  not redundant  And a feature model based on that gherkin
+            without it, line 54 crashes: undefined method 'description' for nil (NoMethodError)  [step breaks]
+  line  54  not redundant  When the rule's description is requested
+            without it, line 58 fails: expected: "  Some rule description.\n\nSome more.\n    And some more."  [check fails]
+  removable together: none
+  cost: 3 runs 9.2 s baseline, 3 runs 9.3 s alone, 4 runs 12.5 s groups
+
+testing/cucumber/features/modeling/rule_modeling.feature:66  Modeling a rule's background
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  not redundant  And a feature model based on that gherkin
+            without it, line 67 crashes: undefined method 'background' for nil (NoMethodError)  [step breaks]
+  line  67  not redundant  When the rule's background is requested
+            without it, line 71 crashes: undefined method 'name' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.2 s baseline, 3 runs 9.2 s alone, 4 runs 12.1 s groups
+
+testing/cucumber/features/modeling/rule_modeling.feature:73  Modeling a rule's scenarios
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  not redundant  And a feature model based on that gherkin
+            without it, line 74 crashes: undefined method 'scenarios' for nil (NoMethodError)  [step breaks]
+  line  74  not redundant  When the rule's scenarios are requested
+            without it, line 78 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.2 s baseline, 3 runs 9.3 s alone, 4 runs 12.1 s groups
+
+testing/cucumber/features/modeling/rule_modeling.feature:82  Modeling a rule's outlines
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  not redundant  And a feature model based on that gherkin
+            without it, line 83 crashes: undefined method 'outlines' for nil (NoMethodError)  [step breaks]
+  line  83  not redundant  When the rule's outlines are requested
+            without it, line 87 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.0 s baseline, 3 runs 9.4 s alone, 4 runs 13.0 s groups
+
+testing/cucumber/features/modeling/rule_modeling.feature:91  Modeling a rules's tags
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  redundant      And a feature model based on that gherkin
+            coverage: weak, 164 product lines run only because of it: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:54, 57, 58, 60, 61, 62, 63, 64, 65, 67 and 154 more
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line  92  not redundant  Given the following gherkin:
+            without it, line 101 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 101  not redundant  And a feature model based on that gherkin
+            without it, line 105 crashes: undefined method 'rules' for an instance of CukeModeler::Rule (NoMethodError)  [step breaks]
+  line 105  not redundant  And the rule model of that feature model
+            without it, line 113 fails: expected: ["@rule_tag_1", "@rule_tag_2"]  [check fails]
+  line 109  not redundant  When the rules's tags are requested
+            without it, line 113 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  line 116  not redundant  When the rule's inherited tags are requested
+            without it, line 120 fails: expected: ["@feature_tag"]  [check fails]
+  line 122  not redundant  When all of the rule's tags are requested
+            without it, line 126 fails: expected: ["@feature_tag", "@rule_tag_1", "@rule_tag_2"]  [check fails]
+  removable together: lines 9 and 33
+  together: coverage weak, 164 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:54, 57, 58, 60, 61, 62, 63, 64, 65, 67 and 154 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  cost: 3 runs 9.4 s baseline, 8 runs 24.8 s alone, 34 runs 101.9 s groups, 3 runs 9.4 s coverage, 8 runs 25.4 s mutation
+
+testing/cucumber/features/modeling/rule_modeling.feature:131  Modeling a rule's source line
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  redundant      And a feature model based on that gherkin
+            coverage: weak, 164 product lines run only because of it: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:54, 57, 58, 60, 61, 62, 63, 64, 65, 67 and 154 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line 132  not redundant  Given the following gherkin:
+            without it, line 138 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 138  not redundant  And a feature model based on that gherkin
+            without it, line 142 crashes: undefined method 'rules' for an instance of CukeModeler::Rule (NoMethodError)  [step breaks]
+  line 142  not redundant  And the rule model of that feature model
+            without it, line 150 fails: expected: 3  [check fails]
+  line 146  not redundant  When the rule's source line is requested
+            without it, line 150 fails: expected: 3  [check fails]
+  removable together: lines 9 and 33
+  together: coverage weak, 164 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:54, 57, 58, 60, 61, 62, 63, 64, 65, 67 and 154 more
+  together: mutants: without the group the scenario misses 1 of the 3 it finds
+  cost: 3 runs 9.3 s baseline, 6 runs 18.3 s alone, 22 runs 67.8 s groups, 3 runs 10.7 s coverage, 10 runs 33.8 s mutation
+
+testing/cucumber/features/modeling/rule_modeling.feature:152  Modeling a rule's source column
+  line   9  not redundant  Given the following gherkin:
+            without it, line 33 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  33  redundant      And a feature model based on that gherkin
+            coverage: weak, 164 product lines run only because of it: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:54, 57, 58, 60, 61, 62, 63, 64, 65, 67 and 154 more
+            mutants: without it the scenario misses 6 of the 6 it finds (6 made)
+  line 153  not redundant  Given the following gherkin:
+            without it, line 159 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 159  not redundant  And a feature model based on that gherkin
+            without it, line 163 crashes: undefined method 'rules' for an instance of CukeModeler::Rule (NoMethodError)  [step breaks]
+  line 163  not redundant  And the rule model of that feature model
+            without it, line 171 fails: expected: 3  [check fails]
+  line 167  not redundant  When the rule's source column is requested
+            without it, line 171 fails: expected: 3  [check fails]
+  removable together: lines 9 and 33
+  together: coverage weak, 164 product lines run only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:54, 57, 58, 60, 61, 62, 63, 64, 65, 67 and 154 more
+  together: mutants: without the group the scenario misses 6 of the 6 it finds
+  cost: 3 runs 9.0 s baseline, 6 runs 18.5 s alone, 22 runs 67.5 s groups, 3 runs 9.6 s coverage, 12 runs 37.8 s mutation
+
+testing/cucumber/features/modeling/rule_output.feature:8  Stringify a rule model
+  line   9  not redundant  Given the following gherkin:
+            without it, line 50 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  50  not redundant  And a rule model based on that gherkin
+            without it, line 58 fails: expected: #<Encoding:UTF-8> "@tag1 @tag2 @tag3\nRule: A rule with everything it could have\n\nIncluding a description\nand then s...ples:\n\n  Example  [check fails]
+  line  54  not redundant  When the model is output as a string
+            without it, line 58 fails: expected: "@tag1 @tag2 @tag3\nRule: A rule with everything it could have\n\nIncluding a description\nand then s...ples:\n\n  Example\n  description\n\  [check fails]
+  removable together: none
+  cost: 3 runs 9.4 s baseline, 3 runs 9.4 s alone, 4 runs 12.2 s groups
+
+testing/cucumber/features/modeling/rule_output.feature:117  Inspect a rule model
+  line 118  not redundant  Given the following gherkin:
+            without it, line 125 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line 125  not redundant  And a rule model based on that gherkin
+            without it, line 133 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Rule:4 @name: \"some rule\">"  [check fails]
+  line 129  not redundant  When the model is inspected
+            without it, line 133 fails: expected: "#<CukeModeler::Rule:2032 @name: \"some rule\">"  [check fails]
+  removable together: none
+  cost: 3 runs 9.1 s baseline, 3 runs 9.4 s alone, 4 runs 13.4 s groups
+
+testing/cucumber/features/modeling/scenario_modeling.feature:26  Modeling a scenario's keyword
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And a scenario model based on that gherkin
+            without it, line 27 crashes: undefined method 'keyword' for nil (NoMethodError)  [step breaks]
+  line  27  not redundant  When the scenario's keyword is requested
+            without it, line 31 fails: expected: "Scenario"  [check fails]
+  removable together: none
+  cost: 3 runs 9.2 s baseline, 3 runs 9.4 s alone, 4 runs 12.4 s groups
+
+testing/cucumber/features/modeling/scenario_modeling.feature:33  Modeling a scenario's name
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And a scenario model based on that gherkin
+            without it, line 34 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  34  not redundant  When the scenario's name is requested
+            without it, line 38 fails: expected: "example scenario"  [check fails]
+  removable together: none
+  cost: 3 runs 9.0 s baseline, 3 runs 8.9 s alone, 4 runs 12.1 s groups
+
+testing/cucumber/features/modeling/scenario_modeling.feature:40  Modeling a scenario's description
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And a scenario model based on that gherkin
+            without it, line 41 crashes: undefined method 'description' for nil (NoMethodError)  [step breaks]
+  line  41  not redundant  When the scenario's description is requested
+            without it, line 45 fails: expected: "  Some background description.\n\nSome more.\n    Even more."  [check fails]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 9.4 s alone, 4 runs 12.5 s groups
+
+testing/cucumber/features/modeling/scenario_modeling.feature:53  Modeling a scenario's steps
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  not redundant  And a scenario model based on that gherkin
+            without it, line 54 crashes: undefined method 'steps' for nil (NoMethodError)  [step breaks]
+  line  54  not redundant  When the scenario's steps are requested
+            without it, line 58 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 9.3 s baseline, 3 runs 9.2 s alone, 4 runs 12.1 s groups
+
+testing/cucumber/features/modeling/scenario_modeling.feature:63  Modeling a scenario's tags
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  redundant      And a scenario model based on that gherkin
+            coverage: weak, 7 product lines run only because of it: lib/cuke_modeler/models/scenario.rb:109, 110, 112, 114, lib/cuke_modeler/parsing.rb:183, 200, 202
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line  64  not redundant  Given the following gherkin:
+            without it, line 74 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  74  not redundant  And a feature model based on that gherkin
+            without it, line 78 crashes: undefined method 'scenarios' for an instance of CukeModeler::Scenario (NoMethodError)  [step breaks]
+  line  78  not redundant  And the scenario model of that feature model
+            without it, line 86 fails: expected: ["@scenario_tag_1", "@scenario_tag_2"]  [check fails]
+  line  82  not redundant  When the scenario's tags are requested
+            without it, line 86 crashes: undefined method 'map' for nil (NoMethodError)  [check crashes]
+  line  89  not redundant  When the scenario's inherited tags are requested
+            without it, line 93 fails: expected: ["@feature_tag"]  [check fails]
+  line  95  not redundant  When all of the scenario's tags are requested
+            without it, line 99 fails: expected: ["@feature_tag", "@scenario_tag_1", "@scenario_tag_2"]  [check fails]
+  removable together: lines 7 and 20
+  together: coverage weak, 7 product lines run only because of the group: lib/cuke_modeler/models/scenario.rb:109, 110, 112, 114, lib/cuke_modeler/parsing.rb:183, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  cost: 3 runs 9.2 s baseline, 8 runs 24.4 s alone, 34 runs 104.3 s groups, 3 runs 8.9 s coverage, 10 runs 28.8 s mutation
+
+testing/cucumber/features/modeling/scenario_modeling.feature:104  Modeling a scenario's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  redundant      And a scenario model based on that gherkin
+            coverage: weak, 7 product lines run only because of it: lib/cuke_modeler/models/scenario.rb:109, 110, 112, 114, lib/cuke_modeler/parsing.rb:183, 200, 202
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 105  not redundant  Given the following gherkin:
+            without it, line 112 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 112  not redundant  And a feature model based on that gherkin
+            without it, line 116 crashes: undefined method 'scenarios' for an instance of CukeModeler::Scenario (NoMethodError)  [step breaks]
+  line 116  not redundant  And the scenario model of that feature model
+            without it, line 124 fails: expected: 3  [check fails]
+  line 120  not redundant  When the scenario's source line is requested
+            without it, line 124 fails: expected: 3  [check fails]
+  removable together: lines 7 and 20
+  together: coverage weak, 7 product lines run only because of the group: lib/cuke_modeler/models/scenario.rb:109, 110, 112, 114, lib/cuke_modeler/parsing.rb:183, 200, 202
+  together: mutants: without the group the scenario misses 2 of the 3 it finds
+  cost: 3 runs 8.8 s baseline, 6 runs 18.5 s alone, 22 runs 66.1 s groups, 3 runs 8.7 s coverage, 8 runs 24.2 s mutation
+
+testing/cucumber/features/modeling/scenario_modeling.feature:126  Modeling a scenario's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 20 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  20  redundant      And a scenario model based on that gherkin
+            coverage: weak, 7 product lines run only because of it: lib/cuke_modeler/models/scenario.rb:109, 110, 112, 114, lib/cuke_modeler/parsing.rb:183, 200, 202
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line 127  not redundant  Given the following gherkin:
+            without it, line 134 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line 134  not redundant  And a feature model based on that gherkin
+            without it, line 138 crashes: undefined method 'scenarios' for an instance of CukeModeler::Scenario (NoMethodError)  [step breaks]
+  line 138  not redundant  And the scenario model of that feature model
+            without it, line 146 fails: expected: 3  [check fails]
+  line 142  not redundant  When the scenario's source column is requested
+            without it, line 146 fails: expected: 3  [check fails]
+  removable together: lines 7 and 20
+  together: coverage weak, 7 product lines run only because of the group: lib/cuke_modeler/models/scenario.rb:109, 110, 112, 114, lib/cuke_modeler/parsing.rb:183, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  cost: 3 runs 8.7 s baseline, 6 runs 17.9 s alone, 22 runs 64.3 s groups, 3 runs 9.3 s coverage, 6 runs 17.7 s mutation
+
+testing/cucumber/features/modeling/scenario_output.feature:30  Stringify a scenario model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 24 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And a scenario model based on that gherkin
+            without it, line 35 fails: expected: #<Encoding:UTF-8> "@tag1 @tag2 @tag3\nScenario: A scenario with everything that it could have\n\nIncluding a descriptio...hen some.\n\n  * a  [check fails]
+  line  31  not redundant  When the model is output as a string
+            without it, line 35 fails: expected: "@tag1 @tag2 @tag3\nScenario: A scenario with everything that it could have\n\nIncluding a descriptio...hen some.\n\n  * a step\n    | value  [check fails]
+  removable together: none
+  cost: 3 runs 8.7 s baseline, 3 runs 8.9 s alone, 4 runs 11.6 s groups
+
+testing/cucumber/features/modeling/scenario_output.feature:55  Inspect a scenario model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 24 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  24  not redundant  And a scenario model based on that gherkin
+            without it, line 60 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Scenario:4 @name: \"A scenario with everything that it could have\">"  [check fails]
+  line  56  not redundant  When the model is inspected
+            without it, line 60 fails: expected: "#<CukeModeler::Scenario:2024 @name: \"A scenario with everything that it could have\">"  [check fails]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 3 runs 8.8 s alone, 4 runs 11.6 s groups
+
+testing/cucumber/features/modeling/step_modeling.feature:17  Modeling a step's keyword
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  And a step model based on that gherkin
+            without it, line 18 crashes: undefined method 'keyword' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  When the step's keyword is requested
+            without it, line 22 fails: expected: "*"  [check fails]
+  removable together: none
+  cost: 3 runs 8.6 s baseline, 3 runs 8.7 s alone, 4 runs 11.8 s groups
+
+testing/cucumber/features/modeling/step_modeling.feature:24  Modeling a step's base text
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  And a step model based on that gherkin
+            without it, line 25 crashes: undefined method 'text' for nil (NoMethodError)  [step breaks]
+  line  25  not redundant  When the step's base text is requested
+            without it, line 29 fails: expected: "a step"  [check fails]
+  removable together: none
+  cost: 3 runs 8.5 s baseline, 3 runs 8.6 s alone, 4 runs 11.8 s groups
+
+testing/cucumber/features/modeling/step_modeling.feature:31  Modeling a step's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a step model based on that gherkin
+            coverage: weak, 8 product lines run only because of it: lib/cuke_modeler/models/step.rb:100, 103, 105, 107, lib/cuke_modeler/parsing.rb:183, 187, 200, 202
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line  32  not redundant  Given the following gherkin:
+            without it, line 39 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  39  not redundant  And a feature model based on that gherkin
+            without it, line 43 crashes: undefined method 'tests' for an instance of CukeModeler::Step (NoMethodError)  [step breaks]
+  line  43  not redundant  And the step model inside of that feature model
+            without it, line 51 fails: expected: 4  [check fails]
+  line  47  not redundant  When the step's source line is requested
+            without it, line 51 fails: expected: 4  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 8 product lines run only because of the group: lib/cuke_modeler/models/step.rb:100, 103, 105, 107, lib/cuke_modeler/parsing.rb:183, 187, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  cost: 3 runs 8.8 s baseline, 6 runs 17.5 s alone, 22 runs 63.6 s groups, 3 runs 9.3 s coverage, 10 runs 30.4 s mutation
+
+testing/cucumber/features/modeling/step_modeling.feature:53  Modeling a step's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a step model based on that gherkin
+            coverage: weak, 8 product lines run only because of it: lib/cuke_modeler/models/step.rb:100, 103, 105, 107, lib/cuke_modeler/parsing.rb:183, 187, 200, 202
+            mutants: without it the scenario misses 2 of the 2 it finds (6 made)
+  line  54  not redundant  Given the following gherkin:
+            without it, line 61 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  61  not redundant  And a feature model based on that gherkin
+            without it, line 65 crashes: undefined method 'tests' for an instance of CukeModeler::Step (NoMethodError)  [step breaks]
+  line  65  not redundant  And the step model inside of that feature model
+            without it, line 73 fails: expected: 5  [check fails]
+  line  69  not redundant  When the step's source column is requested
+            without it, line 73 fails: expected: 5  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 8 product lines run only because of the group: lib/cuke_modeler/models/step.rb:100, 103, 105, 107, lib/cuke_modeler/parsing.rb:183, 187, 200, 202
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  cost: 3 runs 9.2 s baseline, 6 runs 17.9 s alone, 22 runs 67.9 s groups, 3 runs 11.9 s coverage, 6 runs 21.2 s mutation
+
+testing/cucumber/features/modeling/step_modeling.feature:75  Modeling a step's table
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a step model based on that gherkin
+            coverage: weak, 1 product line runs only because of it: lib/cuke_modeler/models/step.rb:125
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  76  not redundant  Given a step model based on the following gherkin:
+            without it, line 86 crashes: undefined method 'rows' for nil (NoMethodError)  [check crashes]
+  line  82  not redundant  When the step's table is requested
+            without it, line 86 crashes: undefined method 'rows' for nil (NoMethodError)  [check crashes]
+  removable together: lines 7 and 11
+  together: coverage weak, 1 product line runs only because of the group: lib/cuke_modeler/models/step.rb:125
+  together: mutants: without the group the scenario misses 0 of the 3 it finds
+  cost: 3 runs 16.1 s baseline, 4 runs 14.8 s alone, 6 runs 23.7 s groups, 3 runs 9.5 s coverage, 12 runs 34.7 s mutation
+
+testing/cucumber/features/modeling/step_modeling.feature:90  Modeling a step's doc string
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a step model based on that gherkin
+            coverage: weak, 1 product line runs only because of it: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:212
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  91  not redundant  Given a step model based on the following gherkin:
+            without it, line 102 crashes: undefined method 'content' for nil (NoMethodError)  [check crashes]
+  line  98  not redundant  When the step's doc string is requested
+            without it, line 102 crashes: undefined method 'content' for nil (NoMethodError)  [check crashes]
+  removable together: lines 7 and 11
+  together: coverage weak, 1 product line runs only because of the group: lib/cuke_modeler/adapters/gherkin_20_adapter.rb:212
+  together: mutants: without the group the scenario misses 0 of the 0 it finds
+  cost: 3 runs 8.2 s baseline, 4 runs 12.1 s alone, 6 runs 18.7 s groups, 3 runs 9.4 s coverage, 6 runs 25.5 s mutation
+
+testing/cucumber/features/modeling/step_output.feature:23  Stringify a step model
+  line  11  not redundant  Given the following gherkin:
+            without it, line 17 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  And a step model based on that gherkin
+            without it, line 28 fails: expected: #<Encoding:UTF-8> "* a step\n  | value1 |\n  | value2 |"  [check fails]
+  line  24  not redundant  When the model is output as a string
+            without it, line 28 fails: expected: "* a step\n  | value1 |\n  | value2 |"  [check fails]
+  removable together: none
+  cost: 3 runs 9.8 s baseline, 3 runs 9.5 s alone, 4 runs 14.3 s groups
+
+testing/cucumber/features/modeling/step_output.feature:39  Inspect a step model
+  line  11  not redundant  Given the following gherkin:
+            without it, line 17 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  17  not redundant  And a step model based on that gherkin
+            without it, line 44 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Step:4 @text: \"a step\">"  [check fails]
+  line  40  not redundant  When the model is inspected
+            without it, line 44 fails: expected: "#<CukeModeler::Step:2024 @text: \"a step\">"  [check fails]
+  removable together: none
+  cost: 3 runs 19.6 s baseline, 3 runs 11.4 s alone, 4 runs 16.2 s groups
+
+testing/cucumber/features/modeling/table_modeling.feature:18  Modeling a table's rows
+  line   7  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  And a table model based on that gherkin
+            without it, line 19 crashes: undefined method 'rows' for nil (NoMethodError)  [step breaks]
+  line  19  not redundant  When the table's rows are requested
+            without it, line 23 crashes: undefined method 'collect' for nil (NoMethodError)  [check crashes]
+  removable together: none
+  cost: 3 runs 10.5 s baseline, 3 runs 11.9 s alone, 4 runs 13.0 s groups
+
+testing/cucumber/features/modeling/table_modeling.feature:27  Modeling a table's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  redundant      And a table model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/table.rb:79, 83, 85, 87, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  28  not redundant  Given the following gherkin:
+            without it, line 37 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  37  not redundant  And a feature model based on that gherkin
+            without it, line 41 crashes: undefined method 'tests' for an instance of CukeModeler::Table (NoMethodError)  [step breaks]
+  line  41  not redundant  And the table model inside of that feature model
+            without it, line 49 fails: expected: 5  [check fails]
+  line  45  not redundant  When the table's source line is requested
+            without it, line 49 fails: expected: 5  [check fails]
+  removable together: lines 7 and 12
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/table.rb:79, 83, 85, 87, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 11.5 s baseline, 6 runs 19.8 s alone, 22 runs 82.5 s groups, 3 runs 9.6 s coverage, 8 runs 27.7 s mutation
+
+testing/cucumber/features/modeling/table_modeling.feature:51  Modeling a table's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  redundant      And a table model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/table.rb:79, 83, 85, 87, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+            mutants: without it the scenario misses 3 of the 3 it finds (6 made)
+  line  52  not redundant  Given the following gherkin:
+            without it, line 61 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  61  not redundant  And a feature model based on that gherkin
+            without it, line 65 crashes: undefined method 'tests' for an instance of CukeModeler::Table (NoMethodError)  [step breaks]
+  line  65  not redundant  And the table model inside of that feature model
+            without it, line 73 fails: expected: 7  [check fails]
+  line  69  not redundant  When the table's source column is requested
+            without it, line 73 fails: expected: 7  [check fails]
+  removable together: lines 7 and 12
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/table.rb:79, 83, 85, 87, lib/cuke_modeler/parsing.rb:183, 187, 196, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  cost: 3 runs 9.4 s baseline, 6 runs 23.3 s alone, 22 runs 85.0 s groups, 3 runs 11.5 s coverage, 6 runs 23.2 s mutation
+
+testing/cucumber/features/modeling/table_output.feature:19  Stringify a table model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 13 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  13  not redundant  And a table model based on that gherkin
+            without it, line 24 fails: expected: #<Encoding:UTF-8> "| value1 | value2 |\n| value3 | value4 |"  [check fails]
+  line  20  not redundant  When the model is output as a string
+            without it, line 24 fails: expected: "| value1 | value2 |\n| value3 | value4 |"  [check fails]
+  removable together: none
+  cost: 3 runs 11.8 s baseline, 3 runs 13.7 s alone, 4 runs 14.8 s groups
+
+testing/cucumber/features/modeling/table_output.feature:34  Inspect a table model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 13 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  13  not redundant  And a table model based on that gherkin
+            without it, line 39 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Table:4 @rows: [[\"value1\", \"value2\"], [\"value3\", \"value4\"]]>"  [check fails]
+  line  35  not redundant  When the model is inspected
+            without it, line 39 fails: expected: "#<CukeModeler::Table:2024 @rows: [[\"value1\", \"value2\"], [\"value3\", \"value4\"]]>"  [check fails]
+  removable together: none
+  cost: 3 runs 11.6 s baseline, 3 runs 10.1 s alone, 4 runs 15.8 s groups
+
+testing/cucumber/features/modeling/tag_modeling.feature:17  Modeling a tag's name
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  not redundant  And a tag model based on that gherkin
+            without it, line 18 crashes: undefined method 'name' for nil (NoMethodError)  [step breaks]
+  line  18  not redundant  When the tag's name is requested
+            without it, line 22 fails: expected: "@a_tag"  [check fails]
+  removable together: none
+  cost: 3 runs 11.1 s baseline, 3 runs 10.2 s alone, 4 runs 17.6 s groups
+
+testing/cucumber/features/modeling/tag_modeling.feature:24  Modeling a tag's source line
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a tag model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/tag.rb:60, 61, 63, 65, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 3 of the 4 it finds (6 made)
+  line  25  not redundant  Given the following gherkin:
+            without it, line 30 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  30  not redundant  And a feature model based on that gherkin
+            without it, line 34 crashes: undefined method 'tags' for an instance of CukeModeler::Tag (NoMethodError)  [step breaks]
+  line  34  not redundant  And the tag model of that feature model
+            without it, line 42 fails: expected: 1  [check fails]
+  line  38  not redundant  When the tag's source line is requested
+            without it, line 42 fails: expected: 1  [check fails]
+  removable together: lines 7 and 11
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/tag.rb:60, 61, 63, 65, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 4 it finds
+  cost: 3 runs 11.3 s baseline, 6 runs 19.6 s alone, 22 runs 83.4 s groups, 3 runs 11.6 s coverage, 8 runs 29.4 s mutation
+
+testing/cucumber/features/modeling/tag_modeling.feature:44  Modeling a tag's source column
+  line   7  not redundant  Given the following gherkin:
+            without it, line 11 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  11  redundant      And a tag model based on that gherkin
+            coverage: weak, 9 product lines run only because of it: lib/cuke_modeler/models/tag.rb:60, 61, 63, 65, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+            mutants: without it the scenario misses 3 of the 5 it finds (6 made)
+  line  45  not redundant  Given the following gherkin:
+            without it, line 50 crashes: Error encountered while parsing 'cuke_modeler_stand_alone_feature.feature'  [step breaks]
+  line  50  not redundant  And a feature model based on that gherkin
+            without it, line 54 crashes: undefined method 'tags' for an instance of CukeModeler::Tag (NoMethodError)  [step breaks]
+  line  54  redundant      And the tag model of that feature model
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 5 it finds (6 made)
+  line  58  not redundant  When the tag's source column is requested
+            without it, line 62 fails: expected: 1  [check fails]
+  removable together: lines 7, 11 and 54
+  together: coverage weak, 9 product lines run only because of the group: lib/cuke_modeler/models/tag.rb:60, 61, 63, 65, lib/cuke_modeler/parsing.rb:37, 47, 183, 200, 202
+  together: mutants: without the group the scenario misses 3 of the 5 it finds
+  cost: 3 runs 9.6 s baseline, 6 runs 23.6 s alone, 19 runs 71.5 s groups, 4 runs 14.4 s coverage, 15 runs 55.6 s mutation
+
+testing/cucumber/features/modeling/tag_output.feature:18  Stringify a tag model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  And a tag model based on that gherkin
+            without it, line 23 fails: expected: #<Encoding:UTF-8> "@a_tag"  [check fails]
+  line  19  not redundant  When the model is output as a string
+            without it, line 23 fails: expected: "@a_tag"  [check fails]
+  removable together: none
+  cost: 3 runs 10.7 s baseline, 3 runs 11.7 s alone, 4 runs 13.8 s groups
+
+testing/cucumber/features/modeling/tag_output.feature:32  Inspect a tag model
+  line   8  not redundant  Given the following gherkin:
+            without it, line 12 crashes: undefined method '[]' for nil (NoMethodError)  [step breaks]
+  line  12  not redundant  And a tag model based on that gherkin
+            without it, line 37 fails: expected: #<Encoding:UTF-8> "#<CukeModeler::Tag:4 @name: \"@a_tag\">"  [check fails]
+  line  33  not redundant  When the model is inspected
+            without it, line 37 fails: expected: "#<CukeModeler::Tag:2024 @name: \"@a_tag\">"  [check fails]
+  removable together: none
+  cost: 3 runs 11.3 s baseline, 3 runs 10.8 s alone, 4 runs 13.7 s groups
+
+=== 119 scenarios, 119 analysed, 0 left out
+459 steps checked, 52 redundant alone, 407 not redundant, 79 removable together
+why the needed steps are needed: 216 step breaks, 158 check fails, 33 check crashes
+group search: 87 scenarios with the exact search (every set tried: the largest group), 32 with ddmin + pair check (more Given/When steps)
+coverage: 52 redundant steps: 17 strong, 35 weak; 36 groups: 1 strong, 35 weak
+mutation: 216 mutants, 117 found by the unchanged scenario; finds lost without a redundant step: 76 of 161, without the group: 82 of 117
+
+cost: 357 runs 1434.6 s baseline, 459 runs 1846.9 s alone, 1080 runs 4269.6 s groups, 124 runs 519.8 s coverage, 347 runs 1446.5 s mutation
+total: 2367 runs of Cucumber-Ruby in 9517.4 s

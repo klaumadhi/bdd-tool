@@ -1,0 +1,290 @@
+Project:   C:\gh\cand_11_Dec\endless-python-sdk
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_11_Dec\endless-python-sdk\.venv\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/account_address.feature:6  Parse account address <label>
+  line   7  not redundant  Given string <str>
+            without it, line 9 fails: Expected 0x1 but got 'Context' object has no attribute 'input'  [check fails]
+  line   8  not redundant  When I parse the account address
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 2 runs 3.5 s alone, 1 runs 1.5 s groups
+
+features/account_address.feature:20  Address <label> to string
+  line  25  not redundant  Given address <address>
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  26  not redundant  When I convert the address to a string
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 2.9 s alone, 1 runs 1.3 s groups
+
+features/account_address.feature:39  Address <label> to string long
+  line  43  not redundant  Given address <address>
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  44  not redundant  When I convert the address to a string long
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.7 s baseline, 2 runs 3.0 s alone, 1 runs 1.5 s groups
+
+features/account_address.feature:58  Parse account address with invalid address <label>
+  line  59  redundant      Given string "<address>"
+            coverage: weak, 11 product lines run only because of it: endless_sdk/account_address.py:175, 178, 179, 182, 183, 189, 190, 195, 196, 197 and 1 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  60  not redundant  When I parse the account address
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: line 59
+  cost: 3 runs 4.6 s baseline, 2 runs 2.8 s alone, 1 runs 1.4 s groups, 2 runs 10.2 s coverage, 6 runs 13.9 s mutation
+
+features/bcs_deserialization.feature:14  It must be able to deserialize <label> as an address
+  line  15  not redundant  Given bytes <bytes>
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  16  not redundant  When I deserialize as address
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.5 s baseline, 2 runs 3.6 s alone, 1 runs 1.6 s groups
+
+features/bcs_deserialization.feature:26  It must be able to deserialize <value> as a bool
+  line  27  not redundant  Given bytes <bytes>
+            without it, line 28 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  28  not redundant  When I deserialize as bool
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 4.0 s alone, 1 runs 2.0 s groups
+
+features/bcs_deserialization.feature:36  It must not succeed if the bool type is not 0x00 or 0x01
+  line  37  not redundant  Given bytes <bytes>
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  38  not redundant  When I deserialize as bool
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.6 s alone, 1 runs 1.8 s groups
+
+features/bcs_deserialization.feature:46  It must be able to deserialize <label> as an u8
+  line  47  not redundant  Given bytes <bytes>
+            without it, line 48 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  48  not redundant  When I deserialize as u8
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.1 s baseline, 2 runs 3.5 s alone, 1 runs 1.5 s groups
+
+features/bcs_deserialization.feature:57  It must be able to deserialize <label> as an u16
+  line  58  not redundant  Given bytes <bytes>
+            without it, line 59 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  59  not redundant  When I deserialize as u16
+            without it, line 60 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.4 s alone, 1 runs 1.5 s groups
+
+features/bcs_deserialization.feature:70  It must be able to deserialize <label> as an u32
+  line  71  not redundant  Given bytes <bytes>
+            without it, line 72 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  72  not redundant  When I deserialize as u32
+            without it, line 73 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.3 s alone, 1 runs 1.7 s groups
+
+features/bcs_deserialization.feature:87  It must be able to deserialize <label> as an u64
+  line  88  not redundant  Given bytes <bytes>
+            without it, line 89 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  89  not redundant  When I deserialize as u64
+            without it, line 90 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.4 s alone, 1 runs 1.8 s groups
+
+features/bcs_deserialization.feature:106  It must be able to deserialize <label> as an u128
+  line 107  not redundant  Given bytes <bytes>
+            without it, line 108 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 108  not redundant  When I deserialize as u128
+            without it, line 109 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.4 s alone, 1 runs 1.7 s groups
+
+features/bcs_deserialization.feature:123  It must be able to deserialize <label> as an u256
+  line 124  not redundant  Given bytes <bytes>
+            without it, line 125 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 125  not redundant  When I deserialize as u256
+            without it, line 126 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.5 s baseline, 2 runs 4.3 s alone, 1 runs 1.8 s groups
+
+features/bcs_deserialization.feature:137  It must be able to deserialize <label> as an uleb128
+  line 138  not redundant  Given bytes <bytes>
+            without it, line 139 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 139  not redundant  When I deserialize as uleb128
+            without it, line 140 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.8 s alone, 1 runs 1.7 s groups
+
+features/bcs_deserialization.feature:154  It must not succeed if the uleb128 type is not a valid uleb128 <label>
+  line 155  not redundant  Given bytes <bytes>
+            without it, line 156 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 156  not redundant  When I deserialize as uleb128
+            without it, line 157 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.0 s baseline, 2 runs 4.0 s alone, 1 runs 2.4 s groups
+
+features/bcs_deserialization.feature:164  It must be able to deserialize <label> as fixed bytes with length <length>
+  line 165  not redundant  Given bytes <bytes>
+            without it, line 167 fails: Expected 0x but got 'Context' object has no attribute 'input'  [check fails]
+  line 166  not redundant  When I deserialize as fixed bytes with length <length>
+            without it, line 167 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.3 s alone, 1 runs 1.6 s groups
+
+features/bcs_deserialization.feature:176  It must not succeed deserializing fixed bytes, if the input is too short
+  line 177  redundant      Given bytes 0x00
+            coverage: weak, 8 product lines run only because of it: endless_sdk/bcs.py:54, 55, 73, 139, 140, 141, 142, 145
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line 178  not redundant  When I deserialize as fixed bytes with length 2
+            without it, line 179 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: line 177
+  cost: 3 runs 5.3 s baseline, 2 runs 3.2 s alone, 1 runs 1.6 s groups, 2 runs 10.2 s coverage, 6 runs 13.7 s mutation
+
+features/bcs_deserialization.feature:181  It must be able to deserialize <label> as bytes
+  line 182  not redundant  Given bytes <bytes>
+            without it, line 183 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 183  not redundant  When I deserialize as bytes
+            without it, line 184 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 3.7 s alone, 1 runs 1.6 s groups
+
+features/bcs_deserialization.feature:195  It must be able to deserialize <label> as a string <value> from <bytes>
+  line 196  not redundant  Given bytes <bytes>
+            without it, line 197 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 197  not redundant  When I deserialize as string
+            without it, line 198 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.4 s baseline, 2 runs 3.5 s alone, 1 runs 2.1 s groups
+
+features/bcs_deserialization.feature:210  It must be able to deserialize <label> as a sequence of <type>
+  line 211  not redundant  Given bytes <bytes>
+            without it, line 212 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 212  not redundant  When I deserialize as sequence of <type>
+            without it, line 213 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.9 s baseline, 2 runs 3.6 s alone, 1 runs 2.4 s groups
+
+features/bcs_deserialization.feature:248  It must not succeed if there are not enough bytes to deserialize <label>
+  line 249  not redundant  Given bytes <bytes>
+            without it, line 250 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 250  not redundant  When I deserialize as <type>
+            without it, line 251 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 2 runs 3.4 s alone, 1 runs 2.2 s groups
+
+features/bcs_serialization.feature:15  It must be able to serialize <label> as an address
+  line  16  not redundant  Given address <value>
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  17  not redundant  When I serialize as address
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 4.3 s alone, 1 runs 2.0 s groups
+
+features/bcs_serialization.feature:27  It must be able to serialize <value> as a bool
+  line  28  not redundant  Given bool <value>
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  29  not redundant  When I serialize as bool
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.2 s baseline, 2 runs 3.5 s alone, 1 runs 2.2 s groups
+
+features/bcs_serialization.feature:37  It must be able to serialize <label> as an u8
+  line  38  not redundant  Given u8 <value>
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  39  not redundant  When I serialize as u8
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.4 s baseline, 2 runs 3.9 s alone, 1 runs 1.4 s groups
+
+features/bcs_serialization.feature:48  It must be able to serialize <label> as an u16
+  line  49  not redundant  Given u16 <value>
+            without it, line 50 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  50  not redundant  When I serialize as u16
+            without it, line 51 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.9 s baseline, 2 runs 3.4 s alone, 1 runs 1.7 s groups
+
+features/bcs_serialization.feature:61  It must be able to serialize <label> as an u32
+  line  62  not redundant  Given u32 <value>
+            without it, line 63 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  63  not redundant  When I serialize as u32
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.3 s baseline, 2 runs 3.1 s alone, 1 runs 1.6 s groups
+
+features/bcs_serialization.feature:78  It must be able to serialize <label> as an u64
+  line  79  not redundant  Given u64 <value>
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  80  not redundant  When I serialize as u64
+            without it, line 81 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.9 s alone, 1 runs 1.9 s groups
+
+features/bcs_serialization.feature:97  It must be able to serialize <label> as an u128
+  line  98  not redundant  Given u128 <value>
+            without it, line 99 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line  99  not redundant  When I serialize as u128
+            without it, line 100 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 2 runs 3.7 s alone, 1 runs 1.5 s groups
+
+features/bcs_serialization.feature:115  It must be able to serialize <label> as an u256
+  line 116  not redundant  Given u256 <value>
+            without it, line 117 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 117  not redundant  When I serialize as u256
+            without it, line 118 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.6 s baseline, 2 runs 4.5 s alone, 1 runs 1.8 s groups
+
+features/bcs_serialization.feature:129  It must be able to serialize <label> as an uleb128
+  line 130  not redundant  Given u32 <value>
+            without it, line 131 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 131  not redundant  When I serialize as uleb128
+            without it, line 132 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.8 s baseline, 2 runs 3.6 s alone, 1 runs 2.2 s groups
+
+features/bcs_serialization.feature:148  It must be able to serialize <label> as fixed bytes
+  line 149  not redundant  Given bytes <value>
+            without it, line 150 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 150  not redundant  When I serialize as fixed bytes with length <length>
+            without it, line 151 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 5.0 s baseline, 2 runs 4.0 s alone, 1 runs 1.8 s groups
+
+features/bcs_serialization.feature:159  It must be able to serialize <label> as bytes
+  line 160  not redundant  Given bytes <value>
+            without it, line 161 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 161  not redundant  When I serialize as bytes
+            without it, line 162 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.2 s baseline, 2 runs 3.9 s alone, 1 runs 2.6 s groups
+
+features/bcs_serialization.feature:172  It must be able to serialize <label> as a string
+  line 173  not redundant  Given string <value>
+            without it, line 174 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 174  not redundant  When I serialize as string
+            without it, line 175 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.9 s baseline, 2 runs 4.2 s alone, 1 runs 1.6 s groups
+
+features/bcs_serialization.feature:188  It must be able to serialize <label> as a sequence of <type>
+  line 189  not redundant  Given sequence of <type> <value>
+            without it, line 190 crashes: AttributeError: 'Context' object has no attribute 'input'  [step breaks]
+  line 190  not redundant  When I serialize as sequence of <type>
+            without it, line 191 crashes: AttributeError: 'Context' object has no attribute 'output'  [check crashes]
+  removable together: none
+  cost: 3 runs 6.3 s baseline, 2 runs 4.4 s alone, 1 runs 1.8 s groups
+
+=== 34 scenarios, 34 analysed, 0 left out
+68 steps checked, 2 redundant alone, 66 not redundant, 2 removable together
+why the needed steps are needed: 34 check crashes, 30 step breaks, 2 check fails
+group search: 34 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 2 redundant steps: 2 weak; 0 groups: -
+mutation: 12 mutants, 2 found by the unchanged scenario; finds lost without a redundant step: 2 of 2, without the group: 0 of 0
+
+cost: 102 runs 181.5 s baseline, 68 runs 123.7 s alone, 34 runs 60.7 s groups, 4 runs 20.4 s coverage, 12 runs 27.6 s mutation
+total: 220 runs of Behave in 414.0 s

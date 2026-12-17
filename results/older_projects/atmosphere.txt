@@ -1,0 +1,442 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\atmosphere
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_app_atmosphere\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/cmdline.allocation_source.feature:6  Show all of my allocation sources
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line   8  not redundant  When I run "atmo allocation source list"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 16.7 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 11.9 s coverage, 8 runs 33.7 s mutation
+
+features/cmdline.allocation_source.feature:19  Show all the details for a particular allocation source
+  line  20  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  21  not redundant  When I run "atmo allocation source show e5b79ebd-a6a0-4069-945f-6488785794a4"
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 20
+  cost: 3 runs 12.9 s baseline, 2 runs 5.6 s alone, 1 runs 1.5 s groups, 2 runs 12.1 s coverage, 8 runs 27.3 s mutation
+
+features/cmdline.groups.feature:6  Show all my groups
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line   8  not redundant  When I run "atmo group list"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 13.0 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 12.0 s coverage, 7 runs 26.1 s mutation
+
+features/cmdline.groups.feature:19  Show all the details for group 'eriksf'
+  line  20  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  21  not redundant  When I run "atmo group show 7dccc792-5490-466a-8704-0b7edd54c8f2"
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 20
+  cost: 3 runs 13.0 s baseline, 2 runs 5.7 s alone, 1 runs 1.4 s groups, 2 runs 11.9 s coverage, 7 runs 29.1 s mutation
+
+features/cmdline.help.feature:7  Use atmo --help
+  left out: does not pass when run alone ('failed',)
+
+features/cmdline.identity.feature:6  Show all of my identities
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line   8  not redundant  When I run "atmo identity list"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 13.2 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 12.3 s coverage, 8 runs 33.7 s mutation
+
+features/cmdline.identity.feature:20  Show all the details for a particular identity
+  line  21  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 2 of the 4 it finds (6 made)
+  line  22  not redundant  When I run "atmo identity show a5a6140d-1122-4581-87dc-bd9704fa07ec"
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 21
+  cost: 3 runs 14.0 s baseline, 2 runs 5.9 s alone, 1 runs 1.7 s groups, 2 runs 12.2 s coverage, 8 runs 25.0 s mutation
+
+features/cmdline.images.feature:6  Show all the available images
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   8  not redundant  When I run "atmo image list"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 13.4 s baseline, 2 runs 5.9 s alone, 1 runs 1.4 s groups, 2 runs 12.7 s coverage, 9 runs 35.3 s mutation
+
+features/cmdline.images.feature:28  Show all the available images filtered by tag 'docker'
+  line  29  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  30  not redundant  When I run "atmo image list --tag-name docker"
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 29
+  cost: 3 runs 13.1 s baseline, 2 runs 5.9 s alone, 1 runs 1.6 s groups, 2 runs 12.3 s coverage, 7 runs 23.8 s mutation
+
+features/cmdline.images.feature:51  Show all the available images filtered by creator 'jfischer'
+  line  52  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line  53  not redundant  When I run "atmo image list --created-by jfischer"
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 52
+  cost: 3 runs 13.2 s baseline, 2 runs 5.9 s alone, 1 runs 1.5 s groups, 2 runs 12.3 s coverage, 7 runs 26.4 s mutation
+
+features/cmdline.images.feature:72  Show all the available images by searching with text 'galaxy'
+  line  73  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  74  not redundant  When I run "atmo image search galaxy"
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 73
+  cost: 3 runs 13.1 s baseline, 2 runs 5.9 s alone, 1 runs 1.5 s groups, 2 runs 12.3 s coverage, 9 runs 28.2 s mutation
+
+features/cmdline.images.feature:87  Show all the details for image 'BioLinux 8'
+  line  88  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  89  not redundant  When I run "atmo image show ca948f10-c47e-5d06-a2b0-1674cfc002ee"
+            without it, line 90 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 88
+  cost: 3 runs 25.4 s baseline, 2 runs 9.9 s alone, 1 runs 1.5 s groups, 2 runs 20.3 s coverage, 8 runs 48.8 s mutation
+
+features/cmdline.images.feature:122  Show all the details for image 'BioLinux 8' with all versions
+  line 123  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 124  not redundant  When I run "atmo image show ca948f10-c47e-5d06-a2b0-1674cfc002ee --show-all-versions"
+            without it, line 125 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 123
+  cost: 3 runs 13.5 s baseline, 2 runs 6.2 s alone, 1 runs 1.5 s groups, 2 runs 12.6 s coverage, 7 runs 26.7 s mutation
+
+features/cmdline.images.feature:165  Show all the details for image version 'BioLinux 8 version 1.7'
+  line 166  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line 167  not redundant  When I run "atmo image version show 40440e67-8644-4949-ba2f-b36c66f9d40b"
+            without it, line 168 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 166
+  cost: 3 runs 13.6 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 12.8 s coverage, 6 runs 27.9 s mutation
+
+features/cmdline.images.feature:195  Show all the available image versions for image 'BioLinux 8'
+  line 196  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 197  not redundant  When I run "atmo image version list ca948f10-c47e-5d06-a2b0-1674cfc002ee"
+            without it, line 198 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 196
+  cost: 3 runs 19.3 s baseline, 2 runs 7.9 s alone, 1 runs 1.5 s groups, 2 runs 16.4 s coverage, 7 runs 47.6 s mutation
+
+features/cmdline.instances.feature:6  Show all of my instances
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line   8  not redundant  When I run "atmo instance list"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 13.5 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 12.9 s coverage, 7 runs 30.5 s mutation
+
+features/cmdline.instances.feature:19  Show all the details for my instance '366c9960-0313-497c-9597-dac29fdd63a9'
+  line  20  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  21  not redundant  When I run "atmo instance show 366c9960-0313-497c-9597-dac29fdd63a9"
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 20
+  cost: 3 runs 13.5 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 12.8 s coverage, 8 runs 32.2 s mutation
+
+features/cmdline.instances.feature:58  Show all the available actions for my instance '366c9960-0313-497c-9597-dac29fdd63a9'
+  line  59  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  60  not redundant  When I run "atmo instance actions 366c9960-0313-497c-9597-dac29fdd63a9"
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 59
+  cost: 3 runs 14.0 s baseline, 2 runs 6.3 s alone, 1 runs 1.5 s groups, 2 runs 12.9 s coverage, 8 runs 28.7 s mutation
+
+features/cmdline.instances.feature:82  Create an instance named 'myfirstinstance'
+  line  83  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  84  not redundant  When I run "atmo instance create --identity a5a6140d-1122-4581-87dc-bd9704fa07ec --size-alias 100 --project 7c8d34b1-1b2d-4f7f-bd62-4e0929295fd4 --source-alias ec4fb434-a7b7-4c57-b882-0a1bf34506df --allocation-source-id f4cca788-e039-4f82-bc77-9fb92141eca6 myfirstinstance"
+            without it, line 85 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 83
+  cost: 3 runs 13.5 s baseline, 2 runs 6.1 s alone, 1 runs 1.5 s groups, 2 runs 12.8 s coverage, 7 runs 25.0 s mutation
+
+features/cmdline.instances.feature:104  Create an instance named 'myfirstinstance' by supplying image UUID
+  line 105  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 106  not redundant  When I run "atmo instance create --identity 32e3354c-03cc-40e1-8c33-02bc7f6be299 --size-alias 100 --project 7c8d34b1-1b2d-4f7f-bd62-4e0929295fd4 --image ca948f10-c47e-5d06-a2b0-1674cfc002ee --allocation-source-id f4cca788-e039-4f82-bc77-9fb92141eca6 myfirstinstance"
+            without it, line 107 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 105
+  cost: 3 runs 31.8 s baseline, 2 runs 12.2 s alone, 1 runs 1.6 s groups, 2 runs 24.9 s coverage, 7 runs 57.6 s mutation
+
+features/cmdline.instances.feature:126  Suspend an instance named 'myfirstinstance'
+  line 127  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 128  not redundant  When I run "atmo instance suspend d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 129 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 127
+  cost: 3 runs 19.6 s baseline, 2 runs 8.1 s alone, 1 runs 1.5 s groups, 2 runs 16.6 s coverage, 7 runs 30.9 s mutation
+
+features/cmdline.instances.feature:135  Resume an instance named 'myfirstinstance'
+  line 136  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line 137  not redundant  When I run "atmo instance resume d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 138 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 136
+  cost: 3 runs 19.7 s baseline, 2 runs 8.1 s alone, 1 runs 1.6 s groups, 2 runs 16.7 s coverage, 7 runs 47.7 s mutation
+
+features/cmdline.instances.feature:144  Stop an instance named 'myfirstinstance'
+  line 145  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 146  not redundant  When I run "atmo instance stop d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 147 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 145
+  cost: 3 runs 19.9 s baseline, 2 runs 8.2 s alone, 1 runs 1.7 s groups, 2 runs 17.3 s coverage, 7 runs 42.4 s mutation
+
+features/cmdline.instances.feature:153  Start an instance named 'myfirstinstance'
+  line 154  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 155  not redundant  When I run "atmo instance start d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 156 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 154
+  cost: 3 runs 19.6 s baseline, 2 runs 8.1 s alone, 1 runs 1.6 s groups, 2 runs 17.1 s coverage, 7 runs 42.8 s mutation
+
+features/cmdline.instances.feature:162  Reboot an instance named 'myfirstinstance'
+  line 163  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 164  not redundant  When I run "atmo instance reboot d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 165 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 163
+  cost: 3 runs 20.1 s baseline, 2 runs 8.1 s alone, 1 runs 1.6 s groups, 2 runs 16.8 s coverage, 7 runs 42.4 s mutation
+
+features/cmdline.instances.feature:171  Redeploy an instance named 'myfirstinstance'
+  line 172  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 173  not redundant  When I run "atmo instance redeploy d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 174 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 172
+  cost: 3 runs 19.9 s baseline, 2 runs 8.8 s alone, 1 runs 1.5 s groups, 2 runs 17.1 s coverage, 7 runs 42.4 s mutation
+
+features/cmdline.instances.feature:180  Shelve an instance named 'myfirstinstance'
+  line 181  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 182  not redundant  When I run "atmo instance shelve d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 183 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 181
+  cost: 3 runs 20.1 s baseline, 2 runs 8.1 s alone, 1 runs 1.5 s groups, 2 runs 17.0 s coverage, 7 runs 26.6 s mutation
+
+features/cmdline.instances.feature:189  Unshelve an instance named 'myfirstinstance'
+  line 190  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line 191  not redundant  When I run "atmo instance unshelve d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 192 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 190
+  cost: 3 runs 19.8 s baseline, 2 runs 8.2 s alone, 1 runs 1.5 s groups, 2 runs 17.0 s coverage, 6 runs 36.2 s mutation
+
+features/cmdline.instances.feature:198  Attach a volume to an instance named 'myfirstinstance'
+  line 199  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line 200  not redundant  When I run "atmo instance attach --volume-id b94a0146-10d3-4c91-8482-3c9758c81ddf d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 201 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 199
+  cost: 3 runs 13.8 s baseline, 2 runs 6.2 s alone, 1 runs 1.7 s groups, 2 runs 13.0 s coverage, 7 runs 23.7 s mutation
+
+features/cmdline.instances.feature:207  Detach a volume to an instance named 'myfirstinstance'
+  line 208  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line 209  not redundant  When I run "atmo instance detach --volume-id b94a0146-10d3-4c91-8482-3c9758c81ddf d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 210 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 208
+  cost: 3 runs 14.0 s baseline, 2 runs 6.3 s alone, 1 runs 1.6 s groups, 2 runs 13.2 s coverage, 7 runs 21.1 s mutation
+
+features/cmdline.instances.feature:216  Show the history for my instance 'eb95b7e9-9c56-479b-9d81-b93292a9078a'
+  line 217  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 218  not redundant  When I run "atmo instance history eb95b7e9-9c56-479b-9d81-b93292a9078a"
+            without it, line 219 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 217
+  cost: 3 runs 14.1 s baseline, 2 runs 6.2 s alone, 1 runs 1.7 s groups, 2 runs 12.6 s coverage, 8 runs 26.6 s mutation
+
+features/cmdline.instances.feature:251  Delete an instance named 'myfirstinstance'
+  line 252  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line 253  not redundant  When I run "atmo instance delete --force d09d7999-f341-46af-a2ad-bdbecdf28d6a"
+            without it, line 254 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 252
+  cost: 3 runs 13.6 s baseline, 2 runs 6.4 s alone, 1 runs 1.6 s groups, 2 runs 12.9 s coverage, 8 runs 38.2 s mutation
+
+features/cmdline.maintenance_record.feature:6  Show all of the maintenance records
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   8  not redundant  When I run "atmo maintenance record list --show-all"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 13.6 s baseline, 2 runs 6.3 s alone, 1 runs 1.5 s groups, 2 runs 13.1 s coverage, 7 runs 27.4 s mutation
+
+features/cmdline.maintenance_record.feature:36  Show the active maintenance records
+  line  37  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  38  not redundant  When I run "atmo maintenance record list"
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 37
+  cost: 3 runs 14.1 s baseline, 2 runs 6.2 s alone, 1 runs 1.5 s groups, 2 runs 13.3 s coverage, 8 runs 29.1 s mutation
+
+features/cmdline.maintenance_record.feature:44  Show all the details for a particular maintenance record
+  line  45  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  46  not redundant  When I run "atmo maintenance record show 19"
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 45
+  cost: 3 runs 13.5 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 13.1 s coverage, 8 runs 31.7 s mutation
+
+features/cmdline.projects.feature:7  Show all of my projects
+  line   8  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 4 it finds (6 made)
+  line   9  not redundant  When I run "atmo project list"
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 13.6 s baseline, 2 runs 6.0 s alone, 1 runs 1.6 s groups, 2 runs 12.6 s coverage, 9 runs 33.0 s mutation
+
+features/cmdline.projects.feature:21  Show all the details for project 'myfirstproject'
+  line  22  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  23  not redundant  When I run "atmo project show 7c8d34b1-1b2d-4f7f-bd62-4e0929295fd4"
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 22
+  cost: 3 runs 13.6 s baseline, 2 runs 6.0 s alone, 1 runs 1.6 s groups, 2 runs 12.6 s coverage, 9 runs 35.9 s mutation
+
+features/cmdline.projects.feature:47  Create a project named 'myfirstproject'
+  line  48  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  49  not redundant  When I run "atmo project create --description 'my first project' myfirstproject --owner 'eriksf'"
+            without it, line 50 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 48
+  cost: 3 runs 13.1 s baseline, 2 runs 5.8 s alone, 1 runs 1.5 s groups, 2 runs 11.9 s coverage, 9 runs 28.0 s mutation
+
+features/cmdline.provider.feature:6  Show all of the cloud providers
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line   8  not redundant  When I run "atmo provider list"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 13.1 s baseline, 2 runs 5.8 s alone, 1 runs 1.5 s groups, 2 runs 12.4 s coverage, 8 runs 21.9 s mutation
+
+features/cmdline.provider.feature:19  Show all the details for a particular cloud provider
+  line  20  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 2 it finds (6 made)
+  line  21  not redundant  When I run "atmo provider show e367f6fa-e834-4fe6-873c-bba4344d1464"
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 20
+  cost: 3 runs 13.1 s baseline, 2 runs 5.9 s alone, 1 runs 1.4 s groups, 2 runs 13.0 s coverage, 7 runs 29.2 s mutation
+
+features/cmdline.sizes.feature:6  Show all the available sizes (instance configurations)
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 2 of the 3 it finds (6 made)
+  line   8  not redundant  When I run "atmo size list"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 13.2 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 11.9 s coverage, 7 runs 20.2 s mutation
+
+features/cmdline.sizes.feature:24  Show all the available sizes (instance configurations) filtered by a provider
+  line  25  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  line  26  not redundant  When I run "atmo size list --provider-id 2"
+            without it, line 27 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 25
+  cost: 3 runs 13.1 s baseline, 2 runs 6.0 s alone, 1 runs 1.5 s groups, 2 runs 12.1 s coverage, 6 runs 25.3 s mutation
+
+features/cmdline.sizes.feature:32  Show all the details for size m1.large
+  line  33  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  34  not redundant  When I run "atmo size show 013efc26-de0d-4455-aaf9-023a6c9138de"
+            without it, line 35 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 33
+  cost: 3 runs 13.1 s baseline, 2 runs 6.0 s alone, 1 runs 1.6 s groups, 2 runs 12.7 s coverage, 6 runs 28.4 s mutation
+
+features/cmdline.version.feature:6  Show the atmosphere version
+  line   7  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line   8  not redundant  When I run "atmo version"
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 7
+  cost: 3 runs 13.2 s baseline, 2 runs 5.7 s alone, 1 runs 1.5 s groups, 2 runs 12.2 s coverage, 9 runs 35.6 s mutation
+
+features/cmdline.volumes.feature:7  Show all of my volumes
+  line   8  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line   9  not redundant  When I run "atmo volume list"
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 31.8 s baseline, 2 runs 11.9 s alone, 1 runs 1.4 s groups, 2 runs 24.5 s coverage, 8 runs 57.5 s mutation
+
+features/cmdline.volumes.feature:20  Show all the details for volume 'myfirstvolume'
+  line  21  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  22  not redundant  When I run "atmo volume show 78b1ed8a-f661-4be7-91e8-2659f5f81549"
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 21
+  cost: 3 runs 31.6 s baseline, 2 runs 11.8 s alone, 1 runs 1.4 s groups, 2 runs 24.5 s coverage, 8 runs 58.3 s mutation
+
+features/cmdline.volumes.feature:45  Create a volume named 'mydata'
+  line  46  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  line  47  not redundant  When I run "atmo volume create --identity 8e735cfe-efd7-4d6a-a131-3af3d781533d --size 1 --project 6a463e48-97e0-45c6-a1aa-923d5b95fcf8 --description 'my data volume' mydata"
+            without it, line 48 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 46
+  cost: 3 runs 13.3 s baseline, 2 runs 5.9 s alone, 1 runs 1.5 s groups, 2 runs 12.5 s coverage, 8 runs 34.1 s mutation
+
+features/cmdline.volumes.feature:66  Delete a volume named 'mydata'
+  line  67  redundant      Given a new working directory
+            coverage: weak, 11 product lines run only because of it: behave4cmd0/pathutil.py:60, 61, 62, 63, 64, 71, 72, 128, 129, 130 and 1 more
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  68  not redundant  When I run "atmo volume delete --force cfa848b6-f37c-40d7-8f75-580fd3c6be06"
+            without it, line 69 crashes: AttributeError: 'Context' object has no attribute 'command_result'  [check crashes]
+  removable together: line 67
+  cost: 3 runs 13.7 s baseline, 2 runs 6.0 s alone, 1 runs 1.4 s groups, 2 runs 12.5 s coverage, 7 runs 26.4 s mutation
+
+=== 48 scenarios, 47 analysed, 1 left out
+94 steps checked, 47 redundant alone, 47 not redundant, 47 removable together
+why the needed steps are needed: 47 check crashes
+group search: 47 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 47 redundant steps: 47 weak; 0 groups: -
+mutation: 282 mutants, 108 found by the unchanged scenario; finds lost without a redundant step: 38 of 108, without the group: 0 of 0
+
+cost: 144 runs 764.8 s baseline, 94 runs 323.2 s alone, 47 runs 71.8 s groups, 94 runs 672.4 s coverage, 352 runs 1556.8 s mutation
+total: 731 runs of Behave in 3389.1 s

@@ -1,0 +1,52 @@
+Project:   C:\gh\cand_4_Dec\behavex
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\cand_4_Dec\behavex\.venv\Scripts\python.exe
+Features:  tests/features/allure_tags.feature
+Coverage:  coverage.py 7.18.0
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+tests/features/allure_tags.feature:7  Validate Allure formatter gracefully handles malformed label tags
+  line   8  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  When I run the behavex command with allure formatter on malformed tags test file
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 9.1 s baseline, 2 runs 4.6 s alone, 1 runs 1.7 s groups, 2 runs 11.5 s coverage, 7 runs 19.1 s mutation
+
+tests/features/allure_tags.feature:20  Validate Allure formatter handles mixed valid and invalid tags
+  line  21  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 3 it finds (6 made)
+  line  22  not redundant  When I run the behavex command with allure formatter on mixed tags scenarios
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 21
+  cost: 3 runs 8.9 s baseline, 2 runs 4.0 s alone, 1 runs 1.5 s groups, 2 runs 10.9 s coverage, 9 runs 15.8 s mutation
+
+tests/features/allure_tags.feature:32  Validate Allure formatter processes valid tags correctly (baseline)
+  line  33  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line  34  not redundant  When I run the behavex command with allure formatter on valid tags test file
+            without it, line 35 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 33
+  cost: 3 runs 8.5 s baseline, 2 runs 4.3 s alone, 1 runs 1.2 s groups, 2 runs 10.8 s coverage, 7 runs 18.9 s mutation
+
+tests/features/allure_tags.feature:44  Validate Allure formatter robustness with edge case tags
+  line  45  redundant      Given I have installed behavex
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 0 it finds (6 made)
+  line  46  not redundant  When I run the behavex command with allure formatter on edge case malformed tags
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'result'  [check crashes]
+  removable together: line 45
+  cost: 3 runs 9.7 s baseline, 2 runs 4.2 s alone, 1 runs 1.7 s groups, 2 runs 11.6 s coverage, 6 runs 20.3 s mutation
+
+=== 4 scenarios, 4 analysed, 0 left out
+8 steps checked, 4 redundant alone, 4 not redundant, 4 removable together
+why the needed steps are needed: 4 check crashes
+group search: 4 scenarios with the exact search (every set tried: the largest group), 0 with ddmin + pair check (more Given/When steps)
+coverage: 4 redundant steps: 4 strong; 0 groups: -
+mutation: 24 mutants, 5 found by the unchanged scenario; finds lost without a redundant step: 0 of 5, without the group: 0 of 0
+
+cost: 12 runs 36.2 s baseline, 8 runs 17.1 s alone, 4 runs 6.0 s groups, 8 runs 44.7 s coverage, 29 runs 74.2 s mutation
+total: 61 runs of Behave in 178.2 s

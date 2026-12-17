@@ -1,0 +1,31 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/execution_summary.feature,7,behavex/utils.py:535,no,"if hasattr(scenario, 'effective_tags'):",if False:,no,step 14,,no
+behavex,tests/features/execution_summary.feature,7,behavex/global_vars.py:13,no,self._execution_path = os.environ.get('BEHAVEX_PATH'),pass,yes,step 14,yes,no
+behavex,tests/features/execution_summary.feature,7,behavex/conf_mgr.py:93,no,self.config = get_config(),pass,yes,step 14,yes,no
+behavex,tests/features/execution_summary.feature,7,behavex/conf_mgr.py:129,no,return result,pass,no,step 14,,no
+behavex,tests/features/execution_summary.feature,7,behavex/conf_mgr.py:120,no,keys = ['params'] + keys,pass,no,step 14,,no
+behavex,tests/features/execution_summary.feature,7,behavex/global_vars.py:34,no,self._execution_start_time = time.time(),pass,no,step 14,,no
+behavex,tests/features/execution_summary.feature,49,behavex/global_vars.py:19,no,"self._behave_tags_file = os.path.join('behave', 'behave.tags')",pass,yes,step 56,no,yes
+behavex,tests/features/execution_summary.feature,49,behavex/runner.py:87,no,include_name_match = None,pass,no,step 56,,no
+behavex,tests/features/execution_summary.feature,49,behavex/global_vars.py:148,no,major = int(version_parts[0]),pass,yes,step 56,no,yes
+behavex,tests/features/execution_summary.feature,49,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,step 56,yes,no
+behavex,tests/features/execution_summary.feature,49,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,yes,step 56,no,yes
+behavex,tests/features/execution_summary.feature,49,behavex/outputs/report_utils.py:37,no,behave_tag_parser_available = True,pass,no,step 56,,no
+behavex,tests/features/execution_summary.feature,63,behavex/runner.py:85,no,match_include = None,pass,no,step 66,,no
+behavex,tests/features/execution_summary.feature,63,behavex/conf_mgr.py:93,no,self.config = get_config(),pass,yes,step 66,yes,no
+behavex,tests/features/execution_summary.feature,63,behavex/utils.py:710,no,"result = re.search(pattern, tag, re.IGNORECASE)",pass,no,step 66,,no
+behavex,tests/features/execution_summary.feature,63,behavex/utils.py:531,no,if type(scenario) is dict:,if False:,no,step 66,,no
+behavex,tests/features/execution_summary.feature,63,behavex/__init__.py:11,no,os.environ['BEHAVEX_PATH'] = os.path.dirname(os.path.realpath(__file__)),pass,no,step 66,,no
+behavex,tests/features/execution_summary.feature,63,behavex/outputs/formatters/allure_behavex_formatter.py:54,no,DEFAULT_OUTPUT_DIR = 'allure-results',pass,no,step 66,,no
+behavex,tests/features/execution_summary.feature,69,behavex/global_vars.py:118,no,if self._behave_version is None:,if False:,yes,step 72,no,yes
+behavex,tests/features/execution_summary.feature,69,behavex/outputs/report_utils.py:330,no,tags_filter = get_test_execution_tags(),pass,yes,step 72,no,yes
+behavex,tests/features/execution_summary.feature,69,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,yes,step 72,no,yes
+behavex,tests/features/execution_summary.feature,69,behavex/runner.py:1330,no,_bhx_worker_hooks_looked_up = False,pass,no,step 72,,no
+behavex,tests/features/execution_summary.feature,69,behavex/runner.py:84,no,"os.environ.setdefault('EXECUTION_CODE', '1')",pass,no,step 72,,no
+behavex,tests/features/execution_summary.feature,69,behavex/conf_mgr.py:84,no,validator = Validator(),pass,yes,step 72,yes,no
+behavex,tests/features/execution_summary.feature,79,behavex/conf_mgr.py:145,no,"if config_value not in (None, '', [], {}):",if False:,no,step 86,,no
+behavex,tests/features/execution_summary.feature,79,behavex/global_vars.py:134,no,return self._tag_expression_version,pass,no,step 86,,no
+behavex,tests/features/execution_summary.feature,79,behavex/conf_mgr.py:134,no,arg = key_chain.split('.')[-1],pass,yes,step 86,no,yes
+behavex,tests/features/execution_summary.feature,79,behavex/utils.py:591,no,if key == 'evidence_path':,if False:,no,step 86,,no
+behavex,tests/features/execution_summary.feature,79,behavex/global_vars.py:148,no,major = int(version_parts[0]),pass,yes,step 86,no,yes
+behavex,tests/features/execution_summary.feature,79,behavex/conf_mgr.py:133,no,if not arg:,if False:,yes,step 86,no,yes

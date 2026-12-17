@@ -1,0 +1,5 @@
+﻿project,feature,scenario_line,scenario,line,keyword,text,verdict,in_group,kind,reason,search,all_hidden_passes,coverage,lost_lines,mutants_found,mutants_lost,code,theme,note
+up-java,up-spec/basics/uuri_pattern_matching.feature,16,,22,Given,a URI string <uri>,not redundant,no,check fails,line 24 fails: java.lang.AssertionError,exact,no,,,,,,,
+up-java,up-spec/basics/uuri_pattern_matching.feature,16,,23,When,deserializing the URI to a UUri,not redundant,no,check fails,line 24 fails: java.lang.AssertionError,exact,no,,,,,,,
+up-java,up-spec/basics/uuri_pattern_matching.feature,49,,55,Given,a URI string <uri>,not redundant,no,check fails,line 57 fails: java.lang.AssertionError,exact,no,,,,,,,
+up-java,up-spec/basics/uuri_pattern_matching.feature,49,,56,When,deserializing the URI to a UUri,not redundant,no,check fails,line 57 fails: java.lang.AssertionError,exact,no,,,,,,,

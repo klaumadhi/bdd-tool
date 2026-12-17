@@ -1,0 +1,1713 @@
+Project:   C:\Users\PC\Desktop\bdd-tool-current\Projects_for_later\python-docx
+Framework: behave (no Cucumber in a package.json, pom.xml or Gemfile)
+Runner:    C:\gh\venv_docx\Scripts\python.exe
+Features:  features
+Coverage:  coverage.py 7.17.1
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/api-open-document.feature:7  Open a specified document
+  line   8  redundant      Given I have python-docx installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 1 it finds (6 made)
+  line   9  not redundant  When I call docx.Document() with the path of a .docx file
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: line 8
+  cost: 3 runs 4.0 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups, 2 runs 8.7 s coverage, 7 runs 8.2 s mutation
+
+features/api-open-document.feature:13  Open the default document
+  line  14  redundant      Given I have python-docx installed
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  line  15  not redundant  When I call docx.Document() with no arguments
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: line 14
+  cost: 3 runs 2.9 s baseline, 2 runs 2.1 s alone, 1 runs 0.9 s groups, 2 runs 8.6 s coverage, 8 runs 9.3 s mutation
+
+features/blk-add-paragraph.feature:6  Add a paragraph using low-level text API
+  line   7  not redundant  Given a document
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   8  not redundant  When I add a paragraph
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'p'  [step breaks]
+  line   9  not redundant  And I add a run to the paragraph
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  10  not redundant  And I add text to the run
+            without it, line 12 fails: expected: python-docx was here!, got:  [check fails]
+  line  11  not redundant  And I save the document
+            without it, line 12 fails: expected: python-docx was here!, got:  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 5 runs 5.1 s alone, 18 runs 18.1 s groups
+
+features/blk-add-table.feature:6  Access a table
+  line   7  not redundant  Given a document containing a table
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/blk-add-table.feature:10  Add a table
+  line  11  not redundant  Given a document
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  12  not redundant  When I add a table
+            without it, line 13 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.9 s alone, 1 runs 1.1 s groups
+
+features/blk-iter-inner-content.feature:7  Document.iter_inner_content()
+  line   8  not redundant  Given a Document object with paragraphs and tables
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/blk-iter-inner-content.feature:12  Header.iter_inner_content()
+  line  13  not redundant  Given a Header object with paragraphs and tables
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'header'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/blk-iter-inner-content.feature:17  Footer.iter_inner_content()
+  line  18  not redundant  Given a Footer object with paragraphs and tables
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'footer'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/blk-iter-inner-content.feature:22  _Cell.iter_inner_content()
+  line  23  not redundant  Given a _Cell object with paragraphs and tables
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/cmt-mutations.feature:7  Comments.add_comment()
+  line   8  not redundant  Given a Comments object with 0 comments
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'comments'  [step breaks]
+  line   9  not redundant  When I assign comment = comments.add_comment()
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.9 s alone, 1 runs 1.1 s groups
+
+features/cmt-mutations.feature:17  Comments.add_comment() specifying author and initials
+  line  18  not redundant  Given a Comments object with 0 comments
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'comments'  [step breaks]
+  line  19  not redundant  When I assign comment = comments.add_comment(author="John Doe", initials="JD")
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/cmt-mutations.feature:24  Comment.add_paragraph() specifying text and style
+  line  25  not redundant  Given a default Comment object
+            without it, line 26 crashes: AttributeError: 'Context' object has no attribute 'comment'  [step breaks]
+  line  26  not redundant  When I assign paragraph = comment.add_paragraph(text, style)
+            without it, line 27 fails: expected len(comment.paragraphs) of 2, got 1  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/cmt-mutations.feature:33  Comment.add_paragraph() not specifying text or style
+  line  34  not redundant  Given a default Comment object
+            without it, line 35 crashes: AttributeError: 'Context' object has no attribute 'comment'  [step breaks]
+  line  35  not redundant  When I assign paragraph = comment.add_paragraph()
+            without it, line 36 fails: expected len(comment.paragraphs) of 2, got 1  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/cmt-mutations.feature:42  Add image to comment
+  line  43  not redundant  Given a default Comment object
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'comment'  [step breaks]
+  line  44  not redundant  When I assign paragraph = comment.add_paragraph()
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line  45  not redundant  And I assign run = paragraph.add_run()
+            without it, line 46 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  46  not redundant  And I call run.add_picture()
+            without it, line 47 fails: expected a single inner content element, got 0  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 4 runs 3.8 s alone, 11 runs 10.9 s groups
+
+features/cmt-mutations.feature:50  update Comment.author
+  line  51  not redundant  Given a Comment object
+            without it, line 52 crashes: AttributeError: 'Context' object has no attribute 'comment'  [step breaks]
+  line  52  not redundant  When I assign "Jane Smith" to comment.author
+            without it, line 53 fails: expected author 'Jane Smith', got 'Steve Canny'  [check fails]
+  removable together: none
+  cost: 3 runs 2.7 s baseline, 2 runs 2.0 s alone, 1 runs 0.9 s groups
+
+features/cmt-mutations.feature:56  update Comment.initials
+  line  57  not redundant  Given a Comment object
+            without it, line 58 crashes: AttributeError: 'Context' object has no attribute 'comment'  [step breaks]
+  line  58  not redundant  When I assign "JS" to comment.initials
+            without it, line 59 fails: expected initials 'JS', got 'SJC'  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 1.9 s alone, 1 runs 1.0 s groups
+
+features/cmt-props.feature:7  Comment.id
+  line   8  not redundant  Given a Comment object
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/cmt-props.feature:12  Comment.author
+  line  13  not redundant  Given a Comment object
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/cmt-props.feature:17  Comment.initials
+  line  18  not redundant  Given a Comment object
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/cmt-props.feature:22  Comment.timestamp
+  line  23  not redundant  Given a Comment object
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/cmt-props.feature:27  Comment.paragraphs[0].text
+  line  28  not redundant  Given a Comment object
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'comment'  [step breaks]
+  line  29  not redundant  When I assign para_text = comment.paragraphs[0].text
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'para_text'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 1.8 s alone, 1 runs 1.1 s groups
+
+features/cmt-props.feature:33  Retrieve embedded image from a comment
+  line  34  not redundant  Given a Comment object containing an embedded image
+            without it, line 35 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/doc-access-collections.feature:7  Access the inline shapes collection of a document
+  line   8  not redundant  Given a document having inline shapes
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/doc-access-collections.feature:12  Access the paragraphs in the document body as a list
+  line  13  not redundant  Given a document containing three paragraphs
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/doc-access-collections.feature:17  Access the section collection of a document
+  line  18  not redundant  Given a document having sections
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.8 s alone, 0 runs 0.0 s groups
+
+features/doc-access-collections.feature:22  Access the styles collection of a document
+  line  23  not redundant  Given a document having styles
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/doc-access-collections.feature:27  Access the tables collection of a document
+  line  28  not redundant  Given a document having three tables
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/doc-access-sections.feature:7  Access section in section collection
+  line   8  not redundant  Given a section collection containing 3 sections
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'sections'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/doc-add-comment.feature:7  Document.add_comment(runs, text, author, initials)
+  line   8  not redundant  Given a document having a comments part
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I assign comment = document.add_comment(runs, "A comment", "John Doe", "JD")
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.4 s alone, 1 runs 1.1 s groups
+
+features/doc-add-heading.feature:7  Add a heading specifying only its text
+  line   8  not redundant  Given a document having built-in styles
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I add a heading specifying only its text
+            without it, line 10 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.6 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/doc-add-heading.feature:14  Add a heading specifying level
+  line  15  not redundant  Given a document having built-in styles
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  16  not redundant  When I add a heading specifying level=<level>
+            without it, line 17 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.3 s alone, 1 runs 1.0 s groups
+
+features/doc-add-page-break.feature:7  Add a hard page break paragraph
+  line   8  not redundant  Given a blank document
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I add a page break to the document
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 1.9 s alone, 1 runs 1.0 s groups
+
+features/doc-add-paragraph.feature:7  Add an empty paragraph
+  line   8  not redundant  Given a blank document
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  redundant      When I add a paragraph without specifying text or style
+            coverage: weak, 35 product lines run only because of it: src/docx/blkcntnr.py:54, 55, 57, 59, 101, src/docx/document.py:119, src/docx/oxml/ns.py:33, 36, 37, 41 and 25 more
+            mutants: without it the scenario misses 1 of the 1 it finds (6 made)
+  removable together: line 9
+  cost: 3 runs 2.8 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups, 2 runs 8.7 s coverage, 6 runs 7.6 s mutation
+
+features/doc-add-paragraph.feature:13  Add a paragraph specifying its text
+  line  14  not redundant  Given a blank document
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  15  not redundant  When I add a paragraph specifying its text
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'paragraph_text'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/doc-add-paragraph.feature:19  Add a paragraph specifying its style
+  line  20  not redundant  Given a document
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  21  not redundant  When I add a paragraph specifying its style as a <style-spec>
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/doc-add-picture.feature:7  Add a picture at native size
+  line   8  not redundant  Given a blank document
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I add a picture specifying only the image file
+            without it, line 10 crashes: IndexError: inline shape index [0] out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/doc-add-picture.feature:14  Add a picture specifying both width and height
+  line  15  not redundant  Given a blank document
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  16  not redundant  When I add a picture specifying 1.75" width and 2.5" height
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'picture'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.0 s alone, 1 runs 0.9 s groups
+
+features/doc-add-picture.feature:21  Add a picture specifying only width
+  line  22  not redundant  Given a blank document
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  23  not redundant  When I add a picture specifying a width of 1.5 inches
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'picture'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 1.8 s alone, 1 runs 1.0 s groups
+
+features/doc-add-picture.feature:27  Add a picture specifying only height
+  line  28  not redundant  Given a blank document
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  29  not redundant  When I add a picture specifying a height of 1.5 inches
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'picture'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.0 s alone, 1 runs 1.1 s groups
+
+features/doc-add-section.feature:7  Add a landscape section to a portrait document
+  line   8  not redundant  Given a single-section document having portrait layout
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I add an even-page section to the document
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'section'  [step breaks]
+  line  10  not redundant  And I change the new section layout to landscape
+            without it, line 13 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 3 runs 3.0 s alone, 4 runs 4.0 s groups
+
+features/doc-add-section.feature:16  Document.add_section() adds a section that inherits headers and footers
+  line  17  not redundant  Given a single-section Document object with headers and footers as document
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  18  not redundant  When I execute section = document.add_section()
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 1.8 s alone, 1 runs 1.0 s groups
+
+features/doc-add-table.feature:7  Add a table specifying only row and column count
+  line   8  not redundant  Given a blank document
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I add a 2 x 2 table specifying only row and column count
+            without it, line 10 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.0 s alone, 1 runs 1.1 s groups
+
+features/doc-add-table.feature:16  Add a table specifying style
+  line  17  not redundant  Given a document having built-in styles
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  18  not redundant  When I add a 2 x 2 table specifying style 'Table Grid'
+            without it, line 19 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.0 s alone, 1 runs 0.8 s groups
+
+features/doc-comments.feature:8  Access document comments
+  line   9  not redundant  Given a document having <a-or-no> comments part
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/doc-comments.feature:18  Comments.__len__()
+  line  19  not redundant  Given a Comments object with <count> comments
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'comments'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/doc-comments.feature:28  Comments.__iter__()
+  line  29  not redundant  Given a Comments object with 4 comments
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'comments'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/doc-comments.feature:33  Comments.get()
+  line  34  not redundant  Given a Comments object with 4 comments
+            without it, line 35 crashes: AttributeError: 'Context' object has no attribute 'comments'  [step breaks]
+  line  35  not redundant  When I call comments.get(2)
+            without it, line 36 crashes: AttributeError: 'Context' object has no attribute 'comment'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/doc-coreprops.feature:7  read the core properties of a document
+  line   8  not redundant  Given a document having known core properties
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/doc-coreprops.feature:13  change the core properties of a document
+  line  14  not redundant  Given a document having known core properties
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  15  not redundant  When I assign new values to the properties
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'propvals'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/doc-coreprops.feature:19  a default core properties part is added if doc doesn't have one
+  line  20  not redundant  Given a document having no core properties part
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  21  redundant      When I access the core properties object
+            coverage: strong, no product line runs only because of it
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: line 21
+  cost: 3 runs 2.8 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups, 2 runs 8.6 s coverage, 8 runs 9.7 s mutation
+
+features/doc-settings.feature:8  Access document settings
+  line   9  not redundant  Given a document having <a-or-no> settings part
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/doc-settings.feature:18  Settings.odd_and_even_pages_header_footer getter
+  line  19  not redundant  Given a Settings object <with-or-without> odd and even page headers as settings
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'settings'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/doc-settings.feature:28  Settings.odd_and_even_pages_header_footer setter
+  line  29  not redundant  Given a Settings object <with-or-without> odd and even page headers as settings
+            without it, line 30 crashes: AttributeError: 'Context' object has no attribute 'settings'  [step breaks]
+  line  30  not redundant  When I assign <value> to settings.odd_and_even_pages_header_footer
+            without it, line 31 fails: settings.odd_and_even_pages_header_footer is True  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 1.9 s alone, 1 runs 1.1 s groups
+
+features/doc-styles.feature:7  Access style in style collection
+  line   8  not redundant  Given a document having <styles-state>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/hdr-header-footer.feature:7  _Header.is_linked_to_previous getter
+  line   8  not redundant  Given a _Header object <with-or-no> header definition as header
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'header'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/hdr-header-footer.feature:17  _Header.is_linked_to_previous setter
+  line  18  not redundant  Given a _Header object <with-or-no> header definition as header
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'header'  [step breaks]
+  line  19  not redundant  When I assign <value> to header.is_linked_to_previous
+            without it, line 20 fails: header.is_linked_to_previous is False  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/hdr-header-footer.feature:30  _Header inherits content
+  line  31  not redundant  Given a _Header object with a header definition as header
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'sections'  [step breaks]
+  line  32  not redundant  And the next _Header object with no header definition as header_2
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'header_2'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.2 s alone, 1 runs 0.9 s groups
+
+features/hdr-header-footer.feature:37  _Header text accepts style assignment
+  line  38  not redundant  Given a _Header object with a header definition as header
+            without it, line 39 crashes: AttributeError: 'Context' object has no attribute 'header'  [step breaks]
+  line  39  not redundant  When I assign "Normal" to header.paragraphs[0].style
+            without it, line 40 fails: header.paragraphs[0].style.name is Header  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.0 s alone, 1 runs 0.9 s groups
+
+features/hdr-header-footer.feature:43  _Header allows image insertion
+  line  44  not redundant  Given a _Run object from a header as run
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  45  redundant      When I call run.add_picture()
+            coverage: weak, 274 product lines run only because of it: src/docx/image/helpers.py:17, 18, 19, 20, 32, 33, 43, 44, 56, 57 and 264 more
+            mutants: without it the scenario misses 1 of the 3 it finds (6 made)
+  removable together: lines 44 and 45
+  together: coverage weak, 593 product lines run only because of the group: src/docx/__init__.py:38, 40, src/docx/api.py:26, 27, 28, 31, src/docx/blkcntnr.py:87, src/docx/document.py:36, 37, 38 and 583 more
+  together: mutants: without the group the scenario misses 3 of the 3 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 3.3 s baseline, 2 runs 2.1 s alone, 1 runs 1.1 s groups, 3 runs 12.9 s coverage, 8 runs 9.5 s mutation
+
+features/hdr-header-footer.feature:49  _Footer.is_linked_to_previous getter
+  line  50  not redundant  Given a _Footer object <with-or-no> footer definition as footer
+            without it, line 51 crashes: AttributeError: 'Context' object has no attribute 'footer'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/hdr-header-footer.feature:59  _Footer.is_linked_to_previous setter
+  line  60  not redundant  Given a _Footer object <with-or-no> footer definition as footer
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'footer'  [step breaks]
+  line  61  not redundant  When I assign <value> to footer.is_linked_to_previous
+            without it, line 62 fails: footer.is_linked_to_previous is False  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 1.9 s alone, 1 runs 1.1 s groups
+
+features/hdr-header-footer.feature:72  _Footer inherits content
+  line  73  not redundant  Given a _Footer object with a footer definition as footer
+            without it, line 74 crashes: AttributeError: 'Context' object has no attribute 'sections'  [step breaks]
+  line  74  not redundant  And the next _Footer object with no footer definition as footer_2
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'footer_2'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/hdr-header-footer.feature:79  _Footer text accepts style assignment
+  line  80  not redundant  Given a _Footer object with a footer definition as footer
+            without it, line 81 crashes: AttributeError: 'Context' object has no attribute 'footer'  [step breaks]
+  line  81  not redundant  When I assign "Normal" to footer.paragraphs[0].style
+            without it, line 82 fails: footer.paragraphs[0].style.name is Footer  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/hdr-header-footer.feature:85  _Footer allows image insertion
+  line  86  not redundant  Given a _Run object from a footer as run
+            without it, line 87 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  87  redundant      When I call run.add_picture()
+            coverage: weak, 274 product lines run only because of it: src/docx/image/helpers.py:17, 18, 19, 20, 32, 33, 43, 44, 56, 57 and 264 more
+            mutants: without it the scenario misses 0 of the 2 it finds (6 made)
+  removable together: lines 86 and 87
+  together: coverage weak, 594 product lines run only because of the group: src/docx/__init__.py:38, 40, src/docx/api.py:26, 27, 28, 31, src/docx/blkcntnr.py:87, src/docx/document.py:36, 37, 38 and 584 more
+  together: mutants: without the group the scenario misses 2 of the 2 it finds
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 3.1 s baseline, 2 runs 1.9 s alone, 1 runs 1.1 s groups, 3 runs 13.4 s coverage, 8 runs 9.5 s mutation
+
+features/hlk-props.feature:7  Hyperlink.address has the URL of the hyperlink
+  line   8  not redundant  Given a hyperlink
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'hyperlink'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/hlk-props.feature:12  Hyperlink.contains_page_break reports presence of page-break
+  line  13  not redundant  Given a hyperlink having <zero-or-more> rendered page breaks
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'hyperlink'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/hlk-props.feature:22  Hyperlink.fragment has the URI fragment of the hyperlink
+  line  23  not redundant  Given a hyperlink having a URI fragment
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'hyperlink'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/hlk-props.feature:27  Hyperlink.runs contains Run for each run in hyperlink
+  line  28  not redundant  Given a hyperlink having <zero-or-more> runs
+            without it, line 29 crashes: AttributeError: 'Context' object has no attribute 'hyperlink'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.8 s alone, 0 runs 0.0 s groups
+
+features/hlk-props.feature:38  Hyperlink.text has the visible text of the hyperlink
+  line  39  not redundant  Given a hyperlink
+            without it, line 40 crashes: AttributeError: 'Context' object has no attribute 'hyperlink'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/hlk-props.feature:43  Hyperlink.url is the full URL of an internet hyperlink
+  line  44  not redundant  Given a hyperlink having address <address> and fragment <fragment>
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'hyperlink'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.8 s alone, 0 runs 0.0 s groups
+
+features/img-characterize-image.feature:6  Characterize an image file
+  line   7  not redundant  Given the image file '<filename>'
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'image_path'  [step breaks]
+  line   8  not redundant  When I construct an image using the image path
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'image'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 2 runs 1.9 s alone, 1 runs 1.0 s groups
+
+features/num-access-numbering-part.feature:7  Get an existing numbering part from document
+  line   8  not redundant  Given a document having a numbering part
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I get the numbering part from the document
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'numbering_part'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.7 s baseline, 2 runs 2.2 s alone, 1 runs 1.0 s groups
+
+features/par-access-inner-content.feature:7  Paragraph.contains_page_break reports presence of page-break
+  line   8  not redundant  Given a paragraph having <zero-or-more> rendered page breaks
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.8 s alone, 0 runs 0.0 s groups
+
+features/par-access-inner-content.feature:18  Paragraph.hyperlinks contains Hyperlink for each link in paragraph
+  line  19  not redundant  Given a paragraph having <zero-or-more> hyperlinks
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/par-access-inner-content.feature:30  Paragraph.iter_inner_content() generates the paragraph's runs and hyperlinks
+  line  31  not redundant  Given a paragraph having three hyperlinks
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.8 s alone, 0 runs 0.0 s groups
+
+features/par-access-inner-content.feature:35  Paragraph.rendered_page_breaks contains paragraph RenderedPageBreaks
+  line  36  not redundant  Given a paragraph having <zero-or-more> rendered page breaks
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/par-access-inner-content.feature:47  Paragraph.text contains both run-text and hyperlink-text
+  line  48  not redundant  Given a paragraph having three hyperlinks
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/par-access-parfmt.feature:7  Get paragraph format object
+  line   8  not redundant  Given a paragraph
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/par-add-run.feature:7  Add a run specifying its text
+  line   8  not redundant  Given a paragraph
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line   9  not redundant  When I add a run specifying its text
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'run'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 2 runs 2.0 s alone, 1 runs 0.9 s groups
+
+features/par-add-run.feature:13  Add a run specifying its style
+  line  14  not redundant  Given a paragraph
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line  15  not redundant  When I add a run specifying the character style Emphasis
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'run'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.8 s alone, 1 runs 0.9 s groups
+
+features/par-alignment-prop.feature:7  Get paragraph alignment
+  line   8  not redundant  Given a paragraph having <align-type> alignment
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/par-clear-paragraph.feature:7  Clear paragraph content
+  line   8  not redundant  Given a paragraph with content and formatting
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line   9  not redundant  When I clear the paragraph content
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.1 s alone, 1 runs 0.9 s groups
+
+features/par-insert-paragraph.feature:7  Add a new paragraph above an existing paragraph
+  line   8  not redundant  Given a document containing three paragraphs
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I insert a paragraph above the second paragraph
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.7 s baseline, 2 runs 2.1 s alone, 1 runs 1.1 s groups
+
+features/par-set-text.feature:7  Set paragraph text
+  line   8  not redundant  Given a paragraph with content and formatting
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line   9  not redundant  When I set the paragraph text
+            without it, line 10 fails: expected: bar	foo  [check fails]
+  removable together: none
+  cost: 3 runs 2.6 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/par-style-prop.feature:7  Get the style of a paragraph
+  line   8  not redundant  Given a paragraph having <style> style
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/par-style-prop.feature:19  Set the style of a paragraph
+  line  20  not redundant  Given a paragraph
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'paragraph'  [step breaks]
+  line  21  not redundant  When I assign a <style-spec> to paragraph.style
+            without it, line 22 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/pbk-split-para.feature:7  RenderedPageBreak.preceding_paragraph_fragment is the content before break
+  line   8  not redundant  Given a rendered_page_break in a paragraph
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'rendered_page_break'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/pbk-split-para.feature:12  RenderedPageBreak.preceding_paragraph_fragment includes the hyperlink
+  line  13  not redundant  Given a rendered_page_break in a hyperlink
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'rendered_page_break'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/pbk-split-para.feature:17  RenderedPageBreak.following_paragraph_fragment is the content after break
+  line  18  not redundant  Given a rendered_page_break in a paragraph
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'rendered_page_break'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.5 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/pbk-split-para.feature:22  RenderedPageBreak.following_paragraph_fragment excludes the hyperlink
+  line  23  not redundant  Given a rendered_page_break in a hyperlink
+            without it, line 24 crashes: AttributeError: 'Context' object has no attribute 'rendered_page_break'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/run-access-font.feature:7  Access the font of a run
+  line   8  not redundant  Given a run
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'run'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/run-access-inner-content.feature:7  Run.contains_page_break reports presence of page-break
+  line   8  not redundant  Given a run having <zero-or-more> rendered page breaks
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'run'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/run-access-inner-content.feature:18  Run.iter_inner_content() generates the run's text and rendered page-breaks
+  line  19  not redundant  Given a run having two rendered page breaks
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'run'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/run-access-inner-content.feature:23  Run.text contains the text content of the run
+  line  24  not redundant  Given a run having mixed text content
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'run'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/run-add-content.feature:6  Add a tab
+  line   7  not redundant  Given a run
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line   8  not redundant  When I add a tab
+            without it, line 9 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/run-add-content.feature:11  Assign mixed text to text property
+  line  12  not redundant  Given a run
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  13  not redundant  When I assign mixed text to the text property
+            without it, line 14 fails: expected:  [check fails]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 2 runs 2.0 s alone, 1 runs 1.0 s groups
+
+features/run-add-picture.feature:7  Add a picture to a body paragraph run
+  line   8  not redundant  Given a run
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line   9  not redundant  When I add a picture to the run
+            without it, line 10 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 2 runs 2.0 s alone, 1 runs 1.2 s groups
+
+features/run-add-picture.feature:14  Add a picture to a run in a table cell
+  line  15  not redundant  Given a run inside a table cell retrieved from <cell-source>
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  16  not redundant  When I add a picture to the run
+            without it, line 17 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 1.7 s alone, 1 runs 1.1 s groups
+
+features/run-char-style.feature:7  Get the character style of a run
+  line   8  not redundant  Given a run having <style> style
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/run-char-style.feature:18  Set the style of a run
+  line  19  not redundant  Given a run having <style> style
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  20  not redundant  When I assign <value> to run.style
+            without it, line 21 fails: got <docx.styles.style.CharacterStyle object at 0x00000191B26D1550>  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.8 s alone, 1 runs 1.0 s groups
+
+features/run-clear-run.feature:7  Clear run content
+  line   8  not redundant  Given a run having known text and formatting
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line   9  not redundant  When I clear the run
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.0 s alone, 1 runs 1.1 s groups
+
+features/run-enum-props.feature:7  Get underline value of a run
+  line   8  not redundant  Given a run having <underline-type> underline
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'run'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/run-enum-props.feature:19  Change underline setting for a run
+  line  20  not redundant  Given a run having <underline-type> underline
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  21  not redundant  When I set the run underline to <new-underline-value>
+            without it, line 22 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.2 s alone, 1 runs 1.2 s groups
+
+features/sct-section.feature:7  Section.different_first_page_header_footer getter
+  line   8  not redundant  Given a Section object <with-or-without> a distinct first-page header as section
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:17  Section.different_first_page_header_footer setter
+  line  18  not redundant  Given a Section object <with-or-without> a distinct first-page header as section
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'section'  [step breaks]
+  line  19  not redundant  When I assign <value> to section.different_first_page_header_footer
+            without it, line 20 fails: section.different_first_page_header_footer is True  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.9 s alone, 1 runs 1.1 s groups
+
+features/sct-section.feature:30  Section.even_page_footer
+  line  31  not redundant  Given a Section object as section
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:35  Section.even_page_header
+  line  36  not redundant  Given a Section object as section
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:40  Section.first_page_footer
+  line  41  not redundant  Given a Section object as section
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:45  Section.first_page_header
+  line  46  not redundant  Given a Section object as section
+            without it, line 47 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:50  Section.footer
+  line  51  not redundant  Given a Section object as section
+            without it, line 52 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:55  Section.header
+  line  56  not redundant  Given a Section object as section
+            without it, line 57 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:60  Section.iter_inner_content()
+  line  61  not redundant  Given a Section object of a multi-section document as section
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:65  Get section start type
+  line  66  not redundant  Given a section having start type <start-type>
+            without it, line 67 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:78  Set section start type
+  line  79  not redundant  Given a section having start type <initial-start-type>
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'section'  [step breaks]
+  line  80  not redundant  When I set the section start type to <new-start-type>
+            without it, line 81 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.1 s alone, 1 runs 1.2 s groups
+
+features/sct-section.feature:90  Get section page size
+  line  91  not redundant  Given a section having known page dimension
+            without it, line 92 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:96  Set section page size
+  line  97  not redundant  Given a section having known page dimension
+            without it, line 98 crashes: AttributeError: 'Context' object has no attribute 'section'  [step breaks]
+  line  98  not redundant  When I set the section page width to 11 inches
+            without it, line 100 fails  [check fails]
+  line  99  not redundant  And I set the section page height to 8.5 inches
+            without it, line 101 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 3 runs 3.3 s alone, 4 runs 4.1 s groups
+
+features/sct-section.feature:104  Get section orientation
+  line 105  not redundant  Given a section known to have <orientation> orientation
+            without it, line 106 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:114  Set section orientation
+  line 115  not redundant  Given a section known to have <initial-orientation> orientation
+            without it, line 116 crashes: AttributeError: 'Context' object has no attribute 'section'  [step breaks]
+  line 116  not redundant  When I set the section orientation to <new-orientation>
+            without it, line 117 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.3 s alone, 1 runs 1.0 s groups
+
+features/sct-section.feature:126  Get section page margins
+  line 127  not redundant  Given a section having known page margins
+            without it, line 128 crashes: AttributeError: 'Context' object has no attribute 'section'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/sct-section.feature:137  Set section page margins
+  line 138  not redundant  Given a section having known page margins
+            without it, line 139 crashes: AttributeError: 'Context' object has no attribute 'section'  [step breaks]
+  line 139  not redundant  When I set the <margin-type> margin to <length> inches
+            without it, line 140 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.5 s baseline, 2 runs 2.0 s alone, 1 runs 1.1 s groups
+
+features/shp-inline-shape-access.feature:7  Access shape in inline shape collection
+  line   8  not redundant  Given an inline shape collection containing five shapes
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'inline_shapes'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/shp-inline-shape-access.feature:14  Identify type of inline shape
+  line  15  not redundant  Given an inline shape known to be <shape of type>
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'inline_shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/shp-inline-shape-size.feature:6  Query inline shape dimensions
+  line   7  not redundant  Given an inline shape of known dimensions
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'inline_shape'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/shp-inline-shape-size.feature:10  Change inline shape dimensions
+  line  11  not redundant  Given an inline shape of known dimensions
+            without it, line 12 crashes: AttributeError: 'Context' object has no attribute 'inline_shape'  [step breaks]
+  line  12  not redundant  When I change the dimensions of the inline shape
+            without it, line 13 fails: got 1778000  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.1 s alone, 1 runs 1.2 s groups
+
+features/sty-access-font.feature:7  Get style font
+  line   8  not redundant  Given a style of type <style-type>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sty-access-latent-styles.feature:7  Access latent styles collection
+  line   8  not redundant  Given the style collection of a document
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'styles'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/sty-access-latent-styles.feature:13  Access latent style in collection
+  line  14  not redundant  Given a latent style collection
+            without it, line 15 crashes: AttributeError: 'Context' object has no attribute 'latent_styles'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/sty-access-parfmt.feature:7  Get style paragraph format
+  line   8  not redundant  Given a style of type <style-type>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/sty-add-style.feature:7  Add a style
+  line   8  not redundant  Given a document having known styles
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I call add_style('<name>', <type>, builtin=<builtin>)
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 1.9 s alone, 1 runs 1.0 s groups
+
+features/sty-delete-style.feature:7  Delete a style
+  line   8  not redundant  Given a document having known styles
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I delete a style
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.4 s alone, 1 runs 1.0 s groups
+
+features/sty-latent-add-del.feature:7  Add a latent style
+  line   8  not redundant  Given a document having known styles
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line   9  not redundant  When I add a latent style named 'Foobar'
+            without it, line 10 crashes: AttributeError: 'Context' object has no attribute 'latent_style_count'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.8 s baseline, 2 runs 2.6 s alone, 1 runs 1.1 s groups
+
+features/sty-latent-add-del.feature:14  Delete a latent style
+  line  15  not redundant  Given a document having known styles
+            without it, line 16 crashes: AttributeError: 'Context' object has no attribute 'document'  [step breaks]
+  line  16  not redundant  When I delete a latent style
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'latent_styles'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.0 s alone, 1 runs 1.3 s groups
+
+features/sty-latent-props.feature:7  Get default latent style properties
+  line   8  not redundant  Given a latent styles object with known defaults
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'latent_styles'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.5 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/sty-latent-props.feature:21  Set default latent style properties
+  line  22  not redundant  Given a latent styles object with known defaults
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'latent_styles'  [step breaks]
+  line  23  not redundant  When I assign <new-value> to latent_styles.<prop-name>
+            without it, line 24 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/sty-latent-props.feature:36  Get latent style name
+  line  37  not redundant  Given a latent style having a known name
+            without it, line 38 crashes: AttributeError: 'Context' object has no attribute 'latent_style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sty-latent-props.feature:41  Get latent style display sort order
+  line  42  not redundant  Given a latent style having priority of <setting>
+            without it, line 43 crashes: AttributeError: 'Context' object has no attribute 'latent_style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/sty-latent-props.feature:51  Set latent style display sort order
+  line  52  not redundant  Given a latent style having priority of <setting>
+            without it, line 53 crashes: AttributeError: 'Context' object has no attribute 'latent_style'  [step breaks]
+  line  53  not redundant  When I assign <new-value> to latent_style.priority
+            without it, line 54 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.3 s alone, 1 runs 1.0 s groups
+
+features/sty-latent-props.feature:63  Get on/off latent style properties
+  line  64  not redundant  Given a latent style having <prop-name> set <setting>
+            without it, line 65 crashes: AttributeError: 'Context' object has no attribute 'latent_style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/sty-latent-props.feature:83  Set on/off latent style properties
+  line  84  not redundant  Given a latent style having <prop-name> set <setting>
+            without it, line 85 crashes: AttributeError: 'Context' object has no attribute 'latent_style'  [step breaks]
+  line  85  not redundant  When I assign <new-value> to latent_style.<prop-name>
+            without it, line 86 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.3 s alone, 1 runs 1.0 s groups
+
+features/sty-style-props.feature:7  Get base style
+  line   8  not redundant  Given a style based on <base-style>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'styles'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.5 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:17  Set base style
+  line  18  not redundant  Given a style based on <base-style>
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'styles'  [step breaks]
+  line  19  not redundant  When I assign <assigned-value> to style.base_style
+            without it, line 20 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.1 s alone, 1 runs 1.1 s groups
+
+features/sty-style-props.feature:29  Get hidden value
+  line  30  not redundant  Given a style having hidden set <setting>
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:40  Set hidden value
+  line  41  not redundant  Given a style having hidden set <setting>
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'style'  [step breaks]
+  line  42  not redundant  When I assign <new-value> to style.hidden
+            without it, line 43 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/sty-style-props.feature:51  Get locked value
+  line  52  not redundant  Given a style having locked set <setting>
+            without it, line 53 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:62  Set locked value
+  line  63  not redundant  Given a style having locked set <setting>
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'style'  [step breaks]
+  line  64  not redundant  When I assign <new-value> to style.locked
+            without it, line 65 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.7 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/sty-style-props.feature:73  Get name
+  line  74  not redundant  Given a style having a known name
+            without it, line 75 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:78  Set name
+  line  79  not redundant  Given a style having a known name
+            without it, line 80 crashes: AttributeError: 'Context' object has no attribute 'style'  [step breaks]
+  line  80  not redundant  When I assign a new name to the style
+            without it, line 81 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 1.9 s alone, 1 runs 1.0 s groups
+
+features/sty-style-props.feature:84  Get next paragraph style
+  line  85  not redundant  Given a style having next paragraph style set to <setting>
+            without it, line 86 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:95  Set next paragraph style
+  line  96  not redundant  Given a style having next paragraph style set to <setting>
+            without it, line 97 crashes: AttributeError: 'Context' object has no attribute 'styles'  [step breaks]
+  line  97  not redundant  When I assign <new-value> to style.next_paragraph_style
+            without it, line 98 fails: got _ParagraphStyle('Base') id: 2220176909968  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.1 s alone, 1 runs 1.2 s groups
+
+features/sty-style-props.feature:107  Get style display sort order
+  line 108  not redundant  Given a style having priority of <setting>
+            without it, line 109 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:117  Set style display sort order
+  line 118  not redundant  Given a style having priority of <setting>
+            without it, line 119 crashes: AttributeError: 'Context' object has no attribute 'style'  [step breaks]
+  line 119  not redundant  When I assign <new-value> to style.priority
+            without it, line 120 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.2 s alone, 1 runs 1.0 s groups
+
+features/sty-style-props.feature:129  Get quick-style value
+  line 130  not redundant  Given a style having quick-style set <setting>
+            without it, line 131 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:140  Set quick-style value
+  line 141  not redundant  Given a style having quick-style set <setting>
+            without it, line 142 crashes: AttributeError: 'Context' object has no attribute 'style'  [step breaks]
+  line 142  not redundant  When I assign <new-value> to style.quick_style
+            without it, line 143 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.0 s alone, 1 runs 1.1 s groups
+
+features/sty-style-props.feature:151  Get style id
+  line 152  not redundant  Given a style having a known style id
+            without it, line 153 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:156  Set style id
+  line 157  not redundant  Given a style having a known style id
+            without it, line 158 crashes: AttributeError: 'Context' object has no attribute 'style'  [step breaks]
+  line 158  not redundant  When I assign a new value to style.style_id
+            without it, line 159 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.1 s alone, 1 runs 0.9 s groups
+
+features/sty-style-props.feature:162  Get style type
+  line 163  not redundant  Given a style having a known type
+            without it, line 164 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:167  Get unhide-when-used value
+  line 168  not redundant  Given a style having unhide-when-used set <setting>
+            without it, line 169 crashes: AttributeError: 'Context' object has no attribute 'style'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/sty-style-props.feature:178  Set unhide-when-used value
+  line 179  not redundant  Given a style having unhide-when-used set <setting>
+            without it, line 180 crashes: AttributeError: 'Context' object has no attribute 'style'  [step breaks]
+  line 180  not redundant  When I assign <new-value> to style.unhide_when_used
+            without it, line 181 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.2 s alone, 1 runs 1.0 s groups
+
+features/tab-access-tabs.feature:7  TabStops.__len__
+  line   8  not redundant  Given a tab_stops having <count> tab stops
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'tab_stops'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tab-access-tabs.feature:17  Access an existing TabStop object
+  line  18  not redundant  Given a tab_stops having 3 tab stops
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'tab_stops'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/tab-access-tabs.feature:23  TabStops.add_tab_stop()
+  line  24  not redundant  Given a tab_stops having <count> tab stops
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'tab_stops'  [step breaks]
+  line  25  not redundant  When I add a tab stop
+            without it, line 26 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.2 s alone, 1 runs 1.1 s groups
+
+features/tab-access-tabs.feature:35  TabStops.__delitem__()
+  line  36  not redundant  Given a tab_stops having 3 tab stops
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'tab_stops'  [step breaks]
+  line  37  not redundant  When I remove a tab stop
+            without it, line 38 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.2 s alone, 1 runs 0.9 s groups
+
+features/tab-access-tabs.feature:42  TabStops.clear_all()
+  line  43  not redundant  Given a tab_stops having 3 tab stops
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'tab_stops'  [step breaks]
+  line  44  not redundant  When I call tab_stops.clear_all()
+            without it, line 45 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.2 s alone, 1 runs 1.0 s groups
+
+features/tab-tabstop-props.feature:7  Get TabStop.position
+  line   8  not redundant  Given a tab stop 0.5 inches <in-or-out> from the paragraph left edge
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'tab_stop'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/tab-tabstop-props.feature:17  Set TabStop.position
+  line  18  not redundant  Given a tab stop 0.5 inches in from the paragraph left edge
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'tab_stop'  [step breaks]
+  line  19  not redundant  When I assign <value> to tab_stop.position
+            without it, line 20 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.2 s alone, 1 runs 0.9 s groups
+
+features/tab-tabstop-props.feature:29  Get TabStop.alignment
+  line  30  not redundant  Given a tab stop having <alignment> alignment
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'tab_stop'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tab-tabstop-props.feature:39  Set TabStop.alignment
+  line  40  not redundant  Given a tab stop having <alignment> alignment
+            without it, line 41 crashes: AttributeError: 'Context' object has no attribute 'tab_stop'  [step breaks]
+  line  41  not redundant  When I assign <member> to tab_stop.alignment
+            without it, line 42 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.1 s alone, 1 runs 1.1 s groups
+
+features/tab-tabstop-props.feature:50  Get TabStop.leader
+  line  51  not redundant  Given a tab stop having <leader> leader
+            without it, line 52 crashes: AttributeError: 'Context' object has no attribute 'tab_stop'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/tab-tabstop-props.feature:60  Set TabStop.leader
+  line  61  not redundant  Given a tab stop having <leader> leader
+            without it, line 62 crashes: AttributeError: 'Context' object has no attribute 'tab_stop'  [step breaks]
+  line  62  not redundant  When I assign <member> to tab_stop.leader
+            without it, line 63 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 1.9 s alone, 1 runs 1.1 s groups
+
+features/tbl-add-row-or-col.feature:7  Add a row to a table
+  line   8  not redundant  Given a 2 x 2 table
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line   9  not redundant  When I add a row to the table
+            without it, line 10 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 1.8 s alone, 1 runs 0.9 s groups
+
+features/tbl-add-row-or-col.feature:15  Add a column to a table
+  line  16  not redundant  Given a 2 x 2 table
+            without it, line 17 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  17  not redundant  When I add a 1.0 inch column to the table
+            without it, line 18 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 2 runs 1.9 s alone, 1 runs 0.9 s groups
+
+features/tbl-cell-access.feature:6  Access cell sequence of a row
+  line   7  not redundant  Given a 3x3 table having <span-state>
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell-access.feature:18  Access cell sequence of a column
+  line  19  not redundant  Given a 3x3 table having <span-state>
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell-access.feature:30  Access cell by row and column index
+  line  31  not redundant  Given a 3x3 table having <span-state>
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell-add-table.feature:7  Add a table into a table cell
+  line   8  not redundant  Given a table cell
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'cell'  [step breaks]
+  line   9  not redundant  When I add a 2 x 2 table into the first cell
+            without it, line 10 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 1.8 s alone, 1 runs 1.0 s groups
+
+features/tbl-cell-props.feature:7  Get _Cell.grid_span
+  line   8  not redundant  Given a _Cell object spanning <count> layout-grid cells
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell-props.feature:18  Get _Cell.vertical_alignment
+  line  19  not redundant  Given a _Cell object with <state> vertical alignment as cell
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell-props.feature:29  Set Cell.vertical_alignment
+  line  30  not redundant  Given a _Cell object with <state> vertical alignment as cell
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'cell'  [step breaks]
+  line  31  not redundant  When I assign <value> to cell.vertical_alignment
+            without it, line 32 fails: cell.vertical_alignment is None  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 1.9 s alone, 1 runs 1.0 s groups
+
+features/tbl-cell-props.feature:42  Get cell width
+  line  43  not redundant  Given a table cell having a width of <width-setting>
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'cell'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/tbl-cell-props.feature:52  Set cell width
+  line  53  not redundant  Given a table cell having a width of <width-setting>
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'cell'  [step breaks]
+  line  54  not redundant  When I set the cell width to <new-setting>
+            without it, line 55 fails: expected 914400, got None  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.2 s alone, 1 runs 1.0 s groups
+
+features/tbl-cell-text.feature:6  Set table cell text
+  line   7  not redundant  Given a table cell
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'cell'  [step breaks]
+  line   8  not redundant  When I assign a string to the cell text attribute
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'expected_text'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.3 s alone, 1 runs 0.9 s groups
+
+features/tbl-col-props.feature:7  Get existing column width
+  line   8  not redundant  Given a table column having a width of <width>
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'column'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tbl-col-props.feature:17  Set column width
+  line  18  not redundant  Given a table column having a width of <width>
+            without it, line 19 crashes: AttributeError: 'Context' object has no attribute 'column'  [step breaks]
+  line  19  not redundant  When I set the column width to <new-width>
+            without it, line 20 fails: got None  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.2 s alone, 1 runs 0.9 s groups
+
+features/tbl-item-access.feature:6  Access table row collection
+  line   7  not redundant  Given a table having two rows
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-item-access.feature:11  Access row in row collection
+  line  12  not redundant  Given a row collection having two rows
+            without it, line 13 crashes: AttributeError: 'Context' object has no attribute 'rows'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-item-access.feature:16  Access table column collection
+  line  17  not redundant  Given a table having two columns
+            without it, line 18 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tbl-item-access.feature:21  Access column in column collection
+  line  22  not redundant  Given a column collection having two columns
+            without it, line 23 crashes: AttributeError: 'Context' object has no attribute 'columns'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/tbl-merge-cells.feature:6  Merge cells
+  line   7  not redundant  Given a 3x3 table having only uniform cells
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line   8  not redundant  When I merge from cell <origin> to cell <other>
+            without it, line 9 fails: got 1 2 3 4 5 6 7 8 9  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.9 s alone, 1 runs 0.9 s groups
+
+features/tbl-merge-cells.feature:18  Merge horizontal span with other cell
+  line  19  not redundant  Given a 3x3 table having a horizontal span
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  20  not redundant  When I merge from cell <origin> to cell <other>
+            without it, line 21 fails: got 1 2 3 4 4 6 7 8 9  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 1.9 s alone, 1 runs 0.9 s groups
+
+features/tbl-merge-cells.feature:30  Merge vertical span with other cell
+  line  31  not redundant  Given a 3x3 table having a vertical span
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  32  not redundant  When I merge from cell <origin> to cell <other>
+            without it, line 33 fails: got 1 2 3 4 5 6 7 5 9  [check fails]
+  removable together: none
+  cost: 3 runs 2.8 s baseline, 2 runs 2.2 s alone, 1 runs 0.9 s groups
+
+features/tbl-merge-cells.feature:42  Horizontal span adds cell widths
+  line  43  not redundant  Given a 3x3 table having <span-state>
+            without it, line 44 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  44  not redundant  When I merge from cell <origin> to cell <other>
+            without it, line 45 fails: got 1.0  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.0 s alone, 1 runs 1.1 s groups
+
+features/tbl-props.feature:7  Get table alignment
+  line   8  not redundant  Given a table having <alignment> alignment
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-props.feature:19  Set table alignment
+  line  20  not redundant  Given a table having <alignment> alignment
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  21  not redundant  When I assign <value> to table.alignment
+            without it, line 22 fails: got None  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.1 s alone, 1 runs 1.1 s groups
+
+features/tbl-props.feature:32  Get autofit layout setting
+  line  33  not redundant  Given a table having an autofit layout of <autofit-setting>
+            without it, line 34 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tbl-props.feature:43  Set autofit layout setting
+  line  44  not redundant  Given a table having an autofit layout of <autofit-setting>
+            without it, line 45 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  45  not redundant  When I set the table autofit to <new-setting>
+            without it, line 46 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.9 s alone, 1 runs 1.1 s groups
+
+features/tbl-props.feature:58  Get table direction
+  line  59  not redundant  Given a table having table direction set <setting>
+            without it, line 60 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-props.feature:69  Set table direction
+  line  70  not redundant  Given a table having table direction set <setting>
+            without it, line 71 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  71  not redundant  When I assign <new-value> to table.table_direction
+            without it, line 72 fails: got 'None'  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 1.8 s alone, 1 runs 1.0 s groups
+
+features/tbl-row-props.feature:7  Get Row.grid_cols_after
+  line   8  not redundant  Given a table row ending with <count> empty grid columns
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'row'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tbl-row-props.feature:18  Get Row.grid_cols_before
+  line  19  not redundant  Given a table row starting with <count> empty grid columns
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'row'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/tbl-row-props.feature:29  Get Row.height_rule
+  line  30  not redundant  Given a table row having height rule <state>
+            without it, line 31 crashes: AttributeError: 'Context' object has no attribute 'row'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/tbl-row-props.feature:40  Set Row.height_rule
+  line  41  not redundant  Given a table row having height rule <state>
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'row'  [step breaks]
+  line  42  not redundant  When I assign <value> to row.height_rule
+            without it, line 43 fails: expected AUTO (0), got None  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 1.9 s alone, 1 runs 0.9 s groups
+
+features/tbl-row-props.feature:53  Get Row.height
+  line  54  not redundant  Given a table row having height of <state>
+            without it, line 55 crashes: AttributeError: 'Context' object has no attribute 'row'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tbl-row-props.feature:64  Set row height
+  line  65  not redundant  Given a table row having height of <state>
+            without it, line 66 crashes: AttributeError: 'Context' object has no attribute 'row'  [step breaks]
+  line  66  not redundant  When I assign <value> to row.height
+            without it, line 67 fails: expected 1828800, got None  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.0 s alone, 1 runs 1.2 s groups
+
+features/tbl-style.feature:7  Get the style of a table
+  line   8  not redundant  Given a table having <style> style
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'table_'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/tbl-style.feature:18  Apply a table style
+  line  19  not redundant  Given a table having <style> style
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'table_'  [step breaks]
+  line  20  not redundant  When I assign <value> to table.style
+            without it, line 21 fails: got '_TableStyle('Normal Table') id: 1665030281232'  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.1 s alone, 1 runs 1.1 s groups
+
+features/txt-add-break.feature:6  Add a line break
+  line   7  not redundant  Given a run
+            without it, line 8 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line   8  not redundant  When I add a line break
+            without it, line 9 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 1.8 s alone, 1 runs 0.9 s groups
+
+features/txt-add-break.feature:12  Add a page break
+  line  13  not redundant  Given a run
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  14  not redundant  When I add a page break
+            without it, line 15 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.5 s alone, 1 runs 0.9 s groups
+
+features/txt-add-break.feature:18  Add a column break
+  line  19  not redundant  Given a run
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line  20  not redundant  When I add a column break
+            without it, line 21 crashes: IndexError: list index out of range  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.0 s alone, 1 runs 0.9 s groups
+
+features/txt-font-color.feature:7  Get font color type
+  line   8  not redundant  Given a font having <type> color
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/txt-font-color.feature:19  Get font RGB color
+  line  20  not redundant  Given a font having <type> color
+            without it, line 21 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/txt-font-color.feature:31  Set font RGB color
+  line  32  not redundant  Given a font having <type> color
+            without it, line 33 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  33  not redundant  When I assign <value> to font.color.rgb
+            without it, line 34 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 2 runs 2.4 s alone, 1 runs 1.1 s groups
+
+features/txt-font-color.feature:47  Get font theme color
+  line  48  not redundant  Given a font having <type> color
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/txt-font-color.feature:59  Set font theme color
+  line  60  not redundant  Given a font having <type> color
+            without it, line 61 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  61  not redundant  When I assign <value> to font.color.theme_color
+            without it, line 62 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.1 s alone, 1 runs 1.1 s groups
+
+features/txt-font-props.feature:7  Get highlight color
+  line   8  not redundant  Given a font having <color> highlighting
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:18  Set highlight color
+  line  19  not redundant  Given a font having <color> highlighting
+            without it, line 20 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  20  not redundant  When I assign <value> to font.highlight_color
+            without it, line 21 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.4 s alone, 1 runs 1.0 s groups
+
+features/txt-font-props.feature:30  Get typeface name
+  line  31  not redundant  Given a font having typeface name <name>
+            without it, line 32 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.8 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:40  Set typeface name
+  line  41  not redundant  Given a font having typeface name <name>
+            without it, line 42 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  42  not redundant  When I assign <value> to font.name
+            without it, line 43 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.5 s baseline, 2 runs 2.4 s alone, 1 runs 1.1 s groups
+
+features/txt-font-props.feature:52  Get font size
+  line  53  not redundant  Given a font of size <size>
+            without it, line 54 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.7 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:62  Set font size
+  line  63  not redundant  Given a font of size <size>
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  64  not redundant  When I assign <value> to font.size
+            without it, line 65 fails  [check fails]
+  removable together: none
+  cost: 3 runs 4.2 s baseline, 2 runs 2.2 s alone, 1 runs 1.2 s groups
+
+features/txt-font-props.feature:74  Get font color object
+  line  75  not redundant  Given a font
+            without it, line 76 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 1.4 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:79  Get font underline value
+  line  80  not redundant  Given a font having <underline-type> underline
+            without it, line 81 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:91  Change font underline
+  line  92  not redundant  Given a font having <underline-type> underline
+            without it, line 93 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line  93  not redundant  When I assign <new-value> to font.underline
+            without it, line 94 fails  [check fails]
+  removable together: none
+  cost: 3 runs 4.2 s baseline, 2 runs 2.2 s alone, 1 runs 1.1 s groups
+
+features/txt-font-props.feature:110  Get font sub/superscript value
+  line 111  not redundant  Given a font having <vertAlign-state> vertical alignment
+            without it, line 112 crashes: AttributeError: 'Context' object has no attribute 'font'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.6 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/txt-font-props.feature:122  Change font sub/superscript
+  line 123  not redundant  Given a font having <vertAlign-state> vertical alignment
+            without it, line 124 crashes: AttributeError: 'Context' object has no attribute 'font'  [step breaks]
+  line 124  not redundant  When I assign <value> to font.<name>script
+            without it, line 125 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.8 s baseline, 2 runs 2.3 s alone, 1 runs 1.1 s groups
+
+features/txt-font-props.feature:149  Apply boolean property to a run
+  line 150  not redundant  Given a run
+            without it, line 151 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line 151  not redundant  When I assign True to its <boolean_prop_name> property
+            without it, line 152 crashes: AttributeError: 'Run' object has no attribute 'all_caps'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.5 s baseline, 2 runs 2.8 s alone, 1 runs 1.2 s groups
+
+features/txt-font-props.feature:178  Set <boolean_prop_name> off unconditionally
+  line 179  not redundant  Given a run
+            without it, line 180 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line 180  not redundant  When I assign False to its <boolean_prop_name> property
+            without it, line 181 crashes: AttributeError: 'Run' object has no attribute 'all_caps'  [check crashes]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 2.9 s alone, 1 runs 1.0 s groups
+
+features/txt-font-props.feature:207  Remove boolean property from a run
+  line 208  not redundant  Given a run having <boolean_prop_name> set on
+            without it, line 209 crashes: AttributeError: 'Context' object has no attribute 'run'  [step breaks]
+  line 209  not redundant  When I assign None to its <boolean_prop_name> property
+            without it, line 210 fails  [check fails]
+  removable together: none
+  cost: 3 runs 4.6 s baseline, 2 runs 2.8 s alone, 1 runs 1.1 s groups
+
+features/txt-parfmt-props.feature:7  Get tab stops
+  line   8  not redundant  Given a paragraph format
+            without it, line 9 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/txt-parfmt-props.feature:12  Get paragraph alignment
+  line  13  not redundant  Given a paragraph format having <align-type> alignment
+            without it, line 14 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 1 runs 1.0 s alone, 0 runs 0.0 s groups
+
+features/txt-parfmt-props.feature:23  Set paragraph alignment
+  line  24  not redundant  Given a paragraph format having <align-type> alignment
+            without it, line 25 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [step breaks]
+  line  25  not redundant  When I assign <new-value> to paragraph_format.alignment
+            without it, line 26 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.2 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/txt-parfmt-props.feature:35  Get paragraph spacing
+  line  36  not redundant  Given a paragraph format having <setting> space <side>
+            without it, line 37 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.1 s alone, 0 runs 0.0 s groups
+
+features/txt-parfmt-props.feature:47  Set paragraph spacing
+  line  48  not redundant  Given a paragraph format having <setting> space <side>
+            without it, line 49 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [step breaks]
+  line  49  not redundant  When I assign <new-value> to paragraph_format.space_<side>
+            without it, line 50 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.0 s baseline, 2 runs 2.2 s alone, 1 runs 1.2 s groups
+
+features/txt-parfmt-props.feature:62  Get line spacing
+  line  63  not redundant  Given a paragraph format having <setting> line spacing
+            without it, line 64 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.4 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/txt-parfmt-props.feature:74  Set line spacing
+  line  75  not redundant  Given a paragraph format having <setting> line spacing
+            without it, line 76 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [step breaks]
+  line  76  not redundant  When I assign <new-value> to paragraph_format.line_spacing
+            without it, line 77 fails  [check fails]
+  removable together: none
+  cost: 3 runs 2.9 s baseline, 2 runs 2.4 s alone, 1 runs 1.1 s groups
+
+features/txt-parfmt-props.feature:89  Set line spacing rule
+  line  90  not redundant  Given a paragraph format having <setting> line spacing
+            without it, line 91 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [step breaks]
+  line  91  not redundant  When I assign <new-value> to paragraph_format.line_spacing_rule
+            without it, line 92 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.0 s alone, 1 runs 1.2 s groups
+
+features/txt-parfmt-props.feature:103  Get paragraph indents
+  line 104  not redundant  Given a paragraph format having <type> indent of <setting>
+            without it, line 105 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 0.9 s alone, 0 runs 0.0 s groups
+
+features/txt-parfmt-props.feature:118  Set paragraph indents
+  line 119  not redundant  Given a paragraph format having <type> indent of <setting>
+            without it, line 120 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [step breaks]
+  line 120  not redundant  When I assign <new-value> to paragraph_format.<type>_indent
+            without it, line 121 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 2 runs 2.1 s alone, 1 runs 1.0 s groups
+
+features/txt-parfmt-props.feature:136  Get On/Off paragraph property
+  line 137  not redundant  Given a paragraph format having <prop-name> set <state>
+            without it, line 138 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [check crashes]
+  removable together: none
+  cost: 3 runs 3.3 s baseline, 1 runs 1.2 s alone, 0 runs 0.0 s groups
+
+features/txt-parfmt-props.feature:156  Set On/Off paragraph property
+  line 157  not redundant  Given a paragraph format having <prop-name> set <state>
+            without it, line 158 crashes: AttributeError: 'Context' object has no attribute 'paragraph_format'  [step breaks]
+  line 158  not redundant  When I assign <new-value> to paragraph_format.<prop-name>
+            without it, line 159 fails  [check fails]
+  removable together: none
+  cost: 3 runs 3.1 s baseline, 2 runs 2.4 s alone, 1 runs 1.2 s groups
+
+=== 239 scenarios, 239 analysed, 0 left out
+364 steps checked, 6 redundant alone, 358 not redundant, 8 removable together
+why the needed steps are needed: 159 check crashes, 121 step breaks, 78 check fails
+group search: 238 scenarios with the exact search (every set tried: the largest group), 1 with ddmin + pair check (more Given/When steps)
+2 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 6 redundant steps: 3 strong, 3 weak; 2 groups: 2 weak
+mutation: 36 mutants, 11 found by the unchanged scenario; finds lost without a redundant step: 2 of 11, without the group: 5 of 5
+
+cost: 717 runs 747.0 s baseline, 364 runs 373.5 s alone, 151 runs 155.0 s groups, 14 runs 60.9 s coverage, 45 runs 53.7 s mutation
+total: 1291 runs of Behave in 1390.0 s

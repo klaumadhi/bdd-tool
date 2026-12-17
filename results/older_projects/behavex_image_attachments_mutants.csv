@@ -1,0 +1,85 @@
+﻿project,feature,scenario_line,mutated,on_lost_line,original_code,mutant_code,found_unchanged,hidden,found_hidden,detection_lost
+behavex,tests/features/image_attachments.feature,4,behavex/outputs/report_utils.py:54,no,"FAILED_STATUSES = {'failed', 'error'}",pass,yes,step 5,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/outputs/report_utils.py:54,no,"FAILED_STATUSES = {'failed', 'error'}",pass,yes,step 6,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/outputs/report_utils.py:54,no,"FAILED_STATUSES = {'failed', 'error'}",pass,yes,group 5 6,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,step 5,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,step 6,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,group 5 6,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/utils.py:535,no,"if hasattr(scenario, 'effective_tags'):",if False:,no,step 5,,no
+behavex,tests/features/image_attachments.feature,4,behavex/utils.py:535,no,"if hasattr(scenario, 'effective_tags'):",if False:,no,step 6,,no
+behavex,tests/features/image_attachments.feature,4,behavex/utils.py:535,no,"if hasattr(scenario, 'effective_tags'):",if False:,no,group 5 6,,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 5,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 6,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,group 5 6,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:125,no,return result,pass,no,step 5,,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:125,no,return result,pass,no,step 6,,no
+behavex,tests/features/image_attachments.feature,4,behavex/conf_mgr.py:125,no,return result,pass,no,group 5 6,,no
+behavex,tests/features/image_attachments.feature,4,behavex/global_vars.py:46,no,return self._execution_path,pass,yes,step 5,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/global_vars.py:46,no,return self._execution_path,pass,yes,step 6,yes,no
+behavex,tests/features/image_attachments.feature,4,behavex/global_vars.py:46,no,return self._execution_path,pass,yes,group 5 6,yes,no
+behavex,tests/features/image_attachments.feature,17,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,step 18,,no
+behavex,tests/features/image_attachments.feature,17,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,step 19,,no
+behavex,tests/features/image_attachments.feature,17,behavex/outputs/formatters/allure_behavex_formatter.py:47,no,"ALLURE_STATUS_BY_BEHAVEX_STATUS = {'error': 'broken', 'undefined': 'broken', 'untested': 'skipped'}",pass,no,group 18 19,,no
+behavex,tests/features/image_attachments.feature,17,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 18,,no
+behavex,tests/features/image_attachments.feature,17,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 19,,no
+behavex,tests/features/image_attachments.feature,17,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,group 18 19,,no
+behavex,tests/features/image_attachments.feature,17,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,step 18,yes,no
+behavex,tests/features/image_attachments.feature,17,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,step 19,yes,no
+behavex,tests/features/image_attachments.feature,17,behavex/conf_mgr.py:94,no,self.args = None,pass,yes,group 18 19,yes,no
+behavex,tests/features/image_attachments.feature,17,behavex/conf_mgr.py:81,no,if CONFIG is None or CONFIG_PATH != os.environ.get('CONFIG'):,if False:,yes,step 18,yes,no
+behavex,tests/features/image_attachments.feature,17,behavex/conf_mgr.py:81,no,if CONFIG is None or CONFIG_PATH != os.environ.get('CONFIG'):,if False:,yes,step 19,yes,no
+behavex,tests/features/image_attachments.feature,17,behavex/conf_mgr.py:81,no,if CONFIG is None or CONFIG_PATH != os.environ.get('CONFIG'):,if False:,yes,group 18 19,yes,no
+behavex,tests/features/image_attachments.feature,17,behavex/global_vars.py:120,no,return self._behave_version,pass,no,step 18,,no
+behavex,tests/features/image_attachments.feature,17,behavex/global_vars.py:120,no,return self._behave_version,pass,no,step 19,,no
+behavex,tests/features/image_attachments.feature,17,behavex/global_vars.py:120,no,return self._behave_version,pass,no,group 18 19,,no
+behavex,tests/features/image_attachments.feature,17,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 18,,no
+behavex,tests/features/image_attachments.feature,17,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,step 19,,no
+behavex,tests/features/image_attachments.feature,17,behavex/outputs/report_utils.py:326,no,behave_version = global_vars.behave_version,pass,no,group 18 19,,no
+behavex,tests/features/image_attachments.feature,30,behavex/utils.py:40,no,"LOGGING_CFG = ConfigObj(os.path.join(global_vars.execution_path, 'conf_logging.cfg'))",pass,yes,step 31,yes,no
+behavex,tests/features/image_attachments.feature,30,behavex/utils.py:40,no,"LOGGING_CFG = ConfigObj(os.path.join(global_vars.execution_path, 'conf_logging.cfg'))",pass,yes,step 32,yes,no
+behavex,tests/features/image_attachments.feature,30,behavex/utils.py:40,no,"LOGGING_CFG = ConfigObj(os.path.join(global_vars.execution_path, 'conf_logging.cfg'))",pass,yes,step 33,yes,no
+behavex,tests/features/image_attachments.feature,30,behavex/utils.py:40,no,"LOGGING_CFG = ConfigObj(os.path.join(global_vars.execution_path, 'conf_logging.cfg'))",pass,yes,group 31 32 33,yes,no
+behavex,tests/features/image_attachments.feature,30,behavex/utils.py:709,no,for tag in tags:,for tag in []:,no,step 31,,no
+behavex,tests/features/image_attachments.feature,30,behavex/utils.py:709,no,for tag in tags:,for tag in []:,no,step 32,,no
+behavex,tests/features/image_attachments.feature,30,behavex/utils.py:709,no,for tag in tags:,for tag in []:,no,step 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/utils.py:709,no,for tag in tags:,for tag in []:,no,group 31 32 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/global_vars.py:19,no,"self._behave_tags_file = os.path.join('behave', 'behave.tags')",pass,no,step 31,,no
+behavex,tests/features/image_attachments.feature,30,behavex/global_vars.py:19,no,"self._behave_tags_file = os.path.join('behave', 'behave.tags')",pass,no,step 32,,no
+behavex,tests/features/image_attachments.feature,30,behavex/global_vars.py:19,no,"self._behave_tags_file = os.path.join('behave', 'behave.tags')",pass,no,step 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/global_vars.py:19,no,"self._behave_tags_file = os.path.join('behave', 'behave.tags')",pass,no,group 31 32 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,step 31,,no
+behavex,tests/features/image_attachments.feature,30,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,step 32,,no
+behavex,tests/features/image_attachments.feature,30,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,step 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/conf_mgr.py:126,no,"if isinstance(result, dict):",if False:,no,group 31 32 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 31,,no
+behavex,tests/features/image_attachments.feature,30,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 32,,no
+behavex,tests/features/image_attachments.feature,30,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,step 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/global_vars.py:133,no,self._tag_expression_version = _detect_tag_expression_version(),pass,no,group 31 32 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/outputs/report_xml.py:76,no,return scenarios,pass,no,step 31,,no
+behavex,tests/features/image_attachments.feature,30,behavex/outputs/report_xml.py:76,no,return scenarios,pass,no,step 32,,no
+behavex,tests/features/image_attachments.feature,30,behavex/outputs/report_xml.py:76,no,return scenarios,pass,no,step 33,,no
+behavex,tests/features/image_attachments.feature,30,behavex/outputs/report_xml.py:76,no,return scenarios,pass,no,group 31 32 33,,no
+behavex,tests/features/image_attachments.feature,41,behavex/utils.py:531,no,if type(scenario) is dict:,if False:,no,step 42,,no
+behavex,tests/features/image_attachments.feature,41,behavex/utils.py:531,no,if type(scenario) is dict:,if False:,no,step 43,,no
+behavex,tests/features/image_attachments.feature,41,behavex/utils.py:531,no,if type(scenario) is dict:,if False:,no,step 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/utils.py:531,no,if type(scenario) is dict:,if False:,no,group 42 43 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 42,,no
+behavex,tests/features/image_attachments.feature,41,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 43,,no
+behavex,tests/features/image_attachments.feature,41,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,step 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/outputs/report_utils.py:47,no,"_HOOK_ERROR_STATUSES = ('hook_error', 'cleanup_error')",pass,no,group 42 43 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 42,yes,no
+behavex,tests/features/image_attachments.feature,41,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 43,yes,no
+behavex,tests/features/image_attachments.feature,41,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,step 44,yes,no
+behavex,tests/features/image_attachments.feature,41,behavex/conf_mgr.py:121,no,dictionary = self.config,pass,yes,group 42 43 44,yes,no
+behavex,tests/features/image_attachments.feature,41,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,no,step 42,,no
+behavex,tests/features/image_attachments.feature,41,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,no,step 43,,no
+behavex,tests/features/image_attachments.feature,41,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,no,step 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/global_vars.py:151,no,"return (major, minor, patch)",pass,no,group 42 43 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/utils.py:591,no,if key == 'evidence_path':,if False:,no,step 42,,no
+behavex,tests/features/image_attachments.feature,41,behavex/utils.py:591,no,if key == 'evidence_path':,if False:,no,step 43,,no
+behavex,tests/features/image_attachments.feature,41,behavex/utils.py:591,no,if key == 'evidence_path':,if False:,no,step 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/utils.py:591,no,if key == 'evidence_path':,if False:,no,group 42 43 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/conf_mgr.py:142,no,if not cli_is_unset:,if False:,no,step 42,,no
+behavex,tests/features/image_attachments.feature,41,behavex/conf_mgr.py:142,no,if not cli_is_unset:,if False:,no,step 43,,no
+behavex,tests/features/image_attachments.feature,41,behavex/conf_mgr.py:142,no,if not cli_is_unset:,if False:,no,step 44,,no
+behavex,tests/features/image_attachments.feature,41,behavex/conf_mgr.py:142,no,if not cli_is_unset:,if False:,no,group 42 43 44,,no

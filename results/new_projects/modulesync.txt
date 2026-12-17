@@ -1,0 +1,920 @@
+Project:   C:\gh\cand_11_Dec\modulesync
+Framework: cucumber-ruby (Gemfile.lock has cucumber)
+Runner:    C:\gh\tools\ruby34\bin\ruby.EXE
+Features:  features
+Coverage:  Ruby's own Coverage module, Ruby 3.4.13
+Mutation:  statement deletion, up to 6 mutants per scenario with a finding
+
+features/cli.feature:4  When passing no arguments to the msync command
+  line   5  not redundant  When I run `msync`
+            without it, line 6 fails: expected [] to include (have output: output string matches: "Commands:")  [step breaks]
+  line   6  redundant      And the output should match /Commands:/
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 6
+  cost: 3 runs 51.1 s baseline, 2 runs 21.4 s alone, 1 runs 8.2 s groups, 1 runs 14.2 s coverage
+
+features/cli.feature:9  When passing invalid arguments to the msync update command
+  line  10  not redundant  When I run `msync update`
+            without it, line 11 fails: expected [] to include (have output: output string matches: "No value provided for required option")  [step breaks]
+  line  11  redundant      And the output should match /No value provided for required option/
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 11
+  cost: 3 runs 42.2 s baseline, 2 runs 23.3 s alone, 1 runs 9.4 s groups, 1 runs 12.4 s coverage
+
+features/cli.feature:14  When passing invalid arguments to the msync hook command
+  line  15  not redundant  When I run `msync hook`
+            without it, line 16 fails: expected [] to include (have output: output string matches: "Commands:")  [step breaks]
+  line  16  redundant      And the output should match /Commands:/
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 16
+  cost: 3 runs 39.7 s baseline, 2 runs 22.5 s alone, 1 runs 9.0 s groups, 1 runs 15.0 s coverage
+
+features/cli.feature:19  When running the help command
+  line  20  not redundant  When I successfully run `msync help`
+            without it, line 21 fails: expected [] to include (have output: output string matches: "Commands:")  [check fails]
+  removable together: none
+  cost: 3 runs 43.9 s baseline, 1 runs 8.1 s alone, 0 runs 0.0 s groups
+
+features/cli.feature:23  Use --help options on subcommand should show subcommand help
+  line  24  not redundant  When I successfully run `msync clone --help`
+            without it, line 25 fails: expected "" to string includes: "Usage:\n  msync clone"  [check fails]
+  removable together: none
+  cost: 3 runs 39.7 s baseline, 1 runs 7.9 s alone, 0 runs 0.0 s groups
+
+features/cli.feature:31  Update help lists commit signing options
+  line  32  not redundant  When I successfully run `msync update --help`
+            without it, line 33 fails: expected [] to include (have output: output string matches: "--sign")  [check fails]
+  removable together: none
+  cost: 3 runs 38.5 s baseline, 1 runs 7.8 s alone, 0 runs 0.0 s groups
+
+features/cli.feature:36  When overriding a setting from the config file on the command line
+  line  37  not redundant  Given a puppet module "puppet-test" from "fakenamespace"
+            without it, line 50 fails: Expected `msync update --verbose --noop --namespace fakenamespace --branch command-line-branch` to succeed but got non-zero exit status and the follow  [step breaks]
+  line  38  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 50 fails: Expected `msync update --verbose --noop --namespace fakenamespace --branch command-line-branch` to succeed but got non-zero exit status and the follow  [step breaks]
+  line  43  redundant      And a file named "modulesync.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  48  not redundant  And a git_base option appended to "modulesync.yml" for local tests
+            without it, line 50 fails: Expected `msync update --verbose --noop --namespace fakenamespace --branch command-line-branch` to succeed but got non-zero exit status and the follow  [step breaks]
+  line  49  not redundant  And a directory named "moduleroot"
+            without it, line 50 fails: Expected `msync update --verbose --noop --namespace fakenamespace --branch command-line-branch` to succeed but got non-zero exit status and the follow  [step breaks]
+  line  50  not redundant  When I successfully run `msync update --verbose --noop --namespace fakenamespace --branch command-line-branch`
+            without it, line 51 fails: expected "" to string includes: "Creating new branch command-line-branch from master" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 43
+  cost: 3 runs 55.7 s baseline, 6 runs 91.9 s alone, 26 runs 306.4 s groups, 1 runs 18.3 s coverage
+
+features/execute/pull_request.feature:3  Ask for PR without credentials
+  line   4  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 15 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [check crashes]
+  line   5  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 13 fails: expected "C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/lib/modulesync/source_code.rb:66:in 'ModuleSync::S...0/bin/msync:25:in 'Kernel#load'\n\tfr  [check fails]
+  line  12  not redundant  When I run `msync exec --message "Add testfile in test" --pr -- touch test.yaml`
+            without it, line 13 fails: expected "" to string includes: "A token is required to use services from gitlab" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 51.2 s baseline, 3 runs 46.7 s alone, 4 runs 43.4 s groups
+
+features/execute/pull_request.feature:17  Ask for PR/MR with modules from GitHub and from GitLab
+  left out: does not pass when run alone ('failed',)
+
+features/execute/pull_request.feature:38  Ask for PR with same source and target branch
+  line  39  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 49 fails: expected "puppet-test: [{\"GIT_DIR\" => nil, \"GIT_WORK_TREE\" => nil, \"GIT_INDEX_FILE\" => nil, \"GIT_SSH\" ...te repository.\n\nPlease make sure yo  [check fails]
+  line  40  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 49 fails: expected "C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/lib/modulesync/source_code.rb:66:in 'ModuleSync::S...0/bin/msync:25:in 'Kernel#load'\n\tfr  [check fails]
+  line  48  not redundant  When I run `msync exec --noop --branch managed_update --pr --pr-target-branch managed_update -- touch test.yaml`
+            without it, line 49 fails: expected "" to string includes: "Unable to open a pull request with the same source and target branch: 'managed_update'" (RSpec::Expectations::Expecta  [check fails]
+  removable together: none
+  cost: 3 runs 66.4 s baseline, 3 runs 47.3 s alone, 4 runs 41.1 s groups
+
+features/execute/pull_request.feature:53  Ask for PR with the default branch as source and target
+  line  54  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 55 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line  55  not redundant  And the puppet module "puppet-test" from "fakenamespace" has the default branch named "custom_default_branch"
+            without it, line 66 fails: expected "To use retry middleware with Faraday v2.0+, install `faraday-retry` gem\npuppet-test: Unable to open a pull request with the same source and  [check fails]
+  line  56  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 66 fails: expected "C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/lib/modulesync/source_code.rb:66:in 'ModuleSync::S...0/bin/msync:25:in 'Kernel#load'\n\tfr  [check fails]
+  line  64  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  65  not redundant  When I run `msync exec --noop --pr -- touch test.yaml`
+            without it, line 66 fails: expected "" to string includes: "Unable to open a pull request with the same source and target branch: 'custom_default_branch'" (RSpec::Expectations::  [check fails]
+  removable together: line 64
+  cost: 3 runs 59.3 s baseline, 5 runs 71.7 s alone, 18 runs 194.4 s groups, 1 runs 20.3 s coverage
+
+features/execute.feature:4  Cloning sourcecodes before running command when modules/ dir is empty
+  left out: does not pass when run alone ('failed',)
+
+features/execute.feature:12  No clones before running command when sourcecode have already been cloned
+  left out: does not pass when run alone ('failed',)
+
+features/execute.feature:18  When command run fails and using default skip_broken value
+  line  19  not redundant  When I run `msync exec --verbose -- /bin/false`
+            without it, line 20 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 41.4 s baseline, 1 runs 6.4 s alone, 0 runs 0.0 s groups
+
+features/execute.feature:27  When command run fails and using skip_broken
+  line  28  not redundant  When I run `msync exec --verbose -s -- /bin/false`
+            without it, line 29 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 41.2 s baseline, 1 runs 6.7 s alone, 0 runs 0.0 s groups
+
+features/execute.feature:35  Show preserved bundle env var.
+  line  36  not redundant  Given a basic setup with a puppet module "puppet-test" from "awesome"
+            without it, line 40 fails: Expected `msync exec --env BUNLE_PATH -- env` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  37  not redundant  And I set the environment variables to:
+            without it, line 41 fails: expected "Executing in 'puppet-test'\n!C:=C:\\gh\night_14_Dec\tool\temp\\run_lci5qto3\\project\tmp\\aruba\\mod...s\\PC\nUSE_LOCAL_OAUTH=\nUSE_STAGING_  [check fails]
+  line  40  not redundant  When I successfully run `msync exec --env BUNLE_PATH -- env`
+            without it, line 41 fails: expected "" to string includes: "BUNLE_PATH=/opt/msync/bundle" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 55.3 s baseline, 3 runs 38.7 s alone, 4 runs 33.4 s groups
+
+features/execute.feature:47  Adding a new test file
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/execute.feature:57  Modifying an existing file without commiting the change
+  line  58  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 59 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line  59  not redundant  And the puppet module "puppet-test" from "fakenamespace" has a file named "README.md" with:
+            without it, line 63 fails: Expected `msync exec --noop -- sed -i "$ a some text" README.md` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  63  not redundant  When I successfully run `msync exec --noop -- sed -i "$ a some text" README.md`
+            without it, line 64 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: none
+  cost: 3 runs 54.9 s baseline, 3 runs 35.8 s alone, 4 runs 37.5 s groups
+
+features/execute.feature:75  Modifying an existing file and committing the change
+  line  76  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 77 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line  77  not redundant  And the puppet module "puppet-test" from "fakenamespace" has a file named "Gemfile" with:
+            without it, line 81 fails: Expected `msync exec -m "Update Gemfile" -r test -- sed -i "$ a some source" Gemfile` to succeed but got non-zero exit status and the following output  [step breaks]
+  line  81  not redundant  When I successfully run `msync exec -m "Update Gemfile" -r test -- sed -i "$ a some source" Gemfile`
+            without it, line 82 fails: expected: 1  [check fails]
+  removable together: none
+  cost: 3 runs 61.7 s baseline, 3 runs 31.3 s alone, 4 runs 35.5 s groups
+
+features/hook.feature:4  Activating a hook
+  line   5  not redundant  Given a directory named ".git/hooks"
+            without it, line 6 fails: Expected `msync hook activate` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line   6  not redundant  When I successfully run `msync hook activate`
+            without it, line 7 fails: expected ".git/hooks/pre-push" to have file content: string includes: "bash" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 37.5 s baseline, 2 runs 19.6 s alone, 1 runs 7.7 s groups
+
+features/hook.feature:9  Deactivating a hook
+  line  10  redundant      Given a file named ".git/hooks/pre-push" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  14  not redundant  When I successfully run `msync hook deactivate`
+            without it, line 15 fails: expected that file ".git/hooks/pre-push" does not exist (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 10 and 14
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 35.0 s baseline, 2 runs 20.4 s alone, 1 runs 6.6 s groups, 1 runs 13.0 s coverage
+
+features/hook.feature:17  Activating a hook with arguments
+  line  18  not redundant  Given a directory named ".git/hooks"
+            without it, line 19 fails: Expected `msync hook activate -a '--foo bar --baz quux' -b master` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  19  not redundant  When I successfully run `msync hook activate -a '--foo bar --baz quux' -b master`
+            without it, line 20 fails: expected ".git/hooks/pre-push" to have file content: string includes: "\"$message\" -n puppetlabs -b master --foo bar --baz quux" (RSpec::Expectations  [check fails]
+  removable together: none
+  cost: 3 runs 35.0 s baseline, 2 runs 17.9 s alone, 1 runs 9.1 s groups
+
+features/push.feature:4  Push available commits to remote
+  line   5  not redundant  Given a mocked git configuration
+            without it, line 27 fails: expected: 1  [check fails]
+  line   6  not redundant  And a puppet module "puppet-test" from "awesome"
+            without it, line 19 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line   7  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 19 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  13  not redundant  And a file named "modulesync.yml" with:
+            without it, line 19 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  18  not redundant  And a git_base option appended to "modulesync.yml" for local tests
+            without it, line 19 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  19  not redundant  And I successfully run `msync reset`
+            without it, line 20 crashes: C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/modules/awesome/puppet-test is not a directory or does not exist. (ArgumentError)  [step breaks]
+  line  20  not redundant  And I cd to "modules/awesome/puppet-test"
+            without it, line 27 fails: expected: 1  [check fails]
+  line  21  not redundant  And I run `touch hello`
+            without it, line 27 fails: expected: 1  [check fails]
+  line  22  not redundant  And I run `git add hello`
+            without it, line 27 fails: expected: 1  [check fails]
+  line  23  not redundant  And I run `git commit -m'Hello!'`
+            without it, line 27 fails: expected: 1  [check fails]
+  line  24  not redundant  And I cd to "~"
+            without it, line 26 fails: Expected `msync push --verbose` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  26  not redundant  When I successfully run `msync push --verbose`
+            without it, line 27 crashes: Command '["git", "rev-list", "--author", "Aruba", "--count", "modulesync", "--"]' failed: pid 16556 exit 128 (ModuleSync::Faker::PuppetModuleRemoteRep  [check crashes]
+  removable together: none
+  cost: 3 runs 67.7 s baseline, 12 runs 209.5 s alone, 93 runs 1298.5 s groups
+
+features/push.feature:29  Push command without a branch sets
+  line  30  redundant      Given a basic setup with a puppet module "puppet-test" from "awesome"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  31  not redundant  When I run `msync push --verbose`
+            without it, line 32 fails: expected that command "git config --global user.email aruba@example.com" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetE  [check fails]
+  removable together: line 30
+  cost: 3 runs 39.9 s baseline, 2 runs 23.8 s alone, 1 runs 7.9 s groups, 1 runs 14.5 s coverage
+
+features/push.feature:38  Report the need to clone repositories if sourcecode was not cloned before
+  line  39  not redundant  Given a basic setup with a puppet module "puppet-test" from "awesome"
+            without it, line 43 fails: expected "No modules found in ./managed_modules.yml. Check that you specified the right :configs directory and :managed_modules_conf file." to string   [check fails]
+  line  40  not redundant  And the global option "branch" sets to "modulesync"
+            without it, line 43 fails: expected "Error: 'branch' option is missing, please set it in configuration or in command line." to string includes: "puppet-test: Repository must be   [check fails]
+  line  41  not redundant  When I run `msync push --verbose`
+            without it, line 42 fails: expected that command "git config --global user.email aruba@example.com" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetE  [check fails]
+  removable together: none
+  cost: 3 runs 40.6 s baseline, 3 runs 32.8 s alone, 4 runs 37.2 s groups
+
+features/reset.feature:4  Running first reset to clone repositories
+  line   5  not redundant  Given a basic setup with a puppet module "puppet-test" from "awesome"
+            without it, line 7 fails: Expected `msync reset --verbose` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line   6  not redundant  And the global option "branch" sets to "modulesync"
+            without it, line 7 fails: Expected `msync reset --verbose` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line   7  not redundant  When I successfully run `msync reset --verbose`
+            without it, line 8 fails: expected "" to string includes: "Cloning from 'file://" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: none
+  cost: 3 runs 49.7 s baseline, 3 runs 39.1 s alone, 4 runs 38.6 s groups
+
+features/reset.feature:12  Reset when sourcecodes have already been cloned
+  left out: does not pass when run alone ('failed',)
+
+features/reset.feature:19  Reset after an upstream file addition
+  line  20  not redundant  Given a basic setup with a puppet module "puppet-test" from "awesome"
+            without it, line 22 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  21  not redundant  And the global option "branch" sets to "modulesync"
+            without it, line 22 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  22  not redundant  And I successfully run `msync reset`
+            without it, line 29 fails: expected "Cloning from 'file://C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/awesome/puppet-test'\nCreating new branch module  [check fails]
+  line  24  not redundant  When the puppet module "puppet-test" from "awesome" has a file named "hello" with:
+            without it, line 30 fails: expected that file "modules/awesome/puppet-test/hello" exists (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  28  not redundant  When I successfully run `msync reset --verbose`
+            without it, line 29 fails: expected "" to string includes: "Hard-resetting any local changes to repository in 'modules/awesome/puppet-test' from branch 'origin/master'" (RSpec::  [check fails]
+  removable together: none
+  cost: 3 runs 74.8 s baseline, 5 runs 84.5 s alone, 18 runs 209.6 s groups
+
+features/reset.feature:32  Reset after an upstream file addition in offline mode
+  line  33  not redundant  Given a basic setup with a puppet module "puppet-test" from "awesome"
+            without it, line 35 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  34  not redundant  And the global option "branch" sets to "modulesync"
+            without it, line 35 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  35  not redundant  And I successfully run `msync reset`
+            without it, line 42 fails: Expected `msync reset --offline` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  37  not redundant  When the puppet module "puppet-test" from "awesome" has a branch named "execute"
+            without it, line 38 crashes: Command '["git", "checkout", "execute"]' failed: pid 9936 exit 1 (ModuleSync::Faker::PuppetModuleRemoteRepo::CommandExecutionError)  [step breaks]
+  line  38  redundant      And the puppet module "puppet-test" from "awesome" has, in branch "execute", a file named "hello" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  42  redundant      When I successfully run `msync reset --offline`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 33, 34, 35, 37, 38 and 42
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  note: the scenario still passes with every Given and When hidden: its Then steps may only check that something did NOT happen, or accept any error (a weak check)
+  cost: 3 runs 76.3 s baseline, 6 runs 106.8 s alone, 1 runs 8.0 s groups, 1 runs 27.2 s coverage
+
+features/reset.feature:45  Reset to a specified branch
+  line  46  not redundant  Given a basic setup with a puppet module "puppet-test" from "awesome"
+            without it, line 48 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/awesome/puppet-test.git (Errno::ENOENT  [step breaks]
+  line  47  not redundant  And the global option "branch" sets to "modulesync"
+            without it, line 53 fails: Expected `msync reset` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  48  not redundant  When the puppet module "puppet-test" from "awesome" has a branch named "other-branch"
+            without it, line 49 crashes: Command '["git", "checkout", "other-branch"]' failed: pid 25472 exit 1 (ModuleSync::Faker::PuppetModuleRemoteRepo::CommandExecutionError)  [step breaks]
+  line  49  not redundant  And the puppet module "puppet-test" from "awesome" has, in branch "other-branch", a file named "hello" with:
+            without it, line 57 fails: expected that file "modules/awesome/puppet-test/hello" exists (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  53  not redundant  And I successfully run `msync reset`
+            without it, line 56 fails: expected "Cloning from 'file://C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/awesome/puppet-test'\nCreating new branch module  [step breaks]
+  line  55  not redundant  When I successfully run `msync reset --verbose --source-branch origin/other-branch`
+            without it, line 56 fails: expected "" to string includes: "Hard-resetting any local changes to repository in 'modules/awesome/puppet-test' from branch 'origin/other-branch'" (R  [step breaks]
+  line  56  redundant      And the output should contain "Hard-resetting any local changes to repository in 'modules/awesome/puppet-test' from branch 'origin/other-branch'"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: line 56
+  cost: 3 runs 71.8 s baseline, 7 runs 122.9 s alone, 36 runs 431.4 s groups, 1 runs 22.1 s coverage
+
+features/update/bad_context.feature:3  Run `msync update` without any module
+  line   4  not redundant  Given a directory named "moduleroot"
+            without it, line 7 fails: expected "./moduleroot/ does not exist. Check that you are working in your module configs directory or that you have passed in the correct directory w  [check fails]
+  line   5  not redundant  When I run `msync update --message "In a bad context"`
+            without it, line 6 crashes: No last command started available (Aruba::NoCommandHasBeenStartedError)  [check crashes]
+  removable together: none
+  cost: 3 runs 38.1 s baseline, 2 runs 20.3 s alone, 1 runs 8.8 s groups
+
+features/update/bad_context.feature:12  Run `msync update` without the "moduleroot" directory
+  line  13  redundant      Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  14  not redundant  When I run `msync update --message "In a bad context"`
+            without it, line 15 fails: expected that command "git config --global user.email aruba@example.com" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetE  [check fails]
+  removable together: line 13
+  cost: 3 runs 42.2 s baseline, 2 runs 18.8 s alone, 1 runs 7.1 s groups, 1 runs 14.2 s coverage
+
+features/update/bad_context.feature:18  Run `msync update` without commit message
+  line  19  redundant      Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  20  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  21  not redundant  When I run `msync update`
+            without it, line 22 fails: expected that command "git config --global user.email aruba@example.com" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetE  [check fails]
+  removable together: lines 19 and 20
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 40.2 s baseline, 3 runs 32.4 s alone, 2 runs 17.9 s groups, 1 runs 12.5 s coverage
+
+features/update/bump_version.feature:2  Bump the module version, update changelog and tag it after an update that produces changes
+  line   3  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 4 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line   4  not redundant  And the puppet module "puppet-test" from "fakenamespace" has a file named "CHANGELOG.md" with:
+            without it, line 29 fails: expected "modules/fakenamespace/puppet-test/CHANGELOG.md" to have file content: string includes: "0.4.3" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line   8  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 20 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  14  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  15  not redundant  And a file named "moduleroot/new-file.erb" with:
+            without it, line 19 fails: Expected `msync update --verbose --message "Add new-file" --bump --changelog --tag` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  19  not redundant  When I successfully run `msync update --verbose --message "Add new-file" --bump --changelog --tag`
+            without it, line 20 fails: expected "modules/fakenamespace/puppet-test/new-file" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 14
+  cost: 3 runs 55.8 s baseline, 6 runs 86.3 s alone, 26 runs 252.1 s groups, 1 runs 17.7 s coverage
+
+features/update/bump_version.feature:33  Bump the module version after an update that produces changes
+  line  34  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 46 fails: Expected `msync update --message "Add new-file" --bump` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  35  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 47 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  41  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  42  not redundant  And a file named "moduleroot/new-file.erb" with:
+            without it, line 46 fails: Expected `msync update --message "Add new-file" --bump` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  46  not redundant  When I successfully run `msync update --message "Add new-file" --bump`
+            without it, line 47 fails: expected "modules/fakenamespace/puppet-test/new-file" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 41
+  cost: 3 runs 46.7 s baseline, 5 runs 64.9 s alone, 17 runs 153.4 s groups, 1 runs 17.7 s coverage
+
+features/update/bump_version.feature:55  Bump the module version with changelog update when no CHANGELOG.md is available
+  line  56  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 68 fails: Expected `msync update --message "Add new-file" --bump --changelog` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  57  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 69 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  63  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  64  not redundant  And a file named "moduleroot/new-file.erb" with:
+            without it, line 68 fails: Expected `msync update --message "Add new-file" --bump --changelog` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  68  not redundant  When I successfully run `msync update --message "Add new-file" --bump --changelog`
+            without it, line 69 fails: expected "modules/fakenamespace/puppet-test/new-file" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 63
+  cost: 3 runs 49.2 s baseline, 5 runs 65.6 s alone, 17 runs 158.4 s groups, 1 runs 15.5 s coverage
+
+features/update/bump_version.feature:78  Dont bump the module version after an update that produces no changes
+  line  79  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 81 fails: Expected `msync update --message "Add new-file" --bump --tag` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  80  not redundant  And a directory named "moduleroot"
+            without it, line 81 fails: Expected `msync update --message "Add new-file" --bump --tag` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  81  redundant      When I successfully run `msync update --message "Add new-file" --bump --tag`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 80 and 81
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 40.9 s baseline, 3 runs 31.7 s alone, 4 runs 32.1 s groups, 1 runs 14.2 s coverage
+
+features/update/dot_sync.feature:4  Updating a module with a .sync.yml file
+  line   5  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 24 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line   6  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  14  not redundant  And a file named "moduleroot/template_with_specific_config.erb" with:
+            without it, line 33 fails: Expected `msync update --message 'Apply ModuleSync templates to target source code' --branch 'target'` to succeed but got non-zero exit status and the  [step breaks]
+  line  19  redundant      And a file named "moduleroot/template_with_only_global_config.erb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  24  not redundant  And the puppet module "puppet-test" from "fakenamespace" has a branch named "target"
+            without it, line 25 crashes: Command '["git", "checkout", "target"]' failed: pid 15696 exit 1 (ModuleSync::Faker::PuppetModuleRemoteRepo::CommandExecutionError)  [step breaks]
+  line  25  not redundant  And the puppet module "puppet-test" from "fakenamespace" has, in branch "target", a file named ".sync.yml" with:
+            without it, line 34 fails: expected "---\nspecific" to have file content: string includes: "overwritten by file-specific defined value in .sync.yml" (RSpec::Expectations::Expect  [check fails]
+  line  33  not redundant  When I successfully run `msync update --message 'Apply ModuleSync templates to target source code' --branch 'target'`
+            without it, line 34 fails: expected "modules/fakenamespace/puppet-test/template_with_specific_config" to have file content: string includes: "overwritten by file-specific define  [check fails]
+  line  39  not redundant  When the puppet module "puppet-test" from "fakenamespace" has, in branch "target", a file named ".sync.yml" with:
+            without it, line 48 fails: expected "---\noverwritten by file-specific defined value in .sync.yml" to have file content: string includes: "overwritten by newly file-specific def  [check fails]
+  line  47  not redundant  And I successfully run `msync update --message 'Apply ModuleSync templates to target source code' --branch 'target'`
+            without it, line 48 fails: expected "---\noverwritten by file-specific defined value in .sync.yml" to have file content: string includes: "overwritten by newly file-specific def  [check fails]
+  removable together: lines 6 and 19
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 80.3 s baseline, 9 runs 151.6 s alone, 50 runs 509.6 s groups, 1 runs 28.1 s coverage
+
+features/update/pull_request.feature:3  Run update in no-op mode and ask for GitHub PR
+  line   4  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 25 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line   5  redundant      And a file named "managed_modules.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  11  not redundant  And I set the environment variables to:
+            without it, line 25 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  15  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  21  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 25 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  25  not redundant  When I successfully run `msync update --noop --branch managed_update --pr`
+            without it, line 26 fails: expected "" to string includes: "Would submit PR " (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 5 and 15
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 45.9 s baseline, 6 runs 75.6 s alone, 23 runs 215.0 s groups, 1 runs 15.0 s coverage
+
+features/update/pull_request.feature:29  Run update in no-op mode and ask for GitLab MR
+  line  30  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 51 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  31  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 51 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  38  not redundant  And I set the environment variables to:
+            without it, line 51 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  41  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  47  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 51 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  51  not redundant  When I successfully run `msync update --noop --branch managed_update --pr`
+            without it, line 52 fails: expected "" to string includes: "Would submit MR " (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 41
+  cost: 3 runs 48.0 s baseline, 6 runs 70.9 s alone, 26 runs 245.9 s groups, 1 runs 15.4 s coverage
+
+features/update/pull_request.feature:55  Run update without changes in no-op mode and ask for GitLab MR
+  line  56  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 68 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  57  not redundant  And a directory named "moduleroot"
+            without it, line 68 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  58  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 68 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  65  not redundant  And I set the environment variables to:
+            without it, line 68 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  68  redundant      When I successfully run `msync update --noop --branch managed_update --pr`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 57, 58, 65 and 68
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 44.5 s baseline, 5 runs 53.2 s alone, 3 runs 21.8 s groups, 1 runs 15.9 s coverage
+
+features/update/pull_request.feature:72  Ask for PR without credentials
+  line  73  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 94 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [check crashes]
+  line  74  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 92 fails: expected "C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/lib/modulesync/source_code.rb:66:in 'ModuleSync::S...0/bin/msync:25:in 'Kernel#load'\n\tfr  [check fails]
+  line  81  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  87  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 92 fails: expected "./moduleroot/ does not exist. Check that you are working in your module configs directory or that you have passed in the correct directory w  [check fails]
+  line  91  not redundant  When I run `msync update --message "Update test" --pr`
+            without it, line 92 fails: expected "" to string includes: "A token is required to use services from gitlab" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 81
+  cost: 3 runs 33.5 s baseline, 5 runs 58.3 s alone, 17 runs 151.4 s groups, 1 runs 11.6 s coverage
+
+features/update/pull_request.feature:96  Ask for PR/MR with modules from GitHub and from GitLab
+  line  97  not redundant  Given a basic setup with a puppet module "puppet-github" from "fakenamespace"
+            without it, line 121 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  98  not redundant  And a basic setup with a puppet module "puppet-gitlab" from "fakenamespace"
+            without it, line 121 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  99  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 121 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 111  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 117  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 121 fails: Expected `msync update --noop --branch managed_update --pr` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 121  not redundant  When I successfully run `msync update --noop --branch managed_update --pr`
+            without it, line 122 fails: expected "" to string includes: "Would submit PR " (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: line 111
+  cost: 3 runs 62.7 s baseline, 6 runs 87.5 s alone, 26 runs 263.1 s groups, 1 runs 19.8 s coverage
+
+features/update/pull_request.feature:127  Ask for PR with same source and target branch
+  line 128  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 148 fails: expected "puppet-test: [{\"GIT_DIR\" => nil, \"GIT_WORK_TREE\" => nil, \"GIT_INDEX_FILE\" => nil, \"GIT_SSH\" ...te repository.\n\nPlease make sure yo  [check fails]
+  line 129  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 148 fails: expected "C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/lib/modulesync/source_code.rb:66:in 'ModuleSync::S...0/bin/msync:25:in 'Kernel#load'\n\tfr  [check fails]
+  line 137  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 143  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 148 fails: expected "./moduleroot/ does not exist. Check that you are working in your module configs directory or that you have passed in the correct directory w  [check fails]
+  line 147  not redundant  When I run `msync update --noop --branch managed_update --pr --pr-target-branch managed_update`
+            without it, line 148 fails: expected "" to string includes: "Unable to open a pull request with the same source and target branch: 'managed_update'" (RSpec::Expectations::Expecta  [check fails]
+  removable together: line 137
+  cost: 3 runs 44.0 s baseline, 5 runs 65.4 s alone, 17 runs 155.8 s groups, 1 runs 16.1 s coverage
+
+features/update/pull_request.feature:152  Ask for PR with the default branch as source and target
+  line 153  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 154 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line 154  not redundant  And the puppet module "puppet-test" from "fakenamespace" has the default branch named "custom_default_branch"
+            without it, line 175 fails: expected "To use retry middleware with Faraday v2.0+, install `faraday-retry` gem\npuppet-test: Unable to open a pull request with the same source and  [check fails]
+  line 155  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 175 fails: expected "C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/lib/modulesync/source_code.rb:66:in 'ModuleSync::S...0/bin/msync:25:in 'Kernel#load'\n\tfr  [check fails]
+  line 163  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 169  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 175 fails: expected "To use retry middleware with Faraday v2.0+, install `faraday-retry` gem\npuppet-test: Error while re...0/bin/msync:25:in 'Kernel#load'\n\tfr  [check fails]
+  line 173  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 174  not redundant  When I run `msync update --noop --pr`
+            without it, line 175 fails: expected "" to string includes: "Unable to open a pull request with the same source and target branch: 'custom_default_branch'" (RSpec::Expectations::  [check fails]
+  removable together: lines 163 and 173
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 46.7 s baseline, 7 runs 89.2 s alone, 34 runs 324.9 s groups, 1 runs 14.8 s coverage
+
+features/update.feature:4  Adding a new file
+  line   5  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 17 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line   6  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 23 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  12  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  13  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 17 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  17  not redundant  When I successfully run `msync update --noop`
+            without it, line 18 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: line 12
+  cost: 3 runs 42.4 s baseline, 5 runs 57.5 s alone, 17 runs 156.1 s groups, 1 runs 14.2 s coverage
+
+features/update.feature:25  Using skip_broken option and adding a new file to repo without write access
+  line  26  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 27 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line  27  not redundant  And the puppet module "puppet-test" from "fakenamespace" is read-only
+            without it, line 40 fails: expected: 0  [check fails]
+  line  28  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  34  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  35  redundant      And a file named "moduleroot/test.erb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  39  redundant      When I successfully run `msync update -s -m "Add test"`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 27, 28, 34, 35 and 39
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 44.7 s baseline, 6 runs 76.2 s alone, 3 runs 24.0 s groups, 1 runs 17.4 s coverage
+
+features/update.feature:42  Adding a new file to repo without write access
+  line  43  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 44 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line  44  not redundant  And the puppet module "puppet-test" from "fakenamespace" is read-only
+            without it, line 57 fails: expected that command "msync update -m "Add test" -r" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  45  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  51  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  52  redundant      And a file named "moduleroot/test.erb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  56  not redundant  When I run `msync update -m "Add test" -r`
+            without it, line 57 fails: expected that command "git config --global user.email aruba@example.com" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetE  [check fails]
+  removable together: lines 44, 45, 51 and 52
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 45.4 s baseline, 6 runs 77.2 s alone, 20 runs 190.1 s groups, 1 runs 14.5 s coverage
+
+features/update.feature:60  Adding a new file, without the .erb suffix
+  line  61  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 73 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  62  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 74 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2096 commandline="git config --global user.name Ar...:2112 commandline="msync update --noo  [check fails]
+  line  68  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  69  not redundant  And a file named "moduleroot/test" with:
+            without it, line 73 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  73  not redundant  When I successfully run `msync update --noop`
+            without it, line 74 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: line 68
+  cost: 3 runs 44.7 s baseline, 5 runs 57.4 s alone, 17 runs 167.5 s groups, 1 runs 17.7 s coverage
+
+features/update.feature:86  Adding a new file using global values
+  line  87  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 99 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line  88  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 105 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line  94  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line  95  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 100 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2096 commandline="git config --global user.name Ar...:2112 commandline="msync update --noo  [check fails]
+  line  99  not redundant  When I successfully run `msync update --noop`
+            without it, line 100 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: line 94
+  cost: 3 runs 53.5 s baseline, 5 runs 69.7 s alone, 17 runs 167.5 s groups, 1 runs 14.1 s coverage
+
+features/update.feature:108  Adding a new file overriding global values
+  line 109  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 124 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 110  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 130 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 119  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 120  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 124 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 124  not redundant  When I successfully run `msync update --noop`
+            without it, line 125 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: line 119
+  cost: 3 runs 39.2 s baseline, 5 runs 68.4 s alone, 17 runs 183.1 s groups, 1 runs 19.1 s coverage
+
+features/update.feature:133  Adding a new file ignoring global values
+  line 134  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 149 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 135  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 155 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 144  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 145  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 149 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 149  not redundant  When I successfully run `msync update --noop`
+            without it, line 150 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: line 144
+  cost: 3 runs 51.3 s baseline, 5 runs 75.7 s alone, 17 runs 179.5 s groups, 1 runs 19.8 s coverage
+
+features/update.feature:158  Adding a file that ERB can't parse
+  line 159  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 175 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [check crashes]
+  line 160  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 166  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 167  redundant      And a file named "moduleroot/test.erb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 173  not redundant  When I run `msync update --noop`
+            without it, line 174 fails: expected that command "git config --global user.email aruba@example.com" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetE  [check fails]
+  removable together: lines 160, 166 and 167
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 45.0 s baseline, 5 runs 66.7 s alone, 11 runs 111.8 s groups, 1 runs 15.1 s coverage
+
+features/update.feature:177  Using skip_broken option with invalid files
+  line 178  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 192 fails: Expected `msync update --noop -s` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 179  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 185  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 186  redundant      And a file named "moduleroot/test.erb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 192  redundant      When I successfully run `msync update --noop -s`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 179, 185, 186 and 192
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 42.4 s baseline, 5 runs 60.7 s alone, 3 runs 28.0 s groups, 1 runs 17.4 s coverage
+
+features/update.feature:195  Using skip_broken and fail_on_warnings options with invalid files
+  line 196  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 212 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [check crashes]
+  line 197  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 203  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 204  redundant      And a file named "moduleroot/test.erb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 210  not redundant  When I run `msync update --noop --skip_broken --fail_on_warnings`
+            without it, line 211 fails: expected that command "git config --global user.email aruba@example.com" has exit status of "1", but has "0". (RSpec::Expectations::ExpectationNotMetE  [check fails]
+  removable together: lines 197, 203 and 204
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 42.6 s baseline, 5 runs 64.9 s alone, 11 runs 110.2 s groups, 1 runs 15.4 s coverage
+
+features/update.feature:214  Modifying an existing file
+  line 215  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 216 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line 216  not redundant  And the puppet module "puppet-test" from "fakenamespace" has a file named "Gemfile" with:
+            without it, line 232 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2096 commandline="git config --global user.name Ar...:2112 commandline="msync update --noo  [check fails]
+  line 220  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 237 fails: expected "source ''" to have file content: string includes: "source 'https://somehost.com'" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 226  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 227  not redundant  And a file named "moduleroot/Gemfile.erb" with:
+            without it, line 231 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 231  not redundant  When I successfully run `msync update --noop`
+            without it, line 232 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: line 226
+  cost: 3 runs 58.3 s baseline, 6 runs 93.1 s alone, 26 runs 285.1 s groups, 1 runs 16.7 s coverage
+
+features/update.feature:243  Modifying an existing file and committing the change
+  line 244  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 245 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line 245  redundant      And the puppet module "puppet-test" from "fakenamespace" has a file named "Gemfile" with:
+            coverage: not measured, the scenario gives another result with coverage on
+  line 249  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 263 fails: expected "source ''" to include "source 'https://somehost.com'" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 255  redundant      And a directory named "moduleroot"
+            coverage: not measured, the scenario gives another result with coverage on
+  line 256  not redundant  And a file named "moduleroot/Gemfile.erb" with:
+            without it, line 260 fails: Expected `msync update -m "Update Gemfile" -r test` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 260  not redundant  When I successfully run `msync update -m "Update Gemfile" -r test`
+            without it, line 261 fails: expected: 1  [check fails]
+  removable together: lines 245 and 255
+  together: coverage not measured, the scenario gives another result with coverage on
+  cost: 3 runs 48.8 s baseline, 6 runs 96.1 s alone, 23 runs 398.5 s groups, 1 runs 32.7 s coverage
+
+features/update.feature:268  Setting an existing file to unmanaged
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/update.feature:302  Setting an existing file to deleted
+  line 303  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 315 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line 304  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 320 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2096 commandline="git config --global user.name Ar...:2112 commandline="msync update --noo  [check fails]
+  line 310  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 311  redundant      And a file named "moduleroot/Gemfile.erb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 315  not redundant  And the puppet module "puppet-test" from "fakenamespace" has a file named "Gemfile" with:
+            without it, line 320 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2096 commandline="git config --global user.name Ar...:2112 commandline="msync update --noo  [check fails]
+  line 319  not redundant  When I successfully run `msync update --noop`
+            without it, line 320 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: line 311
+  note: line 310 is redundant alone, but not together with the others
+  cost: 3 runs 93.5 s baseline, 6 runs 164.5 s alone, 26 runs 529.7 s groups, 1 runs 32.3 s coverage
+
+features/update.feature:328  Setting a non-existent file to deleted
+  left out: flaky, the 3 runs gave ('passed',), ('passed',), ('failed',)
+
+features/update.feature:340  Setting a directory to unmanaged
+  line 341  not redundant  Given a basic setup with a puppet module "puppet-apache" from "puppetlabs"
+            without it, line 342 fails: Expected `msync clone` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 342  redundant      And I successfully run `msync clone`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 343  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 360 fails: expected "No config file under ./config_defaults.yml found, using default values\nSyncing 'puppet-apache'\nNo config file under modules/puppetlabs/pup  [check fails]
+  line 349  redundant      And a directory named "moduleroot/spec"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 350  not redundant  And a file named "moduleroot/spec/spec_helper.rb.erb" with:
+            without it, line 360 fails: expected "Syncing 'puppet-apache'\nNo config file under modules/puppetlabs/puppet-apache/.sync.yml found, using default values\nNot managing 'spec' in  [check fails]
+  line 354  redundant      And a directory named "modules/puppetlabs/puppet-apache/spec"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 355  not redundant  And a file named "modules/puppetlabs/puppet-apache/spec/spec_helper.rb" with:
+            without it, line 364 fails: expected "modules/puppetlabs/puppet-apache/spec/spec_helper.rb" to have file content: string includes: "This is a fake spec_helper!" (RSpec::Expectati  [check fails]
+  line 359  not redundant  When I successfully run `msync update --offline`
+            without it, line 360 fails: expected "" to string includes: "Not managing 'spec/spec_helper.rb' in 'puppet-apache'" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 342, 349 and 354
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 101.0 s baseline, 8 runs 244.8 s alone, 40 runs 820.7 s groups, 1 runs 30.7 s coverage
+
+features/update.feature:370  Adding a new file in a new subdirectory
+  line 371  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 385 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 372  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 385 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 379  not redundant  And a file named "moduleroot/spec/spec_helper.rb.erb" with:
+            without it, line 385 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 385  not redundant  When I successfully run `msync update --noop`
+            without it, line 386 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: none
+  cost: 3 runs 77.4 s baseline, 4 runs 92.1 s alone, 11 runs 191.2 s groups
+
+features/update.feature:397  Updating offline
+  line 398  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 399 fails: Expected `msync clone` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 399  redundant      And I successfully run `msync clone`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 400  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 413 fails: Expected `msync update --offline` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 407  not redundant  And a file named "moduleroot/spec/spec_helper.rb.erb" with:
+            without it, line 413 fails: Expected `msync update --offline` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 413  redundant      When I successfully run `msync update --offline`
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  removable together: lines 399, 400, 407 and 413
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 96.2 s baseline, 5 runs 133.7 s alone, 3 runs 52.9 s groups, 1 runs 28.8 s coverage
+
+features/update.feature:417  Pulling a module that already exists in the modules directory
+  left out: does not pass when run alone ('failed',)
+
+features/update.feature:443  When running update without changes
+  line 444  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 446 fails: Expected `msync update --verbose --message "Running without changes"` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 445  not redundant  And a directory named "moduleroot"
+            without it, line 446 fails: Expected `msync update --verbose --message "Running without changes"` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 446  not redundant  When I successfully run `msync update --verbose --message "Running without changes"`
+            without it, line 447 fails: expected "" to string includes: "There were no changes in 'modules/fakenamespace/puppet-test'. Not committing." (RSpec::Expectations::ExpectationNotMe  [check fails]
+  removable together: none
+  cost: 3 runs 86.0 s baseline, 3 runs 66.1 s alone, 4 runs 61.6 s groups
+
+features/update.feature:450  When specifying configurations in managed_modules.yml
+  line 451  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 469 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 452  redundant      And a file named "managed_modules.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 458  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 475 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 464  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 465  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 469 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 469  not redundant  When I successfully run `msync update --noop`
+            without it, line 470 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: lines 452 and 464
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 81.6 s baseline, 6 runs 142.3 s alone, 23 runs 441.6 s groups, 1 runs 35.2 s coverage
+
+features/update.feature:478  When specifying configurations in managed_modules.yml and using a filter
+  line 479  redundant      Given a mocked git configuration
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 480  not redundant  And a puppet module "puppet-test" from "fakenamespace"
+            without it, line 506 fails: Expected `msync update --noop -f puppet-test` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 481  redundant      And a puppet module "puppet-blacksmith" from "fakenamespace"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 482  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 506 fails: Expected `msync update --noop -f puppet-test` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 489  not redundant  And a file named "modulesync.yml" with:
+            without it, line 506 fails: Expected `msync update --noop -f puppet-test` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 494  not redundant  And a git_base option appended to "modulesync.yml" for local tests
+            without it, line 506 fails: Expected `msync update --noop -f puppet-test` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 495  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 512 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 501  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 502  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 506 fails: Expected `msync update --noop -f puppet-test` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 506  not redundant  When I successfully run `msync update --noop -f puppet-test`
+            without it, line 507 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: lines 479, 481 and 501
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 91.8 s baseline, 10 runs 259.3 s alone, 58 runs 1244.1 s groups, 1 runs 33.4 s coverage
+
+features/update.feature:516  When specifying configurations in managed_modules.yml and using a negative filter
+  line 517  redundant      Given a mocked git configuration
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 518  not redundant  And a puppet module "puppet-test" from "fakenamespace"
+            without it, line 544 fails: Expected `msync update --noop -x puppet-blacksmith` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 519  redundant      And a puppet module "puppet-blacksmith" from "fakenamespace"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 520  not redundant  And a file named "managed_modules.yml" with:
+            without it, line 544 fails: Expected `msync update --noop -x puppet-blacksmith` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 527  not redundant  And a file named "modulesync.yml" with:
+            without it, line 544 fails: Expected `msync update --noop -x puppet-blacksmith` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 532  not redundant  And a git_base option appended to "modulesync.yml" for local tests
+            without it, line 544 fails: Expected `msync update --noop -x puppet-blacksmith` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 533  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 550 fails: expected "" to have file content: string includes: "aruba" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  line 539  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 540  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 544 fails: Expected `msync update --noop -x puppet-blacksmith` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 544  not redundant  When I successfully run `msync update --noop -x puppet-blacksmith`
+            without it, line 545 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: lines 517, 519 and 539
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 96.2 s baseline, 10 runs 286.6 s alone, 58 runs 1252.5 s groups, 1 runs 34.1 s coverage
+
+features/update.feature:554  Updating a module with a .sync.yml file
+  line 555  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 578 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line 556  not redundant  And a file named "config_defaults.yml" with:
+            without it, line 592 fails: expected "\nit-is-overwritten\nsome-value" to have file content: string includes: "some-default\nit-is-overwritten\nsome-value" (RSpec::Expectations::  [check fails]
+  line 566  redundant      And a file named "moduleroot/spec/spec_helper.rb.erb" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 572  not redundant  And a file named "moduleroot/global-test.md.erb" with:
+            without it, line 587 fails: expected "msync update --noop" to have finished in time (RSpec::Expectations::ExpectationNotMetError)  [step breaks]
+  line 578  not redundant  And the puppet module "puppet-test" from "fakenamespace" has a file named ".sync.yml" with:
+            without it, line 588 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2096 commandline="git config --global user.name Ar...:2112 commandline="msync update --noo  [check fails]
+  line 587  not redundant  When I successfully run `msync update --noop`
+            without it, line 588 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: line 566
+  cost: 3 runs 108.3 s baseline, 6 runs 162.7 s alone, 26 runs 521.3 s groups, 1 runs 34.0 s coverage
+
+features/update.feature:600  Module with custom namespace
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('failed',)
+
+features/update.feature:638  Modifying an existing file with values exposed by the module
+  line 639  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 651 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line 640  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 645  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 646  not redundant  And a file named "moduleroot/README.md.erb" with:
+            without it, line 655 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 651  not redundant  And the puppet module "puppet-test" from "fakenamespace" has a file named "README.md" with:
+            without it, line 656 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2096 commandline="git config --global user.name Ar...:2112 commandline="msync update --noo  [check fails]
+  line 655  not redundant  When I successfully run `msync update --noop`
+            without it, line 656 fails: expected [#<Aruba::Command(#<Aruba::Processes::SpawnProcess:2080 commandline="git config --global user.name Ar...Process:2088 commandline="git config   [check fails]
+  removable together: lines 640 and 645
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 95.0 s baseline, 6 runs 155.4 s alone, 18 runs 355.6 s groups, 1 runs 33.7 s coverage
+
+features/update.feature:668  Running the same update twice and pushing to a remote branch
+  left out: flaky, the 3 runs gave ('passed',), ('failed',), ('passed',)
+
+features/update.feature:691  Repository with a default branch other than master
+  line 692  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 693 crashes: No such file or directory @ dir_chdir0 - C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/aruba/faker/bare/fakenamespace/puppet-test.git (Errno::  [step breaks]
+  line 693  not redundant  And the puppet module "puppet-test" from "fakenamespace" has the default branch named "develop"
+            without it, line 706 fails: expected "Syncing 'puppet-test'\nCloning from 'file://C:/gh/night_14_Dec/tool/temp/run_lci5qto3/project/tmp/ar...enamespace/puppet-test/.sync.yml foun  [check fails]
+  line 694  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 700  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 701  not redundant  And a file named "moduleroot/Gemfile.erb" with:
+            without it, line 705 fails: Expected `msync update --verbose -m "Update Gemfile"` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 705  not redundant  When I successfully run `msync update --verbose -m "Update Gemfile"`
+            without it, line 706 fails: expected "" to string includes: "Using repository's default branch: develop" (RSpec::Expectations::ExpectationNotMetError)  [check fails]
+  removable together: lines 694 and 700
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 95.7 s baseline, 6 runs 156.6 s alone, 24 runs 484.8 s groups, 1 runs 33.2 s coverage
+
+features/update.feature:710  Adding a new file from a template using metadata
+  line 711  not redundant  Given a basic setup with a puppet module "puppet-test" from "fakenamespace"
+            without it, line 724 fails: Expected `msync update --noop` to succeed but got non-zero exit status and the following output:  [step breaks]
+  line 712  redundant      And a file named "config_defaults.yml" with:
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 716  redundant      And a directory named "moduleroot"
+            coverage: not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  line 717  not redundant  And a file named "moduleroot/test.erb" with:
+            without it, line 725 fails: expected "modules/fakenamespace/puppet-test/test" to have file content: string includes: "module: puppet-test\nnamespace: fakenamespace\ntarget: modul  [check fails]
+  line 724  not redundant  When I successfully run `msync update --noop`
+            without it, line 725 fails: expected "modules/fakenamespace/puppet-test/test" to have file content: string includes: "module: puppet-test\nnamespace: fakenamespace\ntarget: modul  [check fails]
+  removable together: lines 712 and 716
+  together: coverage not measurable, no product line of the copy runs (the product runs in another process, or it is loaded from outside the copy; --source names the product folders)
+  cost: 3 runs 89.6 s baseline, 5 runs 130.5 s alone, 12 runs 247.6 s groups, 1 runs 30.2 s coverage
+
+features/update.feature:735  Resync repositories after upstream branch deletion
+  left out: flaky, the 3 runs gave ('failed',), ('failed',), ('passed',)
+
+=== 75 scenarios, 64 analysed, 11 left out
+295 steps checked, 75 redundant alone, 220 not redundant, 87 removable together
+why the needed steps are needed: 106 step breaks, 106 check fails, 8 check crashes
+group search: 25 scenarios with the exact search (every set tried: the largest group), 39 with ddmin + pair check (more Given/When steps)
+2 scenarios still pass with every Given and When hidden (a weak check, or no Then step)
+coverage: 75 redundant steps: 73 not measurable, 2 not measured; 22 groups: 21 not measurable, 1 not measured
+
+cost: 225 runs 4547.6 s baseline, 295 runs 4974.7 s alone, 976 runs 13495.1 s groups, 45 runs 925.3 s coverage
+total: 1541 runs of Cucumber-Ruby in 23942.7 s
